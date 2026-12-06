@@ -1,4 +1,5 @@
 import base from '../../savunma.js'
+import { savunmaParts2 } from './parts2.js'
 
 // Existing module content becomes "Bölüm 01"; new analytical chapters follow.
 const intro = {
@@ -108,5 +109,7 @@ const catalog = {
 export default {
   lead:
     'Türk savunma sanayii projeleri ve dünya muadilleri; açık kaynak teknik parametrelerle, katmanlı savunma doktrini ve karşılaştırma tablolarıyla.',
-  parts: [intro, catalog, doctrine],
+  parts: [
+        intro, catalog, doctrine,
+    ...savunmaParts2],
 }

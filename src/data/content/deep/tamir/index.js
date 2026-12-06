@@ -1,4 +1,5 @@
 import base from '../../tamir.js'
+import { tamirParts2 } from './parts2.js'
 
 const intro = {
   id: 'ev-ustaligi',
@@ -143,8 +144,8 @@ export default {
   lead:
     'Tesisat, elektrik, boya-alçı ve takım çantası. Her konu için gerekli aletler, güvenlik uyarıları, adım adım rehber, sık hatalar ve arıza teşhisi.',
   parts: [
-    intro,
+        intro,
     { id: 'rehberler', title: 'Adım Adım Rehberler', kicker: 'Tesisat · Elektrik · Boya', intro: 'Dört disiplinin uygulama rehberleri; alet, güvenlik, adım ve hata notlarıyla.', blocks: base.blocks },
     diagnosis,
-  ],
+    ...tamirParts2],
 }

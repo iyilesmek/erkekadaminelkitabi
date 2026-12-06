@@ -1,4 +1,5 @@
 import base from '../../doga.js'
+import { dogaParts2 } from './parts2.js'
 
 const intro = {
   id: 'saha-zihniyeti',
@@ -107,8 +108,8 @@ export default {
   lead:
     'Bushcraft, kamp ekipmanı, bıçak-balta, pusula-harita ve 72 saat deprem protokolü. Saha zihniyeti, acil müdahale ve interaktif ekipman listesiyle.',
   parts: [
-    intro,
+        intro,
     { id: 'bushcraft-kamp', title: 'Bushcraft, Kamp ve Acil Durum', kicker: 'Ateş · Barınak · 72 saat', intro: 'Ateş, barınak, düğüm, su, kamp ekipmanı ve deprem protokolü.', blocks: base.blocks },
     medical,
-  ],
+    ...dogaParts2],
 }

@@ -1,4 +1,5 @@
 import base from '../../kondisyon.js'
+import { kondisyonParts2 } from './parts2.js'
 
 const intro = {
   id: 'antrenman-bilimi',
@@ -81,5 +82,5 @@ export default {
     intro,
     { id: 'kuvvet-ve-ilk-yardim', title: 'Kuvvet ve İlk Yardım', kicker: 'Form · Program · Acil', intro: 'Dört temel lift, haftalık program, acil protokoller ve acil kit.', blocks: base.blocks },
     recovery,
-  ],
+    ...kondisyonParts2],
 }
