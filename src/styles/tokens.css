@@ -1,0 +1,33 @@
+:root {
+  color-scheme: dark;
+  --ea-bg: #08080a;
+  --ea-bg-soft: #0c0c10;
+  --ea-bg-raised: #111116;
+  --ea-panel: rgba(255, 255, 255, 0.035);
+  --ea-panel-strong: rgba(255, 255, 255, 0.055);
+  --ea-panel-solid: #121216;
+  --ea-border: rgba(255, 255, 255, 0.09);
+  --ea-border-strong: rgba(255, 255, 255, 0.16);
+  --ea-text: #f1ece2;
+  --ea-muted: #aaa298;
+  --ea-muted-2: #918a7e;
+  --ea-brass: #c8964f;
+  --ea-brass-soft: #e2b978;
+  --ea-brass-dim: rgba(200, 150, 79, 0.14);
+  --ea-cream: #f4eee2;
+  --ea-green: #63b187;
+  --ea-red: #d97a6c;
+  --ea-blue: #79a8cf;
+  --ea-accent: #c8964f;
+  --ea-accent-soft: #e2b978;
+  --ea-accent-dim: rgba(200, 150, 79, 0.12);
+  --ea-radius: 18px;
+  --ea-radius-sm: 12px;
+  --ea-radius-lg: 26px;
+  --ea-font-display: 'Fraunces Variable', 'Fraunces', Georgia, 'Times New Roman', serif;
+  --ea-font-heading: 'Space Grotesk Variable', 'Space Grotesk', 'Segoe UI', sans-serif;
+  --ea-font-body: 'Manrope Variable', 'Manrope', 'Segoe UI', sans-serif;
+  --ea-shadow: 0 30px 80px -40px rgba(0, 0, 0, 0.95);
+  --ea-sidebar: 276px;
+  --ea-topbar: 68px;
+}

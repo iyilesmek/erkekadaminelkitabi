@@ -1,0 +1,26 @@
+{
+  "name": "erkek-adamin-el-kitabi",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Erkek Adamın El Kitabı — 12 modüllü interaktif erkek akademisi",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "build:legacy": "node scripts/build-legacy.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.2.8",
+    "@fontsource-variable/manrope": "^5.2.7",
+    "@fontsource-variable/space-grotesk": "^5.2.8",
+    "lucide-react": "^0.468.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.1.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "vite": "^7.1.0"
+  }
+}

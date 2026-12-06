@@ -1,0 +1,13 @@
+{
+  "name": "Erkek Adamın El Kitabı",
+  "short_name": "El Kitabı",
+  "description": "12 modüllü interaktif erkek akademisi",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0c",
+  "theme_color": "#1a1208",
+  "icons": [
+    { "src": "/brand/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/brand/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
