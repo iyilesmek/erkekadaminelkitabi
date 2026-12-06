@@ -6,35 +6,37 @@ lucide-react ikonları kullanır.
 
 ## Modüller
 
-| # | Modül | Rota | Tür |
-|---|-------|------|-----|
-| 01 | Futbol Ansiklopedisi | `/futbol` | Mevcut uygulama (korunmuş) |
-| 02 | Arabalar / OtoAkademi | `/arabalar` | Mevcut uygulama (korunmuş) |
-| 03 | Dövüş Sporları | `/dovus-sporlari` | Yeni |
-| 04 | Tamir & Tadilat | `/tamir-tadilat` | Yeni |
-| 05 | Cinsel ve Duygusal Hayat | `/cinsel-ve-duygusal-hayat` | Yeni · kaynak temelli |
-| 06 | Savunma Sanayii | `/savunma-sanayii` | Yeni |
-| 07 | Doğa & Hayatta Kalma | `/doga-ve-hayatta-kalma` | Yeni |
-| 08 | Finans & Kariyer | `/finans-ve-kariyer` | Yeni |
-| 09 | Stil & Saat | `/stil-ve-saat` | Yeni |
-| 10 | Ateş & Mutfak | `/ates-ve-mutfak` | Yeni |
-| 11 | Kondisyon & İlk Yardım | `/kondisyon-ve-ilk-yardim` | Yeni |
-| 12 | Mentalite & Liderlik | `/mentalite-ve-liderlik` | Yeni |
+| # | Modül | Rota | Tür | Bölüm |
+|---|-------|------|-----|-------|
+| 01 | Futbol Ansiklopedisi | `/futbol` | Mevcut uygulama (gömülü) | — |
+| 02 | Arabalar / OtoAkademi | `/arabalar` | Mevcut uygulama (gömülü) | — |
+| 03 | Dövüş Sporları | `/dovus-sporlari` | Yeni | 33 |
+| 04 | Tamir & Tadilat | `/tamir-tadilat` | Yeni | 8 |
+| 05 | Cinsel ve Duygusal Hayat | `/cinsel-ve-duygusal-hayat` | Yeni | 42 |
+| 06 | Savunma Sanayii | `/savunma-sanayii` | Yeni | 8 |
+| 07 | Doğa & Hayatta Kalma | `/doga-ve-hayatta-kalma` | Yeni | 8 |
+| 08 | Finans & Kariyer | `/finans-ve-kariyer` | Yeni | 8 |
+| 09 | Stil & Saat | `/stil-ve-saat` | Yeni | 8 |
+| 10 | Ateş & Mutfak | `/ates-ve-mutfak` | Yeni | 8 |
+| 11 | Kondisyon & İlk Yardım | `/kondisyon-ve-ilk-yardim` | Yeni | 8 |
+| 12 | Mentalite & Liderlik | `/mentalite-ve-liderlik` | Yeni | 8 |
+
+Toplam: **~45.000 kelime · 139 bölüm**.
 
 ## Çalıştırma
 
 ```bash
 npm install
-npm run build:legacy   # futbol + arabalar'ı public/ altına hazırlar
 npm run build
-npm run preview
+npm run serve      # dist/ → http://localhost:4173
 ```
 
 Geliştirme sunucusu: `npm run dev` → `http://localhost:5173`
 
-> `build:legacy` yalnızca `C:\dev\futbol` ve `C:\arabalar` projeleri güncellendiğinde
-> tekrar çalıştırılmalıdır. Orijinal projelere dokunulmaz; arabalar izole bir kopyada
-> `HashRouter`'a çevrilip derlenir, futbol hazır `dist` çıktısı göreli yollarla kopyalanır.
+> Futbol ve Arabalar uygulamaları `public/apps/` altında derlenmiş olarak durur ve ana platformun
+> modül kabuğu içinde gömülü çalışır. Kaynak projeler güncellenirse `npm run build:legacy`
+> çıktıyı yeniler; dış kaynak yoksa mevcut kopya korunur. Kaynak klasörler (`.gitignore`)
+> depoya gönderilmez, yalnızca derlenmiş çıktı (`public/apps`) izlenir.
 
 ## Mimari
 
