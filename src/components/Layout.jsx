@@ -3,7 +3,9 @@ import { NavLink, useLocation } from 'react-router-dom'
 import { modules, categories } from '../data/modules'
 import { searchAll } from '../lib/search'
 import { useVisited } from '../lib/hooks'
+import { useTheme } from '../lib/theme'
 import Icon from './Icon'
+import ThemeMenu from './ThemeMenu'
 
 function Brand({ compact = false }) {
   return (
@@ -120,6 +122,7 @@ export default function Layout({ children, moduleId }) {
   const [mobileOpen, setMobileOpen] = useState(false)
   const { visited } = useVisited()
   const location = useLocation()
+  const { theme, setTheme, bluelight, toggleBluelight } = useTheme()
 
   useEffect(() => {
     setMobileOpen(false)
@@ -219,6 +222,12 @@ export default function Layout({ children, moduleId }) {
             </div>
           </div>
           <div className="ea-topbar-actions">
+            <ThemeMenu
+              theme={theme}
+              setTheme={setTheme}
+              bluelight={bluelight}
+              toggleBluelight={toggleBluelight}
+            />
             <button className="ea-search-trigger" onClick={() => setSearchOpen(true)}>
               <Icon name="Search" size={16} />
               <span>Ara</span>

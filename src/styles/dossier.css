@@ -20,7 +20,7 @@
   flex: 1;
   min-width: 0;
   padding: 14px 18px;
-  background: #0b0b0f;
+  background: var(--ea-surface-1);
 }
 
 .ea-dossier-meta-item span {
@@ -47,7 +47,7 @@
   right: 0;
   bottom: 0;
   height: 2px;
-  background: rgba(255, 255, 255, 0.06);
+  background: var(--ea-fill-3);
 }
 
 .ea-dossier-progress span {
@@ -100,13 +100,13 @@
 
 .ea-dossier-rail a:hover {
   color: var(--ea-cream);
-  background: rgba(255, 255, 255, 0.02);
+  background: var(--ea-fill-1);
 }
 
 .ea-dossier-rail a.is-active {
   color: var(--ea-cream);
   border-left-color: var(--ea-brass);
-  background: linear-gradient(90deg, rgba(200, 150, 79, 0.08), transparent);
+  background: linear-gradient(90deg, var(--ea-accent-dim), transparent);
 }
 
 .ea-dossier-num {
@@ -226,7 +226,7 @@
     padding: 14px;
     border: 1px solid var(--ea-border);
     border-radius: 12px;
-    background: rgba(255, 255, 255, 0.02);
+    background: var(--ea-fill-1);
   }
 
   .ea-dossier-rail ol {

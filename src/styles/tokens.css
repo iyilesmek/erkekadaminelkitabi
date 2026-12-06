@@ -1,26 +1,70 @@
-:root {
+/* ============================================================
+   Tema tokenları
+   data-theme: dark (varsayılan) · light · cream
+   data-bluelight: on/off  → mavi ışık filtresi
+   ============================================================ */
+
+:root,
+html[data-theme='dark'] {
   color-scheme: dark;
+
   --ea-bg: #08080a;
   --ea-bg-soft: #0c0c10;
   --ea-bg-raised: #111116;
+
+  /* Yüzeyler (kart, panel, gömülü uygulama zemini) */
+  --ea-surface-1: #0b0b0f;
+  --ea-surface-2: #0c0c10;
+  --ea-surface-3: #101014;
+  --ea-surface-4: #14141a;
+  --ea-surface-inset: #060d09;
+
+  /* Dolgular: yarı saydam beyaz katmanlar */
+  --ea-fill-1: rgba(255, 255, 255, 0.02);
+  --ea-fill-2: rgba(255, 255, 255, 0.035);
+  --ea-fill-3: rgba(255, 255, 255, 0.055);
+  --ea-fill-4: rgba(255, 255, 255, 0.08);
+
   --ea-panel: rgba(255, 255, 255, 0.035);
   --ea-panel-strong: rgba(255, 255, 255, 0.055);
   --ea-panel-solid: #121216;
   --ea-border: rgba(255, 255, 255, 0.09);
   --ea-border-strong: rgba(255, 255, 255, 0.16);
+  --ea-hairline: rgba(255, 255, 255, 0.055);
+
   --ea-text: #f1ece2;
   --ea-muted: #aaa298;
   --ea-muted-2: #918a7e;
+  --ea-cream: #f4eee2;
+  --ea-strong: #f4eee2;
+  --ea-body-text: #c3bcb1;
+  --ea-body-text-soft: #b7b0a6;
+
   --ea-brass: #c8964f;
   --ea-brass-soft: #e2b978;
   --ea-brass-dim: rgba(200, 150, 79, 0.14);
-  --ea-cream: #f4eee2;
-  --ea-green: #63b187;
-  --ea-red: #d97a6c;
-  --ea-blue: #79a8cf;
   --ea-accent: #c8964f;
   --ea-accent-soft: #e2b978;
   --ea-accent-dim: rgba(200, 150, 79, 0.12);
+
+  --ea-green: #63b187;
+  --ea-red: #d97a6c;
+  --ea-blue: #79a8cf;
+
+  --ea-on-accent: #140d04;
+  --ea-on-green: #07110c;
+
+  --ea-scrim: rgba(4, 4, 6, 0.72);
+  --ea-glass: rgba(8, 8, 10, 0.82);
+  --ea-glass-soft: rgba(16, 16, 20, 0.9);
+  --ea-scrim-fade: rgba(8, 8, 10, 0.5);
+  --ea-scrim-fade-2: rgba(11, 11, 15, 0.45);
+  --ea-scrim-fade-3: rgba(8, 8, 10, 0.08);
+
+  --ea-img-filter: saturate(0.86) brightness(0.88);
+  --ea-img-filter-hover: saturate(1) brightness(0.96);
+  --ea-banner-filter: saturate(0.88) brightness(0.78);
+
   --ea-radius: 18px;
   --ea-radius-sm: 12px;
   --ea-radius-lg: 26px;
@@ -28,6 +72,174 @@
   --ea-font-heading: 'Space Grotesk Variable', 'Space Grotesk', 'Segoe UI', sans-serif;
   --ea-font-body: 'Manrope Variable', 'Manrope', 'Segoe UI', sans-serif;
   --ea-shadow: 0 30px 80px -40px rgba(0, 0, 0, 0.95);
+  --ea-shadow-soft: 0 18px 44px -28px rgba(0, 0, 0, 0.8);
   --ea-sidebar: 276px;
   --ea-topbar: 68px;
+
+  --ea-accent-line: rgba(200, 150, 79, 0.28);
+  --ea-accent-strong: rgba(200, 150, 79, 0.5);
+  --ea-accent-edge: rgba(200, 150, 79, 0.34);
+  --ea-accent-soft-dim: rgba(200, 150, 79, 0.18);
+  --ea-blue-dim: rgba(121, 168, 207, 0.045);
+
+  --ea-bluelight-color: rgba(255, 146, 36, 0.1);
+  --ea-bluelight-blend: screen;
+}
+
+/* ---------------- Açık tema ---------------- */
+
+html[data-theme='light'] {
+  color-scheme: light;
+
+  --ea-bg: #f4f1ea;
+  --ea-bg-soft: #efeae0;
+  --ea-bg-raised: #ffffff;
+
+  --ea-surface-1: #ffffff;
+  --ea-surface-2: #faf7f1;
+  --ea-surface-3: #f3efe6;
+  --ea-surface-4: #ebe6db;
+  --ea-surface-inset: #f2f5f1;
+
+  --ea-fill-1: rgba(20, 16, 10, 0.022);
+  --ea-fill-2: rgba(20, 16, 10, 0.04);
+  --ea-fill-3: rgba(20, 16, 10, 0.06);
+  --ea-fill-4: rgba(20, 16, 10, 0.09);
+
+  --ea-panel: rgba(20, 16, 10, 0.028);
+  --ea-panel-strong: rgba(20, 16, 10, 0.05);
+  --ea-panel-solid: #ffffff;
+  --ea-border: rgba(20, 16, 10, 0.12);
+  --ea-border-strong: rgba(20, 16, 10, 0.22);
+  --ea-hairline: rgba(20, 16, 10, 0.08);
+
+  --ea-text: #22201c;
+  --ea-muted: #5f5850;
+  --ea-muted-2: #7b7369;
+  --ea-cream: #1a1815;
+  --ea-strong: #1a1815;
+  --ea-body-text: #4a453e;
+  --ea-body-text-soft: #585149;
+
+  --ea-brass: #a26f28;
+  --ea-brass-soft: #8a5d1f;
+  --ea-brass-dim: rgba(162, 111, 40, 0.12);
+  --ea-accent: #a26f28;
+  --ea-accent-soft: #8a5d1f;
+  --ea-accent-dim: rgba(162, 111, 40, 0.1);
+
+  --ea-green: #2f7a55;
+  --ea-red: #b4472f;
+  --ea-blue: #2f6a94;
+
+  --ea-on-accent: #fffaf1;
+  --ea-on-green: #f2fff8;
+
+  --ea-scrim: rgba(28, 24, 18, 0.38);
+  --ea-glass: rgba(250, 247, 241, 0.9);
+  --ea-glass-soft: rgba(255, 255, 255, 0.94);
+  --ea-scrim-fade: rgba(244, 241, 234, 0.6);
+  --ea-scrim-fade-2: rgba(244, 241, 234, 0.5);
+  --ea-scrim-fade-3: rgba(244, 241, 234, 0.1);
+
+  --ea-img-filter: saturate(0.95) brightness(0.98);
+  --ea-img-filter-hover: saturate(1.05) brightness(1.02);
+  --ea-banner-filter: saturate(0.95) brightness(0.92);
+
+  --ea-shadow: 0 30px 70px -44px rgba(60, 48, 30, 0.45);
+  --ea-shadow-soft: 0 16px 36px -26px rgba(60, 48, 30, 0.35);
+
+  --ea-accent-line: rgba(162, 111, 40, 0.26);
+  --ea-accent-strong: rgba(162, 111, 40, 0.45);
+  --ea-accent-edge: rgba(162, 111, 40, 0.32);
+  --ea-accent-soft-dim: rgba(162, 111, 40, 0.16);
+  --ea-blue-dim: rgba(47, 106, 148, 0.06);
+
+  --ea-bluelight-color: rgba(255, 176, 74, 0.16);
+  --ea-bluelight-blend: multiply;
+}
+
+/* ---------------- Krem tema ---------------- */
+
+html[data-theme='cream'] {
+  color-scheme: light;
+
+  --ea-bg: #f7efe0;
+  --ea-bg-soft: #f2e8d6;
+  --ea-bg-raised: #fffaef;
+
+  --ea-surface-1: #fdf6e9;
+  --ea-surface-2: #f9f0df;
+  --ea-surface-3: #f3e8d3;
+  --ea-surface-4: #ecdfc7;
+  --ea-surface-inset: #f4efe3;
+
+  --ea-fill-1: rgba(74, 56, 26, 0.026);
+  --ea-fill-2: rgba(74, 56, 26, 0.045);
+  --ea-fill-3: rgba(74, 56, 26, 0.065);
+  --ea-fill-4: rgba(74, 56, 26, 0.1);
+
+  --ea-panel: rgba(74, 56, 26, 0.03);
+  --ea-panel-strong: rgba(74, 56, 26, 0.055);
+  --ea-panel-solid: #fdf6e9;
+  --ea-border: rgba(74, 56, 26, 0.14);
+  --ea-border-strong: rgba(74, 56, 26, 0.26);
+  --ea-hairline: rgba(74, 56, 26, 0.1);
+
+  --ea-text: #2c2318;
+  --ea-muted: #6b5c45;
+  --ea-muted-2: #8a7a61;
+  --ea-cream: #211a11;
+  --ea-strong: #211a11;
+  --ea-body-text: #4f4331;
+  --ea-body-text-soft: #5d503b;
+
+  --ea-brass: #95611c;
+  --ea-brass-soft: #7a4f14;
+  --ea-brass-dim: rgba(149, 97, 28, 0.14);
+  --ea-accent: #95611c;
+  --ea-accent-soft: #7a4f14;
+  --ea-accent-dim: rgba(149, 97, 28, 0.11);
+
+  --ea-green: #2c6f4b;
+  --ea-red: #a83f28;
+  --ea-blue: #2a6288;
+
+  --ea-on-accent: #fff8ea;
+  --ea-on-green: #f2fff8;
+
+  --ea-scrim: rgba(46, 34, 16, 0.4);
+  --ea-glass: rgba(250, 242, 227, 0.92);
+  --ea-glass-soft: rgba(255, 250, 239, 0.95);
+  --ea-scrim-fade: rgba(247, 239, 224, 0.62);
+  --ea-scrim-fade-2: rgba(247, 239, 224, 0.52);
+  --ea-scrim-fade-3: rgba(247, 239, 224, 0.1);
+
+  --ea-img-filter: saturate(0.92) sepia(0.12) brightness(0.99);
+  --ea-img-filter-hover: saturate(1) sepia(0.06) brightness(1.03);
+  --ea-banner-filter: saturate(0.92) sepia(0.1) brightness(0.93);
+
+  --ea-shadow: 0 30px 70px -44px rgba(72, 52, 22, 0.5);
+  --ea-shadow-soft: 0 16px 36px -26px rgba(72, 52, 22, 0.38);
+
+  --ea-accent-line: rgba(149, 97, 28, 0.28);
+  --ea-accent-strong: rgba(149, 97, 28, 0.48);
+  --ea-accent-edge: rgba(149, 97, 28, 0.34);
+  --ea-accent-soft-dim: rgba(149, 97, 28, 0.17);
+  --ea-blue-dim: rgba(42, 98, 136, 0.06);
+
+  --ea-bluelight-color: rgba(255, 172, 64, 0.18);
+  --ea-bluelight-blend: multiply;
+}
+
+/* ---------------- Mavi ışık filtresi ---------------- */
+
+html[data-bluelight='on'] body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  background: var(--ea-bluelight-color);
+  mix-blend-mode: var(--ea-bluelight-blend);
 }

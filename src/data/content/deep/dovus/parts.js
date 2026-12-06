@@ -9,11 +9,11 @@ export const swordsParts = [
       {
         type: 'prose',
         paragraphs: [
-          'Bir yumruk ya da tekme, kasların değil kararların ürünüdür. Dövüşçü, rakibin mesafesini, hızını ve niyetini okur; sonra hareketi seçer. Bu nedenle dövüş eğitimi yalnızca tekrar değil, algı ve karar eğitimidir. Keçe’nin cinsellikte “bedenin sinyallerini okuma” dediği şeyin dövüşteki karşılığı, rakibin sinyallerini okumaktır.',
+          'Bir yumruk ya da tekme, kasların değil kararların ürünüdür. Dövüşçü, rakibin mesafesini, hızını ve niyetini okur; sonra hareketi seçer. Bu nedenle dövüş eğitimi yalnızca tekrar değil, algı ve karar eğitimidir: rakibin sinyallerini okumak, en az kas kadar belirleyicidir.',
           'Mesafe hiyerarşisi üç katmandan oluşur: vuruş mesafesi, klinç mesafesi ve yer mesafesi. Her branş bu katmanlarda farklı uzmanlaşır. Boks ve tekvando ağırlıkla ilk katmanda çalışır; Muay Thai klinçi, MMA ise üçünü birlikte kullanır. Dövüşçünün avantajı, rakibini kendi en güçlü katmanına çekmektir.',
           'Zamanlama, mesafenin ikizidir. Doğru teknik yanlış anda atılırsa boşa gider. Zamanlama üç sinyalle kurulur: rakibin ağırlık transferi, nefes ritmi ve hazırlık hareketi. Rakip ağırlığını öne aldığında geri çekilmek, nefes verirken hücum etmek, hazırlık hareketini görüp kontra atmak; üst düzey dövüşün görünmez dili budur.',
           'Denge, tüm tekniklerin ön koşuludur. Ağırlık merkezi ayak parmak hizasında, dizler mikro bükülü, gövde nötr olmalıdır. Tekme atarken destek ayağının pivot yapması, yumruk atarken arka topuğun dönmesi; gücün yerden geldiğini gösterir. Yerden gelmeyen güç, sadece kol gücüdür ve çabuk tükenir.',
-          'Karar yorgunluğu, teknik yorgunluğundan önce gelir. Dövüşçü yorulduğunda ilk bozulan şey karar kalitesidir: mesafe yanlış okunur, gereksiz hareket yapılır, savunma gecikir. Bu yüzden kondisyon, yalnızca kas dayanıklılığı değil, karar dayanıklılığıdır. Keçe’nin “zihin ve beden aynı disiplinle yönetilir” ilkesi dövüşte birebir geçerlidir.',
+          'Karar yorgunluğu, teknik yorgunluğundan önce gelir. Dövüşçü yorulduğunda ilk bozulan şey karar kalitesidir: mesafe yanlış okunur, gereksiz hareket yapılır, savunma gecikir. Bu yüzden kondisyon, yalnızca kas dayanıklılığı değil, karar dayanıklılığıdır. “Zihin ve beden aynı disiplinle yönetilir” ilkesi dövüşte birebir geçerlidir.',
         ],
       },
       {
@@ -167,7 +167,7 @@ export const swordsParts = [
           'Duruş, bokstan daha geniş ve daha yan duruştur; çünkü tekme için kalça hareket alanı gerekir. Ön ayak hafif dışa, arka ayak 45° dışa döner. Eller yüksek, dirsekler tekme bloklarına hazırdır. Ağırlık ön ayakta %60 olacak şekilde tekme atabilir hâlde tutulur.',
           'Tekmeler, kickboksun imzasıdır. Roundhouse kalça dönüşüyle kaval kemiğinden vurulur; destek ayağının topuğu dışa döner. Front kick (teep) dizden öne itilir, mesafe açar. Low kick uyluğun dış yüzüne, kaval ile atılır. Her tekmede hedefin arkasından geçilir, hedefte durulmaz.',
           'Savunmada üç temel vardır: check (kaval kaldırıp karşılama), kaçış (geriye/yan kayma) ve yakalama (tekmeyi koltuk altına alma). Check’te kaval açısı 45°, ayak parmakları aşağı bakar. Yakalanan tekmeye karşı tekme veya yumruk kontrası kurulur.',
-          'Kickboks antrenmanı, tekme mekaniği ile üst gövde dayanıklılığını dengeler. Kaval sertleştirme aceleye gelmez; kemik ve deri adaptasyonu aylar alır. Ağrı ve şişlik varsa ara verilir. Bu, Keçe’nin “acele değil, süreç” ilkesinin bedensel karşılığıdır.',
+          'Kickboks antrenmanı, tekme mekaniği ile üst gövde dayanıklılığını dengeler. Kaval sertleştirme aceleye gelmez; kemik ve deri adaptasyonu aylar alır. Ağrı ve şişlik varsa ara verilir. Bu, “acele değil, süreç” ilkesinin bedensel karşılığıdır.',
         ],
       },
       {

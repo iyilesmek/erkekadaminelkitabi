@@ -28,9 +28,9 @@ body::before {
   z-index: -2;
   pointer-events: none;
   background:
-    radial-gradient(1100px 700px at 82% -12%, rgba(200, 150, 79, 0.1), transparent 62%),
-    radial-gradient(900px 700px at 4% 18%, rgba(121, 168, 207, 0.045), transparent 58%),
-    linear-gradient(180deg, rgba(255, 255, 255, 0.014), transparent 34%);
+    radial-gradient(1100px 700px at 82% -12%, var(--ea-accent-dim), transparent 62%),
+    radial-gradient(900px 700px at 4% 18%, var(--ea-blue-dim), transparent 58%),
+    linear-gradient(180deg, var(--ea-fill-1), transparent 34%);
 }
 
 body::after {
@@ -41,8 +41,8 @@ body::after {
   pointer-events: none;
   opacity: 0.4;
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.018) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.018) 1px, transparent 1px);
+    linear-gradient(var(--ea-fill-1) 1px, transparent 1px),
+    linear-gradient(90deg, var(--ea-fill-1) 1px, transparent 1px);
   background-size: 84px 84px;
   mask-image: radial-gradient(circle at 50% 0%, black, transparent 76%);
 }
@@ -103,13 +103,13 @@ kbd {
   padding: 2px 6px;
   border-radius: 5px;
   border: 1px solid var(--ea-border);
-  background: rgba(255, 255, 255, 0.05);
+  background: var(--ea-fill-3);
   color: var(--ea-muted);
 }
 
 ::selection {
-  background: rgba(200, 150, 79, 0.34);
-  color: #fff;
+  background: var(--ea-accent-line);
+  color: var(--ea-strong);
 }
 
 ::-webkit-scrollbar {
@@ -118,17 +118,17 @@ kbd {
 }
 
 ::-webkit-scrollbar-track {
-  background: #0a0a0d;
+  background: var(--ea-surface-1);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #2a2823;
+  background: var(--ea-fill-4);
   border-radius: 99px;
-  border: 2px solid #0a0a0d;
+  border: 2px solid var(--ea-surface-1);
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #3b372f;
+  background: var(--ea-border-strong);
 }
 
 :focus-visible {

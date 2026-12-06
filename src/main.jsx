@@ -10,6 +10,7 @@ import './styles/layout.css'
 import './styles/components.css'
 import './styles/modules.css'
 import './styles/dossier.css'
+import './styles/theme.css'
 import App from './App.jsx'
 
 // GitHub Pages alt dizininde (/erkekadaminelkitabi/) çalışırken router'ın

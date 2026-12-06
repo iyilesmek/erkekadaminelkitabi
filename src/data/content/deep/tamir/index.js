@@ -11,7 +11,7 @@ const intro = {
     {
       type: 'prose',
       paragraphs: [
-        'Tesisat, elektrik ve duvar işleri; üçü de “görünen belirti” ile “gerçek neden” arasındaki farkı öğretir. Musluğun altındaki su, her zaman musluktan gelmez; bazen bağlantı rekorundan, bazen borudan, bazen yalıtımdan. Usta, belirtiyi değil nedeni arar. Bu, Keçe’nin “semptom değil, örüntü” yaklaşımının teknik karşılığıdır.',
+        'Tesisat, elektrik ve duvar işleri; üçü de “görünen belirti” ile “gerçek neden” arasındaki farkı öğretir. Musluğun altındaki su, her zaman musluktan gelmez; bazen bağlantı rekorundan, bazen borudan, bazen yalıtımdan. Usta, belirtiyi değil nedeni arar. Bu, “semptom değil, örüntü” yaklaşımının teknik karşılığıdır.',
         'Elektrikte en tehlikeli an, “kapattım herhalde” anıdır. Sigortayı kapatmak, gerilimsizliği kanıtlamaz. Kontrol kalemi veya multimetre, bu şüphenin tek ilacıdır. Bu yüzden elektrik işi, cesaret değil, teyit işidir. Her adımda “emin miyim?” sorusu, hayat kurtarır.',
         'Tesisatta en sık hata, aşırı sıkmadır. Rekoru “biraz daha sıkayım” düşüncesi, contayı keser ve sızıntıyı büyütür. Doğru tork, dişe zarar vermeden sızdırmazlık sağlayan torktur. Bu, ölçülü güç kavramıdır; dövüşte de, tamirde de geçerlidir.',
         'Boyada başarı, %70 hazırlık, %30 boyadır. Maskeleme, zımpara, astar ve temizlik atlanırsa, en pahalı boya bile kötü sonuç verir. Ustalık, görünmeyen hazırlıkta saklıdır. Aynı şekilde, bir işin kalitesi, iş bittikten sonra değil, işe başlamadan önce belirlenir.',

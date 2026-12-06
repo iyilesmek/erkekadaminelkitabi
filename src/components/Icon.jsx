@@ -11,6 +11,7 @@ import {
   ShieldAlert, Ship, Shirt, Sparkles, Star, Swords, Target, Tent, Thermometer,
   Timer, TrendingDown, TrendingUp, Trophy, Users, Utensils, Video, Wallet, Watch,
   Waves, Wind, Wrench, X, Youtube, Zap, ChevronLeft, TimerReset, Eye, HeartPulse,
+  Moon, Sun, Palette, SlidersHorizontal,
 } from 'lucide-react'
 
 const map = {
@@ -26,6 +27,7 @@ const map = {
   ShieldAlert, Ship, Shirt, Sparkles, Star, Swords, Target, Tent, Thermometer,
   Timer, TrendingDown, TrendingUp, Trophy, Users, Utensils, Video, Wallet, Watch,
   Waves, Wind, Wrench, X, Youtube, Zap, ChevronLeft, TimerReset, Eye, HeartPulse,
+  Moon, Sun, Palette, SlidersHorizontal,
 }
 
 export default function Icon({ name, size = 18, strokeWidth = 1.8, className = '', ...rest }) {
