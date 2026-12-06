@@ -8,7 +8,9 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "build:legacy": "node scripts/build-legacy.mjs"
+    "build:legacy": "node scripts/build-legacy.mjs",
+    "deploy": "npm run build && node scripts/deploy.mjs",
+    "publish": "npm run build && node scripts/deploy.mjs"
   },
   "dependencies": {
     "@fontsource-variable/fraunces": "^5.2.8",
