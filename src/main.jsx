@@ -12,9 +12,13 @@ import './styles/modules.css'
 import './styles/dossier.css'
 import App from './App.jsx'
 
+// GitHub Pages alt dizininde (/erkekadaminelkitabi/) çalışırken router'ın
+// yolu doğru eşleştirmesi için base'i basename olarak ver.
+const basename = (import.meta.env.BASE_URL || '/').replace(/\/$/, '') || '/'
+
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename={basename}>
       <App />
     </BrowserRouter>
   </React.StrictMode>,
