@@ -39,6 +39,11 @@ http
     }
 
     if (fs.existsSync(file) && fs.statSync(file).isDirectory()) {
+      // Dizin isteklerinde sondaki eğik çizgiye yönlendir (göreli yollar için şart).
+      if (!pathname.endsWith('/')) {
+        res.writeHead(301, { Location: pathname + '/' }).end()
+        return
+      }
       file = path.join(file, 'index.html')
     }
 

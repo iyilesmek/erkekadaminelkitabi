@@ -4,6 +4,7 @@ import Icon from './Icon'
 import { modules, categories } from '../data/modules'
 import { useVisited } from '../lib/hooks'
 import { asset } from '../lib/asset'
+import ContentStats from './ContentStats'
 
 const principles = [
   { text: 'Öğrenmeyi bıraktığın gün yaşlanmaya başlarsın. Her gün bir şeyi biraz daha iyi yap.', by: 'Ustalık notu' },
@@ -24,6 +25,7 @@ export default function Hub() {
   const [category, setCategory] = useState('all')
   const [query, setQuery] = useState('')
   const [principle, setPrinciple] = useState(0)
+  const [statsOpen, setStatsOpen] = useState(false)
   const { visited } = useVisited()
 
   const filtered = useMemo(() => {
@@ -39,7 +41,10 @@ export default function Hub() {
     <div className="ea-hub">
       <section className="ea-hub-hero">
         <div className="ea-hub-hero-copy">
-          <span className="ea-eyebrow"><span className="ea-pulse" /> 12 dikey · tek çatı · 2026</span>
+          <button type="button" className="ea-eyebrow ea-eyebrow-btn" onClick={() => setStatsOpen(true)} title="Tüm içerik sayılarını gör">
+            <span className="ea-pulse" /> 12 dikey · tek çatı
+            <Icon name="ChevronRight" size={12} />
+          </button>
           <h1 aria-label="Erkek Adamın El Kitabı">
             Erkek Adamın
             <span>El Kitabı</span>
@@ -55,12 +60,6 @@ export default function Hub() {
             <Link to="/mentalite-ve-liderlik" className="ea-btn ea-btn-ghost">
               <Icon name="Brain" size={17} /> Günün ilkesi
             </Link>
-          </div>
-          <div className="ea-hub-stats">
-            <div><strong>12</strong><span>ana modül</span></div>
-            <div><strong>28</strong><span>kaynak kitap</span></div>
-            <div><strong>100+</strong><span>rehber & teknik</span></div>
-            <div><strong>%100</strong><span>Türkçe</span></div>
           </div>
         </div>
 
@@ -162,10 +161,13 @@ export default function Hub() {
         </div>
 
         <div className="ea-module-grid">
-          {filtered.map((m) => (
-            <Link
+          {filtered.map((m) => {
+            const Card = m.legacy ? 'a' : Link
+            const cardProps = m.legacy ? { href: m.path } : { to: m.path }
+            return (
+            <Card
               key={m.id}
-              to={m.path}
+              {...cardProps}
               className={`ea-module-card ${visited.includes(m.id) ? 'is-visited' : ''}`}
               style={{ '--mod-accent': m.accent }}
             >
@@ -184,17 +186,13 @@ export default function Hub() {
                 <span className="ea-module-card-sub">{m.subtitle}</span>
                 <p>{m.tagline}</p>
               </div>
-              <div className="ea-module-card-stats">
-                {m.stats.map(([v, l]) => (
-                  <div key={l}><strong>{v}</strong><span>{l}</span></div>
-                ))}
-              </div>
               <div className="ea-module-card-foot">
                 <span className="ea-module-card-tags">{m.tags.slice(0, 3).join(' · ')}</span>
                 <span className="ea-module-card-link">Gir <Icon name="ArrowUpRight" size={15} /></span>
               </div>
-            </Link>
-          ))}
+            </Card>
+            )
+          })}
         </div>
         {filtered.length === 0 && (
           <div className="ea-empty">
@@ -231,6 +229,8 @@ export default function Hub() {
           ))}
         </div>
       </section>
+
+      <ContentStats open={statsOpen} onClose={() => setStatsOpen(false)} />
     </div>
   )
 }

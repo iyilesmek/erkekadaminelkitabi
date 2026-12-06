@@ -33,9 +33,6 @@ jobs:
         env:
           GITHUB_ACTIONS: 'true'
 
-      - name: Route entry points
-        run: node scripts/spa-routes.mjs
-
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

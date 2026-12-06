@@ -81,14 +81,6 @@ export function ModuleHero({ module, content }) {
           <span className="ea-emblem-icon"><Icon name={module.icon} size={42} strokeWidth={1.4} /></span>
           <span className="ea-emblem-caption">{module.subtitle}</span>
         </div>
-        <div className="ea-module-stats">
-          {module.stats.map(([value, label]) => (
-            <div key={label}>
-              <strong>{value}</strong>
-              <span>{label}</span>
-            </div>
-          ))}
-        </div>
       </aside>
     </header>
   )

@@ -2,7 +2,6 @@ import { Route, Routes, useLocation } from 'react-router-dom'
 import Layout from './components/Layout'
 import Hub from './components/Hub'
 import ModulePage from './components/ModulePage'
-import LegacyFrame from './components/LegacyFrame'
 import { modules } from './data/modules'
 
 function Shell() {
@@ -13,8 +12,6 @@ function Shell() {
     <Layout moduleId={current?.id}>
       <Routes>
         <Route path="/" element={<Hub />} />
-        <Route path="/futbol" element={<LegacyFrame moduleId="futbol" />} />
-        <Route path="/arabalar" element={<LegacyFrame moduleId="arabalar" />} />
         {modules
           .filter((m) => !m.legacy)
           .map((m) => (
