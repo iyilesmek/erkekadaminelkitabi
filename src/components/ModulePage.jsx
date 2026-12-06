@@ -8,6 +8,7 @@ import { moduleById, categories } from '../data/modules'
 import { useVisited } from '../lib/hooks'
 import { slugify } from '../lib/search'
 import { getImageByFile } from '../lib/images'
+import { asset } from '../lib/asset'
 
 function ReadingBar() {
   const [pct, setPct] = useState(0)
@@ -118,7 +119,7 @@ export default function ModulePage({ moduleId }) {
       <ModuleHero module={module} content={content} />
       {module.image && (
         <figure className="ea-module-banner">
-          <img src={module.image} alt={`${module.title} — temsilî görsel`} loading="eager" />
+          <img src={asset(module.image)} alt={`${module.title} — temsilî görsel`} loading="eager" />
           <figcaption>
             <span>{module.title}</span>
             {bannerImage?.source ? (

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import Icon from './Icon'
 import { modules, categories } from '../data/modules'
 import { useVisited } from '../lib/hooks'
+import { asset } from '../lib/asset'
 
 const principles = [
   { text: 'Öğrenmeyi bıraktığın gün yaşlanmaya başlarsın. Her gün bir şeyi biraz daha iyi yap.', by: 'Ustalık notu' },
@@ -170,7 +171,7 @@ export default function Hub() {
             >
               {m.image && (
                 <div className="ea-module-card-media">
-                  <img src={m.image} alt={`${m.title} — temsilî görsel`} loading="lazy" />
+                  <img src={asset(m.image)} alt={`${m.title} — temsilî görsel`} loading="lazy" />
                 </div>
               )}
               <div className="ea-module-card-top">

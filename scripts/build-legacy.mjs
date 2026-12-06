@@ -103,6 +103,19 @@ if (carsRoots.length) {
     fs.rmSync(carsTarget, { recursive: true, force: true })
     copyDir(path.join(workDir, 'dist'), carsTarget)
     fs.rmSync(path.join(carsTarget, 'images'), { recursive: true, force: true })
+
+    // Görseller site kökündeki public/images altında durur. Uygulama
+    // /apps/arabalar/ altında çalıştığı için kök yolları iki seviye yukarı çevir.
+    for (const f of fs.readdirSync(path.join(carsTarget, 'assets'))) {
+      if (!f.endsWith('.js') && !f.endsWith('.css')) continue
+      const p = path.join(carsTarget, 'assets', f)
+      let s = fs.readFileSync(p, 'utf8')
+      const before = s
+      s = s.split('"/images/').join('"../../images/')
+      s = s.split("'/images/").join("'../../images/")
+      s = s.split('(/images/').join('(../../images/')
+      if (s !== before) fs.writeFileSync(p, s, 'utf8')
+    }
     console.log('✓ arabalar derlendi → public/apps/arabalar')
   } catch (err) {
     console.warn('! arabalar derlenemedi, mevcut kopya korunuyor:', err.message)
