@@ -5,6 +5,7 @@ import { execSync } from 'node:child_process'
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)))
 const publicDir = path.join(root, 'public')
+const appsDir = path.join(publicDir, 'apps')
 const workDir = path.join(root, '.legacy-build', 'arabalar')
 
 function copyDir(src, dest) {
@@ -17,64 +18,104 @@ function copyDir(src, dest) {
   }
 }
 
-// ---------- 1. Futbol (hash routed, already built) ----------
-const futbolDist = 'C:\\dev\\futbol\\dist'
-const futbolTarget = path.join(publicDir, 'futbol')
-if (fs.existsSync(futbolDist)) {
-  fs.rmSync(futbolTarget, { recursive: true, force: true })
-  copyDir(futbolDist, futbolTarget)
-  // Assets are referenced with a leading slash; the static host serves the
-  // legacy app from /futbol/, so rewrite them to relative paths.
-  const indexPath = path.join(futbolTarget, 'index.html')
+function rewriteToRelative(indexPath) {
   let html = fs.readFileSync(indexPath, 'utf8')
-  html = html.replaceAll('src="/assets/', 'src="./assets/').replaceAll('href="/assets/', 'href="./assets/')
+  html = html
+    .replaceAll('src="/assets/', 'src="./assets/')
+    .replaceAll('href="/assets/', 'href="./assets/')
   fs.writeFileSync(indexPath, html, 'utf8')
-  console.log('✓ futbol kopyalandı → public/futbol')
-} else {
-  console.warn('! futbol dist bulunamadı, atlandı')
 }
 
-// ---------- 2. Arabalar (patched to HashRouter, rebuilt isolated) ----------
-const carsRoot = 'C:\\arabalar'
-fs.rmSync(workDir, { recursive: true, force: true })
-fs.mkdirSync(workDir, { recursive: true })
-copyDir(path.join(carsRoot, 'src'), path.join(workDir, 'src'))
-copyDir(path.join(carsRoot, 'public'), path.join(workDir, 'public'))
-fs.copyFileSync(path.join(carsRoot, 'index.html'), path.join(workDir, 'index.html'))
-fs.copyFileSync(path.join(carsRoot, 'package.json'), path.join(workDir, 'package.json'))
+fs.mkdirSync(appsDir, { recursive: true })
 
-// Keep the original untouched; patch only the isolated copy.
-const appPath = path.join(workDir, 'src', 'App.jsx')
-let app = fs.readFileSync(appPath, 'utf8')
-app = app
-  .replace(/import \{[^}]*BrowserRouter[^}]*\} from 'react-router-dom'/, "import { HashRouter, Route, Routes } from 'react-router-dom'")
-  .replaceAll('<BrowserRouter>', '<HashRouter>')
-  .replaceAll('</BrowserRouter>', '</HashRouter>')
-fs.writeFileSync(appPath, app, 'utf8')
+// ---------- 1. Futbol ----------
+// Önceden derlenmiş çıktı depoda (public/apps/futbol). Dış kaynak varsa yeniden derlenir.
+const futbolSources = [
+  'C:\\dev\\futbol',
+  path.join(root, 'futbol'),
+  path.join(root, 'legacy', 'futbol'),
+].filter((p) => fs.existsSync(path.join(p, 'package.json')))
+const futbolTarget = path.join(appsDir, 'futbol')
 
-fs.writeFileSync(
-  path.join(workDir, 'vite.config.js'),
-  `import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react'
-export default defineConfig({ plugins: [react()], base: './' })
-`,
-  'utf8',
-)
+if (futbolSources.length) {
+  const src = futbolSources[0]
+  console.log(`→ futbol kaynağı bulundu: ${src}`)
+  try {
+    if (fs.existsSync(path.join(src, 'node_modules'))) {
+      execSync('npx vite build', { cwd: src, stdio: 'inherit' })
+    }
+    const dist = path.join(src, 'dist')
+    if (fs.existsSync(path.join(dist, 'index.html'))) {
+      fs.rmSync(futbolTarget, { recursive: true, force: true })
+      copyDir(dist, futbolTarget)
+      rewriteToRelative(path.join(futbolTarget, 'index.html'))
+      console.log('✓ futbol derlendi → public/apps/futbol')
+    } else {
+      console.log('• futbol kaynakta dist yok; mevcut kopya korunuyor')
+    }
+  } catch (err) {
+    console.warn('! futbol derlenemedi, mevcut kopya korunuyor:', err.message)
+  }
+} else {
+  console.log('• futbol dış kaynağı yok; public/apps/futbol olduğu gibi korunuyor')
+}
 
-console.log('→ arabalar izole kopyası derleniyor…')
-execSync('npx vite build --outDir dist --emptyOutDir', { cwd: workDir, stdio: 'inherit' })
+// ---------- 2. Arabalar ----------
+const carsRoots = [
+  'C:\\arabalar',
+  path.join(root, 'arabalar'),
+  path.join(root, 'legacy', 'arabalar'),
+].filter((p) => fs.existsSync(path.join(p, 'package.json')))
+const carsTarget = path.join(appsDir, 'arabalar')
 
-const arabaTarget = path.join(publicDir, 'arabalar')
-fs.rmSync(arabaTarget, { recursive: true, force: true })
-copyDir(path.join(workDir, 'dist'), arabaTarget)
-// The car app references /images/... absolutely; images are served from the
-// platform root (public/images), so drop the duplicate copy.
-fs.rmSync(path.join(arabaTarget, 'images'), { recursive: true, force: true })
-console.log('✓ arabalar derlendi → public/arabalar')
+if (carsRoots.length) {
+  const carsRoot = carsRoots[0]
+  console.log(`→ arabalar kaynağı bulundu: ${carsRoot}`)
+  try {
+    fs.rmSync(workDir, { recursive: true, force: true })
+    fs.mkdirSync(workDir, { recursive: true })
+    copyDir(path.join(carsRoot, 'src'), path.join(workDir, 'src'))
+    copyDir(path.join(carsRoot, 'public'), path.join(workDir, 'public'))
+    fs.copyFileSync(path.join(carsRoot, 'index.html'), path.join(workDir, 'index.html'))
+    fs.copyFileSync(path.join(carsRoot, 'package.json'), path.join(workDir, 'package.json'))
 
-// Car images are referenced with absolute /images/... paths from the app.
-const carImages = path.join(carsRoot, 'public', 'images')
+    const appPath = path.join(workDir, 'src', 'App.jsx')
+    let app = fs.readFileSync(appPath, 'utf8')
+    app = app
+      .replace(/import \{[^}]*BrowserRouter[^}]*\} from 'react-router-dom'/, "import { HashRouter, Route, Routes } from 'react-router-dom'")
+      .replaceAll('<BrowserRouter>', '<HashRouter>')
+      .replaceAll('</BrowserRouter>', '</HashRouter>')
+    fs.writeFileSync(appPath, app, 'utf8')
+
+    fs.writeFileSync(
+      path.join(workDir, 'vite.config.js'),
+      `import { defineConfig } from 'vite'\nimport react from '@vitejs/plugin-react'\nexport default defineConfig({ plugins: [react()], base: './' })\n`,
+      'utf8',
+    )
+
+    const linkDir = path.join(workDir, 'node_modules')
+    const sourceModules = path.join(carsRoot, 'node_modules')
+    if (!fs.existsSync(linkDir) && fs.existsSync(sourceModules)) {
+      fs.symlinkSync(sourceModules, linkDir, 'junction')
+    }
+
+    execSync('npx vite build --outDir dist --emptyOutDir', { cwd: workDir, stdio: 'inherit' })
+    fs.rmSync(carsTarget, { recursive: true, force: true })
+    copyDir(path.join(workDir, 'dist'), carsTarget)
+    fs.rmSync(path.join(carsTarget, 'images'), { recursive: true, force: true })
+    console.log('✓ arabalar derlendi → public/apps/arabalar')
+  } catch (err) {
+    console.warn('! arabalar derlenemedi, mevcut kopya korunuyor:', err.message)
+  }
+} else {
+  console.log('• arabalar dış kaynağı yok; public/apps/arabalar olduğu gibi korunuyor')
+}
+
+// ---------- 3. Araba görselleri (varsa) ----------
+const carImages = 'C:\\arabalar\\public\\images'
 if (fs.existsSync(carImages)) {
   copyDir(carImages, path.join(publicDir, 'images'))
   console.log('✓ araba görselleri → public/images')
+} else {
+  console.log('• araba görselleri zaten depoda (public/images)')
 }

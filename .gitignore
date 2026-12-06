@@ -5,3 +5,9 @@ dist/
 *.log
 .DS_Store
 .vite/
+
+# Yerel kaynak projeler (yalnızca derleme girdisi; çıktı public/apps altında)
+/futbol/
+/arabalar/
+/legacy/
+*.mp4
