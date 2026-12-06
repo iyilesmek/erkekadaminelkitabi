@@ -11,7 +11,8 @@
     "build:legacy": "node scripts/build-legacy.mjs",
     "deploy": "npm run build && node scripts/deploy.mjs",
     "publish": "npm run build && node scripts/deploy.mjs",
-    "serve": "node scripts/serve.mjs 4173"
+    "serve": "node scripts/serve.mjs 4173",
+    "routes": "node scripts/spa-routes.mjs"
   },
   "dependencies": {
     "@fontsource-variable/fraunces": "^5.2.8",

@@ -33,8 +33,8 @@ jobs:
         env:
           GITHUB_ACTIONS: 'true'
 
-      - name: SPA fallback
-        run: cp dist/index.html dist/404.html
+      - name: Route entry points
+        run: node scripts/spa-routes.mjs
 
       - uses: actions/upload-pages-artifact@v3
         with:
