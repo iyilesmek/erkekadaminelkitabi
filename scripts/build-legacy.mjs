@@ -49,6 +49,20 @@ if (futbolSources.length) {
       fs.rmSync(futbolTarget, { recursive: true, force: true })
       copyDir(dist, futbolTarget)
       rewriteToRelative(path.join(futbolTarget, 'index.html'))
+      // JS/CSS içindeki kök-göreli /assets/ yollarını da alt dizine çevir.
+      const assetDir = path.join(futbolTarget, 'assets')
+      if (fs.existsSync(assetDir)) {
+        for (const f of fs.readdirSync(assetDir)) {
+          if (!f.endsWith('.js') && !f.endsWith('.css')) continue
+          const p = path.join(assetDir, f)
+          let s = fs.readFileSync(p, 'utf8')
+          const before = s
+          s = s.split('"/assets/').join('"./assets/')
+          s = s.split("'/assets/").join("'./assets/")
+          s = s.split('(/assets/').join('(./assets/')
+          if (s !== before) fs.writeFileSync(p, s, 'utf8')
+        }
+      }
       console.log('✓ futbol derlendi → public/apps/futbol')
     } else {
       console.log('• futbol kaynakta dist yok; mevcut kopya korunuyor')
