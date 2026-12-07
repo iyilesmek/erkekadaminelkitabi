@@ -1,0 +1,36 @@
+{
+  "id": "kondisyon-ve-ilk-yardim",
+  "index": "11",
+  "title": "Kondisyon & İlk Yardım",
+  "subtitle": "Güç ve Hayat",
+  "tagline": "Formu koru, krizde doğru davran.",
+  "description": "Squat, deadlift, bench ve barfiks form analizleri, sakatlıktan korunma; Heimlich, turnike, kesik-yanık müdahalesi ve acil kit.",
+  "image": "/images/ea/squat.jpg",
+  "icon": "Dumbbell",
+  "accent": "#7aa9a2",
+  "category": "spor",
+  "path": "/pages/kondisyon-ve-ilk-yardim",
+  "tags": [
+    "squat",
+    "deadlift",
+    "bench",
+    "barfiks",
+    "heimlich",
+    "turnike",
+    "yanık"
+  ],
+  "stats": [
+    [
+      "8",
+      "bölüm"
+    ],
+    [
+      "2.400",
+      "kelime"
+    ],
+    [
+      "4",
+      "temel lift"
+    ]
+  ]
+}

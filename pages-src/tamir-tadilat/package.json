@@ -1,0 +1,12 @@
+{
+  "name": "ea-tamir-tadilat",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Tamir & Tadilat — bağımsız site",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  }
+}

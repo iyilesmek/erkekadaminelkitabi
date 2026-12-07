@@ -1,0 +1,37 @@
+{
+  "id": "savunma-sanayii",
+  "index": "06",
+  "title": "Savunma Sanayii",
+  "subtitle": "Yerli & Küresel",
+  "tagline": "TB2’den KAAN’a, Altay’dan MİLGEM’e.",
+  "description": "Hava, kara, deniz platformları ve mühimmat. Teknik parametrelerle yerli-yabancı interaktif karşılaştırma tabloları.",
+  "image": "/images/ea/tb2.jpg",
+  "icon": "Shield",
+  "accent": "#8fae7a",
+  "category": "bilgi",
+  "path": "/pages/savunma-sanayii",
+  "tags": [
+    "SİHA",
+    "KAAN",
+    "Altay",
+    "MİLGEM",
+    "SOM",
+    "Atmaca",
+    "F-35",
+    "S-400"
+  ],
+  "stats": [
+    [
+      "8",
+      "bölüm"
+    ],
+    [
+      "3.700",
+      "kelime"
+    ],
+    [
+      "40+",
+      "platform"
+    ]
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "doga-ve-hayatta-kalma",
+  "index": "07",
+  "title": "Doğa & Hayatta Kalma",
+  "subtitle": "Saha Rehberi",
+  "tagline": "Ateş, barınak, düğüm, su ve 72 saat.",
+  "description": "Bushcraft temelleri, kamp ekipmanı, bıçak-balta bakımı, pusula-harita ve deprem çantası. İnteraktif ekipman kontrol listesi.",
+  "image": "/images/ea/kamp-atesi.jpg",
+  "icon": "Tent",
+  "accent": "#7fae91",
+  "category": "beceri",
+  "path": "/pages/doga-ve-hayatta-kalma",
+  "tags": [
+    "ateş",
+    "barınak",
+    "düğüm",
+    "su arıtma",
+    "kamp",
+    "pusula",
+    "deprem çantası"
+  ],
+  "stats": [
+    [
+      "8",
+      "bölüm"
+    ],
+    [
+      "3.200",
+      "kelime"
+    ],
+    [
+      "72",
+      "saat protokolü"
+    ]
+  ]
+}

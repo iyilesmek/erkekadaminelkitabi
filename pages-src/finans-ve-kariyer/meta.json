@@ -1,0 +1,36 @@
+{
+  "id": "finans-ve-kariyer",
+  "index": "08",
+  "title": "Finans & Kariyer",
+  "subtitle": "Varlık ve Müzakere",
+  "tagline": "Parayı yönet, masada pazarlık et, girişim kur.",
+  "description": "Yatırım araçları, enflasyondan korunma, maaş ve araç/ev pazarlığı, bütçe ve girişimcilik. Bileşik getiri ve bütçe hesaplayıcıları.",
+  "image": "/images/ea/borsa.jpg",
+  "icon": "TrendingUp",
+  "accent": "#c9a95f",
+  "category": "bilgi",
+  "path": "/pages/finans-ve-kariyer",
+  "tags": [
+    "borsa",
+    "altın",
+    "döviz",
+    "fon",
+    "gayrimenkul",
+    "maaş pazarlığı",
+    "bütçe"
+  ],
+  "stats": [
+    [
+      "8",
+      "bölüm"
+    ],
+    [
+      "2.600",
+      "kelime"
+    ],
+    [
+      "2",
+      "hesaplayıcı"
+    ]
+  ]
+}

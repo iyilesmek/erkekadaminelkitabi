@@ -1,0 +1,36 @@
+{
+  "id": "ates-ve-mutfak",
+  "index": "10",
+  "title": "Ateş & Mutfak",
+  "subtitle": "Et, Bıçak, Kahve",
+  "tagline": "Mühürle, dinlendir, doğra, demle.",
+  "description": "Et kesim bölgeleri, döküm tava ve mangal, bıçak teknikleri, 15 yüksek proteinli tarif, V60/French Press/Moka demleme oranları.",
+  "image": "/images/ea/biftek.jpg",
+  "icon": "Flame",
+  "accent": "#d98a5f",
+  "category": "kultur",
+  "path": "/pages/ates-ve-mutfak",
+  "tags": [
+    "et",
+    "mangal",
+    "döküm tava",
+    "bıçak",
+    "tarif",
+    "kahve",
+    "V60"
+  ],
+  "stats": [
+    [
+      "8",
+      "bölüm"
+    ],
+    [
+      "2.800",
+      "kelime"
+    ],
+    [
+      "15",
+      "tarif"
+    ]
+  ]
+}

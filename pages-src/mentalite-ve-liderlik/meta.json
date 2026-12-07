@@ -1,0 +1,36 @@
+{
+  "id": "mentalite-ve-liderlik",
+  "index": "12",
+  "title": "Mentalite & Liderlik",
+  "subtitle": "Stoa ve Kumanda",
+  "tagline": "Zihni eğit, krizde karar ver.",
+  "description": "Marcus Aurelius, Seneca ve Epiktetos’un modern iş-stres-öfke uyarlamaları; büyük komutan ve liderlerin kriz kararları.",
+  "image": "/images/ea/marcus.jpg",
+  "icon": "Brain",
+  "accent": "#a99bc9",
+  "category": "zihin",
+  "path": "/pages/mentalite-ve-liderlik",
+  "tags": [
+    "stoacılık",
+    "Marcus Aurelius",
+    "Seneca",
+    "Epiktetos",
+    "öfke",
+    "liderlik",
+    "kriz"
+  ],
+  "stats": [
+    [
+      "8",
+      "bölüm"
+    ],
+    [
+      "2.600",
+      "kelime"
+    ],
+    [
+      "8",
+      "lider"
+    ]
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "stil-ve-saat",
+  "index": "09",
+  "title": "Stil & Saat",
+  "subtitle": "Klasik Erkek",
+  "tagline": "Kesim, kumaş, mekanizma ve koku.",
+  "description": "Takım elbise kesimleri, ayakkabı-kemer uyumu, kumaş ve deri bakımı, mekanik saat kültürü, yüz tipine göre saç-sakal ve parfüm notaları.",
+  "image": "/images/ea/takim-elbise.jpg",
+  "icon": "Watch",
+  "accent": "#b9a27f",
+  "category": "kultur",
+  "path": "/pages/stil-ve-saat",
+  "tags": [
+    "takım elbise",
+    "kumaş",
+    "ayakkabı",
+    "saat",
+    "parfüm",
+    "sakal",
+    "bakım"
+  ],
+  "stats": [
+    [
+      "8",
+      "bölüm"
+    ],
+    [
+      "2.700",
+      "kelime"
+    ],
+    [
+      "6",
+      "koku ailesi"
+    ]
+  ]
+}

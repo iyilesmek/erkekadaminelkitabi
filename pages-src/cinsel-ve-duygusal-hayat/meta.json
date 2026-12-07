@@ -1,0 +1,36 @@
+{
+  "id": "cinsel-ve-duygusal-hayat",
+  "index": "05",
+  "title": "Cinsel ve Duygusal Hayat",
+  "subtitle": "Yakınlık ve Bağ",
+  "tagline": "Cinsellik, yakınlık ve ilişki üzerine derin rehberler.",
+  "description": "Cinsellik, orgazm, erken boşalma, ilişki dinamikleri, aldatma, narsisizm ve duygusal şema üzerine kapsamlı rehberler.",
+  "image": "/images/ea/gul.jpg",
+  "icon": "HeartHandshake",
+  "accent": "#c98fae",
+  "category": "zihin",
+  "path": "/pages/cinsel-ve-duygusal-hayat",
+  "tags": [
+    "ilişki",
+    "cinsellik",
+    "erken boşalma",
+    "orgazm",
+    "aldatma",
+    "narsisizm",
+    "duygu"
+  ],
+  "stats": [
+    [
+      "42",
+      "bölüm"
+    ],
+    [
+      "13.000",
+      "kelime"
+    ],
+    [
+      "65",
+      "dk okuma"
+    ]
+  ]
+}

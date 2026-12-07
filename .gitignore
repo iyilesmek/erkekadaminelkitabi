@@ -7,9 +7,8 @@ dist/
 .vite/
 
 # Derleme kaynakları (yalnızca girdi; çıktı public/pages altında)
-/pages-src/
+/pages-src/futbol/
+/pages-src/arabalar/
 /legacy/
 *.mp4
 
-# Gecici modul derleme kokleri
-/build-modules/

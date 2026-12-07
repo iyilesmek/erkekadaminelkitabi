@@ -1,0 +1,36 @@
+{
+  "id": "tamir-tadilat",
+  "index": "04",
+  "title": "Tamir & Tadilat",
+  "subtitle": "Ev Ustası",
+  "tagline": "Musluktan sigortaya, dübelden alçıpana.",
+  "description": "Tesisat, elektrik, boya-alçı ve takım çantası. Her iş için gerekli aletler, güvenlik uyarıları, adım adım rehber ve sık hatalar.",
+  "image": "/images/ea/tesisat.jpg",
+  "icon": "Wrench",
+  "accent": "#79a8cf",
+  "category": "beceri",
+  "path": "/pages/tamir-tadilat",
+  "tags": [
+    "tesisat",
+    "elektrik",
+    "boya",
+    "alçıpan",
+    "dübel",
+    "alet",
+    "güvenlik"
+  ],
+  "stats": [
+    [
+      "8",
+      "bölüm"
+    ],
+    [
+      "3.900",
+      "kelime"
+    ],
+    [
+      "4",
+      "ana disiplin"
+    ]
+  ]
+}
