@@ -5,6 +5,7 @@ import { tamirParts4 } from './parts4.js'
 import { tamirParts5 } from './parts5.js'
 import { tamirParts6 } from './parts6.js'
 import { tamirParts7 } from './parts7.js'
+import { tamirParts8 } from './parts8.js'
 
 const intro = {
   id: 'ev-ustaligi',
@@ -157,5 +158,6 @@ export default {
     ...tamirParts4,
     ...tamirParts5,
     ...tamirParts6,
-    ...tamirParts7],
+    ...tamirParts7,
+    ...tamirParts8],
 }
