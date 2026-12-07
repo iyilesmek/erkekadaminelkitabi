@@ -12,6 +12,7 @@ import './styles/modules.css'
 import './styles/dossier.css'
 import './styles/theme.css'
 import './styles/stats.css'
+import './styles/index.css'
 import App from './App.jsx'
 
 // GitHub Pages alt dizininde (/erkekadaminelkitabi/) çalışırken router'ın

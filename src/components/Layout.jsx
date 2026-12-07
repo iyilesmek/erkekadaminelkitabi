@@ -1,15 +1,15 @@
 import { useEffect, useState } from 'react'
 import { NavLink, useLocation } from 'react-router-dom'
-import { modules, categories } from '../data/modules'
+import { modules } from '../data/modules'
 import { searchAll } from '../lib/search'
 import { useVisited } from '../lib/hooks'
 import { useTheme } from '../lib/theme'
 import Icon from './Icon'
 import ThemeMenu from './ThemeMenu'
 
-function Brand({ compact = false }) {
+function Brand() {
   return (
-    <NavLink to="/" className={`ea-brand ${compact ? 'is-compact' : ''}`}>
+    <NavLink to="/" className="ea-brand" aria-label="Sayfa dizini">
       <span className="ea-brand-mark">
         <img src={`${import.meta.env.BASE_URL}brand/icon-192.png`} alt="" width="38" height="38" loading="eager" />
       </span>
@@ -41,9 +41,8 @@ export function SearchModal({ open, onClose, onNavigate }) {
   if (!open) return null
 
   const grouped = results.reduce((acc, item) => {
-    const key = item.moduleId
-    acc[key] = acc[key] || []
-    acc[key].push(item)
+    acc[item.moduleId] = acc[item.moduleId] || []
+    acc[item.moduleId].push(item)
     return acc
   }, {})
 
@@ -53,7 +52,7 @@ export function SearchModal({ open, onClose, onNavigate }) {
         className="ea-search-modal"
         role="dialog"
         aria-modal="true"
-        aria-label="Platformda ara"
+        aria-label="Sayfalarda ara"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="ea-search-input">
@@ -119,13 +118,11 @@ export function SearchModal({ open, onClose, onNavigate }) {
 
 export default function Layout({ children, moduleId }) {
   const [searchOpen, setSearchOpen] = useState(false)
-  const [mobileOpen, setMobileOpen] = useState(false)
   const { visited } = useVisited()
   const location = useLocation()
   const { theme, setTheme, bluelight, toggleBluelight } = useTheme()
 
   useEffect(() => {
-    setMobileOpen(false)
     window.scrollTo({ top: 0, behavior: 'instant' })
   }, [location.pathname])
 
@@ -146,10 +143,7 @@ export default function Layout({ children, moduleId }) {
   }, [searchOpen])
 
   const current = modules.find((m) => m.id === moduleId)
-  const navGroups = categories.map((cat) => ({
-    ...cat,
-    items: modules.filter((m) => m.category === cat.id),
-  }))
+  const isIndex = location.pathname.replace(/\/+$/, '') === ''
 
   const navigate = (path) => {
     setSearchOpen(false)
@@ -157,69 +151,18 @@ export default function Layout({ children, moduleId }) {
   }
 
   return (
-    <div className="ea-shell">
-      <div className={`ea-sidebar-backdrop ${mobileOpen ? 'is-open' : ''}`} onClick={() => setMobileOpen(false)} />
-      <aside className={`ea-sidebar ${mobileOpen ? 'is-open' : ''}`}>
-        <div className="ea-sidebar-head">
-          <Brand />
-          <button className="ea-sidebar-close" onClick={() => setMobileOpen(false)} aria-label="Menüyü kapat">
-            <Icon name="X" size={19} />
-          </button>
-        </div>
-
-        <nav className="ea-nav" aria-label="Modüller">
-          <NavLink to="/" end className={({ isActive }) => `ea-nav-item ${isActive ? 'is-active' : ''}`}>
-            <span className="ea-nav-icon"><Icon name="LayoutGrid" size={17} /></span>
-            <span>Ana Hub</span>
-          </NavLink>
-
-          {navGroups.map((group) => (
-            <div className="ea-nav-group" key={group.id}>
-              <p className="ea-nav-label">{group.label}</p>
-              {group.items.map((mod) => (
-                <NavLink
-                  key={mod.id}
-                  to={mod.path}
-                  className={({ isActive }) => `ea-nav-item ${isActive ? 'is-active' : ''} ${mod.legacy ? 'is-legacy' : ''}`}
-                  style={{ '--mod-accent': mod.accent }}
-                >
-                  <span className="ea-nav-icon"><Icon name={mod.icon} size={17} /></span>
-                  <span className="ea-nav-text">{mod.title}</span>
-                  {visited.includes(mod.id) && <span className="ea-nav-dot" title="Görüldü" />}
-                </NavLink>
-              ))}
-            </div>
-          ))}
-        </nav>
-
-        <div className="ea-sidebar-foot">
-          <div className="ea-sidebar-progress">
-            <div className="ea-sidebar-progress-head">
-              <span className="ea-progress-ring" style={{ '--p': (visited.length / modules.length) * 100 }}>
-                <span>{visited.length}<small>/{modules.length}</small></span>
-              </span>
-              <div>
-                <strong>Keşif ilerlemesi</strong>
-                <span>{visited.length} modül görüldü</span>
-              </div>
-            </div>
-            <div className="ea-progress-track"><span style={{ width: `${(visited.length / modules.length) * 100}%` }} /></div>
-          </div>
-          <p className="ea-sidebar-note">12 dikey · tek çatı</p>
-        </div>
-      </aside>
-
+    <div className="ea-shell is-standalone">
       <div className="ea-main">
         <header className="ea-topbar">
           <div className="ea-topbar-left">
-            <button className="ea-menu-btn" onClick={() => setMobileOpen(true)} aria-label="Menüyü aç">
-              <Icon name="Menu" size={20} />
-            </button>
-            <div className="ea-topbar-crumb">
-              <NavLink to="/">El Kitabı</NavLink>
-              <Icon name="ChevronRight" size={13} />
-              <span>{current ? current.title : 'Ana Hub'}</span>
-            </div>
+            <Brand />
+            {!isIndex && (
+              <div className="ea-topbar-crumb">
+                <NavLink to="/">Dizin</NavLink>
+                <Icon name="ChevronRight" size={13} />
+                <span>{current ? current.title : 'Sayfa'}</span>
+              </div>
+            )}
           </div>
           <div className="ea-topbar-actions">
             <ThemeMenu
@@ -233,26 +176,24 @@ export default function Layout({ children, moduleId }) {
               <span>Ara</span>
               <kbd>Ctrl K</kbd>
             </button>
-            <NavLink to="/" className="ea-topbar-home" title="Ana Hub">
-              <Icon name="Home" size={17} />
+            <NavLink to="/" className="ea-topbar-home" title="Sayfa dizini">
+              <Icon name="LayoutGrid" size={17} />
             </NavLink>
           </div>
         </header>
 
         <main className="ea-page">{children}</main>
 
-        {!current?.legacy && (
-          <footer className="ea-footer">
-            <div>
-              <Brand compact />
-              <p>Erkek adam olmak bir unvan değil; öğrenmeyi bırakmayan bir ustalık hâlidir.</p>
-            </div>
-            <div className="ea-footer-meta">
-              <span>12 modül · 2026</span>
-              <span>Türkçe · interaktif · ansiklopedik</span>
-            </div>
-          </footer>
-        )}
+        <footer className="ea-footer">
+          <div>
+            <Brand />
+            <p>Erkek adam olmak bir unvan değil; öğrenmeyi bırakmayan bir ustalık hâlidir.</p>
+          </div>
+          <div className="ea-footer-meta">
+            <span>{modules.length} sayfa · 2026</span>
+            <span>{visited.length} sayfa görüldü</span>
+          </div>
+        </footer>
       </div>
 
       <SearchModal open={searchOpen} onClose={() => setSearchOpen(false)} onNavigate={navigate} />

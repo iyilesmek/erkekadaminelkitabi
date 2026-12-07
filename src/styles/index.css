@@ -1,0 +1,245 @@
+/* ---------------- Bağımsız sayfa düzeni (sidebar yok) ---------------- */
+
+.ea-shell.is-standalone .ea-main {
+  margin-left: 0;
+}
+
+.ea-shell.is-standalone .ea-topbar {
+  height: auto;
+  min-height: var(--ea-topbar);
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.ea-shell.is-standalone .ea-topbar-left {
+  gap: 22px;
+}
+
+.ea-shell.is-standalone .ea-page {
+  padding-top: 34px;
+}
+
+/* ---------------- Sayfa dizini ---------------- */
+
+.ea-index {
+  animation: ea-rise 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.ea-index-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+  padding-bottom: 26px;
+  border-bottom: 1px solid var(--ea-border);
+}
+
+.ea-index-head-main {
+  min-width: 0;
+}
+
+.ea-index-head h1 {
+  margin-top: 16px;
+  font-family: var(--ea-font-display);
+  font-size: clamp(34px, 5vw, 58px);
+  font-weight: 480;
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+  color: var(--ea-cream);
+}
+
+.ea-index-head h1 span {
+  font-style: italic;
+  color: var(--ea-brass-soft);
+}
+
+.ea-index-head p {
+  max-width: 620px;
+  margin-top: 14px;
+  font-size: 14px;
+  line-height: 1.75;
+  color: var(--ea-muted);
+}
+
+.ea-index-tools {
+  flex-shrink: 0;
+}
+
+.ea-index-filters {
+  margin: 20px 0 16px;
+}
+
+.ea-index-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ea-index-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  color: inherit;
+  text-decoration: none;
+  transition: background 0.16s ease, border-color 0.16s ease, transform 0.16s ease;
+}
+
+.ea-index-row:hover {
+  background: var(--ea-fill-2);
+  border-color: var(--ea-border);
+  transform: translateX(2px);
+}
+
+.ea-index-num {
+  flex-shrink: 0;
+  width: 24px;
+  font-family: var(--ea-font-display);
+  font-size: 12px;
+  color: var(--ea-muted-2);
+}
+
+.ea-index-thumb {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--ea-border);
+  background: var(--ea-surface-2);
+  color: var(--mod-accent);
+}
+
+.ea-index-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: var(--ea-img-filter);
+}
+
+.ea-index-row:hover .ea-index-thumb img {
+  filter: var(--ea-img-filter-hover);
+}
+
+.ea-index-copy {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.ea-index-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--ea-font-heading);
+  font-size: 15px;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  color: var(--ea-cream);
+}
+
+.ea-index-title em {
+  font-style: normal;
+  font-size: 8.5px;
+  padding: 2px 7px;
+}
+
+.ea-index-sub {
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: var(--mod-accent);
+  opacity: 0.85;
+}
+
+.ea-index-desc {
+  margin-top: 3px;
+  font-size: 11.5px;
+  line-height: 1.55;
+  color: var(--ea-muted);
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.ea-index-path {
+  flex-shrink: 0;
+  font-family: 'Cascadia Code', Consolas, monospace;
+  font-size: 10.5px;
+  color: var(--ea-muted-2);
+  white-space: nowrap;
+}
+
+.ea-index-go {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  border: 1px solid var(--ea-border);
+  color: var(--mod-accent);
+  opacity: 0.75;
+}
+
+.ea-index-row:hover .ea-index-go {
+  opacity: 1;
+  border-color: color-mix(in srgb, var(--mod-accent) 40%, transparent);
+  background: color-mix(in srgb, var(--mod-accent) 12%, transparent);
+}
+
+.ea-index-row.is-visited .ea-index-num {
+  color: var(--ea-green);
+}
+
+@media (max-width: 900px) {
+  .ea-index-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .ea-index-tools,
+  .ea-index-tools .ea-hub-search {
+    width: 100%;
+  }
+
+  .ea-index-path {
+    display: none;
+  }
+}
+
+@media (max-width: 620px) {
+  .ea-index-row {
+    gap: 11px;
+    padding: 11px 10px;
+  }
+
+  .ea-index-num {
+    display: none;
+  }
+
+  .ea-index-thumb {
+    width: 42px;
+    height: 34px;
+  }
+
+  .ea-index-title {
+    font-size: 13.5px;
+  }
+
+  .ea-index-desc {
+    -webkit-line-clamp: 2;
+  }
+}
