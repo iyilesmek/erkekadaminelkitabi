@@ -122,7 +122,7 @@ export const mentaliteParts3 = [
   },
 
   {
-    id: 'ofke-yonetimi',
+    id: 'ofke-yonetimi-2',
     title: 'Öfke Yönetimi',
     kicker: 'Tetik · Beden · Tepki',
     intro:

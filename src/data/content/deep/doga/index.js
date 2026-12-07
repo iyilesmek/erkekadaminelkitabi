@@ -1,6 +1,7 @@
 import base from '../../doga.js'
 import { dogaParts2 } from './parts2.js'
 import { dogaParts3 } from './parts3.js'
+import { dogaParts4 } from './parts4.js'
 
 const intro = {
   id: 'saha-zihniyeti',
@@ -113,5 +114,6 @@ export default {
     { id: 'bushcraft-kamp', title: 'Bushcraft, Kamp ve Acil Durum', kicker: 'Ateş · Barınak · 72 saat', intro: 'Ateş, barınak, düğüm, su, kamp ekipmanı ve deprem protokolü.', blocks: base.blocks },
     medical,
     ...dogaParts2,
-    ...dogaParts3],
+    ...dogaParts3,
+    ...dogaParts4],
 }

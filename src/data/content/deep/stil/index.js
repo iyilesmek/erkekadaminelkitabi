@@ -1,6 +1,7 @@
 import base from '../../stil.js'
 import { stilParts2 } from './parts2.js'
 import { stilParts3 } from './parts3.js'
+import { stilParts4 } from './parts4.js'
 
 const intro = {
   id: 'stil-ilkeleri',
@@ -78,5 +79,6 @@ export default {
     { id: 'stil-saat-bakim', title: 'Giyim, Saat ve Bakım', kicker: 'Kesim · Mekanizma · Koku', intro: 'Altı kesim, altı saat türü, altı koku ailesi ve gardırop.', blocks: base.blocks },
     care,
     ...stilParts2,
-    ...stilParts3],
+    ...stilParts3,
+    ...stilParts4],
 }

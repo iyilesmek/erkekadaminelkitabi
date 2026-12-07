@@ -12,6 +12,8 @@ import {
   Timer, TrendingDown, TrendingUp, Trophy, Users, Utensils, Video, Wallet, Watch,
   Waves, Wind, Wrench, X, Youtube, Zap, ChevronLeft, TimerReset, Eye, HeartPulse,
   Moon, Sun, Palette, SlidersHorizontal, Wifi, Brush, HardHat,
+  Bandage, Battery, Bell, Cloud, Contrast, Fuel, Heart, HelpCircle, Leaf, MessageCircle, Mic, Network, Package, Pause, Phone, Repeat, ShoppingCart, Snowflake, Soup, Sunset, TreePine, User, Wheat,
+  Candy, Egg, CookingPot, Shuffle,
 } from 'lucide-react'
 
 const map = {
@@ -28,6 +30,8 @@ const map = {
   Timer, TrendingDown, TrendingUp, Trophy, Users, Utensils, Video, Wallet, Watch,
   Waves, Wind, Wrench, X, Youtube, Zap, ChevronLeft, TimerReset, Eye, HeartPulse,
   Moon, Sun, Palette, SlidersHorizontal, Wifi, Brush, HardHat,
+  Bandage, Battery, Bell, Cloud, Contrast, Fuel, Heart, HelpCircle, Leaf, MessageCircle, Mic, Network, Package, Pause, Phone, Repeat, ShoppingCart, Snowflake, Soup, Sunset, TreePine, User, Wheat,
+  Candy, Egg, CookingPot, Shuffle,
 }
 
 export default function Icon({ name, size = 18, strokeWidth = 1.8, className = '', ...rest }) {

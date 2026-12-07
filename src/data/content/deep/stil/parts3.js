@@ -1,6 +1,6 @@
 export const stilParts3 = [
   {
-    id: 'kumas-rehberi',
+    id: 'kumas-rehberi-2',
     title: 'Kumaş Rehberi: Elyaf, Dokuma, Mevsim',
     kicker: 'Yün · Pamuk · Keten',
     intro:
