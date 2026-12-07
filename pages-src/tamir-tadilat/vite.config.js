@@ -6,7 +6,7 @@ import react from '@vitejs/plugin-react'
  * Tamir & Tadilat sitesinin kendi derleme ayarı.
  *
  * Bağımsız derleme:  npm run build
- * Çıktı:             ../../public/pages/tamir-tadilat
+ * Çıktı:             ../../public/tamir-tadilat
  */
 export default defineConfig({
   base: './',
@@ -16,7 +16,7 @@ export default defineConfig({
   },
   plugins: [react()],
   build: {
-    outDir: path.resolve('..', '..', 'public', 'pages', 'tamir-tadilat'),
+    outDir: path.resolve('..', '..', 'public', 'tamir-tadilat'),
     emptyOutDir: true,
     assetsDir: 'assets',
     chunkSizeWarningLimit: 1400,

@@ -10,6 +10,8 @@ import { swordsParts9 } from './parts9.js'
 import { swordsParts10 } from './parts10.js'
 import { swordsParts11 } from './parts11.js'
 import { swordsParts12 } from './parts12.js'
+import { swordsParts13 } from './parts13.js'
+import { swordsParts14 } from './parts14.js'
 
 const videoPart = {
   id: 'teknik-video-kutuphanesi',
@@ -167,6 +169,8 @@ export default {
     },
     ...swordsParts3,
     ...swordsParts4,
+    ...swordsParts13,
+    ...swordsParts14,
     ...swordsParts5,
     ...swordsParts6,
     ...swordsParts7,

@@ -3,8 +3,8 @@
 Bağımsız site. Kendi kaynağı, kendi derlemesi, kendi çıktısı vardır.
 
 - Kaynak: `pages-src/ates-ve-mutfak/`
-- Çıktı:  `public/pages/ates-ve-mutfak/`
-- Adres:  `/pages/ates-ve-mutfak/`
+- Çıktı:  `public/ates-ve-mutfak/`
+- Adres:  `/ates-ve-mutfak/`
 - İçerik: `src/data/content/deep/mutfak/`
 
 ## Derleme

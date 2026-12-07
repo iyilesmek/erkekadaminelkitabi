@@ -6,7 +6,7 @@ import react from '@vitejs/plugin-react'
  * Savunma Sanayii sitesinin kendi derleme ayarı.
  *
  * Bağımsız derleme:  npm run build
- * Çıktı:             ../../public/pages/savunma-sanayii
+ * Çıktı:             ../../public/savunma-sanayii
  */
 export default defineConfig({
   base: './',
@@ -16,7 +16,7 @@ export default defineConfig({
   },
   plugins: [react()],
   build: {
-    outDir: path.resolve('..', '..', 'public', 'pages', 'savunma-sanayii'),
+    outDir: path.resolve('..', '..', 'public', 'savunma-sanayii'),
     emptyOutDir: true,
     assetsDir: 'assets',
     chunkSizeWarningLimit: 1400,

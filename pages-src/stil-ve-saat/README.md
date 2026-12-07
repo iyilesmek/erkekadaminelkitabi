@@ -3,8 +3,8 @@
 Bağımsız site. Kendi kaynağı, kendi derlemesi, kendi çıktısı vardır.
 
 - Kaynak: `pages-src/stil-ve-saat/`
-- Çıktı:  `public/pages/stil-ve-saat/`
-- Adres:  `/pages/stil-ve-saat/`
+- Çıktı:  `public/stil-ve-saat/`
+- Adres:  `/stil-ve-saat/`
 - İçerik: `src/data/content/deep/stil/`
 
 ## Derleme

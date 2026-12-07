@@ -3,8 +3,8 @@
 Bağımsız site. Kendi kaynağı, kendi derlemesi, kendi çıktısı vardır.
 
 - Kaynak: `pages-src/tamir-tadilat/`
-- Çıktı:  `public/pages/tamir-tadilat/`
-- Adres:  `/pages/tamir-tadilat/`
+- Çıktı:  `public/tamir-tadilat/`
+- Adres:  `/tamir-tadilat/`
 - İçerik: `src/data/content/deep/tamir/`
 
 ## Derleme

@@ -6,7 +6,7 @@ import react from '@vitejs/plugin-react'
  * Finans & Kariyer sitesinin kendi derleme ayarı.
  *
  * Bağımsız derleme:  npm run build
- * Çıktı:             ../../public/pages/finans-ve-kariyer
+ * Çıktı:             ../../public/finans-ve-kariyer
  */
 export default defineConfig({
   base: './',
@@ -16,7 +16,7 @@ export default defineConfig({
   },
   plugins: [react()],
   build: {
-    outDir: path.resolve('..', '..', 'public', 'pages', 'finans-ve-kariyer'),
+    outDir: path.resolve('..', '..', 'public', 'finans-ve-kariyer'),
     emptyOutDir: true,
     assetsDir: 'assets',
     chunkSizeWarningLimit: 1400,

@@ -5,6 +5,7 @@ import Layout from './Layout'
 import { modules, categories } from '../data/modules'
 import { useVisited } from '../lib/hooks'
 import { asset, pageHref } from '../lib/asset'
+import { getContentStats, formatNumber } from '../lib/stats'
 
 export default function IndexPage() {
   const [category, setCategory] = useState('all')
@@ -68,40 +69,53 @@ export default function IndexPage() {
         </div>
 
         <ul className="ea-index-list">
-          {filtered.map((m, i) => (
-            <li key={m.id}>
-              <a
-                href={pageHref(m.id)}
-                className={`ea-index-row ${visited.includes(m.id) ? 'is-visited' : ''}`}
-                style={{ '--mod-accent': m.accent }}
-              >
-                <span className="ea-index-num">{String(i + 1).padStart(2, '0')}</span>
+          {filtered.map((m, i) => {
+            const stats = getContentStats(m.id)
+            return (
+              <li key={m.id}>
+                <a
+                  href={pageHref(m.id)}
+                  className={`ea-index-row ${visited.includes(m.id) ? 'is-visited' : ''}`}
+                  style={{ '--mod-accent': m.accent }}
+                >
+                  <span className="ea-index-num">{String(i + 1).padStart(2, '0')}</span>
 
-                <span className="ea-index-thumb">
-                  {m.image ? (
-                    <img src={asset(m.image)} alt="" loading="lazy" />
-                  ) : (
-                    <Icon name={m.icon} size={22} />
-                  )}
-                </span>
-
-                <span className="ea-index-copy">
-                  <span className="ea-index-title">
-                    {m.title}
-                    <em className="ea-chip ea-chip-gold">bağımsız uygulama</em>
+                  <span className="ea-index-thumb">
+                    {m.image ? (
+                      <img src={asset(m.image)} alt="" loading="lazy" />
+                    ) : (
+                      <Icon name={m.icon} size={22} />
+                    )}
                   </span>
-                  <span className="ea-index-sub">{m.subtitle}</span>
-                  <span className="ea-index-desc">{m.description}</span>
-                </span>
 
-                <span className="ea-index-path">pages/{m.id}</span>
+                  <span className="ea-index-copy">
+                    <span className="ea-index-title">
+                      {m.title}
+                      <em className="ea-chip ea-chip-gold">bağımsız uygulama</em>
+                    </span>
+                    <span className="ea-index-sub">{m.subtitle}</span>
+                    <span className="ea-index-desc">{m.description}</span>
+                  </span>
 
-                <span className="ea-index-go">
-                  <Icon name="ArrowUpRight" size={16} />
-                </span>
-              </a>
-            </li>
-          ))}
+                  <span className="ea-index-counts">
+                    {stats && (stats.chapters > 0 || stats.words > 0) ? (
+                      <>
+                        <strong>{formatNumber(stats.chapters)}</strong> bölüm
+                        <span className="ea-index-counts-dot" aria-hidden="true">·</span>
+                        <strong>{formatNumber(stats.words)}</strong> kelime
+                      </>
+                    ) : (
+                      <span className="ea-index-counts-muted">gömülü uygulama</span>
+                    )}
+                  </span>
+
+                  <span className="ea-index-go">
+                    <Icon name="ArrowUpRight" size={16} />
+                  </span>
+                </a>
+              </li>
+            )
+          })}
         </ul>
 
         {filtered.length === 0 && (

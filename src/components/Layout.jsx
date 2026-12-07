@@ -1,6 +1,4 @@
 import { useEffect, useMemo, useState } from 'react'
-import { modules } from '../data/modules'
-import { useVisited } from '../lib/hooks'
 import { useTheme } from '../lib/theme'
 import Icon from './Icon'
 import ThemeMenu from './ThemeMenu'
@@ -112,7 +110,6 @@ export function SearchModal({ open, onClose }) {
 
 export default function Layout({ children, module = null, isIndex = false }) {
   const [searchOpen, setSearchOpen] = useState(false)
-  const { visited } = useVisited()
   const { theme, setTheme, bluelight, toggleBluelight } = useTheme()
 
   useEffect(() => {
@@ -168,17 +165,6 @@ export default function Layout({ children, module = null, isIndex = false }) {
         </header>
 
         <main className="ea-page">{children}</main>
-
-        <footer className="ea-footer">
-          <div>
-            <Brand />
-            <p>Erkek adam olmak bir unvan değil; öğrenmeyi bırakmayan bir ustalık hâlidir.</p>
-          </div>
-          <div className="ea-footer-meta">
-            <span>{modules.length} bağımsız sayfa · 2026</span>
-            <span>{visited.length} sayfa görüldü</span>
-          </div>
-        </footer>
       </div>
 
       <SearchModal open={searchOpen} onClose={() => setSearchOpen(false)} />

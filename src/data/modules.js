@@ -12,7 +12,7 @@ export const modules = [
     icon: 'Trophy',
     accent: '#a3e635',
     category: 'spor',
-    path: '/pages/futbol',
+    path: '/futbol',
     legacy: true,
     stats: [
       ['10', 'bölüm'],
@@ -33,7 +33,7 @@ export const modules = [
     icon: 'CarFront',
     accent: '#ff8a3d',
     category: 'beceri',
-    path: '/pages/arabalar',
+    path: '/arabalar',
     legacy: true,
     stats: [
       ['12', 'ders modülü'],
@@ -54,10 +54,10 @@ export const modules = [
     icon: 'Swords',
     accent: '#d97a6c',
     category: 'spor',
-    path: '/pages/dovus-sporlari',
+    path: '/dovus-sporlari',
     stats: [
-      ['33', 'bölüm'],
-      ['8.000', 'kelime'],
+      ['102', 'bölüm'],
+      ['22.900', 'kelime'],
       ['5', 'branş'],
     ],
     tags: ['boks', 'kickboks', 'muay thai', 'tekvando', 'mma', 'gard', 'kondisyon'],
@@ -74,7 +74,7 @@ export const modules = [
     icon: 'Wrench',
     accent: '#79a8cf',
     category: 'beceri',
-    path: '/pages/tamir-tadilat',
+    path: '/tamir-tadilat',
     stats: [
       ['8', 'bölüm'],
       ['3.900', 'kelime'],
@@ -94,7 +94,7 @@ export const modules = [
     icon: 'HeartHandshake',
     accent: '#c98fae',
     category: 'zihin',
-    path: '/pages/cinsel-ve-duygusal-hayat',
+    path: '/cinsel-ve-duygusal-hayat',
     stats: [
       ['42', 'bölüm'],
       ['13.000', 'kelime'],
@@ -114,7 +114,7 @@ export const modules = [
     icon: 'Shield',
     accent: '#8fae7a',
     category: 'bilgi',
-    path: '/pages/savunma-sanayii',
+    path: '/savunma-sanayii',
     stats: [
       ['8', 'bölüm'],
       ['3.700', 'kelime'],
@@ -134,7 +134,7 @@ export const modules = [
     icon: 'Tent',
     accent: '#7fae91',
     category: 'beceri',
-    path: '/pages/doga-ve-hayatta-kalma',
+    path: '/doga-ve-hayatta-kalma',
     stats: [
       ['8', 'bölüm'],
       ['3.200', 'kelime'],
@@ -154,7 +154,7 @@ export const modules = [
     icon: 'TrendingUp',
     accent: '#c9a95f',
     category: 'bilgi',
-    path: '/pages/finans-ve-kariyer',
+    path: '/finans-ve-kariyer',
     stats: [
       ['8', 'bölüm'],
       ['2.600', 'kelime'],
@@ -174,7 +174,7 @@ export const modules = [
     icon: 'Watch',
     accent: '#b9a27f',
     category: 'kultur',
-    path: '/pages/stil-ve-saat',
+    path: '/stil-ve-saat',
     stats: [
       ['8', 'bölüm'],
       ['2.700', 'kelime'],
@@ -194,7 +194,7 @@ export const modules = [
     icon: 'Flame',
     accent: '#d98a5f',
     category: 'kultur',
-    path: '/pages/ates-ve-mutfak',
+    path: '/ates-ve-mutfak',
     stats: [
       ['8', 'bölüm'],
       ['2.800', 'kelime'],
@@ -214,7 +214,7 @@ export const modules = [
     icon: 'Dumbbell',
     accent: '#7aa9a2',
     category: 'spor',
-    path: '/pages/kondisyon-ve-ilk-yardim',
+    path: '/kondisyon-ve-ilk-yardim',
     stats: [
       ['8', 'bölüm'],
       ['2.400', 'kelime'],
@@ -234,7 +234,7 @@ export const modules = [
     icon: 'Brain',
     accent: '#a99bc9',
     category: 'zihin',
-    path: '/pages/mentalite-ve-liderlik',
+    path: '/mentalite-ve-liderlik',
     stats: [
       ['8', 'bölüm'],
       ['2.600', 'kelime'],

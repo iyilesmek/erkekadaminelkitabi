@@ -6,7 +6,7 @@ import react from '@vitejs/plugin-react'
  * Cinsel ve Duygusal Hayat sitesinin kendi derleme ayarı.
  *
  * Bağımsız derleme:  npm run build
- * Çıktı:             ../../public/pages/cinsel-ve-duygusal-hayat
+ * Çıktı:             ../../public/cinsel-ve-duygusal-hayat
  */
 export default defineConfig({
   base: './',
@@ -16,7 +16,7 @@ export default defineConfig({
   },
   plugins: [react()],
   build: {
-    outDir: path.resolve('..', '..', 'public', 'pages', 'cinsel-ve-duygusal-hayat'),
+    outDir: path.resolve('..', '..', 'public', 'cinsel-ve-duygusal-hayat'),
     emptyOutDir: true,
     assetsDir: 'assets',
     chunkSizeWarningLimit: 1400,

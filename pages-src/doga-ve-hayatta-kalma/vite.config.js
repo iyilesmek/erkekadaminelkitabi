@@ -6,7 +6,7 @@ import react from '@vitejs/plugin-react'
  * Doğa & Hayatta Kalma sitesinin kendi derleme ayarı.
  *
  * Bağımsız derleme:  npm run build
- * Çıktı:             ../../public/pages/doga-ve-hayatta-kalma
+ * Çıktı:             ../../public/doga-ve-hayatta-kalma
  */
 export default defineConfig({
   base: './',
@@ -16,7 +16,7 @@ export default defineConfig({
   },
   plugins: [react()],
   build: {
-    outDir: path.resolve('..', '..', 'public', 'pages', 'doga-ve-hayatta-kalma'),
+    outDir: path.resolve('..', '..', 'public', 'doga-ve-hayatta-kalma'),
     emptyOutDir: true,
     assetsDir: 'assets',
     chunkSizeWarningLimit: 1400,

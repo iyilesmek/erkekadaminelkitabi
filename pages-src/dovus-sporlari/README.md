@@ -3,8 +3,8 @@
 Bağımsız site. Kendi kaynağı, kendi derlemesi, kendi çıktısı vardır.
 
 - Kaynak: `pages-src/dovus-sporlari/`
-- Çıktı:  `public/pages/dovus-sporlari/`
-- Adres:  `/pages/dovus-sporlari/`
+- Çıktı:  `public/dovus-sporlari/`
+- Adres:  `/dovus-sporlari/`
 - İçerik: `src/data/content/deep/dovus/`
 
 ## Derleme

@@ -6,7 +6,7 @@ import react from '@vitejs/plugin-react'
  * Dövüş Sporları sitesinin kendi derleme ayarı.
  *
  * Bağımsız derleme:  npm run build
- * Çıktı:             ../../public/pages/dovus-sporlari
+ * Çıktı:             ../../public/dovus-sporlari
  */
 export default defineConfig({
   base: './',
@@ -16,7 +16,7 @@ export default defineConfig({
   },
   plugins: [react()],
   build: {
-    outDir: path.resolve('..', '..', 'public', 'pages', 'dovus-sporlari'),
+    outDir: path.resolve('..', '..', 'public', 'dovus-sporlari'),
     emptyOutDir: true,
     assetsDir: 'assets',
     chunkSizeWarningLimit: 1400,

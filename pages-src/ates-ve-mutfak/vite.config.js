@@ -6,7 +6,7 @@ import react from '@vitejs/plugin-react'
  * Ateş & Mutfak sitesinin kendi derleme ayarı.
  *
  * Bağımsız derleme:  npm run build
- * Çıktı:             ../../public/pages/ates-ve-mutfak
+ * Çıktı:             ../../public/ates-ve-mutfak
  */
 export default defineConfig({
   base: './',
@@ -16,7 +16,7 @@ export default defineConfig({
   },
   plugins: [react()],
   build: {
-    outDir: path.resolve('..', '..', 'public', 'pages', 'ates-ve-mutfak'),
+    outDir: path.resolve('..', '..', 'public', 'ates-ve-mutfak'),
     emptyOutDir: true,
     assetsDir: 'assets',
     chunkSizeWarningLimit: 1400,

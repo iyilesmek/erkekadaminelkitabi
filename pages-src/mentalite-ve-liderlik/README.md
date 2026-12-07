@@ -3,8 +3,8 @@
 Bağımsız site. Kendi kaynağı, kendi derlemesi, kendi çıktısı vardır.
 
 - Kaynak: `pages-src/mentalite-ve-liderlik/`
-- Çıktı:  `public/pages/mentalite-ve-liderlik/`
-- Adres:  `/pages/mentalite-ve-liderlik/`
+- Çıktı:  `public/mentalite-ve-liderlik/`
+- Adres:  `/mentalite-ve-liderlik/`
 - İçerik: `src/data/content/deep/mentalite/`
 
 ## Derleme

@@ -4,7 +4,7 @@
  *
  * Böylece futbol/arabalar ile aynı yapı elde edilir:
  *   pages-src/<slug>/     → kaynak proje
- *   public/pages/<slug>/  → derlenmiş bağımsız site
+ *   public/<slug>/        → derlenmiş bağımsız site
  */
 import fs from 'node:fs'
 import path from 'node:path'
@@ -12,7 +12,7 @@ import { spawnSync } from 'node:child_process'
 
 const root = process.cwd()
 const pagesSrc = path.join(root, 'pages-src')
-const publicPages = path.join(root, 'public', 'pages')
+const publicPages = path.join(root, 'public')
 
 const SITES = [
   'dovus-sporlari',
@@ -61,8 +61,8 @@ for (const slug of SITES) {
     ? fs.statSync(path.join(outDir, 'index.html')).size
     : 0
 
-  console.log(`✓ ${slug.padEnd(26)} ${String(files).padStart(2)} dosya · ${size} bayt HTML`)
+  console.log(`✓ /${slug}/`.padEnd(28) + `${String(files).padStart(2)} dosya · ${size} bayt HTML`)
   built++
 }
 
-console.log(`✓ ${built} bağımsız site public/pages/ altına derlendi`)
+console.log(`✓ ${built} bağımsız site public/ altına derlendi (kök adres)`)

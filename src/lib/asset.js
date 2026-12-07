@@ -21,4 +21,4 @@ export function asset(path) {
 export const homeHref = () => `${BASE_URL.replace(/\/$/, '')}/`
 
 /** /pages/<slug> adresi. */
-export const pageHref = (slug) => `${BASE_URL.replace(/\/$/, '')}/pages/${slug}/`
+export const pageHref = (slug) => `${BASE_URL.replace(/\/$/, '')}/${slug}/`

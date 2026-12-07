@@ -6,7 +6,7 @@ import react from '@vitejs/plugin-react'
  * Mentalite & Liderlik sitesinin kendi derleme ayarı.
  *
  * Bağımsız derleme:  npm run build
- * Çıktı:             ../../public/pages/mentalite-ve-liderlik
+ * Çıktı:             ../../public/mentalite-ve-liderlik
  */
 export default defineConfig({
   base: './',
@@ -16,7 +16,7 @@ export default defineConfig({
   },
   plugins: [react()],
   build: {
-    outDir: path.resolve('..', '..', 'public', 'pages', 'mentalite-ve-liderlik'),
+    outDir: path.resolve('..', '..', 'public', 'mentalite-ve-liderlik'),
     emptyOutDir: true,
     assetsDir: 'assets',
     chunkSizeWarningLimit: 1400,

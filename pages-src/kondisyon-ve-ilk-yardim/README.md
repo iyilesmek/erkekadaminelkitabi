@@ -3,8 +3,8 @@
 Bağımsız site. Kendi kaynağı, kendi derlemesi, kendi çıktısı vardır.
 
 - Kaynak: `pages-src/kondisyon-ve-ilk-yardim/`
-- Çıktı:  `public/pages/kondisyon-ve-ilk-yardim/`
-- Adres:  `/pages/kondisyon-ve-ilk-yardim/`
+- Çıktı:  `public/kondisyon-ve-ilk-yardim/`
+- Adres:  `/kondisyon-ve-ilk-yardim/`
 - İçerik: `src/data/content/deep/kondisyon/`
 
 ## Derleme

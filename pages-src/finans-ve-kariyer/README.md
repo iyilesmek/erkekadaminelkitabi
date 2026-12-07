@@ -3,8 +3,8 @@
 Bağımsız site. Kendi kaynağı, kendi derlemesi, kendi çıktısı vardır.
 
 - Kaynak: `pages-src/finans-ve-kariyer/`
-- Çıktı:  `public/pages/finans-ve-kariyer/`
-- Adres:  `/pages/finans-ve-kariyer/`
+- Çıktı:  `public/finans-ve-kariyer/`
+- Adres:  `/finans-ve-kariyer/`
 - İçerik: `src/data/content/deep/finans/`
 
 ## Derleme

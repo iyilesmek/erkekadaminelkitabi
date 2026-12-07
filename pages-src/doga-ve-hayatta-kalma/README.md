@@ -3,8 +3,8 @@
 Bağımsız site. Kendi kaynağı, kendi derlemesi, kendi çıktısı vardır.
 
 - Kaynak: `pages-src/doga-ve-hayatta-kalma/`
-- Çıktı:  `public/pages/doga-ve-hayatta-kalma/`
-- Adres:  `/pages/doga-ve-hayatta-kalma/`
+- Çıktı:  `public/doga-ve-hayatta-kalma/`
+- Adres:  `/doga-ve-hayatta-kalma/`
 - İçerik: `src/data/content/deep/doga/`
 
 ## Derleme

@@ -99,7 +99,7 @@ import react from '@vitejs/plugin-react'
  * ${mod.title} sitesinin kendi derleme ayarı.
  *
  * Bağımsız derleme:  npm run build
- * Çıktı:             ../../public/pages/${mod.id}
+ * Çıktı:             ../../public/${mod.id}
  */
 export default defineConfig({
   base: './',
@@ -109,7 +109,7 @@ export default defineConfig({
   },
   plugins: [react()],
   build: {
-    outDir: path.resolve('..', '..', 'public', 'pages', '${mod.id}'),
+    outDir: path.resolve('..', '..', 'public', '${mod.id}'),
     emptyOutDir: true,
     assetsDir: 'assets',
     chunkSizeWarningLimit: 1400,
@@ -135,8 +135,8 @@ const readme = (mod) => `# ${mod.title}
 Bağımsız site. Kendi kaynağı, kendi derlemesi, kendi çıktısı vardır.
 
 - Kaynak: \`pages-src/${mod.id}/\`
-- Çıktı:  \`public/pages/${mod.id}/\`
-- Adres:  \`/pages/${mod.id}/\`
+- Çıktı:  \`public/${mod.id}/\`
+- Adres:  \`/${mod.id}/\`
 - İçerik: \`src/data/content/deep/${CONTENT_DIR[mod.id]}/\`
 
 ## Derleme

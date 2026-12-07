@@ -3,8 +3,8 @@
 Bağımsız site. Kendi kaynağı, kendi derlemesi, kendi çıktısı vardır.
 
 - Kaynak: `pages-src/cinsel-ve-duygusal-hayat/`
-- Çıktı:  `public/pages/cinsel-ve-duygusal-hayat/`
-- Adres:  `/pages/cinsel-ve-duygusal-hayat/`
+- Çıktı:  `public/cinsel-ve-duygusal-hayat/`
+- Adres:  `/cinsel-ve-duygusal-hayat/`
 - İçerik: `src/data/content/deep/cinsel/`
 
 ## Derleme

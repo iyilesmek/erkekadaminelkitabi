@@ -181,6 +181,43 @@
   white-space: nowrap;
 }
 
+/* Bölüm / kelime sayıları */
+.ea-index-counts {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+  font-size: 11.5px;
+  color: var(--ea-muted-2);
+  white-space: nowrap;
+  min-width: 168px;
+  justify-content: flex-end;
+}
+
+.ea-index-counts strong {
+  font-family: 'Fraunces Variable', Georgia, serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ea-strong);
+  letter-spacing: -0.01em;
+}
+
+.ea-index-counts-dot {
+  color: var(--ea-border-strong);
+  margin: 0 2px;
+}
+
+.ea-index-counts-muted {
+  font-size: 10.5px;
+  font-style: italic;
+  color: var(--ea-muted-2);
+  opacity: 0.8;
+}
+
+.ea-index-row:hover .ea-index-counts strong {
+  color: var(--mod-accent);
+}
+
 .ea-index-go {
   flex-shrink: 0;
   display: grid;
@@ -218,9 +255,21 @@
   .ea-index-path {
     display: none;
   }
+
+  .ea-index-counts {
+    min-width: 0;
+    font-size: 10.5px;
+  }
+
+  .ea-index-counts strong {
+    font-size: 12.5px;
+  }
 }
 
 @media (max-width: 620px) {
+  .ea-index-counts {
+    display: none;
+  }
   .ea-index-row {
     gap: 11px;
     padding: 11px 10px;

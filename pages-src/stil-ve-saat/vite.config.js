@@ -6,7 +6,7 @@ import react from '@vitejs/plugin-react'
  * Stil & Saat sitesinin kendi derleme ayarı.
  *
  * Bağımsız derleme:  npm run build
- * Çıktı:             ../../public/pages/stil-ve-saat
+ * Çıktı:             ../../public/stil-ve-saat
  */
 export default defineConfig({
   base: './',
@@ -16,7 +16,7 @@ export default defineConfig({
   },
   plugins: [react()],
   build: {
-    outDir: path.resolve('..', '..', 'public', 'pages', 'stil-ve-saat'),
+    outDir: path.resolve('..', '..', 'public', 'stil-ve-saat'),
     emptyOutDir: true,
     assetsDir: 'assets',
     chunkSizeWarningLimit: 1400,

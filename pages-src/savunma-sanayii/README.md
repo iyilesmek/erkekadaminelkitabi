@@ -3,8 +3,8 @@
 Bağımsız site. Kendi kaynağı, kendi derlemesi, kendi çıktısı vardır.
 
 - Kaynak: `pages-src/savunma-sanayii/`
-- Çıktı:  `public/pages/savunma-sanayii/`
-- Adres:  `/pages/savunma-sanayii/`
+- Çıktı:  `public/savunma-sanayii/`
+- Adres:  `/savunma-sanayii/`
 - İçerik: `src/data/content/deep/savunma/`
 
 ## Derleme

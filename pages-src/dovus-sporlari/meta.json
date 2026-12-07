@@ -9,7 +9,7 @@
   "icon": "Swords",
   "accent": "#d97a6c",
   "category": "spor",
-  "path": "/pages/dovus-sporlari",
+  "path": "/dovus-sporlari",
   "tags": [
     "boks",
     "kickboks",
@@ -21,11 +21,11 @@
   ],
   "stats": [
     [
-      "33",
+      "102",
       "bölüm"
     ],
     [
-      "8.000",
+      "22.900",
       "kelime"
     ],
     [
