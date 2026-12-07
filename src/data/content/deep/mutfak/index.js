@@ -2,6 +2,7 @@ import base from '../../mutfak.js'
 import { mutfakParts2 } from './parts2.js'
 import { mutfakParts3 } from './parts3.js'
 import { mutfakParts4 } from './parts4.js'
+import { mutfakParts5 } from './parts5.js'
 
 const intro = {
   id: 'ates-bilimi',
@@ -80,5 +81,6 @@ export default {
     coffee,
     ...mutfakParts2,
     ...mutfakParts3,
-    ...mutfakParts4],
+    ...mutfakParts4,
+    ...mutfakParts5],
 }

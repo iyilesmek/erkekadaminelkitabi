@@ -2,6 +2,7 @@ import base from '../../mentalite.js'
 import { mentaliteParts2 } from './parts2.js'
 import { mentaliteParts3 } from './parts3.js'
 import { mentaliteParts4 } from './parts4.js'
+import { mentaliteParts5 } from './parts5.js'
 
 const intro = {
   id: 'stoa-pratigi',
@@ -89,5 +90,6 @@ export default {
     leadership,
     ...mentaliteParts2,
     ...mentaliteParts3,
-    ...mentaliteParts4],
+    ...mentaliteParts4,
+    ...mentaliteParts5],
 }

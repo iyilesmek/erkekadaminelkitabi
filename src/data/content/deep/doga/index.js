@@ -2,6 +2,7 @@ import base from '../../doga.js'
 import { dogaParts2 } from './parts2.js'
 import { dogaParts3 } from './parts3.js'
 import { dogaParts4 } from './parts4.js'
+import { dogaParts5 } from './parts5.js'
 
 const intro = {
   id: 'saha-zihniyeti',
@@ -115,5 +116,6 @@ export default {
     medical,
     ...dogaParts2,
     ...dogaParts3,
-    ...dogaParts4],
+    ...dogaParts4,
+    ...dogaParts5],
 }

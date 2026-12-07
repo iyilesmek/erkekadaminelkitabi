@@ -2,6 +2,8 @@ import base from '../../kondisyon.js'
 import { kondisyonParts2 } from './parts2.js'
 import { kondisyonParts3 } from './parts3.js'
 import { kondisyonParts4 } from './parts4.js'
+import { kondisyonParts5 } from './parts5.js'
+import { kondisyonParts6 } from './parts6.js'
 
 const intro = {
   id: 'antrenman-bilimi',
@@ -86,5 +88,7 @@ export default {
     recovery,
     ...kondisyonParts2,
     ...kondisyonParts3,
-    ...kondisyonParts4],
+    ...kondisyonParts4,
+    ...kondisyonParts5,
+    ...kondisyonParts6],
 }

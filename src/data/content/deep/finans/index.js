@@ -2,6 +2,7 @@ import base from '../../finans.js'
 import { finansParts2 } from './parts2.js'
 import { finansParts3 } from './parts3.js'
 import { finansParts4 } from './parts4.js'
+import { finansParts5 } from './parts5.js'
 
 const intro = {
   id: 'para-zihniyeti',
@@ -86,5 +87,6 @@ export default {
     portfolio,
     ...finansParts2,
     ...finansParts3,
-    ...finansParts4],
+    ...finansParts4,
+    ...finansParts5],
 }
