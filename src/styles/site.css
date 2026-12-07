@@ -1,0 +1,378 @@
+/* ============================================================
+   Bağımsız site kabuğu
+   Her modül kendi markası, kendi üst barı ve kendi navigasyonuyla
+   ayrı bir site gibi açılır. Kitap dizini yalnızca küçük bir
+   "diğer sayfalar" bağlantısıdır.
+   ============================================================ */
+
+.st-site {
+  min-height: 100vh;
+  background: var(--ea-bg);
+  color: var(--ea-body-text);
+}
+
+/* Üst accent şeridi */
+.st-accent-bar {
+  height: 3px;
+  background: linear-gradient(90deg, var(--st-accent, #c8964f), transparent 70%);
+}
+
+/* ---------- Masthead ---------- */
+.st-masthead {
+  border-bottom: 1px solid var(--ea-hairline);
+  background:
+    radial-gradient(120% 140% at 8% -30%, color-mix(in srgb, var(--st-accent, #c8964f) 16%, transparent), transparent 60%),
+    var(--ea-bg-soft);
+}
+
+.st-masthead-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 22px 28px 18px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.st-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  flex: 0 0 auto;
+  color: var(--st-accent, #c8964f);
+  background: color-mix(in srgb, var(--st-accent, #c8964f) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--st-accent, #c8964f) 34%, transparent);
+}
+
+.st-wordmark {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.st-wordmark strong {
+  font-family: 'Fraunces Variable', Georgia, serif;
+  font-size: 27px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.05;
+  color: var(--ea-strong);
+}
+
+.st-wordmark span {
+  font-size: 11.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ea-muted-2);
+}
+
+.st-masthead-actions {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ---------- Bölüm navigasyonu ---------- */
+.st-nav {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  border-bottom: 1px solid var(--ea-hairline);
+  background: color-mix(in srgb, var(--ea-bg) 88%, transparent);
+  backdrop-filter: blur(14px);
+}
+
+.st-nav-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 28px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.st-nav-inner::-webkit-scrollbar { display: none; }
+
+.st-nav a {
+  flex: 0 0 auto;
+  padding: 13px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ea-muted);
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.st-nav a:hover {
+  color: var(--ea-strong);
+  border-bottom-color: var(--st-accent, #c8964f);
+}
+
+.st-nav-label {
+  flex: 0 0 auto;
+  font-size: 10.5px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ea-muted-2);
+  padding-right: 10px;
+  border-right: 1px solid var(--ea-hairline);
+  margin-right: 10px;
+  white-space: nowrap;
+}
+
+/* ---------- Hero ---------- */
+.st-hero {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 56px 28px 34px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 260px;
+  gap: 40px;
+  align-items: end;
+}
+
+.st-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--st-accent, #c8964f);
+  margin-bottom: 16px;
+}
+
+.st-hero h1 {
+  font-family: 'Fraunces Variable', Georgia, serif;
+  font-size: clamp(38px, 6vw, 66px);
+  line-height: 0.98;
+  letter-spacing: -0.025em;
+  font-weight: 600;
+  margin: 0 0 14px;
+  color: var(--ea-strong);
+}
+
+.st-hero-sub {
+  font-size: 15px;
+  letter-spacing: 0.02em;
+  color: var(--ea-muted);
+  margin: 0 0 18px;
+}
+
+.st-hero-lead {
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--ea-body-text);
+  max-width: 62ch;
+  margin: 0 0 22px;
+}
+
+.st-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.st-tag {
+  font-size: 11.5px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--ea-border);
+  background: var(--ea-fill-1);
+  color: var(--ea-muted);
+}
+
+.st-facts {
+  border-left: 1px solid var(--ea-hairline);
+  padding-left: 26px;
+  display: grid;
+  gap: 16px;
+}
+
+.st-fact strong {
+  display: block;
+  font-family: 'Fraunces Variable', Georgia, serif;
+  font-size: 26px;
+  color: var(--ea-strong);
+  line-height: 1.1;
+}
+
+.st-fact span {
+  font-size: 10.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ea-muted-2);
+}
+
+/* ---------- Gövde ---------- */
+.st-main {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 28px 80px;
+}
+
+.st-banner {
+  margin: 0 0 40px;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--ea-hairline);
+  background: var(--ea-surface-2);
+}
+
+.st-banner img {
+  display: block;
+  width: 100%;
+  max-height: 380px;
+  object-fit: cover;
+}
+
+.st-banner figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  font-size: 11.5px;
+  color: var(--ea-muted-2);
+  border-top: 1px solid var(--ea-hairline);
+}
+
+.st-banner figcaption a {
+  color: var(--st-accent, #c8964f);
+  text-decoration: none;
+}
+
+/* ---------- Alt bilgi ---------- */
+.st-footer {
+  border-top: 1px solid var(--ea-hairline);
+  background: var(--ea-bg-soft);
+}
+
+.st-footer-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 40px 28px 56px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 28px;
+  align-items: start;
+}
+
+.st-footer h3 {
+  font-family: 'Fraunces Variable', Georgia, serif;
+  font-size: 22px;
+  margin: 0 0 8px;
+  color: var(--ea-strong);
+}
+
+.st-footer p {
+  margin: 0;
+  max-width: 60ch;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--ea-muted);
+}
+
+.st-footer-meta {
+  display: grid;
+  gap: 7px;
+  font-size: 12px;
+  color: var(--ea-muted-2);
+  text-align: right;
+}
+
+.st-footer-meta a {
+  color: var(--st-accent, #c8964f);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+.st-footer-meta a:hover { border-bottom-color: currentColor; }
+
+/* Dizine dönüş: futbol/arabalar baloncuğu gibi küçük */
+.st-home-bubble {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 60;
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-radius: 999px;
+  overflow: hidden;
+  text-decoration: none;
+  color: var(--ea-cream);
+  background: color-mix(in srgb, var(--ea-bg) 82%, transparent);
+  border: 1px solid color-mix(in srgb, var(--st-accent, #c8964f) 42%, transparent);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 26px -14px rgba(0, 0, 0, 0.9);
+  transition: width 0.2s ease, background 0.16s ease, padding 0.2s ease;
+}
+
+.st-home-bubble svg { flex: 0 0 auto; margin: 0 11px; }
+
+.st-home-bubble span {
+  white-space: nowrap;
+  font-size: 12px;
+  font-weight: 600;
+  opacity: 0;
+  transition: opacity 0.14s ease 0.04s;
+}
+
+.st-home-bubble:hover,
+.st-home-bubble:focus-visible {
+  width: 132px;
+  padding-left: 4px;
+  background: color-mix(in srgb, var(--st-accent, #c8964f) 22%, transparent);
+}
+
+.st-home-bubble:hover span,
+.st-home-bubble:focus-visible span { opacity: 1; }
+
+@media (max-width: 900px) {
+  .st-hero { grid-template-columns: 1fr; gap: 26px; padding-top: 38px; }
+  .st-facts {
+    border-left: 0;
+    border-top: 1px solid var(--ea-hairline);
+    padding: 20px 0 0;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+  .st-footer-inner { grid-template-columns: 1fr; }
+  .st-footer-meta { text-align: left; }
+}
+
+@media (max-width: 640px) {
+  .st-masthead-inner,
+  .st-nav-inner,
+  .st-hero,
+  .st-main,
+  .st-footer-inner { padding-left: 16px; padding-right: 16px; }
+  .st-wordmark strong { font-size: 21px; }
+  .st-logo { width: 40px; height: 40px; border-radius: 12px; }
+  .st-nav-label { display: none; }
+  .st-facts { grid-template-columns: repeat(2, 1fr); }
+}
+
+
+/* Hero zaten sayıları gösteriyor; dosya başındaki tekrarı gizle. */
+.st-site .ea-dossier-meta { display: none; }
+
+.st-article-foot {
+  margin-top: 56px;
+  padding-top: 26px;
+  border-top: 1px solid var(--ea-hairline);
+  display: flex;
+  justify-content: center;
+}

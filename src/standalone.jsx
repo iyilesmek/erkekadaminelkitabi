@@ -1,11 +1,11 @@
 import React, { useEffect } from 'react'
 import ReactDOM from 'react-dom/client'
 import './boot.js'
-import StandaloneShell from './components/StandaloneShell'
-import ModuleBody from './components/ModuleBody'
+import SiteShell from './components/site/SiteShell'
+import SiteArticle from './components/site/SiteArticle'
 import { useVisited } from './lib/hooks'
 
-function StandaloneModule({ module, content }) {
+function Site({ module, content }) {
   const { markVisited } = useVisited()
 
   useEffect(() => {
@@ -13,16 +13,15 @@ function StandaloneModule({ module, content }) {
   }, [module.id, markVisited])
 
   return (
-    <StandaloneShell module={module} content={content}>
-      <ModuleBody module={module} content={content} />
-    </StandaloneShell>
+    <SiteShell module={module} content={content}>
+      <SiteArticle module={module} content={content} />
+    </SiteShell>
   )
 }
 
 /**
- * Bağımsız sayfa girişi.
- * `module` yalnızca o sayfanın meta verisidir (derleme zamanında üretilir);
- * başka sayfaların verisi pakete girmez.
+ * Bağımsız site girişi.
+ * `module` yalnızca o sitenin meta verisidir; başka sayfaların verisi pakete girmez.
  */
 export function mountModule({ module, content }) {
   const root = document.getElementById('root')
@@ -32,11 +31,12 @@ export function mountModule({ module, content }) {
     return
   }
 
-  document.title = `${module.title} · Erkek Adamın El Kitabı`
+  // Kendi sitesi: başlıkta kitap adı değil, sitenin adı geçer.
+  document.title = `${module.title} — ${module.subtitle}`
 
   ReactDOM.createRoot(root).render(
     <React.StrictMode>
-      <StandaloneModule module={module} content={content} />
+      <Site module={module} content={content} />
     </React.StrictMode>,
   )
 }

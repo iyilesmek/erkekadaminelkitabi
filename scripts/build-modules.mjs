@@ -35,6 +35,22 @@ const escapeAttr = (value) =>
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;')
 
+const initials = (title) =>
+  title
+    .split(/\s+/)
+    .filter(Boolean)
+    .slice(0, 2)
+    .map((w) => w[0])
+    .join('')
+    .toLocaleUpperCase('tr-TR')
+
+/** Her sitenin kendi simgesi: accent renkli kare + baş harfler (veri URI). */
+const favicon = (mod) => {
+  const accent = mod.accent || '#c8964f'
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="${accent}"/><text x="32" y="43" font-family="Georgia,serif" font-size="26" font-weight="700" text-anchor="middle" fill="#0b0b0f">${initials(mod.title)}</text></svg>`
+  return `data:image/svg+xml,${encodeURIComponent(svg)}`
+}
+
 const html = (mod) => `<!doctype html>
 <html lang="tr">
   <head>
@@ -44,10 +60,13 @@ const html = (mod) => `<!doctype html>
     <meta name="theme-color" content="${mod.accent || '#0a0a0c'}" />
     <meta name="referrer" content="no-referrer" />
     <meta name="description" content="${escapeAttr(mod.description)}" />
-    <link rel="icon" type="image/png" sizes="32x32" href="../../brand/icon-32.png" />
-    <link rel="icon" type="image/png" sizes="64x64" href="../../brand/icon-64.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="../../brand/icon-180.png" />
-    <title>${escapeAttr(mod.title)} — Erkek Adamın El Kitabı</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="${escapeAttr(mod.title)}" />
+    <meta property="og:title" content="${escapeAttr(mod.title)} — ${escapeAttr(mod.subtitle)}" />
+    <meta property="og:description" content="${escapeAttr(mod.description)}" />
+    <link rel="icon" href="${favicon(mod)}" />
+    <link rel="apple-touch-icon" href="../../brand/icon-180.png" />
+    <title>${escapeAttr(mod.title)} — ${escapeAttr(mod.subtitle)}</title>
   </head>
   <body>
     <div id="root"></div>
