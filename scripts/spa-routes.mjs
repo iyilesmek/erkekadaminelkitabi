@@ -3,8 +3,9 @@
  * tarayıcı konsoluna 404 hatası yazar. Her React rotası için index.html
  * kopyası üretir.
  *
- * Not: /futbol ve /arabalar artık kendi statik uygulamaları olduğu için
- * bu rotalar listede yer almaz (aksi hâlde üzerine yazılırdı).
+ * Tüm sayfalar /pages/ altında yaşar:
+ *   dist/pages/dovus-sporlari/index.html   (React rotası)
+ *   dist/pages/futbol/index.html           (statik uygulama — dokunulmaz)
  */
 import fs from 'node:fs'
 import path from 'node:path'
@@ -18,6 +19,8 @@ if (!fs.existsSync(index)) {
 }
 
 const html = fs.readFileSync(index, 'utf8')
+
+// Yalnızca React tarafından üretilen modüller (futbol/arabalar statik).
 const routes = [
   'dovus-sporlari',
   'tamir-tadilat',
@@ -31,20 +34,21 @@ const routes = [
   'mentalite-ve-liderlik',
 ]
 
-// Eski yerleşimden kalan rota kopyalarını temizle.
-for (const stale of ['futbol', 'arabalar']) {
-  const dir = path.join(dist, stale)
-  if (fs.existsSync(path.join(dir, 'index.html')) && !fs.existsSync(path.join(dir, 'assets'))) {
-    fs.rmSync(dir, { recursive: true, force: true })
-  }
-}
+const pagesDir = path.join(dist, 'pages')
+fs.mkdirSync(pagesDir, { recursive: true })
 
 for (const route of routes) {
-  const dir = path.join(dist, route)
+  const dir = path.join(pagesDir, route)
   fs.mkdirSync(dir, { recursive: true })
   fs.writeFileSync(path.join(dir, 'index.html'), html, 'utf8')
 }
 
+// Eski yerleşimden kalan rota kopyalarını temizle.
+for (const stale of routes) {
+  const dir = path.join(dist, stale)
+  if (fs.existsSync(dir)) fs.rmSync(dir, { recursive: true, force: true })
+}
+
 fs.writeFileSync(path.join(dist, '404.html'), html, 'utf8')
 
-console.log(`✓ ${routes.length} React rotası + 404.html üretildi`)
+console.log(`✓ ${routes.length} React rotası /pages/ altına üretildi + 404.html`)

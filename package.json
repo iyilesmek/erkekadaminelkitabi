@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/app-backlink.mjs && vite build && node scripts/spa-routes.mjs",
+    "build": "node scripts/app-backlink.mjs && vite build && node scripts/spa-routes.mjs && node scripts/legacy-redirects.mjs",
     "preview": "vite preview",
     "build:legacy": "node scripts/build-legacy.mjs",
     "deploy": "npm run build && node scripts/deploy.mjs",

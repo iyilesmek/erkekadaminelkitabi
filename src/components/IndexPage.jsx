@@ -96,7 +96,7 @@ export default function IndexPage() {
                   <span className="ea-index-desc">{m.description}</span>
                 </span>
 
-                <span className="ea-index-path">/{m.id}</span>
+                <span className="ea-index-path">{m.path}</span>
 
                 <span className="ea-index-go">
                   <Icon name="ArrowUpRight" size={16} />

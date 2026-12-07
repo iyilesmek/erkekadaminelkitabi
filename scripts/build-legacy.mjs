@@ -29,13 +29,15 @@ function rewriteToRelative(indexPath) {
 fs.mkdirSync(appsDir, { recursive: true })
 
 // ---------- 1. Futbol ----------
-// Önceden derlenmiş çıktı depoda (public/futbol). Dış kaynak varsa yeniden derlenir.
+// Önceden derlenmiş çıktı depoda (public/pages/futbol). Dış kaynak varsa yeniden derlenir.
 const futbolSources = [
   'C:\\dev\\futbol',
-  path.join(root, 'futbol'),
+  path.join(root, 'pages-src', 'futbol'),
   path.join(root, 'legacy', 'futbol'),
 ].filter((p) => fs.existsSync(path.join(p, 'package.json')))
-const futbolTarget = path.join(publicDir, 'futbol')
+const pagesDir = path.join(publicDir, 'pages')
+fs.mkdirSync(pagesDir, { recursive: true })
+const futbolTarget = path.join(pagesDir, 'futbol')
 
 if (futbolSources.length) {
   const src = futbolSources[0]
@@ -63,7 +65,7 @@ if (futbolSources.length) {
           if (s !== before) fs.writeFileSync(p, s, 'utf8')
         }
       }
-      console.log('✓ futbol derlendi → public/futbol')
+      console.log('✓ futbol derlendi → public/pages/futbol')
     } else {
       console.log('• futbol kaynakta dist yok; mevcut kopya korunuyor')
     }
@@ -71,16 +73,16 @@ if (futbolSources.length) {
     console.warn('! futbol derlenemedi, mevcut kopya korunuyor:', err.message)
   }
 } else {
-  console.log('• futbol dış kaynağı yok; public/futbol olduğu gibi korunuyor')
+  console.log('• futbol dış kaynağı yok; public/pages/futbol olduğu gibi korunuyor')
 }
 
 // ---------- 2. Arabalar ----------
 const carsRoots = [
   'C:\\arabalar',
-  path.join(root, 'arabalar'),
+  path.join(root, 'pages-src', 'arabalar'),
   path.join(root, 'legacy', 'arabalar'),
 ].filter((p) => fs.existsSync(path.join(p, 'package.json')))
-const carsTarget = path.join(publicDir, 'arabalar')
+const carsTarget = path.join(pagesDir, 'arabalar')
 
 if (carsRoots.length) {
   const carsRoot = carsRoots[0]
@@ -130,12 +132,12 @@ if (carsRoots.length) {
       s = s.split('(/images/').join('(../../images/')
       if (s !== before) fs.writeFileSync(p, s, 'utf8')
     }
-    console.log('✓ arabalar derlendi → public/arabalar')
+    console.log('✓ arabalar derlendi → public/pages/arabalar')
   } catch (err) {
     console.warn('! arabalar derlenemedi, mevcut kopya korunuyor:', err.message)
   }
 } else {
-  console.log('• arabalar dış kaynağı yok; public/arabalar olduğu gibi korunuyor')
+  console.log('• arabalar dış kaynağı yok; public/pages/arabalar olduğu gibi korunuyor')
 }
 
 // ---------- 3. Araba görselleri (varsa) ----------

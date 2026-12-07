@@ -26,7 +26,7 @@ const BLOCK = `
   .ea-back-home:focus-visible{outline:2px solid #e2b978;outline-offset:2px}
   @media print{.ea-back-home{display:none}}
 </style>
-<a class="ea-back-home" href="../" ${MARKER} aria-label="Erkek Adamın El Kitabı ana sayfa" title="Erkek Adamın El Kitabı">
+<a class="ea-back-home" href="../../" ${MARKER} aria-label="Erkek Adamın El Kitabı ana sayfa" title="Erkek Adamın El Kitabı">
   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
     <path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/>
@@ -36,7 +36,7 @@ const BLOCK = `
 `
 
 for (const app of ['futbol', 'arabalar']) {
-  const file = path.join(process.cwd(), 'public', app, 'index.html')
+  const file = path.join(process.cwd(), 'public', 'pages', app, 'index.html')
   if (!fs.existsSync(file)) {
     console.log(`• ${app}: index.html yok, atlandı`)
     continue
