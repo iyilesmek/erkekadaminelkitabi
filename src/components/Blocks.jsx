@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import Icon from './Icon'
-import { slugify } from '../lib/search'
+import { slugify } from '../lib/search-core'
 import { useLocalStorage } from '../lib/hooks'
 import { getImage } from '../lib/images'
 

@@ -1,0 +1,62 @@
+{
+  "futbol": {
+    "chapters": 0,
+    "words": 0,
+    "minutes": 0
+  },
+  "arabalar": {
+    "chapters": 0,
+    "words": 0,
+    "minutes": 0
+  },
+  "dovus-sporlari": {
+    "chapters": 91,
+    "words": 19015,
+    "minutes": 95
+  },
+  "tamir-tadilat": {
+    "chapters": 50,
+    "words": 12977,
+    "minutes": 65
+  },
+  "cinsel-ve-duygusal-hayat": {
+    "chapters": 42,
+    "words": 13012,
+    "minutes": 65
+  },
+  "savunma-sanayii": {
+    "chapters": 23,
+    "words": 7215,
+    "minutes": 36
+  },
+  "doga-ve-hayatta-kalma": {
+    "chapters": 22,
+    "words": 6176,
+    "minutes": 31
+  },
+  "finans-ve-kariyer": {
+    "chapters": 23,
+    "words": 5943,
+    "minutes": 30
+  },
+  "stil-ve-saat": {
+    "chapters": 23,
+    "words": 5964,
+    "minutes": 30
+  },
+  "ates-ve-mutfak": {
+    "chapters": 22,
+    "words": 5805,
+    "minutes": 29
+  },
+  "kondisyon-ve-ilk-yardim": {
+    "chapters": 24,
+    "words": 5526,
+    "minutes": 28
+  },
+  "mentalite-ve-liderlik": {
+    "chapters": 24,
+    "words": 5970,
+    "minutes": 30
+  }
+}

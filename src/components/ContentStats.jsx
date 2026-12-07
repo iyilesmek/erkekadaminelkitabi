@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import Icon from './Icon'
 import { getInventory, formatNumber } from '../lib/stats'
+import { pageHref } from '../lib/asset'
 
 export default function ContentStats({ open, onClose }) {
   const { rows, totals } = getInventory()
@@ -60,7 +61,7 @@ export default function ContentStats({ open, onClose }) {
           {rows.map((row) => (
             <a
               key={row.id}
-              href={`${import.meta.env.BASE_URL}pages/${row.id}/`}
+              href={pageHref(row.id)}
               className={`ea-stats-row${row.legacy ? ' is-app' : ''}`}
               role="row"
               onClick={onClose}

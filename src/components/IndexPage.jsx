@@ -4,9 +4,7 @@ import ContentStats from './ContentStats'
 import Layout from './Layout'
 import { modules, categories } from '../data/modules'
 import { useVisited } from '../lib/hooks'
-import { asset } from '../lib/asset'
-
-const BASE = import.meta.env.BASE_URL || '/'
+import { asset, pageHref } from '../lib/asset'
 
 export default function IndexPage() {
   const [category, setCategory] = useState('all')
@@ -73,7 +71,7 @@ export default function IndexPage() {
           {filtered.map((m, i) => (
             <li key={m.id}>
               <a
-                href={`${BASE}pages/${m.id}/`}
+                href={pageHref(m.id)}
                 className={`ea-index-row ${visited.includes(m.id) ? 'is-visited' : ''}`}
                 style={{ '--mod-accent': m.accent }}
               >

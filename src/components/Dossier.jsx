@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import Icon from './Icon'
 import { Blocks } from './Blocks'
-import { slugify } from '../lib/search'
+import { slugify } from '../lib/search-core'
 
 function countWords(value) {
   if (!value) return 0

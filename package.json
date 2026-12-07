@@ -6,12 +6,14 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/gen-entries.mjs && node scripts/app-backlink.mjs && vite build && node scripts/move-entries.mjs && node scripts/legacy-redirects.mjs",
+    "build": "node scripts/gen-stats.mjs && node scripts/app-backlink.mjs && vite build && node scripts/build-modules.mjs && node scripts/legacy-redirects.mjs && node scripts/spa-fallback.mjs",
     "preview": "vite preview",
     "build:legacy": "node scripts/build-legacy.mjs",
-    "deploy": "npm run build && node scripts/deploy.mjs",
+    "deploy": "npm run build && node scripts/deploy-cf.mjs",
     "publish": "npm run build && node scripts/deploy.mjs",
-    "serve": "node scripts/serve.mjs 4173"
+    "serve": "node scripts/serve.mjs 4173",
+    "build:modules": "node scripts/build-modules.mjs",
+    "deploy:cf": "npm run build && node scripts/deploy-cf.mjs"
   },
   "dependencies": {
     "@fontsource-variable/fraunces": "^5.2.8",

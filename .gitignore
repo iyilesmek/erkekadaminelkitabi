@@ -10,3 +10,6 @@ dist/
 /pages-src/
 /legacy/
 *.mp4
+
+# Gecici modul derleme kokleri
+/build-modules/

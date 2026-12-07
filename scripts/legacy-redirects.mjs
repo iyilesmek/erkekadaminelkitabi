@@ -28,10 +28,10 @@ for (const route of routes) {
     path.join(dir, 'index.html'),
     `<!doctype html><html lang="tr"><head><meta charset="utf-8">
 <title>Yönlendiriliyor…</title>
-<link rel="canonical" href="/pages/${route}/">
-<meta http-equiv="refresh" content="0; url=/pages/${route}/">
-<script>location.replace('/pages/${route}/' + location.hash)</script>
-</head><body><p><a href="/pages/${route}/">/pages/${route}/</a> adresine taşındı.</p></body></html>`,
+<link rel="canonical" href="../pages/${route}/">
+<meta http-equiv="refresh" content="0; url=../pages/${route}/">
+<script>location.replace('../pages/${route}/' + location.hash)</script>
+</head><body><p><a href="../pages/${route}/">pages/${route}/</a> adresine taşındı.</p></body></html>`,
     'utf8',
   )
 }

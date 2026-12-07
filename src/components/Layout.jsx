@@ -1,19 +1,16 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { modules } from '../data/modules'
-import { searchAll } from '../lib/search'
 import { useVisited } from '../lib/hooks'
 import { useTheme } from '../lib/theme'
 import Icon from './Icon'
 import ThemeMenu from './ThemeMenu'
-
-const BASE = import.meta.env.BASE_URL || '/'
-export const homeUrl = BASE
+import { homeHref, pageHref, asset } from '../lib/asset'
 
 function Brand() {
   return (
-    <a href={homeUrl} className="ea-brand" aria-label="Sayfa dizini">
+    <a href={homeHref()} className="ea-brand" aria-label="Sayfa dizini">
       <span className="ea-brand-mark">
-        <img src={`${BASE}brand/icon-192.png`} alt="" width="38" height="38" loading="eager" />
+        <img src={asset('/brand/icon-192.png')} alt="" width="38" height="38" loading="eager" />
       </span>
       <span className="ea-brand-copy">
         <strong>Erkek Adamın</strong>
@@ -23,9 +20,20 @@ function Brand() {
   )
 }
 
-export function SearchModal({ open, onClose, onNavigate }) {
+export function SearchModal({ open, onClose }) {
   const [query, setQuery] = useState('')
-  const results = searchAll(query)
+
+  const results = useMemo(() => {
+    const q = query.trim().toLocaleLowerCase('tr-TR')
+    if (!q) return []
+    return modules
+      .filter((m) =>
+        `${m.title} ${m.subtitle} ${m.description} ${(m.tags || []).join(' ')}`
+          .toLocaleLowerCase('tr-TR')
+          .includes(q),
+      )
+      .slice(0, 12)
+  }, [query])
 
   useEffect(() => {
     if (!open) setQuery('')
@@ -42,12 +50,6 @@ export function SearchModal({ open, onClose, onNavigate }) {
 
   if (!open) return null
 
-  const grouped = results.reduce((acc, item) => {
-    acc[item.moduleId] = acc[item.moduleId] || []
-    acc[item.moduleId].push(item)
-    return acc
-  }, {})
-
   return (
     <div className="ea-modal-backdrop" onClick={onClose} role="presentation">
       <div
@@ -63,7 +65,7 @@ export function SearchModal({ open, onClose, onNavigate }) {
             autoFocus
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Modül, teknik, platform, kavram ara…"
+            placeholder="Sayfa ara: boks, tesisat, saat, V60…"
             aria-label="Arama"
           />
           <kbd>ESC</kbd>
@@ -72,47 +74,36 @@ export function SearchModal({ open, onClose, onNavigate }) {
         <div className="ea-search-results">
           {!query && (
             <div className="ea-search-hint">
-              <p>Hızlı erişim</p>
+              <p>Sayfalar</p>
               <div className="ea-search-chips">
                 {modules.slice(0, 8).map((m) => (
-                  <a key={m.id} href={`${BASE}pages/${m.id}/`}>
+                  <a key={m.id} href={pageHref(m.id)}>
                     <Icon name={m.icon} size={14} /> {m.title}
                   </a>
                 ))}
               </div>
+              <p className="ea-search-note">
+                Her sayfanın içinde ayrıca kendi araması var: sayfayı aç, sol üstteki
+                “Bu sayfada ara” düğmesini kullan.
+              </p>
             </div>
           )}
           {query && results.length === 0 && (
             <div className="ea-search-empty">
               <Icon name="Search" size={26} />
-              <p>“{query}” için sonuç bulunamadı.</p>
-              <span>Farklı bir terim dene: “gard”, “Altay”, “V60”, “turnike”…</span>
+              <p>“{query}” için sayfa bulunamadı.</p>
+              <span>Sayfa içi konu araması için ilgili sayfayı aç.</span>
             </div>
           )}
-          {Object.entries(grouped).map(([moduleId, items]) => {
-            const mod = modules.find((m) => m.id === moduleId)
-            return (
-              <div className="ea-search-group" key={moduleId}>
-                <p className="ea-search-group-label">
-                  <Icon name={mod?.icon || 'CircleDot'} size={13} /> {mod?.title}
-                </p>
-                {items.slice(0, 4).map((item, i) => (
-                  <a
-                    key={`${item.path}-${i}`}
-                    className="ea-search-result"
-                    href={`${BASE}pages/${moduleId}/`}
-                    onClick={onClose}
-                  >
-                    <span>
-                      <strong>{item.title}</strong>
-                      <small>{item.type === 'module' ? 'Modül' : item.subtitle}</small>
-                    </span>
-                    <Icon name="ArrowUpRight" size={15} />
-                  </a>
-                ))}
-              </div>
-            )
-          })}
+          {results.map((m) => (
+            <a key={m.id} className="ea-search-result" href={pageHref(m.id)} onClick={onClose}>
+              <span>
+                <strong>{m.title}</strong>
+                <small>{m.subtitle} · {m.description.slice(0, 60)}…</small>
+              </span>
+              <Icon name="ArrowUpRight" size={15} />
+            </a>
+          ))}
         </div>
       </div>
     </div>
@@ -144,11 +135,6 @@ export default function Layout({ children, module = null, isIndex = false }) {
     return () => window.removeEventListener('keydown', onKey)
   }, [searchOpen])
 
-  const navigate = (path) => {
-    setSearchOpen(false)
-    window.location.href = path
-  }
-
   return (
     <div className="ea-shell is-standalone">
       <div className="ea-main">
@@ -157,7 +143,7 @@ export default function Layout({ children, module = null, isIndex = false }) {
             <Brand />
             {!isIndex && (
               <div className="ea-topbar-crumb">
-                <a href={homeUrl}>Dizin</a>
+                <a href={homeHref()}>Dizin</a>
                 <Icon name="ChevronRight" size={13} />
                 <span>{module ? module.title : 'Sayfa'}</span>
               </div>
@@ -175,7 +161,7 @@ export default function Layout({ children, module = null, isIndex = false }) {
               <span>Ara</span>
               <kbd>Ctrl K</kbd>
             </button>
-            <a href={homeUrl} className="ea-topbar-home" title="Sayfa dizini">
+            <a href={homeHref()} className="ea-topbar-home" title="Sayfa dizini">
               <Icon name="LayoutGrid" size={17} />
             </a>
           </div>
@@ -189,13 +175,13 @@ export default function Layout({ children, module = null, isIndex = false }) {
             <p>Erkek adam olmak bir unvan değil; öğrenmeyi bırakmayan bir ustalık hâlidir.</p>
           </div>
           <div className="ea-footer-meta">
-            <span>{modules.length} sayfa · 2026</span>
+            <span>{modules.length} bağımsız sayfa · 2026</span>
             <span>{visited.length} sayfa görüldü</span>
           </div>
         </footer>
       </div>
 
-      <SearchModal open={searchOpen} onClose={() => setSearchOpen(false)} onNavigate={navigate} />
+      <SearchModal open={searchOpen} onClose={() => setSearchOpen(false)} />
     </div>
   )
 }

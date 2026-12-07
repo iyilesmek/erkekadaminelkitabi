@@ -2,14 +2,12 @@ import { useEffect, useState } from 'react'
 import Icon from './Icon'
 import { Blocks } from './Blocks'
 import Dossier from './Dossier'
-import { moduleContent } from '../data/content'
-import { moduleById, categories } from '../data/modules'
-import { useVisited } from '../lib/hooks'
-import { slugify } from '../lib/search'
+import { categories } from '../data/categories'
+import { slugify } from '../lib/search-core'
 import { getImageByFile } from '../lib/images'
-import { asset } from '../lib/asset'
+import { asset, homeHref } from '../lib/asset'
 
-function ReadingBar() {
+export function ReadingBar() {
   const [pct, setPct] = useState(0)
   useEffect(() => {
     const onScroll = () => {
@@ -85,22 +83,9 @@ export function ModuleHero({ module, content }) {
   )
 }
 
-export default function ModulePage({ moduleId }) {
-  const module = moduleById[moduleId]
-  const content = moduleContent[moduleId]
-  const { markVisited } = useVisited()
-
-  useEffect(() => {
-    markVisited(moduleId)
-    document.title = `${module.title} · Erkek Adamın El Kitabı`
-    return () => {
-      document.title = 'Erkek Adamın El Kitabı'
-    }
-  }, [moduleId, module.title, markVisited])
-
-  if (!content) {
-    return <div className="ea-empty">Bu modül hazırlanıyor.</div>
-  }
+/** Bir modülün gövdesi: hero, banner, içerik, kapanış. Kabuk (header/footer) dışarıdan gelir. */
+export default function ModuleBody({ module, content }) {
+  if (!content) return <div className="ea-empty">Bu sayfa hazırlanıyor.</div>
 
   const bannerImage = module.image ? getImageByFile(module.image) : null
 
@@ -110,7 +95,7 @@ export default function ModulePage({ moduleId }) {
       <ModuleHero module={module} content={content} />
       {module.image && (
         <figure className="ea-module-banner">
-          <img src={asset(module.image)} alt={`${module.title} — temsilî görsel`} loading="eager" />
+          <img src={asset(module.image)} alt={`${module.title} — temsili görsel`} loading="eager" />
           <figcaption>
             <span>{module.title}</span>
             {bannerImage?.source ? (
@@ -127,8 +112,8 @@ export default function ModulePage({ moduleId }) {
         {content.parts ? <Dossier parts={content.parts} /> : <Blocks blocks={content.blocks} />}
       </div>
       <div className="ea-module-foot">
-        <p><Icon name="BookOpen" size={16} /> {module.title} modülünü tamamladın. Sıradaki disipline geç.</p>
-        <a href={import.meta.env.BASE_URL} className="ea-btn ea-btn-ghost">Tüm sayfalar <Icon name="ArrowRight" size={16} /></a>
+        <p><Icon name="BookOpen" size={16} /> Bu sayfayı bitirdin. Dizine dönüp sıradaki disiplini seçebilirsin.</p>
+        <a href={homeHref()} className="ea-btn ea-btn-ghost">Tüm sayfalar <Icon name="ArrowRight" size={16} /></a>
       </div>
     </div>
   )

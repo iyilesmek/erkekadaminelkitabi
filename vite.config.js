@@ -3,6 +3,8 @@ import path from 'node:path'
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
+// Legacy "Arabalar" videoları C:\arabalar altında durur. Ana origin üzerinden
+// sunulur; böylece gömülü uygulama dev ve önizlemede çalışır.
 const ARABALAR_ROOT = 'C:\\arabalar'
 const MEDIA_PREFIX = '/media/'
 
@@ -68,21 +70,22 @@ function legacyMedia() {
   }
 }
 
-// Her modülün kendi HTML girişi var → gerçek bağımsız sayfalar.
-const entries = fs
-  .readdirSync(path.join(process.cwd(), 'entries'))
-  .filter((f) => f.endsWith('.html'))
-  .map((f) => path.join(process.cwd(), 'entries', f))
-
+/**
+ * Kök derleme YALNIZCA dizin sayfasını üretir.
+ * Modül sayfaları scripts/build-modules.mjs ile ayrı ayrı derlenir.
+ */
 export default defineConfig({
   base: process.env.GITHUB_ACTIONS ? '/erkekadaminelkitabi/' : '/',
+  define: {
+    __EA_ASSET_BASE__: JSON.stringify(process.env.GITHUB_ACTIONS ? '/erkekadaminelkitabi/' : '/'),
+  },
   plugins: [react(), legacyMedia()],
   server: { port: 5173, open: false },
   preview: { port: 4173, open: false },
   build: {
     chunkSizeWarningLimit: 900,
     rollupOptions: {
-      input: [path.join(process.cwd(), 'index.html'), ...entries],
+      input: path.join(process.cwd(), 'index.html'),
       output: {
         manualChunks: {
           vendor: ['react', 'react-dom'],
