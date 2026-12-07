@@ -90,7 +90,7 @@ export default function IndexPage() {
                 <span className="ea-index-copy">
                   <span className="ea-index-title">
                     {m.title}
-                    {m.legacy && <em className="ea-chip ea-chip-gold">bağımsız uygulama</em>}
+                    <em className="ea-chip ea-chip-gold">bağımsız uygulama</em>
                   </span>
                   <span className="ea-index-sub">{m.subtitle}</span>
                   <span className="ea-index-desc">{m.description}</span>

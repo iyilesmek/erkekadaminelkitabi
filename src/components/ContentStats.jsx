@@ -46,7 +46,7 @@ export default function ContentStats({ open, onClose }) {
           <div><strong>{formatNumber(totals.chapters)}</strong><span>bölüm</span></div>
           <div><strong>{formatNumber(totals.words)}</strong><span>kelime</span></div>
           <div><strong>{formatNumber(totals.minutes)}</strong><span>dakika okuma</span></div>
-          <div><strong>{totals.apps}</strong><span>gömülü uygulama</span></div>
+          <div><strong>{rows.length}</strong><span>bağımsız sayfa</span></div>
         </div>
 
         <div className="ea-stats-table" role="table" aria-label="Modül bazında içerik sayıları">
@@ -94,7 +94,7 @@ export default function ContentStats({ open, onClose }) {
           <Icon name="Info" size={13} />
           <span>
             Sayılar modül içeriklerinden otomatik hesaplanır (200 kelime ≈ 1 dakika).
-            Futbol ve Arabalar ayrı uygulama olarak gömülüdür.
+            Her sayfa kendi adresinde bağımsız bir uygulama olarak açılır.
           </span>
         </footer>
       </div>

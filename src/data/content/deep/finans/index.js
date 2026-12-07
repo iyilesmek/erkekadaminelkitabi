@@ -1,5 +1,6 @@
 import base from '../../finans.js'
 import { finansParts2 } from './parts2.js'
+import { finansParts3 } from './parts3.js'
 
 const intro = {
   id: 'para-zihniyeti',
@@ -82,5 +83,6 @@ export default {
     intro,
     { id: 'yatirim-ve-pazarlik', title: 'Yatırım, Pazarlık ve Kariyer', kicker: 'Araçlar · Taktik · Bütçe', intro: 'Altı yatırım aracı, dokuz pazarlık taktiği, girişimcilik ve bütçe.', blocks: base.blocks },
     portfolio,
-    ...finansParts2],
+    ...finansParts2,
+    ...finansParts3],
 }

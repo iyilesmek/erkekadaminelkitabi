@@ -53,7 +53,7 @@ export function ModuleHero({ module, content }) {
       <div className="ea-module-hero-main">
         <div className="ea-module-meta">
           <span className="ea-module-cat">{category?.label}</span>
-          {module.legacy && <span className="ea-chip ea-chip-gold">Korunan eski uygulama</span>}
+          <span className="ea-chip ea-chip-gold">Bağımsız uygulama</span>
         </div>
         <h1>{module.title}</h1>
         <p className="ea-module-subtitle">{module.subtitle}</p>

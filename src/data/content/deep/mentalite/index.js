@@ -1,5 +1,6 @@
 import base from '../../mentalite.js'
 import { mentaliteParts2 } from './parts2.js'
+import { mentaliteParts3 } from './parts3.js'
 
 const intro = {
   id: 'stoa-pratigi',
@@ -85,5 +86,6 @@ export default {
     intro,
     { id: 'stoa-ve-liderlik', title: 'Stoa ve Liderlik', kicker: 'Yedi pratik · Sekiz lider', intro: 'Yedi stoacı pratik, üç usta, sekiz lider analizi ve günlük rutin.', blocks: base.blocks },
     leadership,
-    ...mentaliteParts2],
+    ...mentaliteParts2,
+    ...mentaliteParts3],
 }

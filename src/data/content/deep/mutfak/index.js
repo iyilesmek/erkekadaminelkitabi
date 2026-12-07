@@ -1,5 +1,6 @@
 import base from '../../mutfak.js'
 import { mutfakParts2 } from './parts2.js'
+import { mutfakParts3 } from './parts3.js'
 
 const intro = {
   id: 'ates-bilimi',
@@ -76,5 +77,6 @@ export default {
     intro,
     { id: 'et-mutfak-kahve', title: 'Et, Mutfak ve Kahve', kicker: 'Kesim · Tarif · Demleme', intro: 'Altı et bölgesi, mühürleme, on beş tarif ve üç demleme yöntemi.', blocks: base.blocks },
     coffee,
-    ...mutfakParts2],
+    ...mutfakParts2,
+    ...mutfakParts3],
 }
