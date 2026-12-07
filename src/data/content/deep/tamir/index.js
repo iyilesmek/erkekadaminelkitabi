@@ -1,5 +1,10 @@
 import base from '../../tamir.js'
 import { tamirParts2 } from './parts2.js'
+import { tamirParts3 } from './parts3.js'
+import { tamirParts4 } from './parts4.js'
+import { tamirParts5 } from './parts5.js'
+import { tamirParts6 } from './parts6.js'
+import { tamirParts7 } from './parts7.js'
 
 const intro = {
   id: 'ev-ustaligi',
@@ -147,5 +152,10 @@ export default {
         intro,
     { id: 'rehberler', title: 'Adım Adım Rehberler', kicker: 'Tesisat · Elektrik · Boya', intro: 'Dört disiplinin uygulama rehberleri; alet, güvenlik, adım ve hata notlarıyla.', blocks: base.blocks },
     diagnosis,
-    ...tamirParts2],
+    ...tamirParts2,
+    ...tamirParts3,
+    ...tamirParts4,
+    ...tamirParts5,
+    ...tamirParts6,
+    ...tamirParts7],
 }
