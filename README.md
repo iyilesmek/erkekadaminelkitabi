@@ -41,26 +41,27 @@ Geliştirme sunucusu: `npm run dev` → `http://localhost:5173`
 ## Mimari
 
 ```text
+index.html              # sayfa dizini (kök)
+entries/                # her modül için ayrı HTML girişi
+  dovus-sporlari.html
+  ...
 src/
+  entry-index.jsx       # dizin sayfası girişi
+  entry-module.jsx      # modül sayfası girişi (data-module ile)
   components/
-    Layout.jsx        # Sidebar + topbar + global arama (Ctrl+K) + ilerleme
-    Hub.jsx           # Ana giriş portalı, kategori filtreleme, arama
-    ModulePage.jsx    # Modül kabuğu (hero, içindekiler, okuma çubuğu)
-    Dossier.jsx       # Çok bölümlü derin dosya (bölüm rayı + sayaçlar)
-    LegacyFrame.jsx   # /futbol ve /arabalar için iframe entegrasyonu
-    Blocks.jsx        # Yeniden kullanılabilir içerik bileşenleri
-    Icon.jsx
-  data/
-    modules.js        # 12 modülün meta verisi
-    content/          # Modül içerikleri (blok tabanlı veri)
-      deep/           # Derin dosya modülleri (parts) — cinsel, dovus, savunma, …
-    imageCatalog.json # Wikimedia görsel künyeleri
-  lib/
-    search.js         # Global arama indeksi ve Türkçe slug üretimi
-    hooks.js          # localStorage, ziyaret takibi
-    images.js         # Görsel kataloğu erişimi
-  styles/             # tokens, base, layout, components, modules, dossier
+    Layout.jsx          # paylaşılan üst bar + tema + arama
+    IndexPage.jsx       # kök sayfa (yalnızca dizin)
+    ModulePage.jsx      # modül kabuğu
+    Dossier.jsx         # derin dosya (bölüm rayı)
+    Blocks.jsx          # içerik bileşenleri
+  data/                 # modül meta + içerik
+  lib/                  # arama, tema, istatistik
+  styles/
 ```
+
+Her modül kendi HTML belgesine sahiptir; Vite bunları ayrı sayfa olarak derler
+(multi-page). Bu yüzden sayfalar birbirinden tamamen bağımsızdır: kendi başlığı,
+kendi JS paketiyle açılır. Router yoktur.
 
 ### Derin dosya (dossier) yapısı
 

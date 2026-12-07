@@ -1,0 +1,74 @@
+[
+  {
+    "id": "futbol",
+    "title": "Futbol",
+    "description": "Kurallar, pozisyonlar, dizilişler, 19 lig, turnuvalar, 22 efsane, tarih ve 70 terimlik sözlük. Sahada interaktif diziliş ve ofsayt simülasyonu.",
+    "legacy": true
+  },
+  {
+    "id": "arabalar",
+    "title": "Arabalar",
+    "description": "Motorlardan kasa tiplerine, gösterge ışıklarından ikinci el rehberine kadar 12 ders modülü, 65 model, lastik hesaplayıcı, video dersler ve test.",
+    "legacy": true
+  },
+  {
+    "id": "dovus-sporlari",
+    "title": "Dövüş Sporları",
+    "description": "Gard, ayak oyunu, vuruş mekaniği, savunma, kondisyon ve ikonik dövüşçü analizleri. Video destekli teknik kütüphanesi.",
+    "legacy": false
+  },
+  {
+    "id": "tamir-tadilat",
+    "title": "Tamir & Tadilat",
+    "description": "Tesisat, elektrik, boya-alçı ve takım çantası. Her iş için gerekli aletler, güvenlik uyarıları, adım adım rehber ve sık hatalar.",
+    "legacy": false
+  },
+  {
+    "id": "cinsel-ve-duygusal-hayat",
+    "title": "Cinsel ve Duygusal Hayat",
+    "description": "Cinsellik, orgazm, erken boşalma, ilişki dinamikleri, aldatma, narsisizm ve duygusal şema üzerine kapsamlı rehberler.",
+    "legacy": false
+  },
+  {
+    "id": "savunma-sanayii",
+    "title": "Savunma Sanayii",
+    "description": "Hava, kara, deniz platformları ve mühimmat. Teknik parametrelerle yerli-yabancı interaktif karşılaştırma tabloları.",
+    "legacy": false
+  },
+  {
+    "id": "doga-ve-hayatta-kalma",
+    "title": "Doğa & Hayatta Kalma",
+    "description": "Bushcraft temelleri, kamp ekipmanı, bıçak-balta bakımı, pusula-harita ve deprem çantası. İnteraktif ekipman kontrol listesi.",
+    "legacy": false
+  },
+  {
+    "id": "finans-ve-kariyer",
+    "title": "Finans & Kariyer",
+    "description": "Yatırım araçları, enflasyondan korunma, maaş ve araç/ev pazarlığı, bütçe ve girişimcilik. Bileşik getiri ve bütçe hesaplayıcıları.",
+    "legacy": false
+  },
+  {
+    "id": "stil-ve-saat",
+    "title": "Stil & Saat",
+    "description": "Takım elbise kesimleri, ayakkabı-kemer uyumu, kumaş ve deri bakımı, mekanik saat kültürü, yüz tipine göre saç-sakal ve parfüm notaları.",
+    "legacy": false
+  },
+  {
+    "id": "ates-ve-mutfak",
+    "title": "Ateş & Mutfak",
+    "description": "Et kesim bölgeleri, döküm tava ve mangal, bıçak teknikleri, 15 yüksek proteinli tarif, V60/French Press/Moka demleme oranları.",
+    "legacy": false
+  },
+  {
+    "id": "kondisyon-ve-ilk-yardim",
+    "title": "Kondisyon & İlk Yardım",
+    "description": "Squat, deadlift, bench ve barfiks form analizleri, sakatlıktan korunma; Heimlich, turnike, kesik-yanık müdahalesi ve acil kit.",
+    "legacy": false
+  },
+  {
+    "id": "mentalite-ve-liderlik",
+    "title": "Mentalite & Liderlik",
+    "description": "Marcus Aurelius, Seneca ve Epiktetos’un modern iş-stres-öfke uyarlamaları; büyük komutan ve liderlerin kriz kararları.",
+    "legacy": false
+  }
+]

@@ -3,9 +3,6 @@ import path from 'node:path'
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// Legacy "Arabalar" videos live in C:\arabalar. Serve them through the main
-// origin so the embedded legacy app keeps working in dev and preview without
-// copying half a gigabyte into public/.
 const ARABALAR_ROOT = 'C:\\arabalar'
 const MEDIA_PREFIX = '/media/'
 
@@ -71,17 +68,24 @@ function legacyMedia() {
   }
 }
 
+// Her modülün kendi HTML girişi var → gerçek bağımsız sayfalar.
+const entries = fs
+  .readdirSync(path.join(process.cwd(), 'entries'))
+  .filter((f) => f.endsWith('.html'))
+  .map((f) => path.join(process.cwd(), 'entries', f))
+
 export default defineConfig({
   base: process.env.GITHUB_ACTIONS ? '/erkekadaminelkitabi/' : '/',
   plugins: [react(), legacyMedia()],
   server: { port: 5173, open: false },
   preview: { port: 4173, open: false },
   build: {
-    chunkSizeWarningLimit: 700,
+    chunkSizeWarningLimit: 900,
     rollupOptions: {
+      input: [path.join(process.cwd(), 'index.html'), ...entries],
       output: {
         manualChunks: {
-          vendor: ['react', 'react-dom', 'react-router-dom'],
+          vendor: ['react', 'react-dom'],
           icons: ['lucide-react'],
         },
       },

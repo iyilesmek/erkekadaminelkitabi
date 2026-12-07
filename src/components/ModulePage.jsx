@@ -1,5 +1,4 @@
 import { useEffect, useState } from 'react'
-import { Link } from 'react-router-dom'
 import Icon from './Icon'
 import { Blocks } from './Blocks'
 import Dossier from './Dossier'
@@ -129,7 +128,7 @@ export default function ModulePage({ moduleId }) {
       </div>
       <div className="ea-module-foot">
         <p><Icon name="BookOpen" size={16} /> {module.title} modülünü tamamladın. Sıradaki disipline geç.</p>
-        <Link to="/" className="ea-btn ea-btn-ghost">Tüm modüller <Icon name="ArrowRight" size={16} /></Link>
+        <a href={import.meta.env.BASE_URL} className="ea-btn ea-btn-ghost">Tüm sayfalar <Icon name="ArrowRight" size={16} /></a>
       </div>
     </div>
   )

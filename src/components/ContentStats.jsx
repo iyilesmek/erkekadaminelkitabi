@@ -1,5 +1,4 @@
 import { useEffect } from 'react'
-import { Link } from 'react-router-dom'
 import Icon from './Icon'
 import { getInventory, formatNumber } from '../lib/stats'
 
@@ -59,9 +58,9 @@ export default function ContentStats({ open, onClose }) {
           </div>
 
           {rows.map((row) => (
-            <Link
+            <a
               key={row.id}
-              to={row.path}
+              href={`${import.meta.env.BASE_URL}pages/${row.id}/`}
               className={`ea-stats-row${row.legacy ? ' is-app' : ''}`}
               role="row"
               onClick={onClose}
@@ -87,7 +86,7 @@ export default function ContentStats({ open, onClose }) {
                   <span role="cell" data-label="Okuma">~{row.minutes} dk</span>
                 </>
               )}
-            </Link>
+            </a>
           ))}
         </div>
 

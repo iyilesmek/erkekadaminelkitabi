@@ -1,5 +1,4 @@
 import { useEffect, useState } from 'react'
-import { NavLink, useLocation } from 'react-router-dom'
 import { modules } from '../data/modules'
 import { searchAll } from '../lib/search'
 import { useVisited } from '../lib/hooks'
@@ -7,17 +6,20 @@ import { useTheme } from '../lib/theme'
 import Icon from './Icon'
 import ThemeMenu from './ThemeMenu'
 
+const BASE = import.meta.env.BASE_URL || '/'
+export const homeUrl = BASE
+
 function Brand() {
   return (
-    <NavLink to="/" className="ea-brand" aria-label="Sayfa dizini">
+    <a href={homeUrl} className="ea-brand" aria-label="Sayfa dizini">
       <span className="ea-brand-mark">
-        <img src={`${import.meta.env.BASE_URL}brand/icon-192.png`} alt="" width="38" height="38" loading="eager" />
+        <img src={`${BASE}brand/icon-192.png`} alt="" width="38" height="38" loading="eager" />
       </span>
       <span className="ea-brand-copy">
         <strong>Erkek Adamın</strong>
         <em>El Kitabı</em>
       </span>
-    </NavLink>
+    </a>
   )
 }
 
@@ -73,9 +75,9 @@ export function SearchModal({ open, onClose, onNavigate }) {
               <p>Hızlı erişim</p>
               <div className="ea-search-chips">
                 {modules.slice(0, 8).map((m) => (
-                  <button key={m.id} onClick={() => onNavigate(m.path)}>
+                  <a key={m.id} href={`${BASE}pages/${m.id}/`}>
                     <Icon name={m.icon} size={14} /> {m.title}
-                  </button>
+                  </a>
                 ))}
               </div>
             </div>
@@ -95,17 +97,18 @@ export function SearchModal({ open, onClose, onNavigate }) {
                   <Icon name={mod?.icon || 'CircleDot'} size={13} /> {mod?.title}
                 </p>
                 {items.slice(0, 4).map((item, i) => (
-                  <button
+                  <a
                     key={`${item.path}-${i}`}
                     className="ea-search-result"
-                    onClick={() => onNavigate(item.path)}
+                    href={`${BASE}pages/${moduleId}/`}
+                    onClick={onClose}
                   >
                     <span>
                       <strong>{item.title}</strong>
                       <small>{item.type === 'module' ? 'Modül' : item.subtitle}</small>
                     </span>
                     <Icon name="ArrowUpRight" size={15} />
-                  </button>
+                  </a>
                 ))}
               </div>
             )
@@ -116,15 +119,14 @@ export function SearchModal({ open, onClose, onNavigate }) {
   )
 }
 
-export default function Layout({ children, moduleId }) {
+export default function Layout({ children, module = null, isIndex = false }) {
   const [searchOpen, setSearchOpen] = useState(false)
   const { visited } = useVisited()
-  const location = useLocation()
   const { theme, setTheme, bluelight, toggleBluelight } = useTheme()
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' })
-  }, [location.pathname])
+  }, [])
 
   useEffect(() => {
     const onKey = (e) => {
@@ -142,9 +144,6 @@ export default function Layout({ children, moduleId }) {
     return () => window.removeEventListener('keydown', onKey)
   }, [searchOpen])
 
-  const current = modules.find((m) => m.id === moduleId)
-  const isIndex = location.pathname.replace(/\/+$/, '') === ''
-
   const navigate = (path) => {
     setSearchOpen(false)
     window.location.href = path
@@ -158,9 +157,9 @@ export default function Layout({ children, moduleId }) {
             <Brand />
             {!isIndex && (
               <div className="ea-topbar-crumb">
-                <NavLink to="/">Dizin</NavLink>
+                <a href={homeUrl}>Dizin</a>
                 <Icon name="ChevronRight" size={13} />
-                <span>{current ? current.title : 'Sayfa'}</span>
+                <span>{module ? module.title : 'Sayfa'}</span>
               </div>
             )}
           </div>
@@ -176,9 +175,9 @@ export default function Layout({ children, moduleId }) {
               <span>Ara</span>
               <kbd>Ctrl K</kbd>
             </button>
-            <NavLink to="/" className="ea-topbar-home" title="Sayfa dizini">
+            <a href={homeUrl} className="ea-topbar-home" title="Sayfa dizini">
               <Icon name="LayoutGrid" size={17} />
-            </NavLink>
+            </a>
           </div>
         </header>
 
