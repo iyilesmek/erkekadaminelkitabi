@@ -1,6 +1,7 @@
 import base from '../../savunma.js'
 import { savunmaParts2 } from './parts2.js'
 import { savunmaParts3 } from './parts3.js'
+import { savunmaParts4 } from './parts4.js'
 
 // Existing module content becomes "Bölüm 01"; new analytical chapters follow.
 const intro = {
@@ -113,5 +114,6 @@ export default {
   parts: [
         intro, catalog, doctrine,
     ...savunmaParts2,
-    ...savunmaParts3],
+    ...savunmaParts3,
+    ...savunmaParts4],
 }
