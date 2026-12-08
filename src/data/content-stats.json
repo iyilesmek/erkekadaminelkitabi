@@ -1,8 +1,8 @@
 {
   "futbol": {
-    "chapters": 10,
-    "words": 7350,
-    "minutes": 37
+    "chapters": 79,
+    "words": 54617,
+    "minutes": 273
   },
   "arabalar": {
     "chapters": 12,
@@ -10,9 +10,9 @@
     "minutes": 74
   },
   "dovus-sporlari": {
-    "chapters": 102,
-    "words": 22854,
-    "minutes": 114
+    "chapters": 106,
+    "words": 24945,
+    "minutes": 125
   },
   "tamir-tadilat": {
     "chapters": 57,

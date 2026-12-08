@@ -15,7 +15,7 @@ export const modules = [
     path: '/futbol',
     legacy: true,
     stats: [
-      ['10', 'bölüm'],
+      ['79', 'bölüm'],
       ['19', 'lig'],
       ['70+', 'terim'],
     ],
@@ -50,17 +50,17 @@ export const modules = [
     tagline: 'Boks, kickboks, Muay Thai, tekvando ve MMA.',
     image: '/images/ea/boks-ring.jpg',
     description:
-      'Gard, ayak oyunu, vuruş mekaniği, savunma, kondisyon ve ikonik dövüşçü analizleri. Video destekli teknik kütüphanesi.',
+      'Gard, ayak oyunu, vuruş mekaniği, savunma ve kondisyon; branş atlası, sıklet tabloları, organizasyonlar, puanlama, Türkiye rehberi, dövüşçü analizleri ve SSS. Video destekli teknik kütüphanesi.',
     icon: 'Swords',
     accent: '#d97a6c',
     category: 'spor',
     path: '/dovus-sporlari',
     stats: [
-      ['102', 'bölüm'],
-      ['22.900', 'kelime'],
+      ['106', 'bölüm'],
+      ['24.900', 'kelime'],
       ['5', 'branş'],
     ],
-    tags: ['boks', 'kickboks', 'muay thai', 'tekvando', 'mma', 'gard', 'kondisyon'],
+    tags: ['boks', 'kickboks', 'muay thai', 'tekvando', 'mma', 'sıklet', 'organizasyon', 'puanlama'],
   },
   {
     id: 'tamir-tadilat',

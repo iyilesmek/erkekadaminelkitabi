@@ -4,7 +4,7 @@
   "title": "Dövüş Sporları",
   "subtitle": "Beş Branş",
   "tagline": "Boks, kickboks, Muay Thai, tekvando ve MMA.",
-  "description": "Gard, ayak oyunu, vuruş mekaniği, savunma, kondisyon ve ikonik dövüşçü analizleri. Video destekli teknik kütüphanesi.",
+  "description": "Gard, ayak oyunu, vuruş mekaniği, savunma ve kondisyon; branş atlası, sıklet tabloları, organizasyonlar, puanlama, Türkiye rehberi, dövüşçü analizleri ve SSS. Video destekli teknik kütüphanesi.",
   "image": "/images/ea/boks-ring.jpg",
   "icon": "Swords",
   "accent": "#d97a6c",
@@ -16,16 +16,17 @@
     "muay thai",
     "tekvando",
     "mma",
-    "gard",
-    "kondisyon"
+    "sıklet",
+    "organizasyon",
+    "puanlama"
   ],
   "stats": [
     [
-      "102",
+      "106",
       "bölüm"
     ],
     [
-      "22.900",
+      "24.900",
       "kelime"
     ],
     [

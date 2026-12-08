@@ -10,18 +10,32 @@ lucide-react ikonları kullanır.
 |---|-------|------|-----|-------|
 | 01 | Futbol Ansiklopedisi | `/futbol` | Mevcut uygulama (gömülü) | — |
 | 02 | Arabalar / OtoAkademi | `/arabalar` | Mevcut uygulama (gömülü) | — |
-| 03 | Dövüş Sporları | `/dovus-sporlari` | Yeni | 33 |
-| 04 | Tamir & Tadilat | `/tamir-tadilat` | Yeni | 8 |
+| 03 | Dövüş Sporları | `/dovus-sporlari` | Yeni | 106 |
+| 04 | Tamir & Tadilat | `/tamir-tadilat` | Yeni | 57 |
 | 05 | Cinsel ve Duygusal Hayat | `/cinsel-ve-duygusal-hayat` | Yeni | 42 |
-| 06 | Savunma Sanayii | `/savunma-sanayii` | Yeni | 8 |
-| 07 | Doğa & Hayatta Kalma | `/doga-ve-hayatta-kalma` | Yeni | 8 |
-| 08 | Finans & Kariyer | `/finans-ve-kariyer` | Yeni | 8 |
-| 09 | Stil & Saat | `/stil-ve-saat` | Yeni | 8 |
-| 10 | Ateş & Mutfak | `/ates-ve-mutfak` | Yeni | 8 |
-| 11 | Kondisyon & İlk Yardım | `/kondisyon-ve-ilk-yardim` | Yeni | 8 |
-| 12 | Mentalite & Liderlik | `/mentalite-ve-liderlik` | Yeni | 8 |
+| 06 | Savunma Sanayii | `/savunma-sanayii` | Yeni | 28 |
+| 07 | Doğa & Hayatta Kalma | `/doga-ve-hayatta-kalma` | Yeni | 30 |
+| 08 | Finans & Kariyer | `/finans-ve-kariyer` | Yeni | 31 |
+| 09 | Stil & Saat | `/stil-ve-saat` | Yeni | 31 |
+| 10 | Ateş & Mutfak | `/ates-ve-mutfak` | Yeni | 29 |
+| 11 | Kondisyon & İlk Yardım | `/kondisyon-ve-ilk-yardim` | Yeni | 34 |
+| 12 | Mentalite & Liderlik | `/mentalite-ve-liderlik` | Yeni | 32 |
 
-Toplam: **~45.000 kelime · 139 bölüm**.
+Toplam: **~127.000 kelime · 442 bölüm**.
+
+### Dövüş Sporları (/dovus-sporlari)
+
+Boks, kickboks, Muay Thai, tekvando ve MMA. 22.000+ kelimelik 106 bölüm:
+
+- Branş branş duruş, gard, ayak oyunu, vuruş mekaniği, savunma ve klinç
+- Branş atlası (kural özü, imza teknik, antrenman profili, kime uygun)
+- Sıklet tabloları: 17 boks sıkleti, MMA, kickboks, Muay Thai, olimpiyat tekvandosu
+- Organizasyonlar ve kemerler: WBA/WBC/IBF/WBO, UFC, PFL, ONE, GLORY, WT, ITF
+- Puanlama sistemleri ve skor kartı okuma
+- Türkiye: federasyonlar, lisans, milli takım, olimpiyat madalyaları
+- Kickboks tarihi, salon adabı, ilk 90 gün planı ve 21 soruluk SSS
+- Teknik video kütüphanesi (zaman damgalı), dövüşçü biyografileri, sözlük
+- İnteraktif ekipman kontrol listesi ve branş karşılaştırma tabloları
 
 ## Çalıştırma
 
@@ -129,3 +143,5 @@ node scripts/sync-catalog.mjs   # kataloğu dosyalarla eşitler
   bağlantı verir.
 - Ziyaret edilen modüller ve kontrol listeleri `localStorage` üzerinde saklanır.
 - Savunma Sanayii parametreleri açık kaynak yaklaşık değerlerdir; gizli bilgi içermez.
+- Dövüş Sporları içeriği eğitim amaçlıdır; tıbbi tavsiye değildir. Sakatlık, kronik
+  hastalık veya hamilelik durumunda antrenmana başlamadan önce hekime danışılmalıdır.
