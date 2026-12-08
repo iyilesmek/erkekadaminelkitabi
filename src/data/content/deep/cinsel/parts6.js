@@ -5,7 +5,7 @@ export const parts6 = [
     title: 'Cinsel İletişim: Konuşmanın Gücü',
     kicker: 'Dil · Geri bildirim · Sınır',
     intro:
-      'yazar, “seksi dile getirmek” ve “erotik iletişim” başlıklarında, konuşmanın cinselliğin ayrılmaz parçası olduğunu anlatır. Sessizlik, tahmin üretir; tahmin çoğu zaman yanlıştır.',
+      '“seksi dile getirmek” ve “erotik iletişim” başlıklarında, konuşmanın cinselliğin ayrılmaz parçası olduğunu anlatır. Sessizlik, tahmin üretir; tahmin çoğu zaman yanlıştır.',
     blocks: [
       {
         type: 'prose',
@@ -13,8 +13,8 @@ export const parts6 = [
           'Cinsellik hakkında konuşmak, çoğu çift için zordur. Utanç, “romantizmi bozar” inancı ve reddedilme korkusu, konuşmayı engeller. Oysa bu yaklaşım, konuşmanın romantizmi bozmadığını; tam tersine, güveni ve yakınlığı artırdığını söyler.',
           'Cinsel iletişim iki düzeyde olur: ilişki düzeyi (ne istiyoruz, neye ihtiyacımız var, sınırlarımız ne?) ve an düzeyi (şu an bu iyi mi, biraz yavaş, biraz yukarı). İkisi de gereklidir. İlişki düzeyi konuşulmadan an düzeyi konuşmak zorlaşır.',
           'Geri bildirim vermenin doğru dili vardır. “Şunu sevdim”, “biraz daha yavaş” gibi kısa ve olumlu ifadeler, savunmaya geçmeden yön verir. “Hiçbir şey yapmıyorsun” gibi suçlayıcı dil ise kapıyı kapatır.',
-          'Erotik konuşma, cinselliğin bir parçası olabilir. Yazar, erotik konuşmanın şehvet ateşini yakabileceğini; ama bunun kişisel sınırlara ve karşılıklı rızaya dayanması gerektiğini vurgular. Zorlama, erotik değil, rahatsız edicidir.',
-          'Sessizlik, en yaygın cinsel iletişim hatasıdır. Kişi, partnerinin “anlamasını” bekler; partner ise tahmin eder. Bu tahmin oyunu, zamanla kırgınlığa dönüşür. Yazar, “anlamasını beklemek” yerine “söylemeyi öğrenmek” gerektiğini söyler.',
+          'Erotik konuşma, cinselliğin bir parçası olabilir. Erotik konuşmanın şehvet ateşini yakabileceğini; ama bunun kişisel sınırlara ve karşılıklı rızaya dayanması gerektiğini vurgular. Zorlama, erotik değil, rahatsız edicidir.',
+          'Sessizlik, en yaygın cinsel iletişim hatasıdır. Kişi, partnerinin “anlamasını” bekler; partner ise tahmin eder. Bu tahmin oyunu, zamanla kırgınlığa dönüşür. “anlamasını beklemek” yerine “söylemeyi öğrenmek” gerektiğini söyler.',
         ],
       },
       {
@@ -52,16 +52,16 @@ export const parts6 = [
     title: 'Önsevişme: Beş Duyu ve Odaklanma',
     kicker: 'Duyu · Temas · Odak',
     intro:
-      'yazar, önsevişmeyi “seks öncesi hazırlık” olarak değil, sürecin kendisi olarak ele alır. Beş duyu ve odaklanma, bu sürecin araçlarıdır.',
+      'önsevişmeyi “seks öncesi hazırlık” olarak değil, sürecin kendisi olarak ele alır. Beş duyu ve odaklanma, bu sürecin araçlarıdır.',
     blocks: [
       {
         type: 'prose',
         paragraphs: [
-          'Önsevişme, çoğu zaman “birleşmeye hazırlık” olarak görülür. Yazar, bu indirgemenin hazzı kısalttığını söyler. Önsevişme, kendi başına bir deneyimdir; amaç birleşme değil, yakınlık ve uyarılmadır.',
-          'Beş duyu, önsevişmenin araçlarıdır. Dokunma, koku, ışık, ses ve tat; atmosferi kurar. Yazar, duyuların bilinçli kullanımının kaygıyı azalttığını ve ana odaklanmayı kolaylaştırdığını anlatır.',
+          'Önsevişme, çoğu zaman “birleşmeye hazırlık” olarak görülür. Bu indirgemenin hazzı kısalttığını söyler. Önsevişme, kendi başına bir deneyimdir; amaç birleşme değil, yakınlık ve uyarılmadır.',
+          'Beş duyu, önsevişmenin araçlarıdır. Dokunma, koku, ışık, ses ve tat; atmosferi kurar. Duyuların bilinçli kullanımının kaygıyı azalttığını ve ana odaklanmayı kolaylaştırdığını anlatır.',
           'Odaklanma yöntemi, dikkati dağıtmadan ana yöneltmektir. Performans kaygısı çeken kişi, dikkatini sonuçtan sürece çeker. “Orgazm olacak mıyım?” yerine “şu an ne hissediyorum?” sorusu, seyirci rolünden çıkışın başlangıcıdır.',
-          'Dokunuşun niteliği, süresinden önemlidir. Hızlı ve hedef odaklı dokunuş, gerginlik üretir; yavaş ve keşif odaklı dokunuş, gevşeme ve uyarılma sağlar. Yazar, dokunuşun bir “diyalog” olduğunu söyler.',
-          'Önsevişme, yatak dışında başlar. Gün içindeki ilgi, mesaj, dokunuş ve iletişim, hazırlığın parçasıdır. Yazar, “seks yataktan önce başlar” cümlesiyle bunu özetler. Yatakta başlayan önsevişme, çoğu zaman geç kalmıştır.',
+          'Dokunuşun niteliği, süresinden önemlidir. Hızlı ve hedef odaklı dokunuş, gerginlik üretir; yavaş ve keşif odaklı dokunuş, gevşeme ve uyarılma sağlar. Dokunuşun bir “diyalog” olduğunu söyler.',
+          'Önsevişme, yatak dışında başlar. Gün içindeki ilgi, mesaj, dokunuş ve iletişim, hazırlığın parçasıdır. “seks yataktan önce başlar” cümlesiyle bunu özetler. Yatakta başlayan önsevişme, çoğu zaman geç kalmıştır.',
         ],
       },
       {
@@ -91,16 +91,16 @@ export const parts6 = [
     title: 'Cinsel Fantezi ve Parafili Ayrımı',
     kicker: 'Fantezi · İşlev · Sınır',
     intro:
-      'Fantezi, cinsel yaşamın doğal bir parçasıdır. Parafili ise farklı bir klinik düzlemdir. Yazar, bu ayrımı dikkatle çizer.',
+      'Fantezi, cinsel yaşamın doğal bir parçasıdır. Parafili ise farklı bir klinik düzlemdir. Bu ayrımı dikkatle çizer.',
     blocks: [
       {
         type: 'prose',
         paragraphs: [
-          'Cinsel fantezi, zihinde kurulan erotik senaryodur. Yazar, fantezinin işlevlerini sıralar: arzu üretmek, sıkıntıyı aşmak, kimliği keşfetmek ve ilişkiye yenilik katmak. Fantezi, eylem değildir; bir zihinsel alandır.',
+          'Cinsel fantezi, zihinde kurulan erotik senaryodur. Fantezinin işlevlerini sıralar: arzu üretmek, sıkıntıyı aşmak, kimliği keşfetmek ve ilişkiye yenilik katmak. Fantezi, eylem değildir; bir zihinsel alandır.',
           'Fantezi ile eylem arasındaki ayrım, suçluluğu azaltır. Kişi, fantezisinden dolayı “kötü” değildir. Önemli olan, fantezinin eyleme dönüşüp dönüşmediği ve bu eylemin rızaya dayanıp dayanmadığıdır.',
-          'Parafili, tekrarlayan ve yoğun cinsel uyarılma örüntüsüdür. Yazar, parafiliyi farklı kuramcıların (Freud, Stoller, Kohut, Fenichel vb.) bakış açılarıyla ele alır. Parafili, bir “sapkınlık” etiketi değil, anlaşılması gereken bir örüntüdür.',
-          'Parafili ile “sapkınlık” arasındaki fark önemlidir. Her parafili klinik bir bozukluk değildir; ancak kişiye veya başkalarına zarar veriyorsa, tedavi gerekir. Yazar, bu ayrımı etik ve klinik düzlemde ele alır.',
-          'Fantezilerin paylaşımı, ilişkide yakınlığı artırabilir. Ancak paylaşım gönüllü olmalı; zorlama veya utandırma, güveni zedeler. Yazar, fantezi paylaşımının bir “davet” olduğunu, “zorunluluk” olmadığını ima eder.',
+          'Parafili, tekrarlayan ve yoğun cinsel uyarılma örüntüsüdür. Parafiliyi farklı kuramcıların (Freud, Stoller, Kohut, Fenichel vb.) bakış açılarıyla ele alır. Parafili, bir “sapkınlık” etiketi değil, anlaşılması gereken bir örüntüdür.',
+          'Parafili ile “sapkınlık” arasındaki fark önemlidir. Her parafili klinik bir bozukluk değildir; ancak kişiye veya başkalarına zarar veriyorsa, tedavi gerekir. Bu ayrımı etik ve klinik düzlemde ele alır.',
+          'Fantezilerin paylaşımı, ilişkide yakınlığı artırabilir. Ancak paylaşım gönüllü olmalı; zorlama veya utandırma, güveni zedeler. Fantezi paylaşımının bir “davet” olduğunu, “zorunluluk” olmadığını ima eder.',
         ],
       },
       {
@@ -134,16 +134,16 @@ export const parts6 = [
     title: 'Kadında Orgazm: Yollar ve Zorluklar',
     kicker: 'Klitoral · Vajinal · Çoklu',
     intro:
-      'yazar, kadında orgazmı tek bir “doğru yol”a indirgemeden ele alır. Klitoral ve vajinal uyarılma, çoklu orgazm ve orgazm güçlüğü ayrı ayrı işlenir.',
+      'kadında orgazmı tek bir “doğru yol”a indirgemeden ele alır. Klitoral ve vajinal uyarılma, çoklu orgazm ve orgazm güçlüğü ayrı ayrı işlenir.',
     blocks: [
       {
         type: 'prose',
         paragraphs: [
-          'Kadında orgazm, uyarılma yollarının çeşitliliğiyle açıklanır. Klitoral uyarılma en yaygın yol olsa da vajinal, G noktası ve kombine uyarılma da mümkündür. Yazar, bu yolları keskin bir sınıflandırma değil, bir yelpaze olarak sunar.',
-          'Orgazm güçlüğü, çoğu zaman uyarılma yetersizliği, kaygı, kendini izleme veya ilişkisel gerginlikten beslenir. Yazar, “teknik yanlış” yaklaşımının sorunu basitleştirdiğini söyler. Güven, gevşeme ve iletişim birlikte değerlendirilir.',
-          'Çoklu orgazm, her kadın için geçerli değildir. Yazar, bunu bir “performans hedefi” değil, uyarılma ve gevşeme dengesinin olası bir sonucu olarak sunar. Hedef hâline getirildiğinde kaygı üretir.',
-          'Squirting ve kadın boşalması, bu bölümde ayrıntılı ele alınır. Yazar, bu konuyu fizyolojik ve psikolojik boyutlarıyla açıklar; “mit” ile “deneyim” arasındaki farkı korur. Amaç, merakı bilgiyle karşılamaktır.',
-          'Kadının kendi bedenini tanıması, orgazm yolculuğunun temelidir. Mastürbasyon, ayna ve keşif; utanç değil, bilgi üretir. Yazar, kadının kendi hazzını öğrenmesinin, partnerle paylaşımı da kolaylaştırdığını söyler.',
+          'Kadında orgazm, uyarılma yollarının çeşitliliğiyle açıklanır. Klitoral uyarılma en yaygın yol olsa da vajinal, G noktası ve kombine uyarılma da mümkündür. Bu yolları keskin bir sınıflandırma değil, bir yelpaze olarak sunar.',
+          'Orgazm güçlüğü, çoğu zaman uyarılma yetersizliği, kaygı, kendini izleme veya ilişkisel gerginlikten beslenir. “teknik yanlış” yaklaşımının sorunu basitleştirdiğini söyler. Güven, gevşeme ve iletişim birlikte değerlendirilir.',
+          'Çoklu orgazm, her kadın için geçerli değildir. Bunu bir “performans hedefi” değil, uyarılma ve gevşeme dengesinin olası bir sonucu olarak sunar. Hedef hâline getirildiğinde kaygı üretir.',
+          'Squirting ve kadın boşalması, bu bölümde ayrıntılı ele alınır. Bu konuyu fizyolojik ve psikolojik boyutlarıyla açıklar; “mit” ile “deneyim” arasındaki farkı korur. Amaç, merakı bilgiyle karşılamaktır.',
+          'Kadının kendi bedenini tanıması, orgazm yolculuğunun temelidir. Mastürbasyon, ayna ve keşif; utanç değil, bilgi üretir. Kadının kendi hazzını öğrenmesinin, partnerle paylaşımı da kolaylaştırdığını söyler.',
         ],
       },
       {
@@ -161,7 +161,7 @@ export const parts6 = [
         type: 'prose',
         title: 'Orgazm taklidi ve dürüstlük',
         paragraphs: [
-          'Orgazm taklidi, kısa vadede çatışmayı önler; uzun vadede iki tarafı da gerçek deneyimden koparır. Yazar, taklidin nedenlerini ilişkisel beklenti, utanç ve iletişim eksikliğiyle açıklar.',
+          'Orgazm taklidi, kısa vadede çatışmayı önler; uzun vadede iki tarafı da gerçek deneyimden koparır. Taklidin nedenlerini ilişkisel beklenti, utanç ve iletişim eksikliğiyle açıklar.',
           'Dürüstlük, kırıcı olmak zorunda değildir. “Bugün olmadı, ama yakın olmak güzeldi” gibi bir cümle, hem gerçeği söyler hem bağı korur. Önemli olan, dürüstlüğün suçlama değil, davet diliyle kurulmasıdır.',
           'Erkeğin bu noktadaki rolü, savunmaya geçmemektir. “Demek ki yetersizim” tepkisi, kadının dürüstlüğünü cezalandırır. Doğru tepki merak ve işbirliğidir: “Sana ne iyi gelir, birlikte keşfedelim.”',
         ],
@@ -174,16 +174,16 @@ export const parts6 = [
     title: 'Erkekte İsteksizlik: Nedenler ve Çözüm',
     kicker: 'İstek · Neden · Çözüm',
     intro:
-      'Erkekte cinsel isteksizlik, “eşi istemiyor” meselesi değildir. Yazar, fiziksel, psikolojik ve ilişkisel nedenleri ayrı ayrı ele alır.',
+      'Erkekte cinsel isteksizlik, “eşi istemiyor” meselesi değildir. Fiziksel, psikolojik ve ilişkisel nedenleri ayrı ayrı ele alır.',
     blocks: [
       {
         type: 'prose',
         paragraphs: [
           'Erkekte cinsel isteksizlik, tek bir nedene bağlanamaz. Fiziksel nedenler arasında hormonal bozukluklar, kolesterol, diyabet, vitamin eksikliği, kansızlık ve ilaçlar yer alır. Psikolojik nedenler arasında depresyon, kaygı, stres, suçluluk ve travma bulunur. İlişkisel nedenler ise gizli öfke, güven kaybı ve iletişim çatışmasıdır.',
-          'yazar, isteksizliğin yalnızca eşe duyulan ilgiyle ölçülemeyeceğini vurgular. Fantezi kurma, mastürbasyon ve erotik uyaranlara ilgi de isteğin göstergeleridir. Yani “eşimi istemiyorum” ile “cinsellik istemiyorum” farklı şeylerdir.',
+          'isteksizliğin yalnızca eşe duyulan ilgiyle ölçülemeyeceğini vurgular. Fantezi kurma, mastürbasyon ve erotik uyaranlara ilgi de isteğin göstergeleridir. Yani “eşimi istemiyorum” ile “cinsellik istemiyorum” farklı şeylerdir.',
           'İsteksizlik, çoğu zaman bir “koruma” işlevi görür. Kişi, ilişkide güvende hissetmediğinde ya da kendini yetersiz gördüğünde cinsellikten uzaklaşır. Bu, bilinçli bir karar değil, bedenin savunmasıdır.',
           'Tedavi, nedene göre planlanır. Fiziksel nedenler için tıbbi değerlendirme; psikolojik nedenler için terapi; ilişkisel nedenler için çift çalışması gerekir. Tek bir reçete yoktur.',
-          'yazar, çiftlere isteksizlik konusunda somut tavsiyeler verir: suçlamadan konuşmak, baskıyı azaltmak, yakınlığı cinsellik dışına taşımak ve küçük adımlarla yeniden bağ kurmak. Baskı, isteği artırmaz; azaltır.',
+          'çiftlere isteksizlik konusunda somut tavsiyeler verir: suçlamadan konuşmak, baskıyı azaltmak, yakınlığı cinsellik dışına taşımak ve küçük adımlarla yeniden bağ kurmak. Baskı, isteği artırmaz; azaltır.',
         ],
       },
       {
@@ -216,15 +216,15 @@ export const parts6 = [
     title: 'Aile, Çocuk ve Cinsel Eğitim',
     kicker: 'Eğitim · Utanç · Sınır',
     intro:
-      'yazar, cinsel eğitimin çocuklukta başladığını söyler. Yanlış bilgi ve utanç, yetişkinlikte kaygı olarak geri döner.',
+      'cinsel eğitimin çocuklukta başladığını söyler. Yanlış bilgi ve utanç, yetişkinlikte kaygı olarak geri döner.',
     blocks: [
       {
         type: 'prose',
         paragraphs: [
-          'Cinsel eğitim, “cinsellik dersi” değildir. Bedenini tanımak, sınırlarını bilmek, “hayır” demeyi öğrenmek ve duygularını ifade etmek; cinsel eğitimin parçalarıdır. Yazar, bu eğitimin erken yaşta başlaması gerektiğini vurgular.',
-          'Utanç temelli yaklaşım, çocuğa cinselliğin “ayıp” olduğunu öğretir. Bu, yetişkinlikte suçluluk ve kaygı olarak geri döner. Yazar, cinselliğin “günah, yasak ve ayıp” değil, doğal ve gerekli bir yaşam parçası olduğunu söyler.',
+          'Cinsel eğitim, “cinsellik dersi” değildir. Bedenini tanımak, sınırlarını bilmek, “hayır” demeyi öğrenmek ve duygularını ifade etmek; cinsel eğitimin parçalarıdır. Bu eğitimin erken yaşta başlaması gerektiğini vurgular.',
+          'Utanç temelli yaklaşım, çocuğa cinselliğin “ayıp” olduğunu öğretir. Bu, yetişkinlikte suçluluk ve kaygı olarak geri döner. Cinselliğin “günah, yasak ve ayıp” değil, doğal ve gerekli bir yaşam parçası olduğunu söyler.',
           'Çocuğa doğru bilgi vermek, onu korur. Bedenini tanıyan, sınırlarını bilen ve “hayır” diyebilen çocuk, istismara karşı daha dirençlidir. Bilgi, masumiyeti bozmaz; korur.',
-          'Aile, cinsellik hakkında konuşulabilen bir ortam kurmalıdır. Sessizlik, çocuğun sorularını başka yerlere yönlendirir; bu bilgiler çoğu zaman güvenilir değildir. Yazar, “sorulunca cevapla” yaklaşımının yeterli olmadığını, ortamın kurulması gerektiğini ima eder.',
+          'Aile, cinsellik hakkında konuşulabilen bir ortam kurmalıdır. Sessizlik, çocuğun sorularını başka yerlere yönlendirir; bu bilgiler çoğu zaman güvenilir değildir. “sorulunca cevapla” yaklaşımının yeterli olmadığını, ortamın kurulması gerektiğini ima eder.',
           'Cinsel eğitim, kız ve erkek çocuk için ayrımcı olmamalıdır. Her iki cins de bedenini tanıma, sınır koyma ve rıza konusunda eğitilmelidir. Bu, sağlıklı ilişkilerin temelidir.',
         ],
       },
@@ -254,15 +254,15 @@ export const parts6 = [
     title: 'Kıskançlıkla Başa Çıkma',
     kicker: 'Kıskançlık · Güven · Onarım',
     intro:
-      'Kıskançlık, sevginin kanıtı değil, güvensizliğin göstergesidir. Yazar, kıskançlığın kaynağını ve yönetimini ele alır.',
+      'Kıskançlık, sevginin kanıtı değil, güvensizliğin göstergesidir. Kıskançlığın kaynağını ve yönetimini ele alır.',
     blocks: [
       {
         type: 'prose',
         paragraphs: [
           'Kıskançlık, çoğu zaman “ben yeterli değilim” inancından beslenir. Kişi, partnerini kaybetme korkusuyla kontrol etmeye başlar. Kontrol, kısa vadede rahatlama sağlar; uzun vadede güvensizliği büyütür.',
-          'yazar, kıskançlığın iki yüzünü ayırır: sağlıklı kıskançlık (ilişkiyi koruma sinyali) ve kontrolcü kıskançlık (güvensizliğin ürünü). İlki konuşulabilir; ikincisi ilişkiyi yıpratır.',
+          'kıskançlığın iki yüzünü ayırır: sağlıklı kıskançlık (ilişkiyi koruma sinyali) ve kontrolcü kıskançlık (güvensizliğin ürünü). İlki konuşulabilir; ikincisi ilişkiyi yıpratır.',
           'Kıskançlıkla başa çıkmanın ilk adımı, duyguyu tanımaktır. “Kıskanıyorum” demek, duyguyu soyut olmaktan çıkarır. İkinci adım, altındaki ihtiyacı görmektir: güven, değer, aidiyet.',
-          'Partnerin rolü, suçlamaya geçmeden dinlemektir. “Sen beni kıskandırıyorsun” suçlamadır; “ben şu an güvensiz hissediyorum” ihtiyaç dilidir. Yazar, bu dil değişiminin ilişkiyi dönüştürdüğünü söyler.',
+          'Partnerin rolü, suçlamaya geçmeden dinlemektir. “Sen beni kıskandırıyorsun” suçlamadır; “ben şu an güvensiz hissediyorum” ihtiyaç dilidir. Bu dil değişiminin ilişkiyi dönüştürdüğünü söyler.',
           'Güven, kontrolle değil, tutarlılıkla inşa edilir. Şeffaflık, sözünde durmak ve açık iletişim; güvenin yapı taşlarıdır. Kontrol, güveni değil, itaati üretir.',
         ],
       },

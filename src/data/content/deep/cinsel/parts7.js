@@ -5,12 +5,12 @@ export const parts7 = [
     title: 'Erken Boşalma: Egzersiz Programı Ayrıntısı',
     kicker: 'Bilişsel · Ön hazırlık · Birleşme',
     intro:
-      'yazarın programı, yalnızca “teknik” değil, aşamalı bir egzersiz zinciridir: bilişsel yeniden yapılandırma, ön hazırlık, mastürbasyon ve eşle birleşme egzersizleri.',
+      'program, yalnızca “teknik” değil, aşamalı bir egzersiz zinciridir: bilişsel yeniden yapılandırma, ön hazırlık, mastürbasyon ve eşle birleşme egzersizleri.',
     blocks: [
       {
         type: 'prose',
         paragraphs: [
-          'yazarın erken boşalma programı beş bölümden oluşur: bilişsel yeniden yapılandırma, ön hazırlık egzersizleri, mastürbasyon egzersizleri, eşle birlikte birleşme egzersizleri ve gün içinde yapılacak diğer egzersizler. Bu sıralama, “önce anla, sonra hazırlan, sonra uygula” mantığına dayanır. Atlamak, ilerlemeyi yavaşlatır.',
+          'erken boşalma programı beş bölümden oluşur: bilişsel yeniden yapılandırma, ön hazırlık egzersizleri, mastürbasyon egzersizleri, eşle birlikte birleşme egzersizleri ve gün içinde yapılacak diğer egzersizler. Bu sıralama, “önce anla, sonra hazırlan, sonra uygula” mantığına dayanır. Atlamak, ilerlemeyi yavaşlatır.',
           'Bilişsel yeniden yapılandırma, yanlış inançları hedefler. “İyi seks uzun sürmeli”, “erkek her zaman hazır olmalı”, “partnerim memnun değilse değersizim” gibi inançlar; kaygıyı besler ve kontrolü zorlaştırır. Bu bölümde kişi, inancını fark eder, kanıtlarını sorgular ve daha gerçekçi bir inançla değiştirir.',
           'Ön hazırlık egzersizleri, beden farkındalığını kurar. Nefes, gevşeme, pelvik taban farkındalığı ve uyarılma sinyallerini tanıma; sonraki egzersizlerin zeminidir. Bu aşamada amaç performans değil, bedeni dinlemeyi öğrenmektir.',
           'Mastürbasyon egzersizleri, kontrol becerisini tek başına çalıştırır. Dur-başla, sıkma ve 5+5 gibi teknikler; boşalma eşiğini tanımayı ve tempoyu yönetmeyi öğretir. Bu aşama, eşle çalışmadan önce güven kazandırır.',
@@ -101,7 +101,7 @@ export const parts7 = [
     title: 'Vajinismus: On Adımın Mantığı',
     kicker: 'Kademe · Güven · Beden',
     intro:
-      'yazarların on adımlı programı, korku döngüsünü kademeli olarak çözer. Her adım, bir öncekinin güvenini taşır.',
+      'on adımlı program, korku döngüsünü kademeli olarak çözer. Her adım, bir öncekinin güvenini taşır.',
     blocks: [
       {
         type: 'prose',
@@ -138,7 +138,7 @@ export const parts7 = [
     title: 'İlişki İletişimi: Somut Teknikler',
     kicker: 'Dinleme · Onarım · Ritüel',
     intro:
-      'yazarın metinlerinde iletişim, soyut bir “iyi konuşalım” değil, somut tekniklerle ele alınır: üç maymun, mutluluğun resmi, yan yana durma.',
+      'kaynaklarda iletişim, soyut bir “iyi konuşalım” değil, somut tekniklerle ele alınır: üç maymun, mutluluğun resmi, yan yana durma.',
     blocks: [
       {
         type: 'prose',
@@ -174,13 +174,13 @@ export const parts7 = [
     title: 'Cinsel Özgüven İnşası',
     kicker: 'Benlik · Beden · Deneyim',
     intro:
-      'Cinsel özgüven, “mükemmel performans”tan değil, kendini tanımaktan ve kabulden gelir. Yazar, bu inşayı adım adım ele alır.',
+      'Cinsel özgüven, “mükemmel performans”tan değil, kendini tanımaktan ve kabulden gelir. Bu inşayı adım adım ele alır.',
     blocks: [
       {
         type: 'prose',
         paragraphs: [
-          'Cinsel özgüven, kişinin kendi bedeniyle ve arzusuyla barışık olmasıdır. Bu, “her şeyi doğru yapma” iddiası değil, “kendimi tanıyorum ve sınırlarımı biliyorum” hâlidir. Yazar, özgüvenin kaynağının dış onay değil, iç tutarlılık olduğunu söyler.',
-          'Beden kabulü, özgüvenin temelidir. Bedenini bir “proje” değil, bir “ev” olarak görmek; kusursuzluk değil, aidiyet. Yazar, bedenini eleştiren kişinin cinsellikte kendini izlediğini ve hazzı böldüğünü anlatır.',
+          'Cinsel özgüven, kişinin kendi bedeniyle ve arzusuyla barışık olmasıdır. Bu, “her şeyi doğru yapma” iddiası değil, “kendimi tanıyorum ve sınırlarımı biliyorum” hâlidir. Özgüvenin kaynağının dış onay değil, iç tutarlılık olduğunu söyler.',
+          'Beden kabulü, özgüvenin temelidir. Bedenini bir “proje” değil, bir “ev” olarak görmek; kusursuzluk değil, aidiyet. Bedenini eleştiren kişinin cinsellikte kendini izlediğini ve hazzı böldüğünü anlatır.',
           'Deneyim, özgüveni inşa eder. Küçük ve güvenli deneyimler, “yapabiliyorum” hissini büyütür. Kaçınma ise tam tersini yapar: korkuyu büyütür. Bu yüzden özgüven, cesaretle değil, kademeli maruz bırakmayla inşa edilir.',
           'İletişim, özgüveni güçlendirir. İhtiyacını söyleyebilen, sınır koyabilen ve “hayır” diyebilen kişi, cinsellikte daha az kaygı yaşar. Söylenmeyen ihtiyaç, zamanla kırgınlığa dönüşür.',
           'Özgüven, dalgalanır. Her gün aynı düzeyde olmaz; yorgunluk, stres ve ilişki koşulları etkiler. Bu dalgalanmayı normalleştirmek, özgüvenin kendisini korur.',
@@ -212,16 +212,16 @@ export const parts7 = [
     title: 'Çift Dinamiği: Güç, Rol ve Denge',
     kicker: 'Güç · Rol · Denge',
     intro:
-      'Cinsel sorunlar, çoğu zaman çiftin görünmeyen güç dengesinde köklenir. Yazar, bu dengeyi ilişkinin merkezine yerleştirir.',
+      'Cinsel sorunlar, çoğu zaman çiftin görünmeyen güç dengesinde köklenir. Bu dengeyi ilişkinin merkezine yerleştirir.',
     blocks: [
       {
         type: 'prose',
         paragraphs: [
-          'Her ilişkide bir güç dengesi vardır. Bu denge, kararlar, para, cinsellik ve duygusal ifade üzerinden kurulur. Denge bozulduğunda, cinsellik de etkilenir. Yazar, cinsel sorunun çoğu zaman bu dengenin bedende görünür hâli olduğunu ima eder.',
-          'Roller, zamanla değişir. Çocuk, kariyer, sağlık ve yaş; rolleri yeniden tanımlar. Bu değişim konuşulmadığında kırgınlığa dönüşür. Yazar, rolleri düzenli olarak gözden geçirmeyi önerir.',
+          'Her ilişkide bir güç dengesi vardır. Bu denge, kararlar, para, cinsellik ve duygusal ifade üzerinden kurulur. Denge bozulduğunda, cinsellik de etkilenir. Cinsel sorunun çoğu zaman bu dengenin bedende görünür hâli olduğunu ima eder.',
+          'Roller, zamanla değişir. Çocuk, kariyer, sağlık ve yaş; rolleri yeniden tanımlar. Bu değişim konuşulmadığında kırgınlığa dönüşür. Rolleri düzenli olarak gözden geçirmeyi önerir.',
           'Duygusal emek, ilişkinin görünmeyen işidir. Kim hatırlıyor, kim planlıyor, kim duyguyu yönetiyor? Bu emek dengesiz dağıldığında, bir taraf tükenir. Cinsellik, bu tükenişin ilk geri çekildiği alan olabilir.',
           'Çift terapisinde amaç, suçlu bulmak değil, örüntüyü görmektir. Kim haklı değil, “biz nasıl bu döngüye giriyoruz?” sorusu daha verimlidir. Bu bakış, savunmayı düşürür.',
-          'Onarım, günlük küçük jestlerle başlar. Bir teşekkür, bir dokunuş, bir “nasılsın?”. Yazar, bu küçük jestlerin ilişkinin sigortası olduğunu söyler. Büyük krizler, küçük onarımların eksikliğinden büyür.',
+          'Onarım, günlük küçük jestlerle başlar. Bir teşekkür, bir dokunuş, bir “nasılsın?”. Bu küçük jestlerin ilişkinin sigortası olduğunu söyler. Büyük krizler, küçük onarımların eksikliğinden büyür.',
         ],
       },
       {
@@ -248,12 +248,12 @@ export const parts7 = [
     title: 'Cinsel Travma ve İyileşme',
     kicker: 'Travma · Güven · Yeniden',
     intro:
-      'Cinsel travma, cinsel benliği derinden etkiler. Yazar, travmanın cinsellikte nasıl göründüğünü ve iyileşmenin temel ilkelerini ele alır.',
+      'Cinsel travma, cinsel benliği derinden etkiler. Travmanın cinsellikte nasıl göründüğünü ve iyileşmenin temel ilkelerini ele alır.',
     blocks: [
       {
         type: 'prose',
         paragraphs: [
-          'Cinsel travma; istismar, tecavüz, baskı veya onay verilmeyen bir deneyim sonrası oluşabilir. Etkisi, yalnızca o anla sınırlı değildir; beden algısı, güven, yakınlık ve cinsel işlev üzerinde uzun vadeli iz bırakabilir. Yazar, travmanın “unutulur” değil, “işlenir” olduğunu söyler.',
+          'Cinsel travma; istismar, tecavüz, baskı veya onay verilmeyen bir deneyim sonrası oluşabilir. Etkisi, yalnızca o anla sınırlı değildir; beden algısı, güven, yakınlık ve cinsel işlev üzerinde uzun vadeli iz bırakabilir. Travmanın “unutulur” değil, “işlenir” olduğunu söyler.',
           'Travma sonrası cinsellikte tetiklenme, kaçınma, donma veya aşırı uyarılma görülebilir. Bu tepkiler, irade zayıflığı değil, bedenin korunma mekanizmasıdır. Anlamak, suçluluğu azaltır.',
           'İyileşmenin ilk ilkesi güvenliktir. Kişi, kendini güvende hissetmeden travmayı işleyemez. Bu, güvenli bir ilişki, güvenli bir terapi ortamı ve kişinin kendi sınırlarını bilmesi demektir.',
           'İkinci ilke, kontrolün kişide olmasıdır. Travma, kontrolün kaybıyla ilişkilidir; iyileşme, kontrolün geri kazanılmasıyla. Bu yüzden tedavide hız ve sınır kararı kişiye aittir.',
@@ -285,16 +285,16 @@ export const parts7 = [
     title: 'Cinsellik, Kültür ve Ahlak',
     kicker: 'Kültür · Ahlak · Utanç',
     intro:
-      'Cinsellik, kültürden bağımsız yaşanmaz. Yazar, ahlaki çerçevenin cinsel benliği nasıl biçimlendirdiğini ve bunun sağlıklı sınırını ele alır.',
+      'Cinsellik, kültürden bağımsız yaşanmaz. Ahlaki çerçevenin cinsel benliği nasıl biçimlendirdiğini ve bunun sağlıklı sınırını ele alır.',
     blocks: [
       {
         type: 'prose',
         paragraphs: [
-          'Her toplum, cinselliği belli kurallarla çerçeveler. Bu kurallar, bazen koruyucu, bazen baskılayıcı olur. Yazar, cinselliğin “günah, yasak ve ayıp” çerçevesinde öğrenilmesinin, yetişkinlikte suçluluk ve kaygı olarak geri döndüğünü söyler.',
-          'Ahlak, cinselliği düzenleyen bir çerçeve olabilir; ama utanç üreten bir araç olduğunda zarar verir. Yazar, ahlak ile utancı ayırmanın önemini vurgular. Ahlak, değer ve sorumluluk taşır; utanç, benliği küçültür.',
-          'Kültürel sessizlik, cinselliği bilgisizliğe mahkûm eder. Sorulamayan soru, yanlış cevapla dolar. Yazar, cinsel eğitimin kültürel dirence rağmen gerekli olduğunu söyler.',
-          'Cinsellik ve din ilişkisi, kişisel bir alandır. Yazar, bu alanda yargılamadan, kişinin kendi değerleriyle barışık bir cinsellik kurmasını önemser. Amaç, kişinin kendi değerleriyle çatışmayan bir çerçeve bulmasıdır.',
-          'Modern kültür, cinselliği hem kutsar hem yargılar. Reklam ve medya, cinselliği bir “performans” olarak sunar; bu da gerçek dışı beklenti üretir. Yazar, medya okuryazarlığının cinsel sağlığın parçası olduğunu ima eder.',
+          'Her toplum, cinselliği belli kurallarla çerçeveler. Bu kurallar, bazen koruyucu, bazen baskılayıcı olur. Cinselliğin “günah, yasak ve ayıp” çerçevesinde öğrenilmesinin, yetişkinlikte suçluluk ve kaygı olarak geri döndüğünü söyler.',
+          'Ahlak, cinselliği düzenleyen bir çerçeve olabilir; ama utanç üreten bir araç olduğunda zarar verir. Ahlak ile utancı ayırmanın önemini vurgular. Ahlak, değer ve sorumluluk taşır; utanç, benliği küçültür.',
+          'Kültürel sessizlik, cinselliği bilgisizliğe mahkûm eder. Sorulamayan soru, yanlış cevapla dolar. Cinsel eğitimin kültürel dirence rağmen gerekli olduğunu söyler.',
+          'Cinsellik ve din ilişkisi, kişisel bir alandır. Bu alanda yargılamadan, kişinin kendi değerleriyle barışık bir cinsellik kurmasını önemser. Amaç, kişinin kendi değerleriyle çatışmayan bir çerçeve bulmasıdır.',
+          'Modern kültür, cinselliği hem kutsar hem yargılar. Reklam ve medya, cinselliği bir “performans” olarak sunar; bu da gerçek dışı beklenti üretir. Medya okuryazarlığının cinsel sağlığın parçası olduğunu ima eder.',
         ],
       },
       {
@@ -320,16 +320,16 @@ export const parts7 = [
     title: 'Erkek Psikolojisi ve İlişki',
     kicker: 'Erkek dili · Duygu · İletişim',
     intro:
-      'erkek psikolojisi bölümü kitabı, erkeğin duygusal dünyasını ve ilişki kalıplarını kendi diliyle anlatır. Yazar, erkeğin “sessizliğini” bir eksiklik değil, öğrenilmiş bir örüntü olarak okur.',
+      'erkek psikolojisi bölümü erkeğin duygusal dünyasını ve ilişki kalıplarını kendi diliyle anlatır. Erkeğin “sessizliğini” bir eksiklik değil, öğrenilmiş bir örüntü olarak okur.',
     blocks: [
       {
         type: 'prose',
         paragraphs: [
-          'Erkekler, duygularını ifade etmekte çoğu zaman zorlanır. Bu, duygusuzluk değil, öğrenilmiş bir örüntüdür. Yazar, erkeğin “güçlü olma” baskısıyla duygularını bastırdığını ve bunun ilişkide mesafe ürettiğini anlatır.',
-          'Erkek, sorun çözmeye odaklanır; kadın ise çoğu zaman duyulmak ister. Bu fark, sık bir iletişim kazasıdır. Kadın bir sorun anlattığında çözüm değil, anlaşılma arar; erkek çözüm önerdiğinde, kadın “beni dinlemiyor” hisseder. Yazar, bu farkı görünür kılmayı önerir.',
-          'Erkeğin onay ihtiyacı, ilişkide görünmez bir tema olabilir. “Yeterli miyim?” sorusu, performans kaygısına, kıskançlığa veya kontrolcülüğe dönüşebilir. Yazar, bu ihtiyacın fark edilmesinin ilişkiyi rahatlattığını söyler.',
-          'Erkek, yakınlık kurmaktan korkmaz; çoğu zaman yakınlıkta nasıl davranacağını bilmez. Bu beceri eksikliği, mesafe olarak görünür. Yazar, yakınlığın öğrenilebilir bir beceri olduğunu vurgular.',
-          'Erkeğin ilişkide büyümesi, kendi duygusal dünyasıyla yüzleşmesinden geçer. Bu, zayıflık değil, olgunluktur. Yazar, “erkek adam” klişesinin, gerçek gücün önünde bir engel olduğunu ima eder.',
+          'Erkekler, duygularını ifade etmekte çoğu zaman zorlanır. Bu, duygusuzluk değil, öğrenilmiş bir örüntüdür. Erkeğin “güçlü olma” baskısıyla duygularını bastırdığını ve bunun ilişkide mesafe ürettiğini anlatır.',
+          'Erkek, sorun çözmeye odaklanır; kadın ise çoğu zaman duyulmak ister. Bu fark, sık bir iletişim kazasıdır. Kadın bir sorun anlattığında çözüm değil, anlaşılma arar; erkek çözüm önerdiğinde, kadın “beni dinlemiyor” hisseder. Bu farkı görünür kılmayı önerir.',
+          'Erkeğin onay ihtiyacı, ilişkide görünmez bir tema olabilir. “Yeterli miyim?” sorusu, performans kaygısına, kıskançlığa veya kontrolcülüğe dönüşebilir. Bu ihtiyacın fark edilmesinin ilişkiyi rahatlattığını söyler.',
+          'Erkek, yakınlık kurmaktan korkmaz; çoğu zaman yakınlıkta nasıl davranacağını bilmez. Bu beceri eksikliği, mesafe olarak görünür. Yakınlığın öğrenilebilir bir beceri olduğunu vurgular.',
+          'Erkeğin ilişkide büyümesi, kendi duygusal dünyasıyla yüzleşmesinden geçer. Bu, zayıflık değil, olgunluktur. “erkek adam” klişesinin, gerçek gücün önünde bir engel olduğunu ima eder.',
         ],
       },
       {
@@ -351,16 +351,16 @@ export const parts7 = [
     title: 'İlaçlar, Sağlık ve Cinsellik',
     kicker: 'İlaç · Hastalık · Denge',
     intro:
-      'Bazı hastalıklar ve ilaçlar cinsel işlevi doğrudan etkiler. Yazar, bu etkileşimi bilgi ve dikkat çerçevesinde ele alır.',
+      'Bazı hastalıklar ve ilaçlar cinsel işlevi doğrudan etkiler. Bu etkileşimi bilgi ve dikkat çerçevesinde ele alır.',
     blocks: [
       {
         type: 'prose',
         paragraphs: [
-          'Cinsel işlev, genel sağlığın aynasıdır. Diyabet, hipertansiyon, kalp hastalığı, hormonal bozukluklar ve uyku apnesi; ereksiyon ve isteği etkileyebilir. Yazar, cinsel sorunun bazen altta yatan bir sağlık sorununun ilk sinyali olduğunu söyler.',
-          'İlaçlar, cinsel işlevi etkileyebilir. Antidepresanlar, tansiyon ilaçları ve bazı diğer ilaçlar; istek, ereksiyon veya boşalmayı etkileyebilir. Yazar, ilacı kendi başına bırakmamayı, hekimle konuşmayı önerir.',
-          'Alkol ve madde kullanımı, kısa vadede “rahatlatıcı” görünse de uzun vadede cinsel işlevi bozar. Yazar, alkolün uyarılmayı ve kontrolü azalttığını, performans kaygısını artırabildiğini anlatır.',
+          'Cinsel işlev, genel sağlığın aynasıdır. Diyabet, hipertansiyon, kalp hastalığı, hormonal bozukluklar ve uyku apnesi; ereksiyon ve isteği etkileyebilir. Cinsel sorunun bazen altta yatan bir sağlık sorununun ilk sinyali olduğunu söyler.',
+          'İlaçlar, cinsel işlevi etkileyebilir. Antidepresanlar, tansiyon ilaçları ve bazı diğer ilaçlar; istek, ereksiyon veya boşalmayı etkileyebilir. İlacı kendi başına bırakmamayı, hekimle konuşmayı önerir.',
+          'Alkol ve madde kullanımı, kısa vadede “rahatlatıcı” görünse de uzun vadede cinsel işlevi bozar. Alkolün uyarılmayı ve kontrolü azalttığını, performans kaygısını artırabildiğini anlatır.',
           'Cinsel sağlık, düzenli kontrolü içerir. Belirti olsun olmasın, riskli davranış sonrası test yaptırmak sorumluluktur. Utanç, sağlığın önüne geçmemelidir.',
-          'Sağlıklı yaşam, cinsel sağlığı destekler. Uyku, hareket, dengeli beslenme ve stres yönetimi; cinsel işlevin temelini oluşturur. Yazar, cinselliği genel sağlıktan ayrı düşünmemeyi önerir.',
+          'Sağlıklı yaşam, cinsel sağlığı destekler. Uyku, hareket, dengeli beslenme ve stres yönetimi; cinsel işlevin temelini oluşturur. Cinselliği genel sağlıktan ayrı düşünmemeyi önerir.',
         ],
       },
       {

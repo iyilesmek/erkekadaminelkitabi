@@ -10,11 +10,11 @@ export const parts1 = [
       {
         type: 'prose',
         paragraphs: [
-          'Gündelik dilde “cinsellik” denince akla gelen şey neredeyse her zaman sekstir: birleşme, boşalma, orgazm. Yazar bu indirgemenin, insanın en karmaşık boyutlarından birini tek bir ana sıkıştırdığını söyler. Oysa cinsellik; cinsel kimlik, cinsel tercih, cinsel ilişki, beden imgesi, üreme, haz, mahremiyet, temas, duygusal ifade ve toplumsal normların birlikte ördüğü çok katmanlı bir bütündür. Seks bu bütünün yalnızca bedenî boyutudur.',
-          'yazarın en çarpıcı iddialarından biri, kişiliğin cinsel kimlik üzerine inşa edildiğidir: “Kişiliğimiz üç yaşından itibaren oluşmaya başlayan cinsel kimliğimizin üzerine inşa edilir.” Bu cümle, cinselliği yetişkinliğin bir odasına hapsetmeyi reddeder. Cinsellik, çocuklukta kurulan beden algısı, dokunma deneyimi, utanç ve güven duygusuyla birlikte şekillenir; yetişkinlikte ise bu temelin üzerinde yaşanır.',
-          'Bu yüzden “cinsel sorun” çoğu zaman yalnızca cinsel organla ilgili değildir. Performans kaygısı, reddedilme korkusu, suçluluk, bedenini beğenmeme, eşe duyulan gizli öfke; hepsi cinsel yanıtı doğrudan etkiler. Yazarın tabiriyle penise bilinçdışı hükmeder. Beden, zihnin taşıdığı yükü cinsellikte tercüme eder.',
-          'İkinci temel ayrım, cinselliğin bir “ihtiyaç” olarak nasıl tanımlandığıdır. Yazar, cinselliğin yalnızca üreme dürtüsüne indirgenemeyeceğini; bedensel ve ruhsal rahatlama sağlayarak kişinin yaşamla bağını güçlendirdiğini anlatır. Cinsellik, doğal ve gerekli bir yaşam parçasıdır; bastırıldığında yok olmaz, başka biçimlerde — gerginlik, öfke, uzaklaşma, bedensel belirti — geri döner.',
-          'Üçüncü ayrım “anlamlı seks”tir. bütüncül yaklaşım yaklaşımında cinsel doyum; boşalma sayısıyla değil, anlam, bağ, karşılıklılık ve güven duygusuyla ölçülür. Aynı fiziksel eylem, bir ilişkide bağ kurmanın dili, başka bir ilişkide performans sınavı ya da boşaltma aracı olabilir. Fark, eylemde değil, eylemin taşıdığı anlamdadır.',
+          'Gündelik dilde “cinsellik” denince akla gelen şey neredeyse her zaman sekstir: birleşme, boşalma, orgazm. Bu indirgemenin, insanın en karmaşık boyutlarından birini tek bir ana sıkıştırdığını söyler. Oysa cinsellik; cinsel kimlik, cinsel tercih, cinsel ilişki, beden imgesi, üreme, haz, mahremiyet, temas, duygusal ifade ve toplumsal normların birlikte ördüğü çok katmanlı bir bütündür. Seks bu bütünün yalnızca bedenî boyutudur.',
+          'en çarpıcı iddialardan biri, kişiliğin cinsel kimlik üzerine inşa edildiğidir: “Kişiliğimiz üç yaşından itibaren oluşmaya başlayan cinsel kimliğimizin üzerine inşa edilir.” Bu cümle, cinselliği yetişkinliğin bir odasına hapsetmeyi reddeder. Cinsellik, çocuklukta kurulan beden algısı, dokunma deneyimi, utanç ve güven duygusuyla birlikte şekillenir; yetişkinlikte ise bu temelin üzerinde yaşanır.',
+          'Bu yüzden “cinsel sorun” çoğu zaman yalnızca cinsel organla ilgili değildir. Performans kaygısı, reddedilme korkusu, suçluluk, bedenini beğenmeme, eşe duyulan gizli öfke; hepsi cinsel yanıtı doğrudan etkiler. Kaynağın tabiriyle penise bilinçdışı hükmeder. Beden, zihnin taşıdığı yükü cinsellikte tercüme eder.',
+          'İkinci temel ayrım, cinselliğin bir “ihtiyaç” olarak nasıl tanımlandığıdır. Cinselliğin yalnızca üreme dürtüsüne indirgenemeyeceğini; bedensel ve ruhsal rahatlama sağlayarak kişinin yaşamla bağını güçlendirdiğini anlatır. Cinsellik, doğal ve gerekli bir yaşam parçasıdır; bastırıldığında yok olmaz, başka biçimlerde — gerginlik, öfke, uzaklaşma, bedensel belirti — geri döner.',
+          'Üçüncü ayrım “anlamlı seks”tir. Bütüncül yaklaşım yaklaşımında cinsel doyum; boşalma sayısıyla değil, anlam, bağ, karşılıklılık ve güven duygusuyla ölçülür. Aynı fiziksel eylem, bir ilişkide bağ kurmanın dili, başka bir ilişkide performans sınavı ya da boşaltma aracı olabilir. Fark, eylemde değil, eylemin taşıdığı anlamdadır.',
         ],
         quote: {
           text: 'Cinsellik yalnızca seks demek değildir. Cinsellik duygu, düşünce ve davranışların oluşturduğu daha geniş kapsamlı, çok yönlü bir kavramdır.',
@@ -24,7 +24,7 @@ export const parts1 = [
       {
         type: 'cards',
         title: 'Cinselliğin katmanları',
-        intro: 'yazarın metinlerinde cinsellik, birbirinden ayrı düşünülemeyecek katmanlarla tarif edilir.',
+        intro: 'kaynaklarda cinsellik, birbirinden ayrı düşünülemeyecek katmanlarla tarif edilir.',
         columns: 2,
         items: [
           {
@@ -35,7 +35,7 @@ export const parts1 = [
           {
             icon: 'Brain',
             title: 'Psikolojik katman',
-            body: 'Cinsel kimlik, beden imgesi, fantezi, arzu, kaygı, suçluluk, özgüven. Yazarın “penise bilinçdışı hükmeder” cümlesi bu katmana işaret eder.',
+            body: 'Cinsel kimlik, beden imgesi, fantezi, arzu, kaygı, suçluluk, özgüven. Kaynağın “penise bilinçdışı hükmeder” cümlesi bu katmana işaret eder.',
           },
           {
             icon: 'Users',
@@ -69,9 +69,9 @@ export const parts1 = [
         type: 'prose',
         title: 'Cinsel benlik: “Ben nasıl bir cinsel varlığım?”',
         paragraphs: [
-          'Cinsel benlik, kişinin kendini cinsel bir varlık olarak nasıl gördüğüdür: arzulanabilir mi, yeterli mi, ayıp mı, güvenli mi? Yazar, cinsel işlev bozukluklarını anlatırken sık sık bu zemine döner. Çünkü cinsel benlik zayıfsa, en iyi teknik bile kalıcı sonuç vermez.',
-          'Olumsuz cinsel benlik üç tipik cümleyle kendini ele verir: “Ben yetersizim”, “Ben değersizim”, “Ben beceriksizim”. Bu cümleler bir kez yerleştiğinde kişi, cinsel deneyimin içinde olmak yerine kendini izlemeye başlar. Yazar bunu “seyirci rolü” olarak adlandırır: kişi hem oyuncu hem seyirci olur, hazza değil performansa odaklanır.',
-          'Cinsel benliği güçlendirmek, “kendine güven” telkininden ibaret değildir. Önce hangi inancın nereden geldiğini görmek gerekir: çocuklukta cezalandırılan merak mı, ilk deneyimin utancı mı, bedenle ilgili alay mı, dini ya da ahlaki bir suçluluk mu? Yazarın terapi yaklaşımında bu izler sürülür; çünkü belirti, çoğu zaman yaranın görünen yüzüdür.',
+          'Cinsel benlik, kişinin kendini cinsel bir varlık olarak nasıl gördüğüdür: arzulanabilir mi, yeterli mi, ayıp mı, güvenli mi? cinsel işlev bozukluklarını anlatırken sık sık bu zemine döner. Çünkü cinsel benlik zayıfsa, en iyi teknik bile kalıcı sonuç vermez.',
+          'Olumsuz cinsel benlik üç tipik cümleyle kendini ele verir: “Ben yetersizim”, “Ben değersizim”, “Ben beceriksizim”. Bu cümleler bir kez yerleştiğinde kişi, cinsel deneyimin içinde olmak yerine kendini izlemeye başlar. Bunu “seyirci rolü” olarak adlandırır: kişi hem oyuncu hem seyirci olur, hazza değil performansa odaklanır.',
+          'Cinsel benliği güçlendirmek, “kendine güven” telkininden ibaret değildir. Önce hangi inancın nereden geldiğini görmek gerekir: çocuklukta cezalandırılan merak mı, ilk deneyimin utancı mı, bedenle ilgili alay mı, dini ya da ahlaki bir suçluluk mu? kaynağın terapi yaklaşımında bu izler sürülür; çünkü belirti, çoğu zaman yaranın görünen yüzüdür.',
         ],
       },
       {
@@ -89,16 +89,16 @@ export const parts1 = [
     title: 'Cinsel Yanıt Döngüsü: Bedenin Dili',
     kicker: 'Fizyoloji · Evreler · Kadın-erkek farkı',
     intro:
-      'yazar, cinsel yanıtı tek bir “an” olarak değil, birbirini izleyen evrelerden oluşan bir döngü olarak anlatır. Bu döngüyü bilmek, hem kendi bedenini hem partnerini okumayı öğretir.',
+      'cinsel yanıtı tek bir “an” olarak değil, birbirini izleyen evrelerden oluşan bir döngü olarak anlatır. Bu döngüyü bilmek, hem kendi bedenini hem partnerini okumayı öğretir.',
     blocks: [
       {
         type: 'prose',
         paragraphs: [
-          'Klasik cinsel yanıt döngüsü dört evrede tarif edilir: istek, uyarılma, orgazm ve çözülme. Ancak yazarın aktardığı bütüncül yaklaşım yaklaşımı bu döngüyü duygusal ve tinsel boyutla genişletir; çünkü insan cinselliği yalnızca damar ve sinir sistemiyle açıklanamaz. Aynı fizyolojik uyaran, güven duyulan bir ilişkide haz, tehdit hissedilen bir ilişkide kaygı üretir.',
-          'İstek evresi, çoğu zaman sanıldığı gibi kendiliğinden gelen bir dürtü değildir. Yazar, cinsel isteğin yalnızca eşe duyulan ilgiyle ölçülemeyeceğini söyler: fantezi kurma sıklığı, mastürbasyon eğilimi, erotik uyaranlara verilen tepki de isteğin göstergeleridir. Yani “bugün hiç istemiyorum” cümlesi, isteğin tamamen yok olduğu anlamına gelmeyebilir; istek farklı bir kanaldan akıyor olabilir.',
-          'Uyarılma evresi, bedenin cinsel uyarana verdiği yanıttır: kan akışı, kas gerginliği, nemlenme, ereksiyon, solunum değişimi. Burada kritik nokta şudur: bedensel uyarılma ile öznel arzu her zaman örtüşmez. Kişi fizyolojik olarak uyarılmışken kendini “istekli” hissetmeyebilir; ya da tam tersi. Yazar, bu ayrımı bilmenin özellikle kadın cinselliğinde önemli olduğunu vurgular.',
-          'Orgazm evresi, uyarılmanın zirvesidir. Yazar orgazmı boşalmadan ayırır: boşalma fizyolojik bir olay, orgazm ise bu olaya eşlik eden öznel doruk deneyimidir. Her boşalma orgazm olarak yaşanmayabilir; her orgazm da boşalmayla birlikte gerçekleşmek zorunda değildir. Bu ayrım, özellikle “boşaldım ama haz almıyorum” diyen erkekler ve “orgazm olamıyorum” diyen kadınlar için açıklayıcıdır.',
-          'Çözülme evresi, orgazm sonrası gevşeme ve dengeye dönüştür. Erkekte genellikle bir refrakter dönem vardır; kadında ise çoklu orgazm kapasitesi bireysel olarak değişir. Yazar, bu evrenin ilişkide en çok ihmal edilen evre olduğunu ima eder: orgazm sonrası temas, şefkat ve konuşma, bağı güçlendiren asıl zamandır.',
+          'Klasik cinsel yanıt döngüsü dört evrede tarif edilir: istek, uyarılma, orgazm ve çözülme. Ancak aktarılan bütüncül yaklaşım yaklaşımı bu döngüyü duygusal ve tinsel boyutla genişletir; çünkü insan cinselliği yalnızca damar ve sinir sistemiyle açıklanamaz. Aynı fizyolojik uyaran, güven duyulan bir ilişkide haz, tehdit hissedilen bir ilişkide kaygı üretir.',
+          'İstek evresi, çoğu zaman sanıldığı gibi kendiliğinden gelen bir dürtü değildir. Cinsel isteğin yalnızca eşe duyulan ilgiyle ölçülemeyeceğini söyler: fantezi kurma sıklığı, mastürbasyon eğilimi, erotik uyaranlara verilen tepki de isteğin göstergeleridir. Yani “bugün hiç istemiyorum” cümlesi, isteğin tamamen yok olduğu anlamına gelmeyebilir; istek farklı bir kanaldan akıyor olabilir.',
+          'Uyarılma evresi, bedenin cinsel uyarana verdiği yanıttır: kan akışı, kas gerginliği, nemlenme, ereksiyon, solunum değişimi. Burada kritik nokta şudur: bedensel uyarılma ile öznel arzu her zaman örtüşmez. Kişi fizyolojik olarak uyarılmışken kendini “istekli” hissetmeyebilir; ya da tam tersi. Bu ayrımı bilmenin özellikle kadın cinselliğinde önemli olduğunu vurgular.',
+          'Orgazm evresi, uyarılmanın zirvesidir. Orgazmı boşalmadan ayırır: boşalma fizyolojik bir olay, orgazm ise bu olaya eşlik eden öznel doruk deneyimidir. Her boşalma orgazm olarak yaşanmayabilir; her orgazm da boşalmayla birlikte gerçekleşmek zorunda değildir. Bu ayrım, özellikle “boşaldım ama haz almıyorum” diyen erkekler ve “orgazm olamıyorum” diyen kadınlar için açıklayıcıdır.',
+          'Çözülme evresi, orgazm sonrası gevşeme ve dengeye dönüştür. Erkekte genellikle bir refrakter dönem vardır; kadında ise çoklu orgazm kapasitesi bireysel olarak değişir. Bu evrenin ilişkide en çok ihmal edilen evre olduğunu ima eder: orgazm sonrası temas, şefkat ve konuşma, bağı güçlendiren asıl zamandır.',
         ],
       },
       {
@@ -126,7 +126,7 @@ export const parts1 = [
           {
             icon: 'Flame',
             title: 'Erkekte hız, kadında yavaşlama',
-            body: 'yazar, erkeğin cinsel yanıtının genellikle daha hızlı tetiklendiğini, kadının ise gevşemeye ve duygusal hazırlığa daha fazla ihtiyaç duyduğunu aktarır. Bu bir üstünlük değil, farklılıktır; aynı hızda yürümeye zorlamak iki tarafı da yorar.',
+            body: 'erkeğin cinsel yanıtının genellikle daha hızlı tetiklendiğini, kadının ise gevşemeye ve duygusal hazırlığa daha fazla ihtiyaç duyduğunu aktarır. Bu bir üstünlük değil, farklılıktır; aynı hızda yürümeye zorlamak iki tarafı da yorar.',
           },
           {
             icon: 'HeartHandshake',
@@ -141,7 +141,7 @@ export const parts1 = [
           {
             icon: 'Activity',
             title: 'Biyolojik kapasite farkı',
-            body: 'yazar, kadının biyolojik olarak cinsel haz alma ve orgazm olma kapasitesinin erkekten daha fazla olabileceğini söyler. Ancak bunun yaşanması için kadının önce bu kapasitenin farkında olması gerekir.',
+            body: 'kadının biyolojik olarak cinsel haz alma ve orgazm olma kapasitesinin erkekten daha fazla olabileceğini söyler. Ancak bunun yaşanması için kadının önce bu kapasitenin farkında olması gerekir.',
           },
         ],
       },
@@ -149,9 +149,9 @@ export const parts1 = [
         type: 'prose',
         title: 'Döngüyü bozan şey: kaygı',
         paragraphs: [
-          'Cinsel yanıt döngüsünün en büyük düşmanı, sempatik sinir sisteminin baskın hâle gelmesidir. Yani “savaş ya da kaç” modu. Kaygılı bir zihin, bedeni tehdit altında sanır; kan akışı cinsel organlardan uzaklaşır, kaslar gerilir, dikkat performansa kilitlenir. Yazarın “performans anksiyetesi” dediği şey tam olarak budur.',
-          'Bu nedenle cinsel sorunlarda ilk müdahale çoğu zaman “daha çok çabalamak” değil, “daha çok güvenmek”tir. Güven; partnerden, ortamdan ve en önemlisi kişinin kendi bedeninden duyduğu güvendir. Yazar, cinsel terapinin ilk hedeflerinden birinin bu güven zeminini kurmak olduğunu belirtir.',
-          'Döngüyü düzenlemenin pratik yolu, dikkati sonuçtan sürece çekmektir. “Orgazm olacak mıyım?” sorusu yerine “şu an ne hissediyorum?” sorusu. Bu basit yer değiştirme, seyirci rolünden çıkıp deneyimin içine girmenin başlangıcıdır. Yazarın duyu odağı egzersizleri tam olarak bunu çalıştırır.',
+          'Cinsel yanıt döngüsünün en büyük düşmanı, sempatik sinir sisteminin baskın hâle gelmesidir. Yani “savaş ya da kaç” modu. Kaygılı bir zihin, bedeni tehdit altında sanır; kan akışı cinsel organlardan uzaklaşır, kaslar gerilir, dikkat performansa kilitlenir. Kaynağın “performans anksiyetesi” dediği şey tam olarak budur.',
+          'Bu nedenle cinsel sorunlarda ilk müdahale çoğu zaman “daha çok çabalamak” değil, “daha çok güvenmek”tir. Güven; partnerden, ortamdan ve en önemlisi kişinin kendi bedeninden duyduğu güvendir. Cinsel terapinin ilk hedeflerinden birinin bu güven zeminini kurmak olduğunu belirtir.',
+          'Döngüyü düzenlemenin pratik yolu, dikkati sonuçtan sürece çekmektir. “Orgazm olacak mıyım?” sorusu yerine “şu an ne hissediyorum?” sorusu. Bu basit yer değiştirme, seyirci rolünden çıkıp deneyimin içine girmenin başlangıcıdır. Kaynağın duyu odağı egzersizleri tam olarak bunu çalıştırır.',
         ],
       },
     ],
@@ -162,22 +162,22 @@ export const parts1 = [
     title: 'Erkek Cinselliği: Arzu, Ereksiyon ve Zihin',
     kicker: 'Ereksiyon · Performans · İsteksizlik',
     intro:
-      'Erkek cinselliği, kültürün en çok mit ürettiği alandır. Yazar bu mitleri tek tek ayıklar: penis boyu, sertlik, süre, “her zaman hazır olma” baskısı.',
+      'Erkek cinselliği, kültürün en çok mit ürettiği alandır. Bu mitleri tek tek ayıklar: penis boyu, sertlik, süre, “her zaman hazır olma” baskısı.',
     blocks: [
       {
         type: 'prose',
         paragraphs: [
           'bu yaklaşıma göre erkek cinselliğinin en yaygın yanlış anlaşılması, onu tamamen mekanik bir olay sanmaktır. Oysa ereksiyon; damar, sinir, hormon ve psikolojinin ortak ürünüdür. “Penise bilinçdışı hükmeder” cümlesi, bu ortaklığın en özlü ifadesidir. Kaygı, öfke, suçluluk, yetersizlik hissi ve ilişki çatışması doğrudan sertleşmeyi etkiler.',
-          'Performans anksiyetesi, erkeğin kendini “yapması gereken bir iş” gibi görmesinden doğar. Bu modda kişi hazza değil, sonuca odaklanır: sertleşecek miyim, ne kadar sürecek, partner memnun kalacak mı? Dikkat bedenden kopar, zihin bir denetleyiciye dönüşür. Yazar bunu “seyirci rolü” olarak adlandırır ve erken boşalma ile sertleşme sorunlarının ortak zeminine yerleştirir.',
+          'Performans anksiyetesi, erkeğin kendini “yapması gereken bir iş” gibi görmesinden doğar. Bu modda kişi hazza değil, sonuca odaklanır: sertleşecek miyim, ne kadar sürecek, partner memnun kalacak mı? Dikkat bedenden kopar, zihin bir denetleyiciye dönüşür. Bunu “seyirci rolü” olarak adlandırır ve erken boşalma ile sertleşme sorunlarının ortak zeminine yerleştirir.',
           'İkinci büyük mit penis boyudur. Bu bölümde, penis boyuna ilişkin abartılı inançların çoğunun gerçek dışı olduğu; asıl meselenin beden imajı ve özgüven olduğu vurgulanır. “Büyük penis” takıntısı, çoğu zaman bir ölçü sorunu değil, bir değer sorunudur: “Yeterli miyim?” sorusunun bedene yansıması.',
-          'Üçüncü mit, erkeğin “her zaman ve her koşulda cinselliğe hazır” olduğu inancıdır. Yazar bu inancın, erkeklerin sorun yaşadığında destek almasını engellediğini söyler. Çünkü “hazır olması gereken” erkek, isteksizliğini ya da sertleşme sorununu bir kusur olarak görür ve saklar. Saklanan sorun ise büyür.',
-          'Cinsel isteksizlik, erkekte yalnızca eşe duyulan ilginin azalması değildir. Yazar, isteksizliğin fiziksel, psikolojik ve ilişkisel nedenlerini ayırır: hormonal bozukluklar, ilaçlar, yorgunluk, depresyon, kronik stres, ilişkide birikmiş öfke, mahremiyet eksikliği. Tedavi, nedene göre planlanır; tek bir reçete yoktur.',
+          'Üçüncü mit, erkeğin “her zaman ve her koşulda cinselliğe hazır” olduğu inancıdır. Bu inancın, erkeklerin sorun yaşadığında destek almasını engellediğini söyler. Çünkü “hazır olması gereken” erkek, isteksizliğini ya da sertleşme sorununu bir kusur olarak görür ve saklar. Saklanan sorun ise büyür.',
+          'Cinsel isteksizlik, erkekte yalnızca eşe duyulan ilginin azalması değildir. İsteksizliğin fiziksel, psikolojik ve ilişkisel nedenlerini ayırır: hormonal bozukluklar, ilaçlar, yorgunluk, depresyon, kronik stres, ilişkide birikmiş öfke, mahremiyet eksikliği. Tedavi, nedene göre planlanır; tek bir reçete yoktur.',
         ],
       },
       {
         type: 'cards',
         title: 'Ereksiyonu etkileyen dört boyut',
-        intro: 'yazarın aktardığı dört boyutlu yaklaşım, sertleşme sorununu tek bir nedene indirgemeyi önler.',
+        intro: 'aktarılan dört boyutlu yaklaşım, sertleşme sorununu tek bir nedene indirgemeyi önler.',
         columns: 2,
         items: [
           {
@@ -188,7 +188,7 @@ export const parts1 = [
           {
             icon: 'Brain',
             title: 'Psikojenik boyut',
-            body: 'Performans kaygısı, depresyon, suçluluk, travma, beden imajı sorunları. Yazarın “bilinçdışı” vurgusu buradadır: kişi bilinçli olarak istese de beden farklı yanıt verebilir.',
+            body: 'Performans kaygısı, depresyon, suçluluk, travma, beden imajı sorunları. Kaynağın “bilinçdışı” vurgusu buradadır: kişi bilinçli olarak istese de beden farklı yanıt verebilir.',
           },
           {
             icon: 'HeartHandshake',
@@ -205,7 +205,7 @@ export const parts1 = [
       {
         type: 'table',
         title: 'Cinsel isteksizliğin yedi tipi',
-        intro: 'yazarın aktardığı sınıflandırma, isteksizliğin tek tip olmadığını gösterir.',
+        intro: 'aktarılan sınıflandırma, isteksizliğin tek tip olmadığını gösterir.',
         columns: [
           { key: 'tip', label: 'Tip' },
           { key: 'anlam', label: 'Anlamı' },
@@ -225,9 +225,9 @@ export const parts1 = [
         type: 'prose',
         title: 'Erkeklerin cinsellikten uzaklaştıran on hata',
         paragraphs: [
-          'yazar, erkek psikolojisi bölümünde erkeklerin kadınları uzaklaştıran davranışlarını listeler. Bu liste, “nasıl tavlanır” reçetesi değil, ilişkide güveni aşındıran kalıpların dökümüdür: dinlememek, duyguları küçümsemek, sürekli eleştiri, kıyaslama, kontrol etme, sözünde durmamak, mahremiyeti ihlal etmek, öfkeyi yönetememek, cinselliği pazarlık aracı yapmak ve en önemlisi kendi iç dünyasını hiç açmamak.',
-          'Bu hataların ortak paydası, partneri bir “işlev” olarak görmektir: cinsel ihtiyacı karşılayan, evi çekip çeviren, çocuk büyüten. Oysa yazarın ısrarla vurguladığı şey, cinselliğin ilişkinin içinde yaşadığıdır. İlişki güvenli değilse cinsellik de güvenli değildir.',
-          'Erkek için pratik çıkış noktası, performansı değil bağı öncelemektir. Bu, cinselliği ihmal etmek anlamına gelmez; tam tersine, bağ kurulduğunda cinselliğin daha az zorlanarak yaşandığı anlamına gelir. Yazarın tabiriyle “seks yataktan önce başlar”.',
+          'erkek psikolojisi bölümünde erkeklerin kadınları uzaklaştıran davranışlarını listeler. Bu liste, “nasıl tavlanır” reçetesi değil, ilişkide güveni aşındıran kalıpların dökümüdür: dinlememek, duyguları küçümsemek, sürekli eleştiri, kıyaslama, kontrol etme, sözünde durmamak, mahremiyeti ihlal etmek, öfkeyi yönetememek, cinselliği pazarlık aracı yapmak ve en önemlisi kendi iç dünyasını hiç açmamak.',
+          'Bu hataların ortak paydası, partneri bir “işlev” olarak görmektir: cinsel ihtiyacı karşılayan, evi çekip çeviren, çocuk büyüten. Oysa kaynağın ısrarla vurguladığı şey, cinselliğin ilişkinin içinde yaşadığıdır. İlişki güvenli değilse cinsellik de güvenli değildir.',
+          'Erkek için pratik çıkış noktası, performansı değil bağı öncelemektir. Bu, cinselliği ihmal etmek anlamına gelmez; tam tersine, bağ kurulduğunda cinselliğin daha az zorlanarak yaşandığı anlamına gelir. Kaynağın tabiriyle “seks yataktan önce başlar”.',
         ],
       },
     ],
@@ -238,21 +238,21 @@ export const parts1 = [
     title: 'Erken Boşalma: Tanı, Tipler, Nedenler',
     kicker: 'Tanım · Sınıflandırma · Köken',
     intro:
-      'Erken boşalma, yazar külliyatının en ayrıntılı işlediği konudur. Temel tez şudur: bu bir “kusur” değil, öğrenilebilir bir kontrol becerisinin eksikliğidir.',
+      'Erken boşalma, külliyatının en ayrıntılı işlediği konudur. Temel tez şudur: bu bir “kusur” değil, öğrenilebilir bir kontrol becerisinin eksikliğidir.',
     blocks: [
       {
         type: 'prose',
         paragraphs: [
-          'yazar, erken boşalmanın fikir birliğine ulaşmış bir tanımı olmadığını açıkça söyler. “Erken” sözcüğünün sorunlu olduğunu, çünkü tek bir süre ölçütünün herkes için geçerli olmadığını belirtir. Bu nedenle “erken boşalma” yerine “denetimsiz boşalma” ya da “istemsiz boşalma” terimlerini önerir. Bu terminolojik tercih, sorunun özünü değiştirir: mesele süre değil, kontroldür.',
-          'Kontrol; uyarılma düzeyini fark etme, boşalma eşiğini tanıma ve gerektiğinde tempoyu düşürebilme becerisidir. Bu beceri doğuştan gelmez, öğrenilir. Yazarın tedavi yaklaşımının tamamı bu öğrenme sürecine dayanır. Yani erken boşalma, “bozuk bir makine” değil, “eğitilmemiş bir refleks”tir.',
+          'erken boşalmanın fikir birliğine ulaşmış bir tanımı olmadığını açıkça söyler. “Erken” sözcüğünün sorunlu olduğunu, çünkü tek bir süre ölçütünün herkes için geçerli olmadığını belirtir. Bu nedenle “erken boşalma” yerine “denetimsiz boşalma” ya da “istemsiz boşalma” terimlerini önerir. Bu terminolojik tercih, sorunun özünü değiştirir: mesele süre değil, kontroldür.',
+          'Kontrol; uyarılma düzeyini fark etme, boşalma eşiğini tanıma ve gerektiğinde tempoyu düşürebilme becerisidir. Bu beceri doğuştan gelmez, öğrenilir. Kaynağın tedavi yaklaşımının tamamı bu öğrenme sürecine dayanır. Yani erken boşalma, “bozuk bir makine” değil, “eğitilmemiş bir refleks”tir.',
           'Sorunun yalnızca erkekle ilgili olmadığı da ısrarla vurgulanır: “Erken boşalma sadece erkeğin değil, çift olarak hem erkeğin hem de kadının ortak sorunudur.” Çünkü sorun, çiftin cinsel senaryosunda, beklentilerinde ve iletişiminde de yaşar. Erkeğin utancı, kadının kırgınlığı, ikisinin de konuşamaması döngüyü besler.',
-          'yazar, erken boşalmanın 12 tipini ve farklı sınıflandırmalarını aktarır. Bu tipler, sorunun tek bir nedene bağlanamayacağını gösterir: özgüvensizliğe bağlı, psikolojik strese bağlı, psikoseksüel beceri eksikliğine bağlı, nörolojik sisteme bağlı, bilinçdışı çatışmalara bağlı, fiziksel hastalığa bağlı, ilaç yan etkisine bağlı, ilişki stresine bağlı, mahremiyet eksikliğine bağlı tipler. Tedavi, tip belirlenmeden planlanmaz.',
+          'erken boşalmanın 12 tipini ve farklı sınıflandırmalarını aktarır. Bu tipler, sorunun tek bir nedene bağlanamayacağını gösterir: özgüvensizliğe bağlı, psikolojik strese bağlı, psikoseksüel beceri eksikliğine bağlı, nörolojik sisteme bağlı, bilinçdışı çatışmalara bağlı, fiziksel hastalığa bağlı, ilaç yan etkisine bağlı, ilişki stresine bağlı, mahremiyet eksikliğine bağlı tipler. Tedavi, tip belirlenmeden planlanmaz.',
         ],
       },
       {
         type: 'cards',
         title: 'Erken boşalan erkeklerin ortak özellikleri',
-        intro: 'yazarın klinik gözlemlerinden derlenen ortak zemin. Bu bir etiket değil, çalışılabilir bir haritadır.',
+        intro: 'klinik gözlemlerden derlenen ortak zemin. Bu bir etiket değil, çalışılabilir bir haritadır.',
         columns: 2,
         items: [
           {
@@ -312,9 +312,9 @@ export const parts1 = [
         type: 'prose',
         title: 'Neden “daha çok çabalamak” işe yaramaz',
         paragraphs: [
-          'Erken boşalma yaşayan birçok erkek, sorunu iradeyle çözmeye çalışır. Daha sert tutmak, düşünmemeye çalışmak, dikkati dağıtmak. Yazar bu stratejilerin neden ters teptiğini açıklar: dikkati dağıtmak uyarılmayı bastırmaz, sadece kişiyi deneyimden koparır. Kopan kişi, bedenin sinyallerini daha da az fark eder.',
-          'Doğru yön, dikkati dağıtmak değil, dikkati bedene yöneltmektir. Uyarılma düzeyini fark etmek, “şu an 7’deyim, 8’e çıkmadan tempoyu düşürmeliyim” diyebilmek. Bu farkındalık, kontrolün ön koşuludur. Yazarın egzersiz programı tam olarak bu farkındalığı inşa eder.',
-          'Bir diğer tuzak, boşalma anını “başarısızlık” olarak etiketlemektir. Bu etiket, utanç üretir; utanç kaygıyı, kaygı kontrol kaybını besler. Yazar, tedavinin duygusal hazırlıkla başladığını söyler: kişi önce “bu bir süreç” diyebilmeli, her seferinde kendini yargılamamalıdır.',
+          'Erken boşalma yaşayan birçok erkek, sorunu iradeyle çözmeye çalışır. Daha sert tutmak, düşünmemeye çalışmak, dikkati dağıtmak. Bu stratejilerin neden ters teptiğini açıklar: dikkati dağıtmak uyarılmayı bastırmaz, sadece kişiyi deneyimden koparır. Kopan kişi, bedenin sinyallerini daha da az fark eder.',
+          'Doğru yön, dikkati dağıtmak değil, dikkati bedene yöneltmektir. Uyarılma düzeyini fark etmek, “şu an 7’deyim, 8’e çıkmadan tempoyu düşürmeliyim” diyebilmek. Bu farkındalık, kontrolün ön koşuludur. Kaynağın egzersiz programı tam olarak bu farkındalığı inşa eder.',
+          'Bir diğer tuzak, boşalma anını “başarısızlık” olarak etiketlemektir. Bu etiket, utanç üretir; utanç kaygıyı, kaygı kontrol kaybını besler. Tedavinin duygusal hazırlıkla başladığını söyler: kişi önce “bu bir süreç” diyebilmeli, her seferinde kendini yargılamamalıdır.',
         ],
       },
     ],
@@ -325,13 +325,13 @@ export const parts1 = [
     title: 'Erken Boşalma: bütüncül Terapi ve Teknikler',
     kicker: 'Terapi modeli · Egzersizler · Taocu seks',
     intro:
-      'yazarın bütüncül yaklaşımı, erken boşalmayı bir semptom olarak değil, kişinin bedeniyle ve partneriyle ilişkisinin bir parçası olarak ele alır. Teknikler bu zeminin üzerine oturur.',
+      'bütüncül yaklaşım, erken boşalmayı bir semptom olarak değil, kişinin bedeniyle ve partneriyle ilişkisinin bir parçası olarak ele alır. Teknikler bu zeminin üzerine oturur.',
     blocks: [
       {
         type: 'prose',
         paragraphs: [
           'bütüncül cinsel terapi modeli aşamalıdır: dosya açma, ilk görüşme, değerlendirme, ilişkisel aşama, bilişsel aşama, duygusal aşama, davranışsal aşama ve sonlandırma. Her aşama bir öncekinin üzerine kurulur. Doğrudan “teknik vermek”le başlanmaz; çünkü teknik, güven ve farkındalık zemini olmadan kalıcı sonuç vermez.',
-          'Terapinin beş esası “bilme, görme ve uygulama” felsefesiyle açıklanır. Bilme; doğru bilgi ve farkındalık. Görme; kişinin kendi örüntüsünü görmesi. Uygulama; yeni becerinin tekrarla yerleşmesi. Yazar bu üçlüyü “5 duyu yoluna” benzetir; duyular kontrol altına alındığında kişi “gaflet perdesinden” kurtulur ve doğru bilgiden yana meyleder.',
+          'Terapinin beş esası “bilme, görme ve uygulama” felsefesiyle açıklanır. Bilme; doğru bilgi ve farkındalık. Görme; kişinin kendi örüntüsünü görmesi. Uygulama; yeni becerinin tekrarla yerleşmesi. Bu üçlüyü “5 duyu yoluna” benzetir; duyular kontrol altına alındığında kişi “gaflet perdesinden” kurtulur ve doğru bilgiden yana meyleder.',
           'Terapinin hedefi yalnızca süreyi uzatmak değildir. Hedef; kişinin cinselliği bir sınav olarak değil, ilişkinin bir dili olarak yaşamasıdır. Bu yüzden çiftin aktif katılımı şarttır. Erkeğin tek başına “performansını düzeltmesi” değil, çiftin birlikte yeni bir cinsel senaryo kurması gerekir.',
           'Teknikler bu çerçevede araçtır: dur-başla, sıkma, 5+5, hiperstimülasyon, erotik masaj, duyu odağı, ve benzeri diğer yöntemler. Hiçbiri “sihirli formül” değildir; hepsi tekrar, sabır ve doğru nefesle işler.',
         ],
@@ -401,7 +401,7 @@ export const parts1 = [
       {
         type: 'cards',
         title: 'Taocu seks ve nefes',
-        intro: 'Erken Boşalma ve Taocu Seks kitabında bu gelenek, kontrol ve enerji yönetimi çerçevesinde ele alınır.',
+        intro: 'gelenekte bu gelenek, kontrol ve enerji yönetimi çerçevesinde ele alınır.',
         columns: 2,
         items: [
           {
@@ -422,7 +422,7 @@ export const parts1 = [
           {
             icon: 'HeartHandshake',
             title: 'Birlikte olma',
-            body: 'Teknik, partnerle bağ kurmanın önüne geçmemelidir. Yazar, kültürel bağlamından koparılmış egzotik uygulamalara temkinli yaklaşır; amaç performans gösterisi değil, yakınlıktır.',
+            body: 'Teknik, partnerle bağ kurmanın önüne geçmemelidir. Kültürel bağlamından koparılmış egzotik uygulamalara temkinli yaklaşır; amaç performans gösterisi değil, yakınlıktır.',
           },
         ],
       },
@@ -432,7 +432,7 @@ export const parts1 = [
         paragraphs: [
           'bütüncül modelinde ilişkisel aşama, teknik aşamadan önce gelir. Bunun nedeni basittir: erkeğin erken boşalması, çoğu zaman çiftin konuşamadığı bir gerginliğin bedende görünür hâlidir. Erkek “başarısız” hisseder, kadın “yeterince arzulanmıyorum” diye düşünür, ikisi de susar. Sessizlik, döngüyü kilitler.',
           'İlişkisel aşamada amaç, cinselliği bir performans alanından çıkarıp bir iletişim alanına taşımaktır. Çift, beklentilerini, korkularını, “ne iyi gelir” sorusunu konuşmayı öğrenir. Bu konuşma, tekniklerin işleyeceği zemini hazırlar.',
-          'Bilişsel aşama, yanlış inançları hedef alır: “Erkek her zaman hazır olmalı”, “İyi seks uzun sürmeli”, “Partnerim memnun değilse değersizim”. Bu inançlar sökülmeden davranış değişikliği kalıcı olmaz. Yazarın bilişsel yeniden yapılandırma egzersizleri tam olarak bu inançları çalıştırır.',
+          'Bilişsel aşama, yanlış inançları hedef alır: “Erkek her zaman hazır olmalı”, “İyi seks uzun sürmeli”, “Partnerim memnun değilse değersizim”. Bu inançlar sökülmeden davranış değişikliği kalıcı olmaz. Kaynağın bilişsel yeniden yapılandırma egzersizleri tam olarak bu inançları çalıştırır.',
           'Duygusal aşama, bedende biriken gerginliği ve duyguyu işler. Davranışsal aşama ise yeni beceriyi günlük hayata ve çift ilişkisine yerleştirir. Sıralama, “önce anla, sonra değiştir” ilkesine dayanır.',
         ],
       },

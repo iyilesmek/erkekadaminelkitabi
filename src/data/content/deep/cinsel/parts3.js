@@ -5,15 +5,15 @@ export const parts3 = [
     title: 'Kadın Cinselliği: Anatomi, Döngü ve Özgüven',
     kicker: 'Anatomi · Döngü · Orgazm',
     intro:
-      'yazarın Kadının Cinsel Yaşamı ve kadın psikolojisi bölümü kitapları, kadın cinselliğini erkek cinselliğinin “versiyonu” olarak değil, kendi mantığı olan bir bütün olarak ele alır.',
+      'bu alandaki kaynaklar, kadın cinselliğini erkek cinselliğinin “versiyonu” olarak değil, kendi mantığı olan bir bütün olarak ele alır.',
     blocks: [
       {
         type: 'prose',
         paragraphs: [
-          'Kadın cinselliğini anlamak, önce anatomiyi tanımaktan geçer. Bu bölümde dış genital organlar, klitoris, vajina, rahim ve pelvik taban kasları ayrıntılı ele alınır. Ancak yazar, anatomik bilginin tek başına yeterli olmadığını; kadının kendi bedenini tanımasının, dokunmaya izin vermesinin ve haz bölgelerini keşfetmesinin sürecin parçası olduğunu vurgular.',
-          'Klitoris, kadın cinselliğinde merkezî bir rol oynar. Bu bölümde klitoral ve vajinal orgazm tartışması ele alınır; ancak yazar, bu ayrımı keskin bir sınıflandırma olarak değil, uyarılma yollarının çeşitliliği olarak sunar. Orgazm tek bir noktaya indirgenemez; yoğunluğu, süresi ve tetikleyicisi kişiden kişiye değişir.',
-          'Kadının cinsel yaşam döngüsü, erkekten farklı bir ritim izler. Ergenlik, ilk deneyim, doğurganlık, gebelik, menopoz ve yaşlılık; her dönem cinselliği yeniden biçimlendirir. Yazar, bu döngüyü “doğrusal bir çizgi” değil, dalgalı bir süreç olarak tarif eder. Hormonal değişimler, beden algısı ve ilişki koşulları bu dalgalanmayı etkiler.',
-          'Kadın cinselliğinde özgüven, erkektekinden farklı bir görünüm alır. Bedenini beğenmeme, “yeterince güzel değilim” inancı, cinsel hazızı doğrudan baltalar. Yazar, özellikle “cinsel özgüvenin düşük olması” başlığında, kadının kendini aşırı eleştirmesinin boşalma ve orgazm sorunlarına yol açabileceğini belirtir. Çünkü kişi kendini izlerken deneyimin içinde olamaz.',
+          'Kadın cinselliğini anlamak, önce anatomiyi tanımaktan geçer. Bu bölümde dış genital organlar, klitoris, vajina, rahim ve pelvik taban kasları ayrıntılı ele alınır. Ancak anatomik bilginin tek başına yeterli olmadığını; kadının kendi bedenini tanımasının, dokunmaya izin vermesinin ve haz bölgelerini keşfetmesinin sürecin parçası olduğunu vurgular.',
+          'Klitoris, kadın cinselliğinde merkezî bir rol oynar. Bu bölümde klitoral ve vajinal orgazm tartışması ele alınır; ancak bu ayrımı keskin bir sınıflandırma olarak değil, uyarılma yollarının çeşitliliği olarak sunar. Orgazm tek bir noktaya indirgenemez; yoğunluğu, süresi ve tetikleyicisi kişiden kişiye değişir.',
+          'Kadının cinsel yaşam döngüsü, erkekten farklı bir ritim izler. Ergenlik, ilk deneyim, doğurganlık, gebelik, menopoz ve yaşlılık; her dönem cinselliği yeniden biçimlendirir. Bu döngüyü “doğrusal bir çizgi” değil, dalgalı bir süreç olarak tarif eder. Hormonal değişimler, beden algısı ve ilişki koşulları bu dalgalanmayı etkiler.',
+          'Kadın cinselliğinde özgüven, erkektekinden farklı bir görünüm alır. Bedenini beğenmeme, “yeterince güzel değilim” inancı, cinsel hazızı doğrudan baltalar. Özellikle “cinsel özgüvenin düşük olması” başlığında, kadının kendini aşırı eleştirmesinin boşalma ve orgazm sorunlarına yol açabileceğini belirtir. Çünkü kişi kendini izlerken deneyimin içinde olamaz.',
           'Gevşeme, kadın cinselliğinin anahtarıdır. Erkek daha hızlı uyarılırken, kadının parasempatik sisteme geçmesi, yani gevşemesi gerekir. Bu yüzden önsevişme, kadın için “hazırlık” değil, sürecin kendisidir. Acele, güvensizlik ve zihinsel meşguliyet, gevşemeyi engelleyen üç temel unsurdur.',
         ],
       },
@@ -68,7 +68,7 @@ export const parts3 = [
         title: 'Kadınlar neden orgazm taklidi yapar?',
         paragraphs: [
           'Bu bölümde bu soru ayrı bir başlık olarak işlenir. Cevaplar tek bir nedene indirgenmez: partneri incitmeme isteği, “sorun bende” utançı, süreci bir an önce bitirme arzusu, iletişim kuramama, gerçek hazzın ne olduğunu bilmeme.',
-          'Taklit, kısa vadede çatışmayı önler; uzun vadede iki tarafı da gerçek deneyimden koparır. Erkek “işi biliyorum” yanılgısına kapılır, kadın kendi hazzını keşfetme fırsatını kaybeder. Yazar, çözümün dürüst ve yargısız iletişim olduğunu söyler.',
+          'Taklit, kısa vadede çatışmayı önler; uzun vadede iki tarafı da gerçek deneyimden koparır. Erkek “işi biliyorum” yanılgısına kapılır, kadın kendi hazzını keşfetme fırsatını kaybeder. Çözümün dürüst ve yargısız iletişim olduğunu söyler.',
           'Bu noktada erkek için kritik beceri, savunmaya geçmemektir. “Demek ki yetersizim” tepkisi, kadının dürüstlüğünü cezalandırır. Doğru tepki merak ve işbirliğidir: “Sana ne iyi gelir, birlikte keşfedelim.”',
         ],
       },
@@ -80,14 +80,14 @@ export const parts3 = [
     title: 'Vajinismus: Korku, Kaçınma ve Kademeli Tedavi',
     kicker: 'Kasılma · Korku döngüsü · 10 adım',
     intro:
-      'Vajinismus, yazarların ayrı metinlerinde ele aldığı, cinsel birleşmeye izin vermeyen istemsiz kasılma tablosudur. Tedavi, korku döngüsünü kademeli olarak çözer.',
+      'Vajinismus, kaynakların ele aldığı, cinsel birleşmeye izin vermeyen istemsiz kasılma tablosudur. Tedavi, korku döngüsünü kademeli olarak çözer.',
     blocks: [
       {
         type: 'prose',
         paragraphs: [
           'Vajinismus, çoğu zaman “isteksizlik” ya da “soğukluk” ile karıştırılır. Oysa tablo bir istek sorunu değil, bir korku ve kasılma sorunudur. Pelvik taban kasları istemsizce kasılır; birleşme ağrılı ya da imkânsız hâle gelir. Kişi çoğu zaman cinsellikten tamamen kaçınmaz; ama birleşme noktasında bedeni “hayır” der.',
-          'yazar, vajinismusun “bir kaçınma ve erteleme hastalığı” olarak da adlandırılabileceğini söyler. Kişi deneyimi erteler, kaçınır; her erteleme korkuyu büyütür. Bu, bir kısır döngüdür: korku kasılmayı, kasılma ağrıyı, ağrı daha çok korkuyu üretir.',
-          'Tedavinin temeli, bu döngüyü kademeli olarak kırmaktır. “Bir anda birleşme” hedefi, döngüyü besler. Doğru yaklaşım, bedeni tanımaktan, gevşemeyi öğrenmekten, kademeli genişletme egzersizlerinden ve güvenli bir eşlikçiyle ilerlemekten geçer. Yazarların 10 adımlı programı bu mantığa dayanır.',
+          'vajinismusun “bir kaçınma ve erteleme hastalığı” olarak da adlandırılabileceğini söyler. Kişi deneyimi erteler, kaçınır; her erteleme korkuyu büyütür. Bu, bir kısır döngüdür: korku kasılmayı, kasılma ağrıyı, ağrı daha çok korkuyu üretir.',
+          'Tedavinin temeli, bu döngüyü kademeli olarak kırmaktır. “Bir anda birleşme” hedefi, döngüyü besler. Doğru yaklaşım, bedeni tanımaktan, gevşemeyi öğrenmekten, kademeli genişletme egzersizlerinden ve güvenli bir eşlikçiyle ilerlemekten geçer. On adımlı program bu mantığa dayanır.',
           'Vajinismusun partner ilişkisi boyutu da kritiktir. Erkek çoğu zaman kendini “yetersiz” ya da “reddedilmiş” hisseder; kadın suçluluk duyar. İkisi de susar. Tedavi, çiftin birlikte ilerlediği bir süreçtir; suçlama değil, işbirliği gerekir.',
         ],
       },
@@ -186,7 +186,7 @@ export const parts3 = [
         title: 'Mitler nereden beslenir?',
         paragraphs: [
           'Mitler, üç yerden beslenir: kulaktan dolma bilgi, pornografik içerik ve kültürel sessizlik. Kulaktan dolma bilgi, abartılı hikâyelerle gerçeği karıştırır. Pornografi, gerçek dışı süre, beden ve performans beklentisi üretir. Kültürel sessizlik ise soruların sorulmasını engeller; sorulamayan soru, yanlış cevapla dolar.',
-          'yazar, cinsel eğitimin önemini bu yüzden vurgular. Çocuklara ve gençlere doğru bilgi verilmediğinde, cinsellik “günah, yasak ve ayıp” çerçevesinde öğrenilir. Bu çerçeve, yetişkinlikte suçluluk ve kaygı olarak geri döner.',
+          'cinsel eğitimin önemini bu yüzden vurgular. Çocuklara ve gençlere doğru bilgi verilmediğinde, cinsellik “günah, yasak ve ayıp” çerçevesinde öğrenilir. Bu çerçeve, yetişkinlikte suçluluk ve kaygı olarak geri döner.',
           'Mitleri düzeltmenin ilk adımı, onları fark etmektir. Kişi “ben böyle inanıyorum” dediği anda, inancı sorgulanabilir hâle gelir. Terapide bu, bilişsel yeniden yapılandırmanın başlangıcıdır.',
         ],
       },
@@ -210,8 +210,8 @@ export const parts3 = [
       {
         type: 'prose',
         paragraphs: [
-          'Mastürbasyon, yazarın metinlerinde “tek başına cinsellik” olarak değil, bedeni tanıma ve haz kapasitesini keşfetme yolu olarak ele alınır. Kadın ve erkek için ayrı ayrı incelenir; mitlerden arındırılır. Amaç, kişinin kendi bedeninin nasıl yanıt verdiğini öğrenmesidir.',
-          'Ancak mastürbasyonun da bir “örüntü” olabileceği vurgulanır. Travmatik mastürbasyon sendromu, kişinin cinselliği suçluluk, gizlilik ve kaygıyla ilişkilendirdiği bir örüntüdür. Bu, mastürbasyonun kendisinden değil, ona eşlik eden duygusal bağlamdan kaynaklanır. Yazar, “doğru mastürbasyon” başlığında bu örüntüyü ele alır.',
+          'Mastürbasyon, kaynaklarda “tek başına cinsellik” olarak değil, bedeni tanıma ve haz kapasitesini keşfetme yolu olarak ele alınır. Kadın ve erkek için ayrı ayrı incelenir; mitlerden arındırılır. Amaç, kişinin kendi bedeninin nasıl yanıt verdiğini öğrenmesidir.',
+          'Ancak mastürbasyonun da bir “örüntü” olabileceği vurgulanır. Travmatik mastürbasyon sendromu, kişinin cinselliği suçluluk, gizlilik ve kaygıyla ilişkilendirdiği bir örüntüdür. Bu, mastürbasyonun kendisinden değil, ona eşlik eden duygusal bağlamdan kaynaklanır. “doğru mastürbasyon” başlığında bu örüntüyü ele alır.',
           'Fantezi, cinsel yaşamın doğal bir parçasıdır. Bu bölümde fantezinin işlevleri; arzu üretmek, sıkıntıyı aşmak, kimliği keşfetmek ve ilişkiye yenilik katmak olarak sıralanır. Fantezi ile eylem aynı şey değildir; fantezi bir zihinsel alan, eylem ise bir seçimdir. Bu ayrım, suçluluğu azaltır.',
           'Cinsel özgüven, kişinin kendi bedeniyle ve arzusuyla barışık olmasıdır. Bu özgüven, “mükemmel performans”tan değil, “kendini tanıma”dan gelir. Ne istediğini bilen, sınırını bilen, “hayır” diyebilen ve “evet” diyebilen kişi, cinsellikte daha az kaygı yaşar.',
         ],
@@ -232,7 +232,7 @@ export const parts3 = [
         title: 'Partnerbasyon: birlikte öz keşif',
         paragraphs: [
           'Bu bölümde “partnerbasyon” kavramı, mastürbasyonun partnerle paylaşılan biçimi olarak ele alınır. Amaç, kişinin kendi hazzını partnerine göstermesi, partnerin de kendi hazzını göstermesi ve böylece karşılıklı öğrenmenin hızlanmasıdır.',
-          'Bu pratik, performans baskısını azaltır; çünkü “birleşme” hedefi ortadan kalkar. Çift, birbirinin ritmini, sevdiği dokunuşu ve sınırını öğrenir. Yazar, partnerbasyonun ilişkide iletişimi güçlendiren bir araç olduğunu ima eder.',
+          'Bu pratik, performans baskısını azaltır; çünkü “birleşme” hedefi ortadan kalkar. Çift, birbirinin ritmini, sevdiği dokunuşu ve sınırını öğrenir. Partnerbasyonun ilişkide iletişimi güçlendiren bir araç olduğunu ima eder.',
           'Ancak burada da rıza ve gönüllülük esastır. Hiçbir pratik, “yapılması gereken” bir görev gibi dayatılmamalıdır. Cinsellikte zorunluluk, hazzı değil kaygıyı üretir.',
         ],
       },
@@ -244,7 +244,7 @@ export const parts3 = [
     title: 'Cinsel Terapi Süreci: Yol Haritası',
     kicker: 'Değerlendirme · Aşamalar · Sonlandırma',
     intro:
-      'yazarın terapi modelleri, cinsel sorunları bir “arıza” gibi değil, bir “ilişki örüntüsü” gibi ele alır. Süreç, değerlendirmeden sonlandırmaya kadar yapılandırılmıştır.',
+      'terapi modelleri, cinsel sorunları bir “arıza” gibi değil, bir “ilişki örüntüsü” gibi ele alır. Süreç, değerlendirmeden sonlandırmaya kadar yapılandırılmıştır.',
     blocks: [
       {
         type: 'table',
@@ -270,9 +270,9 @@ export const parts3 = [
         type: 'prose',
         title: 'Terapide beş esas',
         paragraphs: [
-          'yazar, cinsel terapinin beş esasını “bilme, görme ve uygulama” felsefesiyle açıklar. Bilme; doğru bilgi ve farkındalık. Görme; kişinin kendi örüntüsünü görmesi. Uygulama; yeni becerinin tekrarla yerleşmesi.',
+          'cinsel terapinin beş esasını “bilme, görme ve uygulama” felsefesiyle açıklar. Bilme; doğru bilgi ve farkındalık. Görme; kişinin kendi örüntüsünü görmesi. Uygulama; yeni becerinin tekrarla yerleşmesi.',
           'Bu üçlü, “5 duyu yoluna” benzetilir. Duyular kontrol altına alındığında kişi “gaflet perdesinden” kurtulur; doğru bilgiden yana meyleder ve doğanın akışına uygun bir şekilde kendini kontrol edebilmeyi öğrenir. Bu dil, mistik değil, metaforiktir.',
-          'Terapinin en zor görevi güveni sağlamaktır. Yazar, danışanın geçmişte duyduğu abartılı hikâyelerden ve çarpık düşüncelerden çok daha kuvvetle terapiste inanması gerektiğini söyler. Bu, terapistin otoritesi değil, terapötik ilişkinin gücüdür.',
+          'Terapinin en zor görevi güveni sağlamaktır. Danışanın geçmişte duyduğu abartılı hikâyelerden ve çarpık düşüncelerden çok daha kuvvetle terapiste inanması gerektiğini söyler. Bu, terapistin otoritesi değil, terapötik ilişkinin gücüdür.',
           'Sonlandırma, “sorun bitti” demek değildir. Sonlandırma, kişinin kendi başına ilerleyebileceği bir önlem planına sahip olmasıdır. Nüks, başarısızlık değil, sürecin parçasıdır; önemli olan nüks anında ne yapacağını bilmektir.',
         ],
       },
