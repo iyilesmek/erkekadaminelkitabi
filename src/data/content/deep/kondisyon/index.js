@@ -4,6 +4,7 @@ import { kondisyonParts3 } from './parts3.js'
 import { kondisyonParts4 } from './parts4.js'
 import { kondisyonParts5 } from './parts5.js'
 import { kondisyonParts6 } from './parts6.js'
+import { kondisyonParts7 } from './parts7.js'
 
 const intro = {
   id: 'antrenman-bilimi',
@@ -90,5 +91,6 @@ export default {
     ...kondisyonParts3,
     ...kondisyonParts4,
     ...kondisyonParts5,
-    ...kondisyonParts6],
+    ...kondisyonParts6,
+    ...kondisyonParts7],
 }

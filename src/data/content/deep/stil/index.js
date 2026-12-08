@@ -3,6 +3,7 @@ import { stilParts2 } from './parts2.js'
 import { stilParts3 } from './parts3.js'
 import { stilParts4 } from './parts4.js'
 import { stilParts5 } from './parts5.js'
+import { stilParts6 } from './parts6.js'
 
 const intro = {
   id: 'stil-ilkeleri',
@@ -82,5 +83,6 @@ export default {
     ...stilParts2,
     ...stilParts3,
     ...stilParts4,
-    ...stilParts5],
+    ...stilParts5,
+    ...stilParts6],
 }
