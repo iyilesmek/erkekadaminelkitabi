@@ -4,6 +4,23 @@ import { savunmaParts3 } from './parts3.js'
 import { savunmaParts4 } from './parts4.js'
 import { savunmaParts5 } from './parts5.js'
 import { savunmaParts6 } from './parts6.js'
+import { savunmaParts7 } from './parts7.js'
+import { savunmaParts8 } from './parts8.js'
+import { savunmaParts9 } from './parts9.js'
+import { savunmaParts10 } from './parts10.js'
+import { savunmaParts11 } from './parts11.js'
+import { savunmaParts12 } from './parts12.js'
+import { savunmaParts13 } from './parts13.js'
+import { savunmaParts14 } from './parts14.js'
+import { savunmaParts15 } from './parts15.js'
+import { savunmaParts16 } from './parts16.js'
+import { savunmaParts17 } from './parts17.js'
+import { savunmaParts18 } from './parts18.js'
+import { savunmaParts19 } from './parts19.js'
+import { savunmaParts20 } from './parts20.js'
+import { savunmaParts21 } from './parts21.js'
+import { savunmaParts22 } from './parts22.js'
+import { savunmaParts23 } from './parts23.js'
 
 // Existing module content becomes "Bölüm 01"; new analytical chapters follow.
 const intro = {
@@ -119,5 +136,22 @@ export default {
     ...savunmaParts3,
     ...savunmaParts4,
     ...savunmaParts5,
-    ...savunmaParts6],
+    ...savunmaParts6,
+    ...savunmaParts7,
+    ...savunmaParts8,
+    ...savunmaParts9,
+    ...savunmaParts10,
+    ...savunmaParts11,
+    ...savunmaParts12,
+    ...savunmaParts13,
+    ...savunmaParts14,
+    ...savunmaParts15,
+    ...savunmaParts16,
+    ...savunmaParts17,
+    ...savunmaParts18,
+    ...savunmaParts19,
+    ...savunmaParts20,
+    ...savunmaParts21,
+    ...savunmaParts22,
+    ...savunmaParts23],
 }
