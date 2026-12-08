@@ -12,6 +12,14 @@ import { swordsParts11 } from './parts11.js'
 import { swordsParts12 } from './parts12.js'
 import { swordsParts13 } from './parts13.js'
 import { swordsParts14 } from './parts14.js'
+import { swordsParts15 } from './parts15.js'
+import { swordsParts16 } from './parts16.js'
+import { swordsParts17 } from './parts17.js'
+import { swordsParts18 } from './parts18.js'
+import { swordsParts19 } from './parts19.js'
+import { swordsParts20 } from './parts20.js'
+import { swordsParts21 } from './parts21.js'
+import { swordsParts22 } from './parts22.js'
 
 const videoPart = {
   id: 'teknik-video-kutuphanesi',
@@ -178,5 +186,13 @@ export default {
     ...swordsParts9,
     ...swordsParts10,
     ...swordsParts11,
-    ...swordsParts12],
+    ...swordsParts12,
+    ...swordsParts15,
+    ...swordsParts16,
+    ...swordsParts17,
+    ...swordsParts18,
+    ...swordsParts19,
+    ...swordsParts20,
+    ...swordsParts21,
+    ...swordsParts22],
 }
