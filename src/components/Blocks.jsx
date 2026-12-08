@@ -734,7 +734,6 @@ function GalleryBlock({ block, prefix }) {
     .filter((item) => item.data)
 
   if (items.length === 0) return null
-  const credits = Array.from(new Set(items.map((i) => i.data.license).filter(Boolean)))
 
   return (
     <Section block={block} prefix={prefix}>
@@ -743,25 +742,14 @@ function GalleryBlock({ block, prefix }) {
           <figure className={`ea-gallery-item ${item.wide ? 'is-wide' : ''}`} key={i}>
             <div className="ea-gallery-media">
               <img src={item.data.file} alt={item.caption || item.data.description || item.data.title} loading="lazy" />
-              <span className="ea-gallery-credit">{item.data.license || 'Wikimedia Commons'}</span>
             </div>
             <figcaption>
               <strong>{item.caption || item.data.title}</strong>
               {item.note && <span>{item.note}</span>}
-              {item.data.source && (
-                <a href={item.data.source} target="_blank" rel="noreferrer noopener">
-                  Kaynak <Icon name="ExternalLink" size={10} />
-                </a>
-              )}
             </figcaption>
           </figure>
         ))}
       </div>
-      <p className="ea-gallery-note">
-        <Icon name="Info" size={12} />
-        Görseller Wikimedia Commons’tan alınmıştır{credits.length ? ` (${credits.join(' · ')})` : ''}. Her fotoğrafın
-        kaynak sayfası başlığın altındadır.
-      </p>
     </Section>
   )
 }
