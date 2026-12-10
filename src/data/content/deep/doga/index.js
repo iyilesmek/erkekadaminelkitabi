@@ -4,6 +4,20 @@ import { dogaParts3 } from './parts3.js'
 import { dogaParts4 } from './parts4.js'
 import { dogaParts5 } from './parts5.js'
 import { dogaParts6 } from './parts6.js'
+import { dogaParts7 } from './parts7.js'
+import { dogaParts8 } from './parts8.js'
+import { dogaParts9 } from './parts9.js'
+import { dogaParts20 } from './parts20.js'
+import { dogaParts21 } from './parts21.js'
+import { dogaParts22 } from './parts22.js'
+import { dogaParts23 } from './parts23.js'
+import { dogaParts24 } from './parts24.js'
+import { dogaParts30 } from './parts30.js'
+import { dogaParts31 } from './parts31.js'
+import { dogaParts32 } from './parts32.js'
+import { dogaParts33 } from './parts33.js'
+import { dogaParts34 } from './parts34.js'
+import { dogaParts35 } from './parts35.js'
 
 const intro = {
   id: 'saha-zihniyeti',
@@ -119,5 +133,19 @@ export default {
     ...dogaParts3,
     ...dogaParts4,
     ...dogaParts5,
-    ...dogaParts6],
+    ...dogaParts6,
+    ...dogaParts7,
+    ...dogaParts8,
+    ...dogaParts9,
+    ...dogaParts20,
+    ...dogaParts21,
+    ...dogaParts22,
+    ...dogaParts23,
+    ...dogaParts24,
+    ...dogaParts30,
+    ...dogaParts31,
+    ...dogaParts32,
+    ...dogaParts33,
+    ...dogaParts34,
+    ...dogaParts35],
 }

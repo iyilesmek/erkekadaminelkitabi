@@ -3,6 +3,16 @@ import { mutfakParts2 } from './parts2.js'
 import { mutfakParts3 } from './parts3.js'
 import { mutfakParts4 } from './parts4.js'
 import { mutfakParts5 } from './parts5.js'
+import { mutfakParts6 } from './parts6.js'
+import { mutfakParts7 } from './parts7.js'
+import { mutfakParts8 } from './parts8.js'
+import { mutfakParts9 } from './parts9.js'
+import { mutfakParts10 } from './parts10.js'
+import { mutfakParts11 } from './parts11.js'
+import { mutfakParts12 } from './parts12.js'
+import { mutfakParts13 } from './parts13.js'
+import { mutfakParts14 } from './parts14.js'
+import { mutfakParts15 } from './parts15.js'
 
 const intro = {
   id: 'ates-bilimi',
@@ -82,5 +92,15 @@ export default {
     ...mutfakParts2,
     ...mutfakParts3,
     ...mutfakParts4,
-    ...mutfakParts5],
+    ...mutfakParts5,
+    ...mutfakParts6,
+    ...mutfakParts7,
+    ...mutfakParts8,
+    ...mutfakParts9,
+    ...mutfakParts10,
+    ...mutfakParts11,
+    ...mutfakParts12,
+    ...mutfakParts13,
+    ...mutfakParts14,
+    ...mutfakParts15],
 }

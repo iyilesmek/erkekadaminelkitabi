@@ -1,6 +1,6 @@
 export const savunmaParts20 = [
   {
-    id: 'kbrn-savunma',
+    id: 'kbrn-korunma-ileri',
     title: 'KBRN Savunması: Görünmez Tehdit',
     kicker: 'Tespit · Koruma · Temizleme',
     intro:

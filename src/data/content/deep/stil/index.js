@@ -4,6 +4,17 @@ import { stilParts3 } from './parts3.js'
 import { stilParts4 } from './parts4.js'
 import { stilParts5 } from './parts5.js'
 import { stilParts6 } from './parts6.js'
+import { stilParts7 } from './parts7.js'
+import { stilParts8 } from './parts8.js'
+import { stilParts9 } from './parts9.js'
+import { stilParts10 } from './parts10.js'
+import { stilParts11 } from './parts11.js'
+import { stilParts12 } from './parts12.js'
+import { stilParts13 } from './parts13.js'
+import { stilParts14 } from './parts14.js'
+import { stilParts15 } from './parts15.js'
+import { stilParts16 } from './parts16.js'
+import { stilParts17 } from './parts17.js'
 
 const intro = {
   id: 'stil-ilkeleri',
@@ -84,5 +95,16 @@ export default {
     ...stilParts3,
     ...stilParts4,
     ...stilParts5,
-    ...stilParts6],
+    ...stilParts6,
+    ...stilParts7,
+    ...stilParts8,
+    ...stilParts9,
+    ...stilParts10,
+    ...stilParts11,
+    ...stilParts12,
+    ...stilParts13,
+    ...stilParts14,
+    ...stilParts15,
+    ...stilParts16,
+    ...stilParts17],
 }

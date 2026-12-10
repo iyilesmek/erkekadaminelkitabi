@@ -131,7 +131,7 @@ export const savunmaParts17 = [
   },
 
   {
-    id: 'elektronik-harp',
+    id: 'elektronik-harp-ileri',
     title: 'Elektronik Harp: Görünmez Spektrum',
     kicker: 'Dinleme · Karıştırma · Koruma',
     intro:

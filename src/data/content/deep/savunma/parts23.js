@@ -82,7 +82,7 @@ export const savunmaParts23 = [
   },
 
   {
-    id: 'savunma-kariyer',
+    id: 'savunma-kariyer-yollari',
     title: 'Savunmada Kariyer ve Uzmanlaşma',
     kicker: 'Seçim · Gelişim · Aidiyet',
     intro:

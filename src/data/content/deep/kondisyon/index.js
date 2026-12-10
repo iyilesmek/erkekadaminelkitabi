@@ -5,6 +5,14 @@ import { kondisyonParts4 } from './parts4.js'
 import { kondisyonParts5 } from './parts5.js'
 import { kondisyonParts6 } from './parts6.js'
 import { kondisyonParts7 } from './parts7.js'
+import { kondisyonParts8 } from './parts8.js'
+import { kondisyonParts9 } from './parts9.js'
+import { kondisyonParts10 } from './parts10.js'
+import { kondisyonParts11 } from './parts11.js'
+import { kondisyonParts12 } from './parts12.js'
+import { kondisyonParts13 } from './parts13.js'
+import { kondisyonParts14 } from './parts14.js'
+import { kondisyonParts15 } from './parts15.js'
 
 const intro = {
   id: 'antrenman-bilimi',
@@ -92,5 +100,13 @@ export default {
     ...kondisyonParts4,
     ...kondisyonParts5,
     ...kondisyonParts6,
-    ...kondisyonParts7],
+    ...kondisyonParts7,
+    ...kondisyonParts8,
+    ...kondisyonParts9,
+    ...kondisyonParts10,
+    ...kondisyonParts11,
+    ...kondisyonParts12,
+    ...kondisyonParts13,
+    ...kondisyonParts14,
+    ...kondisyonParts15],
 }

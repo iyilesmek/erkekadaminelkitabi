@@ -3,6 +3,17 @@ import { mentaliteParts2 } from './parts2.js'
 import { mentaliteParts3 } from './parts3.js'
 import { mentaliteParts4 } from './parts4.js'
 import { mentaliteParts5 } from './parts5.js'
+import { mentaliteParts6 } from './parts6.js'
+import { mentaliteParts7 } from './parts7.js'
+import { mentaliteParts8 } from './parts8.js'
+import { mentaliteParts9 } from './parts9.js'
+import { mentaliteParts10 } from './parts10.js'
+import { mentaliteParts11 } from './parts11.js'
+import { mentaliteParts12 } from './parts12.js'
+import { mentaliteParts13 } from './parts13.js'
+import { mentaliteParts14 } from './parts14.js'
+import { mentaliteParts15 } from './parts15.js'
+import { mentaliteParts16 } from './parts16.js'
 
 const intro = {
   id: 'stoa-pratigi',
@@ -91,5 +102,16 @@ export default {
     ...mentaliteParts2,
     ...mentaliteParts3,
     ...mentaliteParts4,
-    ...mentaliteParts5],
+    ...mentaliteParts5,
+    ...mentaliteParts6,
+    ...mentaliteParts7,
+    ...mentaliteParts8,
+    ...mentaliteParts9,
+    ...mentaliteParts10,
+    ...mentaliteParts11,
+    ...mentaliteParts12,
+    ...mentaliteParts13,
+    ...mentaliteParts14,
+    ...mentaliteParts15,
+    ...mentaliteParts16],
 }

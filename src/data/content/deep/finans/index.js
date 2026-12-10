@@ -4,6 +4,20 @@ import { finansParts3 } from './parts3.js'
 import { finansParts4 } from './parts4.js'
 import { finansParts5 } from './parts5.js'
 import { finansParts6 } from './parts6.js'
+import { finansParts7 } from './parts7.js'
+import { finansParts8 } from './parts8.js'
+import { finansParts9 } from './parts9.js'
+import { finansParts10 } from './parts10.js'
+import { finansParts11 } from './parts11.js'
+import { finansParts12 } from './parts12.js'
+import { finansParts13 } from './parts13.js'
+import { finansParts23 } from './parts23.js'
+import { finansParts24 } from './parts24.js'
+import { finansParts25 } from './parts25.js'
+import { finansParts26 } from './parts26.js'
+import { finansParts20 } from './parts20.js'
+import { finansParts21 } from './parts21.js'
+import { finansParts22 } from './parts22.js'
 
 const intro = {
   id: 'para-zihniyeti',
@@ -90,5 +104,19 @@ export default {
     ...finansParts3,
     ...finansParts4,
     ...finansParts5,
-    ...finansParts6],
+    ...finansParts6,
+    ...finansParts7,
+    ...finansParts8,
+    ...finansParts9,
+    ...finansParts10,
+    ...finansParts11,
+    ...finansParts12,
+    ...finansParts13,
+    ...finansParts20,
+    ...finansParts21,
+    ...finansParts22,
+    ...finansParts23,
+    ...finansParts24,
+    ...finansParts25,
+    ...finansParts26],
 }

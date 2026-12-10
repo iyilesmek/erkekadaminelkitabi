@@ -131,7 +131,7 @@ const ilkyardim = {
           level: 'Acil',
           steps: [
             'Kişiye “Boğazın tıkalı mı?” diye sor. Konuşamıyorsa tam tıkanıklık vardır.',
-            'Kişinin arkasına geç, kollarını beline dolа. Bir elini yumruk yap, göbek deliğinin üstüne, kaburga altına yerleştir.',
+            'Kişinin arkasına geç, kollarını beline dola. Bir elini yumruk yap, göbek deliğinin üstüne, kaburga altına yerleştir.',
             'Diğer elinle yumruğu kavra. İçe ve yukarı doğru hızlı, sert bası uygula.',
             'Tıkanıklık açılana veya kişi bilincini kaybedene kadar tekrarla.',
             'Bilinç kaybı olursa yere yatır, 112’yi ara ve CPR’a başla.',

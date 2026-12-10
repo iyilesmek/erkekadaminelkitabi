@@ -7,6 +7,15 @@ import { tamirParts6 } from './parts6.js'
 import { tamirParts7 } from './parts7.js'
 import { tamirParts8 } from './parts8.js'
 import { tamirParts9 } from './parts9.js'
+import { tamirParts10 } from './parts10.js'
+import { tamirParts11 } from './parts11.js'
+import { tamirParts12 } from './parts12.js'
+import { tamirParts13 } from './parts13.js'
+import { tamirParts14 } from './parts14.js'
+import { tamirParts15 } from './parts15.js'
+import { tamirParts16 } from './parts16.js'
+import { tamirParts17 } from './parts17.js'
+import { tamirParts18 } from './parts18.js'
 
 const intro = {
   id: 'ev-ustaligi',
@@ -161,5 +170,14 @@ export default {
     ...tamirParts6,
     ...tamirParts7,
     ...tamirParts8,
-    ...tamirParts9],
+    ...tamirParts9,
+    ...tamirParts10,
+    ...tamirParts11,
+    ...tamirParts12,
+    ...tamirParts13,
+    ...tamirParts14,
+    ...tamirParts15,
+    ...tamirParts16,
+    ...tamirParts17,
+    ...tamirParts18],
 }

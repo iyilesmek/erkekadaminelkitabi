@@ -129,7 +129,7 @@ export const savunmaParts19 = [
   },
 
   {
-    id: 'savunma-ekonomisi',
+    id: 'savunma-ekonomisi-ileri',
     title: 'Savunma Ekonomisi ve Sanayii Ekosistemi',
     kicker: 'Yatırım · İstihdam · Teknoloji',
     intro:
