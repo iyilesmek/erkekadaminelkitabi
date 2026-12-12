@@ -25,6 +25,7 @@ const CONTENT_DIR = {
   'ates-ve-mutfak': 'mutfak',
   'kondisyon-ve-ilk-yardim': 'kondisyon',
   'mentalite-ve-liderlik': 'mentalite',
+  'uyusturucu-ve-bagimlilik': 'uyusturucu',
 }
 
 const escapeAttr = (v) =>

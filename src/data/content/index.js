@@ -8,6 +8,7 @@ import stil from './deep/stil/index.js'
 import mutfak from './deep/mutfak/index.js'
 import kondisyon from './deep/kondisyon/index.js'
 import mentalite from './deep/mentalite/index.js'
+import uyusturucu from './deep/uyusturucu/index.js'
 
 export const moduleContent = {
   'dovus-sporlari': dovus,
@@ -20,4 +21,5 @@ export const moduleContent = {
   'ates-ve-mutfak': mutfak,
   'kondisyon-ve-ilk-yardim': kondisyon,
   'mentalite-ve-liderlik': mentalite,
+  'uyusturucu-ve-bagimlilik': uyusturucu,
 }

@@ -242,6 +242,26 @@ export const modules = [
     ],
     tags: ['stoacılık', 'Marcus Aurelius', 'Seneca', 'Epiktetos', 'öfke', 'liderlik', 'kriz'],
   },
+  {
+    id: 'uyusturucu-ve-bagimlilik',
+    index: '13',
+    title: 'Uyuşturucu ve Bağımlılık',
+    subtitle: 'Doğru Bilgi',
+    tagline: 'Tanı, risk, tedavi ve iyileşme.',
+    image: '',
+    description:
+      'Türkiye’de kullanılan maddeler, nasıl anlaşıldığı, bağımlılığın nasıl geliştiği, acil durumlar, yasal boyut ve tedavi yolları. Korkutmadan, suçlamadan, kanıta dayalı.',
+    icon: 'HeartPulse',
+    accent: '#8e9bb5',
+    category: 'zihin',
+    path: '/uyusturucu-ve-bagimlilik',
+    stats: [
+      ['158', 'bölüm'],
+      ['50.000', 'kelime'],
+      ['2', 'acil hat'],
+    ],
+    tags: ['uyuşturucu', 'bağımlılık', 'esrar', 'bonzai', 'eroin', 'kokain', 'tedavi', 'AMATEM', 'yoksunluk'],
+  },
 ]
 
 export const moduleById = Object.fromEntries(modules.map((m) => [m.id, m]))

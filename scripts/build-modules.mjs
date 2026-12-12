@@ -25,6 +25,7 @@ const SITES = [
   'ates-ve-mutfak',
   'kondisyon-ve-ilk-yardim',
   'mentalite-ve-liderlik',
+  'uyusturucu-ve-bagimlilik',
 ]
 
 // GitHub Pages alt dizininde görsel/bağlantı yolları mutlak olmalı.
