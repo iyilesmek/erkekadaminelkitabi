@@ -1,0 +1,313 @@
+export const sohbetParts3 = [
+  {
+    id: 'soru-sanati',
+    title: 'Soru Sorma Sanatı: Konuşmayı Açan Anahtar',
+    kicker: 'Soru · Merak · Derinlik',
+    intro:
+      'İyi soru, cevap kadar değerlidir. Çünkü iyi soru, karşı tarafın kendini anlatmasına alan açar.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Soru sormak, sohbetin motorudur. Ancak her soru aynı işi görmez. Bazı sorular sohbeti açar, bazıları kapatır. Bazıları merak gösterir, bazıları sorgu gibi hissettirir. Bu yüzden soru sormak, bir teknik meselesidir. Ve bu teknik, öğrenilebilir.',
+          'İyi sorunun ilk özelliği, açık olmasıdır. “İyi misin?” kapalı bir sorudur; “nasılsın, neler yapıyorsun?” açık bir sorudur. Açık soru, tek kelimelik cevap yerine bir hikâye davet eder. Ve hikâye, sohbeti başlatır.',
+          'İkinci özellik, samimiyettir. Ezberlenmiş bir soru, karşı tarafta bir “anket” hissi yaratır. Gerçek merak, seste ve gözde hissedilir. Soruyu sorarken cevabı gerçekten merak etmek gerekir. Yoksa soru, bir formaliteye dönüşür.',
+          'Üçüncü özellik, özgüllüktür. “Tatilin nasıldı?” yerine “tatilde en çok neyi sevdin?” daha iyi bir sorudur. Özgül soru, düşünmeye ve hatırlamaya davet eder. Ve bu, sohbeti derinleştirir.',
+          'Dördüncü özellik, güvenli olmasıdır. İlk tanışmada siyaset, din, maaş veya özel hayat gibi hassas konulara girmek risklidir. Güvenli sorular, karşı tarafı rahatsız etmez. Ve güven inşa edildikçe, konular derinleşebilir.',
+          'Beşinci özellik, takip sorusudur. Bir cevabı duyduktan sonra “neden?”, “nasıl?”, “sonra ne oldu?” diye sormak. Takip sorusu, ilgi gösterir ve konuşmayı sürdürür. Ve bu, en güçlü sohbet aracıdır.',
+          'Soru sormak, bir “sorgu” değildir. Ardı ardına soru sormak, karşı tarafı bir röportajda gibi hissettirir. Her sorudan sonra kendi deneyiminizi de paylaşmak gerekir. Bu, karşılıklılığı korur. Ve bu, bir dengedir.',
+          'Soru sormak, bir “bilgi toplama” değildir. Amaç, bilgi almak değil, bağ kurmaktır. Bu yüzden sorular, bir dosya doldurur gibi değil, bir sohbet gibi sorulmalıdır. Ve bu, bir farkındalıktır.',
+          'Soru sormak, bir “cesaret” meselesidir. Bazen derin bir soru, karşı tarafı incitebilir. Ancak doğru zamanda ve doğru tonda sorulduğunda, derinlik yaratır. Ve bu, bir dengedir.',
+          'Soru sormak, bir “dinleme” meselesidir. Sorunun değeri, cevabın dinlenmesiyle ortaya çıkar. Cevabı dinlemeden yeni bir soru sormak, soruyu anlamsız kılar. Ve bu, bir saygıdır.',
+          'Soru sormak, bir “zaman” meselesidir. Doğru soru, doğru anda. Karşı taraf yorgunsa, ağır bir soru yanlış olabilir. Ve bu, bir empatidir. Zamanlama, sorunun etkisini belirler.',
+          'Soru sormak, bir “merak” meselesidir. Merak, sorunun yakıtıdır. Merak olmadan soru, mekanik olur. Ve bu, bir gerçektir. Merak, sohbeti canlı tutar.',
+          'Soru sormak, bir “alışkanlık” meselesidir. Zamanla, iyi sorular doğal hâle gelir. Ve bu, bir gelişimdir. Pratik, soru sormayı kolaylaştırır.',
+          'Sonuçta soru sorma sanatı, açık, samimi ve özgül sorular sormaktır. Takip soruları ve karşılıklılık, bu sanatın temelidir. Ve iyi soru, sohbetin kapısını açar.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Soru türleri',
+        columns: [
+          { key: 'tur', label: 'Tür' },
+          { key: 'ornek', label: 'Örnek' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { tur: 'Açık', ornek: '“Neler yapıyorsun?”', etki: 'Hikâye' },
+          { tur: 'Kapalı', ornek: '“İyi misin?”', etki: 'Kısa cevap' },
+          { tur: 'Özgül', ornek: '“En çok neyi sevdin?”', etki: 'Derinlik' },
+          { tur: 'Takip', ornek: '“Sonra ne oldu?”', etki: 'Sürdürme' },
+          { tur: 'Güvenli', ornek: '“Buraya nasıl geldin?”', etki: 'Rahatlık' },
+        ],
+        note: 'İyi soru açık, samimi ve özgüldür; takip soruları sohbeti sürdürür.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'Takip sorusu',
+        body: 'Bir cevabı duyduğunuzda “sonra ne oldu?” veya “nasıl hissettin?” diye sorun. Bu basit takip, sohbeti anında derinleştirir.',
+      },
+    ],
+  },
+
+  {
+    id: 'acik-uclu-soru',
+    title: 'Açık Uçlu Sorular: Konuşmayı Açmak',
+    kicker: 'Açık · Kapalı · Davet',
+    intro:
+      'Kapalı soru cevap ister; açık soru hikâye ister. Ve sohbet, hikâyeyle büyür.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Açık uçlu soru, tek kelimeyle cevaplanamayan sorudur. “Evet” veya “hayır” ile kapanmaz; bir anlatı, bir düşünce veya bir duygu davet eder. Ve bu, sohbetin en güçlü aracıdır. Ancak çoğu erkek, farkında olmadan kapalı sorular sorar.',
+          'Kapalı soru, bilgi almak için iyidir; ama sohbet için zayıftır. “İşe gidiyor musun?” sorusuna “evet” cevabı gelir ve konuşma biter. Oysa “işin nasıl gidiyor, neler yapıyorsun?” sorusu, bir kapı açar. Ve bu, bir farktır.',
+          'Açık sorunun ilk türü, deneyim sorusudur. “Bu hafta neler yaptın?”, “en son neye güldün?” Ve bu, bir hikâyedir. Deneyim soruları, karşı tarafın hayatına girer. Ve bu, bir yakınlıktır.',
+          'İkinci tür, duygu sorusudur. “Bu seni nasıl hissettirdi?”, “o an ne düşündün?” Ve bu, bir empatidir. Duygu soruları, yüzeyin altına iner. Ve bu, bir derinliktir.',
+          'Üçüncü tür, görüş sorusudur. “Bu konuda ne düşünüyorsun?”, “sence neden böyle?” Ve bu, bir fikirdir. Görüş soruları, karşı tarafın zihnine girer. Ve bu, bir saygıdır.',
+          'Dördüncü tür, hayal sorusudur. “Bir yıl iznin olsa ne yapardın?”, “hangi şehirde yaşamak isterdin?” Ve bu, bir hayaldir. Hayal soruları, sohbeti hafifletir ve eğlendirir.',
+          'Açık sorular, bir “sorgu” değildir. Art arda açık soru sormak da yorucu olabilir. Ve bu, bir dengedir. Her sorudan sonra kendi cevabınızı da paylaşmak gerekir.',
+          'Açık sorular, bir “yönlendirme” değildir. “Kötü bir gün değil mi?” gibi sorular, cevabı yönlendirir. Ve bu, bir tuzaktır. Gerçek açık soru, cevabı serbest bırakır.',
+          'Açık sorular, bir “zaman” meselesidir. Derin bir açık soru, doğru anda sorulmalıdır. Ve bu, bir empatidir. Zamanlama, sorunun etkisini belirler.',
+          'Açık sorular, bir “dinleme” meselesidir. Sorunun değeri, cevabın dinlenmesiyle ortaya çıkar. Ve bu, bir saygıdır. Dinlenmeyen cevap, kaybolur.',
+          'Açık sorular, bir “cesaret” meselesidir. Bazen açık soru, karşı tarafı incitebilir. Ancak doğru tonda ve doğru zamanda, derinlik yaratır. Ve bu, bir dengedir.',
+          'Açık sorular, bir “pratik” meselesidir. Zamanla, doğal hâle gelir. Ve bu, bir gelişimdir. Her sohbet, bir pratiktir.',
+          'Açık sorular, bir “bağ” meselesidir. Kendini anlatan kişi, daha çok güvenir. Ve bu, bir kazançtır. Açık soru, bağı güçlendirir.',
+          'Sonuçta açık uçlu sorular, konuşmayı açan anahtardır. Deneyim, duygu ve görüş soruları, sohbeti derinleştirir. Ve açık soru, hikâye davet eder.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Açık soru türleri',
+        columns: [
+          { key: 'tur', label: 'Tür' },
+          { key: 'ornek', label: 'Örnek' },
+          { key: 'katman', label: 'Katman' },
+        ],
+        rows: [
+          { tur: 'Deneyim', ornek: '“Ne yaptın?”', katman: 'Hikâye' },
+          { tur: 'Duygu', ornek: '“Nasıl hissettin?”', katman: 'Duygu' },
+          { tur: 'Görüş', ornek: '“Ne düşünüyorsun?”', katman: 'Zihin' },
+          { tur: 'Hayal', ornek: '“Ne yapardın?”', katman: 'Hayal' },
+          { tur: 'Takip', ornek: '“Sonra?”', katman: 'Akış' },
+        ],
+        note: 'Açık soru tek kelimeyle kapanmaz; hikâye, duygu veya görüş davet eder.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Kapalıyı aç',
+        body: 'Sorunuz “evet/hayır” ile cevaplanıyorsa, onu “nasıl” veya “ne” ile başlayacak şekilde değiştirin.',
+      },
+    ],
+  },
+
+  {
+    id: 'hikaye-anlatma',
+    title: 'Hikâye Anlatma: Akılda Kalan',
+    kicker: 'Sahne · Gerilim · Nokta',
+    intro:
+      'İnsanlar bilgiyi unutur, hikâyeyi hatırlar. Ve iyi anlatılan bir hikâye, sohbetin en güçlü hatırasıdır.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Hikâye anlatmak, bir deneyimi canlı ve ilgi çekici biçimde paylaşmaktır. Ancak çoğu erkek, hikâye anlatmayı “olayları sıralamak” sanır. Oysa hikâye, bir sahne, bir gerilim ve bir nokta ister. Ve bu, bir tekniktir.',
+          'İyi hikâyenin ilk unsuru, sahnedir. Hikâye, bir yerde ve bir zamanda geçmelidir. “Geçen yıl bir kafede” gibi. Ve bu, bir görüntüdür. Sahne, dinleyicinin zihninde bir film açar.',
+          'İkinci unsur, karakterdir. Hikâyede bir kişi olmalıdır. Siz veya başkası. Ve bu, bir bağdır. Dinleyici, karakterle özdeşleşir.',
+          'Üçüncü unsur, gerilimdir. Bir sorun, bir belirsizlik, bir beklenti. Ve bu, bir meraktır. Gerilim olmadan hikâye, düz bir anlatı olur. Ve dinleyici sıkılır.',
+          'Dördüncü unsur, dönüm noktasıdır. Bir şey değişir. Bir karar, bir sürpriz, bir sonuç. Ve bu, bir tatmindir. Dönüm noktası, hikâyeyi anlamlı kılar.',
+          'Beşinci unsur, noktadır. Hikâyenin bir mesajı, bir dersi veya bir duygusu olmalıdır. Ve bu, bir anlamdır. Nokta olmadan hikâye, havada kalır.',
+          'Hikâye anlatmak, bir “monolog” değildir. Hikâye, dinleyiciyle birlikte yaşanır. Tepkileri okumak, kısa tutmak ve etkileşim kurmak gerekir. Ve bu, bir dengedir.',
+          'Hikâye anlatmak, bir “abartı” değildir. Abartılı hikâyeler, kısa vadede eğlendirir; uzun vadede güveni yıkar. Ve bu, bir tuzaktır. Gerçek hikâye, daha etkilidir.',
+          'Hikâye anlatmak, bir “süre” meselesidir. Kısa hikâye, uzun hikâyeden iyidir. Ve bu, bir kuraldır. Dinleyici, kısa ve öz hikâyeyi hatırlar.',
+          'Hikâye anlatmak, bir “detay” meselesidir. Bir koku, bir ses, bir renk. Ve bu, bir canlılıktır. Detay, hikâyeyi gerçek kılar.',
+          'Hikâye anlatmak, bir “cesaret” meselesidir. Kendi deneyiminizi paylaşmak, kırılganlık ister. Ve bu, bir güvendir. Paylaşılan hikâye, bağ kurar.',
+          'Hikâye anlatmak, bir “pratik” meselesidir. Zamanla, anlatım güçlenir. Ve bu, bir gelişimdir. Her hikâye, bir pratiktir.',
+          'Hikâye anlatmak, bir “bağ” meselesidir. Ortak hikâyeler, insanları birleştirir. Ve bu, bir kazançtır. Hikâye, sohbetin hatırasıdır.',
+          'Sonuçta hikâye anlatma, akılda kalmaktır. Sahne, gerilim ve nokta, temel unsurlardır. Ve iyi hikâye, sohbeti unutulmaz kılar.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Hikâye yapısı',
+        columns: [
+          { key: 'unsur', label: 'Unsur' },
+          { key: 'islev', label: 'İşlev' },
+          { key: 'ornek', label: 'Örnek' },
+        ],
+        rows: [
+          { unsur: 'Sahne', islev: 'Görüntü', ornek: '“Bir kafede”' },
+          { unsur: 'Karakter', islev: 'Bağ', ornek: '“Bir adam”' },
+          { unsur: 'Gerilim', islev: 'Merak', ornek: '“Bir sorun”' },
+          { unsur: 'Dönüm', islev: 'Sürpriz', ornek: '“Sonra...”' },
+          { unsur: 'Nokta', islev: 'Anlam', ornek: '“Ders”' },
+        ],
+        note: 'Hikâye sahne, gerilim ve nokta ister; kısa ve detaylı hikâye akılda kalır.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'Kısa tut',
+        body: 'Hikâyeyi bir dakikada anlatacak şekilde kısaltın. Uzun hikâye değil, iyi anlatılmış kısa hikâye hatırlanır.',
+      },
+    ],
+  },
+
+  {
+    id: 'sohbet-ilerletme',
+    title: 'Sohbet İlerletme: Konu Zincirleri',
+    kicker: 'Zincir · Geçiş · Akış',
+    intro:
+      'Sohbet, tek bir konuda kalmaz; konular birbirine bağlanır. Ve bu zincir, sohbeti akıcı kılar.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Sohbeti ilerletmek, bir konudan diğerine doğal geçiş yapmaktır. Ancak çoğu erkek, bir konu bitince “ne konuşacağız” diye donar. Oysa sohbet, konu zincirleriyle ilerler. Her cevap, bir sonraki konunun tohumunu taşır.',
+          'Konu zincirinin ilk halkası, cevaptır. Karşı tarafın cevabındaki bir kelime, bir detay veya bir duygu, yeni bir konu açar. “İşten yorgun geldim” cevabı, “işin en zor kısmı ne?” sorusuna köprü olur. Ve bu, bir bağdır.',
+          'İkinci halka, çağrışımdır. Bir konu, başka bir konuyu hatırlatır. “Bu bana şunu hatırlattı” demek, doğal bir geçiştir. Ve bu, bir akıştır. Çağrışım, sohbeti zenginleştirir.',
+          'Üçüncü halka, deneyimdir. Kendi deneyiminizi paylaşmak, yeni bir konu açar. “Ben de benzer bir şey yaşadım” demek. Ve bu, bir paylaşımdır. Deneyim, karşılıklılığı artırır.',
+          'Dördüncü halka, sorudur. Bir konuyu kapatmadan, yeni bir soruyla ilerlemek. Ve bu, bir yönlendirmedir. Soru, sohbeti canlı tutar.',
+          'Beşinci halka, zamandır. Konuyu değiştirmek için doğru anı beklemek. Ve bu, bir empatidir. Yanlış anda değişen konu, karşı tarafı incitebilir.',
+          'Sohbet ilerletmek, bir “gündem” değildir. Katı bir gündem, sohbeti öldürür. Ve bu, bir tuzaktır. Akışa izin vermek, sohbeti canlı tutar.',
+          'Sohbet ilerletmek, bir “kontrol” değildir. Her konuyu siz yönetmek zorunda değilsiniz. Ve bu, bir rahatlamadır. Karşı taraf da konu açabilir.',
+          'Sohbet ilerletmek, bir “dinleme” meselesidir. Konu zinciri, dinlemeyle kurulur. Cevabı duymadan yeni konu açmak, zinciri koparır. Ve bu, bir saygıdır.',
+          'Sohbet ilerletmek, bir “cesaret” meselesidir. Yeni bir konu açmak, risk ister. Karşı taraf ilgisiz olabilir. Ve bu, normaldir. Denemek, sohbeti sürdürür.',
+          'Sohbet ilerletmek, bir “pratik” meselesidir. Zamanla, geçişler doğallaşır. Ve bu, bir gelişimdir. Her sohbet, bir pratiktir.',
+          'Sohbet ilerletmek, bir “esneklik” meselesidir. Bazen konu değişir, bazen derinleşir. Ve bu, bir dengedir. Esneklik, akışı korur.',
+          'Sohbet ilerletmek, bir “bağ” meselesidir. Konu zinciri, iki insanı birbirine bağlar. Ve bu, bir kazançtır. Zincir, sohbetin omurgasıdır.',
+          'Sonuçta sohbet ilerletme, konu zincirleridir. Cevap, çağrışım ve deneyim, temel halkalardır. Ve dinleme, zinciri ayakta tutar.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Konu zinciri',
+        columns: [
+          { key: 'halka', label: 'Halka' },
+          { key: 'eylem', label: 'Eylem' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { halka: 'Cevap', eylem: 'Detayı yakala', etki: 'Köprü' },
+          { halka: 'Çağrışım', eylem: '“Şunu hatırlattı”', etki: 'Akış' },
+          { halka: 'Deneyim', eylem: '“Ben de...”', etki: 'Paylaşım' },
+          { halka: 'Soru', eylem: 'Yeni soru', etki: 'Yön' },
+          { halka: 'Zaman', eylem: 'Doğru an', etki: 'Empati' },
+        ],
+        note: 'Sohbet konu zincirleriyle ilerler; cevaptaki detay bir sonraki konunun tohumudur.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Detayı yakala',
+        body: 'Karşı tarafın cevabındaki küçük bir detayı yakalayıp ona dönün. “Az önce şunu söylemiştin...” demek, konu zincirini güçlendirir.',
+      },
+    ],
+  },
+
+  {
+    id: 'konu-bulma',
+    title: 'Konu Bulma: Ortak Zemin',
+    kicker: 'Ortak · Gözlem · Merak',
+    intro:
+      'Konu, havadan gelmez; gözlemden ve ortak zeminden doğar. Ve ortak zemin, her yerde vardır.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          '“Konuşacak konu bulamıyorum” cümlesi, birçok erkeğin ortak şikâyetidir. Ancak konu, hazır bir liste değildir. Konu, gözlemden, ortak zeminden ve meraktan doğar. Ve bu, bir beceridir.',
+          'Konu bulmanın ilk kaynağı, ortak zemindir. Aynı ortam, aynı etkinlik, aynı şehir, aynı hava. Ve bu, bir köprüdür. Ortak zemin, doğal bir konu açar.',
+          'İkinci kaynak, gözlemdir. Karşı tarafın kıyafeti, kitabı, telefonu, tavrı. Ve bu, bir ipucudur. Gözlem, samimi olduğunda konu olur.',
+          'Üçüncü kaynak, meraktır. Karşı tarafın hayatı, işi, hobileri, görüşleri. Ve bu, bir ilgidir. Merak, sonsuz bir konu kaynağıdır.',
+          'Dördüncü kaynak, deneyimdir. Kendi hayatınızdan bir an, bir hikâye, bir düşünce. Ve bu, bir paylaşımdır. Paylaşım, karşı tarafı da açar.',
+          'Beşinci kaynak, günceldir. Haberler, mevsim, şehirde olanlar. Ancak güncel konular, hassas olabilir. Ve bu, bir dikkat gerektirir.',
+          'Konu bulmak, bir “bilgi yarışması” değildir. Her konuda uzman olmak gerekmez. Ve bu, bir rahatlamadır. Sormak, öğrenmek yeterlidir.',
+          'Konu bulmak, bir “hazırlık” meselesidir. Birkaç hazır konu, sohbeti kolaylaştırır. Ve bu, bir pratiktir. Hazırlık, güven verir.',
+          'Konu bulmak, bir “empati” meselesidir. Karşı tarafın ilgi alanlarına göre konu seçmek. Ve bu, bir saygıdır. Uygun konu, karşı tarafı açar.',
+          'Konu bulmak, bir “cesaret” meselesidir. Yeni bir konu açmak, risk ister. Ve bu, normaldir. Denemek, konuyu bulur.',
+          'Konu bulmak, bir “esneklik” meselesidir. Bir konu tutmazsa, başka bir konuya geçmek. Ve bu, bir akıştır. Esneklik, sohbeti sürdürür.',
+          'Konu bulmak, bir “dinleme” meselesidir. Karşı tarafın söyledikleri, yeni konular açar. Ve bu, bir kaynaktır. Dinleme, konu üretir.',
+          'Konu bulmak, bir “pratik” meselesidir. Zamanla, konu bulmak kolaylaşır. Ve bu, bir gelişimdir. Her sohbet, bir pratiktir.',
+          'Sonuçta konu bulma, ortak zemin ve meraktır. Ortak, gözlem ve deneyim, temel kaynaklardır. Ve konu, her yerde vardır.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Konu kaynakları',
+        columns: [
+          { key: 'kaynak', label: 'Kaynak' },
+          { key: 'ornek', label: 'Örnek' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { kaynak: 'Ortak zemin', ornek: 'Aynı etkinlik', etki: 'Köprü' },
+          { kaynak: 'Gözlem', ornek: 'Kitap, kıyafet', etki: 'İpucu' },
+          { kaynak: 'Merak', ornek: 'Hobi, iş', etki: 'İlgi' },
+          { kaynak: 'Deneyim', ornek: 'Kendi hikâye', etki: 'Paylaşım' },
+          { kaynak: 'Güncel', ornek: 'Mevsim, şehir', etki: 'Dikkat' },
+        ],
+        note: 'Konu havadan gelmez; ortak zemin, gözlem ve merak konuyu üretir.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'Üç hazır konu',
+        body: 'Her sohbet için üç hazır konu düşünün: bir gözlem, bir soru, bir kendi deneyiminiz. Bu, donmayı önler.',
+      },
+    ],
+  },
+
+  {
+    id: 'sessizlik-yonetimi',
+    title: 'Sessizlik: Boşluk Değil Alan',
+    kicker: 'Sessizlik · Nefes · Rahatlık',
+    intro:
+      'Sessizlik, sohbetin düşmanı değildir. Panik yapılmadığında, sessizlik bir alan açar.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Sessizlik, birçok erkek için en büyük korkudur. Üç saniyelik bir boşluk, bir “başarısızlık” gibi hissedilir. Ancak sessizlik, sohbetin düşmanı değildir. Doğru kullanıldığında, bir alan açar. Ve bu, bir beceridir.',
+          'Sessizliğin ilk gerçeği, doğallığıdır. Her sohbette sessizlik olur. Nefes almak, düşünmek, hissetmek için. Ve bu, bir gerekliliktir. Sessizlik, insanîdir.',
+          'İkinci gerçek, kısalığıdır. Çoğu sessizlik, saniyeler sürer. Ancak zihin, onu dakikalar gibi hisseder. Ve bu, bir yanılsamadır. Sessizlik, göründüğünden kısadır.',
+          'Üçüncü gerçek, paylaşılan sessizliktir. Karşı taraf da sessizdir. İki insan, aynı anda “ne söyleyeceğim” diye düşünür. Ve bu, bir ortaklıktır. Sessizlik, yalnız değildir.',
+          'Sessizliği yönetmenin ilk yolu, kabuldür. Sessizliği doldurmaya çalışmamak. Ve bu, bir rahatlamadır. Kabul, panik yaratmaz.',
+          'İkinci yol, nefestir. Sessizlikte yavaş nefes almak. Ve bu, bir sakinliktir. Nefes, kaygıyı azaltır.',
+          'Üçüncü yol, gözlemdir. Sessizlikte karşı tarafı gözlemlemek. Ve bu, bir farkındalıktır. Gözlem, yeni bir konu açar.',
+          'Dördüncü yol, sorudur. Sessizliği bir soruyla açmak. Ve bu, bir köprüdür. Soru, sessizliği aşar.',
+          'Beşinci yol, dürüstlüktür. “Bir an ne söyleyeceğimi düşündüm” demek. Ve bu, bir samimiyettir. Dürüstlük, gerginliği azaltır.',
+          'Sessizlik, bir “başarısızlık” değildir. Sessizlik, bir boşluk değil, bir alandır. Ve bu, bir bakış açısıdır. Bakış açısı, deneyimi değiştirir.',
+          'Sessizlik, bir “kontrol” meselesi değildir. Her saniyeyi doldurmak zorunda değilsiniz. Ve bu, bir özgürlüktür. Kontrol, gerginlik yaratır.',
+          'Sessizlik, bir “güven” meselesidir. Sessizlikte rahat olmak, güven gösterir. Ve bu, bir olgunluktur. Güven, bağı güçlendirir.',
+          'Sessizlik, bir “pratik” meselesidir. Zamanla, sessizlikle rahat etmek kolaylaşır. Ve bu, bir gelişimdir. Her sohbet, bir pratiktir.',
+          'Sonuçta sessizlik, boşluk değil alandır. Kabul, nefes ve dürüstlük, temel yollardır. Ve sessizlikle barışan erkek, sohbetten daha çok keyif alır.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Sessizlik yolları',
+        columns: [
+          { key: 'yol', label: 'Yol' },
+          { key: 'eylem', label: 'Eylem' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { yol: 'Kabul', eylem: 'Doldurmama', etki: 'Rahatlama' },
+          { yol: 'Nefes', eylem: 'Yavaş nefes', etki: 'Sakinlik' },
+          { yol: 'Gözlem', eylem: 'Karşı taraf', etki: 'Konu' },
+          { yol: 'Soru', eylem: 'Açık soru', etki: 'Köprü' },
+          { yol: 'Dürüstlük', eylem: '“Düşünüyordum”', etki: 'Samimiyet' },
+        ],
+        note: 'Sessizlik boşluk değil alandır; kabul ve dürüstlük gerginliği azaltır.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Üç saniye',
+        body: 'Sessizlik üç saniyeyi geçtiğinde panik yapmayın. Karşı taraf da düşünüyordur. Nefes alın ve devam edin.',
+      },
+    ],
+  },
+]

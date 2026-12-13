@@ -282,6 +282,26 @@ export const modules = [
     ],
     tags: ['eril enerji', 'maskülanite', 'toksik erkeklik', 'erkeklik', 'babalık', 'öfke', 'duygusal olgunluk'],
   },
+  {
+    id: 'sohbet-ve-iletisim',
+    index: '15',
+    title: 'Sohbet Sanatı',
+    subtitle: 'Akıcı ve Eğlenceli',
+    tagline: 'Aç, ilerlet, bitir; herkesle konuş.',
+    image: '',
+    description:
+      'Sohbet açmak, ilerletmek ve bitirmek; erkek arkadaşlarla, kadınlarla, büyüklerle ve küçüklerle konuşmak. Akıcılık, hazır cevaplılık, mizah ve eğlenceli olmak üzerine pratik rehber.',
+    icon: 'MessageCircle',
+    accent: '#8fb3c9',
+    category: 'zihin',
+    path: '/sohbet-ve-iletisim',
+    stats: [
+      ['86', 'bölüm'],
+      ['55.000', 'kelime'],
+      ['4', 'ortam'],
+    ],
+    tags: ['sohbet', 'iletişim', 'muhabbet', 'hazır cevap', 'mizah', 'flört', 'networking'],
+  },
 ]
 
 export const moduleById = Object.fromEntries(modules.map((m) => [m.id, m]))

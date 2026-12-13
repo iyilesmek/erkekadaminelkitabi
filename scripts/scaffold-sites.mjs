@@ -27,6 +27,7 @@ const CONTENT_DIR = {
   'mentalite-ve-liderlik': 'mentalite',
   'uyusturucu-ve-bagimlilik': 'uyusturucu',
   'eril-enerji-ve-maskulanite': 'eril',
+  'sohbet-ve-iletisim': 'sohbet',
 }
 
 const escapeAttr = (v) =>

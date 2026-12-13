@@ -10,6 +10,7 @@ import kondisyon from './deep/kondisyon/index.js'
 import mentalite from './deep/mentalite/index.js'
 import uyusturucu from './deep/uyusturucu/index.js'
 import eril from './deep/eril/index.js'
+import sohbet from './deep/sohbet/index.js'
 
 export const moduleContent = {
   'dovus-sporlari': dovus,
@@ -24,4 +25,5 @@ export const moduleContent = {
   'mentalite-ve-liderlik': mentalite,
   'uyusturucu-ve-bagimlilik': uyusturucu,
   'eril-enerji-ve-maskulanite': eril,
+  'sohbet-ve-iletisim': sohbet,
 }

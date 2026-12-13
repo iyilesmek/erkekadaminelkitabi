@@ -1,0 +1,313 @@
+export const sohbetParts4 = [
+  {
+    id: 'mizah-temel',
+    title: 'Mizah: Güldürmek ve Gülebilmek',
+    kicker: 'Espri · Zamanlama · Sıcaklık',
+    intro:
+      'Mizah, sohbetin ısıtıcısıdır. Ama mizah, espri ezberlemek değil, birlikte gülmektir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Mizah, sohbetin en güçlü ısıtıcısıdır. Ancak mizah, espri ezberlemek veya sürekli şaka yapmak değildir. Mizah, birlikte gülmektir. Ve bu, bir bağdır. Gülüşülen kişi, hatırlanan kişidir.',
+          'Mizahın ilk unsuru, gözlemdir. Gündelik hayattaki absürtlükleri fark etmek. Kuyruktaki tuhaf durum, trafikteki komik an, iş yerindeki küçük kaos. Ve bu, bir malzemedir. Gözlem, mizahın hammaddesidir.',
+          'İkinci unsur, abartıdır. Küçük bir olayı büyütmek, komik bir etki yaratır. Ancak abartı, karşı tarafı küçümsememelidir. Ve bu, bir dengedir. Abartı, kendine veya duruma yönelik olmalıdır.',
+          'Üçüncü unsur, zamanlamadır. Aynı espri, doğru anda söylendiğinde güldürür; yanlış anda söylendiğinde rahatsız eder. Ve bu, bir farkındalıktır. Zamanlama, mizahın kalbidir.',
+          'Dördüncü unsur, kısalıktır. İyi espri, kısa ve nettir. Uzun açıklamalar, esprinin etkisini öldürür. Ve bu, bir kuraldır. Kısa espri, daha güçlüdür.',
+          'Beşinci unsur, kendine gülmektir. Kendi hatalarınızla veya tuhaflıklarınızla gülmek, hem samimiyet hem güven gösterir. Ve bu, bir olgunluktur. Kendine gülen erkek, güvenli bir erkektir.',
+          'Mizah, bir “performans” değildir. Sürekli komik olmak zorunda değilsiniz. Ve bu, bir rahatlamadır. Bazen sadece gülümsemek, yeterlidir.',
+          'Mizah, bir “silah” değildir. Karşı tarafı küçültmek için espri yapmak, mizah değil, zorbalıktır. Ve bu, bir sınırdır. Mizah, birleştirir; zorbalık, böler.',
+          'Mizah, bir “kültür” meselesidir. Her kültürün mizah anlayışı farklıdır. Ve bu, bir bilgidir. Kültür, yanlış anlamaları önler.',
+          'Mizah, bir “dinleme” meselesidir. Karşı tarafın mizahına gülmek, onu onaylamaktır. Ve bu, bir bağdır. Gülmek, en kolay onaydır.',
+          'Mizah, bir “cesaret” meselesidir. Espri yapmak, risk ister. Tutmazsa, kimse ölmez. Ve bu, bir rahatlamadır. Denemek, mizahı geliştirir.',
+          'Mizah, bir “pratik” meselesidir. Zamanla, mizah anlayışı keskinleşir. Ve bu, bir gelişimdir. Her sohbet, bir pratiktir.',
+          'Mizah, bir “bağ” meselesidir. Birlikte gülmek, insanları yaklaştırır. Ve bu, bir kazançtır. Mizah, sohbetin yapıştırıcısıdır.',
+          'Sonuçta mizah, güldürmek ve gülebilmektir. Gözlem, zamanlama ve kendine gülme, temel unsurlardır. Ve mizah, sohbeti sıcak kılar.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Mizah unsurları',
+        columns: [
+          { key: 'unsur', label: 'Unsur' },
+          { key: 'uygulama', label: 'Uygulama' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { unsur: 'Gözlem', uygulama: 'Gündelik absürtlük', etki: 'Malzeme' },
+          { unsur: 'Abartı', uygulama: 'Küçük olayı büyüt', etki: 'Komik etki' },
+          { unsur: 'Zamanlama', uygulama: 'Doğru an', etki: 'Güldürü' },
+          { unsur: 'Kısalık', uygulama: 'Kısa espri', etki: 'Etki' },
+          { unsur: 'Kendine gülme', uygulama: 'Kendi hata', etki: 'Güven' },
+        ],
+        note: 'Mizah espri ezberlemek değil birlikte gülmektir; gözlem ve zamanlama belirleyicidir.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'Kendine gül',
+        body: 'Kendi hatalarınıza gülmek, hem samimiyet hem güven gösterir. Kendine gülen erkek, çevresine de rahatlık verir.',
+      },
+    ],
+  },
+
+  {
+    id: 'hazir-cevap',
+    title: 'Hazır Cevaplılık: Zihin Esnekliği',
+    kicker: 'Hız · Esneklik · Sakinlik',
+    intro:
+      'Hazır cevaplılık, hızlı konuşmak değil, zihnin esnek kalmasıdır. Ve esneklik, sakinlikten gelir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Hazır cevaplılık, bir duruma veya soruya hızlı ve uygun bir cevap verebilme becerisidir. Ancak hazır cevaplılık, hızlı konuşmak değildir. Zihnin esnek kalmasıdır. Ve esneklik, sakinlikten gelir. Bu, bir beceridir.',
+          'Hazır cevaplılığın ilk düşmanı, paniktir. Panik, zihni dondurur. Ve donan zihin, cevap üretemez. Bu yüzden ilk adım, sakinleşmektir. Nefes, sakinliği getirir. Ve bu, bir temeldir.',
+          'İkinci düşman, mükemmelliyetçiliktir. “En iyi cevabı vermeliyim” düşüncesi, cevabı geciktirir. Ve bu, bir tuzaktır. İyi bir cevap, mükemmel cevaptan değerlidir.',
+          'Hazır cevaplılığın ilk tekniği, oyalamadır. “İyi soru, bir düşüneyim” demek, zaman kazandırır. Ve bu, bir nezakettir. Oyalamak, panikten kaçınmaktır.',
+          'İkinci teknik, soruyu tekrarlamaktır. “Yani bana şunu mu soruyorsun?” demek, hem zaman kazandırır hem anlamayı doğrular. Ve bu, bir empatidir.',
+          'Üçüncü teknik, dürüstlüktür. “Bilmiyorum, ama öğrenmek isterim” demek. Ve bu, bir güvendir. Bilmemek, zayıflık değildir; uydurmak zayıflıktır.',
+          'Dördüncü teknik, mizahtır. Zor bir soruya hafif bir espriyle cevap vermek. Ve bu, bir esnekliktir. Mizah, gerginliği azaltır.',
+          'Beşinci teknik, hazırlıktır. Sık karşılaşılan sorulara önceden düşünmek. Ve bu, bir pratiktir. Hazırlık, hız kazandırır.',
+          'Hazır cevaplılık, bir “bilgi” meselesidir. Genel kültür, güncel konular, ilgi alanları. Ve bu, bir birikimdir. Birikim, cevap üretir.',
+          'Hazır cevaplılık, bir “dinleme” meselesidir. Soruyu doğru duymak, doğru cevabın başlangıcıdır. Ve bu, bir saygıdır. Yanlış duyulan soru, yanlış cevap üretir.',
+          'Hazır cevaplılık, bir “cesaret” meselesidir. Yanlış cevap verme riskini göze almak. Ve bu, bir güvendir. Denemek, geliştirir.',
+          'Hazır cevaplılık, bir “pratik” meselesidir. Zamanla, zihin daha hızlı çalışır. Ve bu, bir gelişimdir. Her sohbet, bir pratiktir.',
+          'Hazır cevaplılık, bir “bağ” meselesidir. İyi bir cevap, sohbeti canlandırır. Ve bu, bir kazançtır.',
+          'Sonuçta hazır cevaplılık, zihin esnekliğidir. Sakinlik, dürüstlük ve pratik, temel unsurlardır. Ve esnek zihin, her duruma cevap verebilir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Hazır cevap teknikleri',
+        columns: [
+          { key: 'teknik', label: 'Teknik' },
+          { key: 'ornek', label: 'Örnek' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { teknik: 'Oyalama', ornek: '“Bir düşüneyim”', etki: 'Zaman' },
+          { teknik: 'Tekrar', ornek: '“Şunu mu soruyorsun?”', etki: 'Doğrulama' },
+          { teknik: 'Dürüstlük', ornek: '“Bilmiyorum”', etki: 'Güven' },
+          { teknik: 'Mizah', ornek: '“İyi soru”', etki: 'Esneklik' },
+          { teknik: 'Hazırlık', ornek: 'Önceden düşün', etki: 'Hız' },
+        ],
+        note: 'Hazır cevaplılık hız değil esnekliktir; sakinlik ve dürüstlük zihni açar.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Bilmiyorum demek',
+        body: '“Bilmiyorum, ama öğrenmek isterim” demek zayıflık değil güvendir. Uydurmak, güveni yıkar.',
+      },
+    ],
+  },
+
+  {
+    id: 'mizah-sinirlari',
+    title: 'Mizahın Sınırları: Kırıcı Olmadan',
+    kicker: 'Sınır · Empati · Saygı',
+    intro:
+      'İyi mizah, güldürür; kötü mizah, kırar. Ve aradaki fark, hedef ve niyettir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Mizahın bir sınırı vardır. Ancak bu sınır, mizahı kısıtlamaz; onu güçlendirir. İyi mizah, hedefini iyi seçer. Ve bu, bir empatidir. Empati, mizahı kırıcı olmaktan korur.',
+          'İlk sınır, kişiseldir. Bir kişinin görünüşü, bedeni, ailesi veya travmasıyla dalga geçmek, mizah değil, zorbalıktır. Ve bu, bir ihlaldir. Kişiye yönelik espri, kalıcı iz bırakır.',
+          'İkinci sınır, gruptur. Bir topluluğu, bir inancı veya bir kimliği hedef alan espriler, ayrımcılığa dönüşebilir. Ve bu, bir tehlikedir. Grup esprisi, bireyi yaralar.',
+          'Üçüncü sınır, bağlamdır. Bir cenazede veya ciddi bir anda espri yapmak, yanlış okunur. Ve bu, bir farkındalıktır. Bağlam, mizahın sınırını belirler.',
+          'Dördüncü sınır, zamandır. Bir kişi üzgünken veya hassasken espri yapmak, empati eksikliği gösterir. Ve bu, bir hatadır. Zamanlama, mizahın sınırıdır.',
+          'Beşinci sınır, tekrardır. Aynı kişiye sürekli aynı espriyi yapmak, artık mizah değil, baskıdır. Ve bu, bir sınırdır. Tekrar, mizahı yorar.',
+          'Mizahın sınırı, bir “sansür” değildir. Aksine, mizahı daha zekice kılar. Hedefi doğru seçmek, mizahı güçlendirir. Ve bu, bir olgunluktur.',
+          'Mizahın sınırı, bir “korku” değildir. Korku, mizahı felç eder. Aksine, sınır, mizahı özgürleştirir. Çünkü güvenli bir alanda mizah, daha cesur olur.',
+          'Mizahın sınırı, bir “empati” meselesidir. Karşı tarafın nasıl hissedeceğini düşünmek. Ve bu, bir saygıdır. Empati, mizahı insanileştirir.',
+          'Mizahın sınırı, bir “öz farkındalık” meselesidir. Kendi mizahınızın etkisini görmek. Ve bu, bir olgunluktur. Farkındalık, hatayı önler.',
+          'Mizahın sınırı, bir “özür” meselesidir. Espri tutmazsa veya kırarsa, özür dilemek. Ve bu, bir sorumluluktur. Özür, güveni onarır.',
+          'Mizahın sınırı, bir “pratik” meselesidir. Zamanla, sınırlar netleşir. Ve bu, bir gelişimdir. Her sohbet, bir pratiktir.',
+          'Mizahın sınırı, bir “bağ” meselesidir. Güvenli mizah, bağı güçlendirir. Ve bu, bir kazançtır. Sınır, mizahı güvenli kılar.',
+          'Sonuçta mizahın sınırları, kırıcı olmadan güldürmektir. Kişi, grup, bağlam ve zaman, temel sınırlardır. Ve empati, mizahın rehberidir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Mizah sınırları',
+        columns: [
+          { key: 'sinir', label: 'Sınır' },
+          { key: 'ornek', label: 'Örnek' },
+          { key: 'risk', label: 'Risk' },
+        ],
+        rows: [
+          { sinir: 'Kişisel', ornek: 'Görünüş, aile', risk: 'Zorbalık' },
+          { sinir: 'Grup', ornek: 'İnanç, kimlik', risk: 'Ayrımcılık' },
+          { sinir: 'Bağlam', ornek: 'Cenaze, kriz', risk: 'Yanlış anlama' },
+          { sinir: 'Zaman', ornek: 'Üzgün an', risk: 'Empati eksikliği' },
+          { sinir: 'Tekrar', ornek: 'Aynı kişi', risk: 'Baskı' },
+        ],
+        note: 'İyi mizah hedefini iyi seçer; kişi, grup ve bağlam sınırları empatiyle korunur.',
+      },
+      {
+        type: 'callout',
+        tone: 'warning',
+        title: 'Kırıcı espri',
+        body: 'Bir espri bir kişiyi veya grubu küçültüyorsa, o mizah değil zorbalıktır. Gülmek için birini kırmak gerekmez.',
+      },
+    ],
+  },
+
+  {
+    id: 'sikici-olmamak',
+    title: 'Sıkıcı Olmamak: Monologdan Çıkmak',
+    kicker: 'Monolog · Enerji · Değişim',
+    intro:
+      'Sıkıcılık, konunun değil, anlatımın sorunudur. Ve anlatım, değiştirilebilir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Sıkıcı olmak, birçok erkeğin korkusudur. Ancak sıkıcılık, kişilik değil, anlatım sorunudur. Aynı konu, bir kişiyi sıkarken, başka birini büyüleyebilir. Ve bu, bir tekniktir. Teknik, öğrenilebilir.',
+          'Sıkıcılığın ilk nedeni, monologdur. Tek taraflı anlatım, karşı tarafı bir dinleyici koltuğuna oturtur. Ve bu, bir yüktür. Monolog, sohbeti öldürür.',
+          'İkinci neden, aşırı detaydır. Her ayrıntıyı anlatmak, hikâyeyi yorar. Ve bu, bir tuzaktır. Dinleyici, özü kaybeder. Detay, ölçülü olmalıdır.',
+          'Üçüncü neden, tekrardır. Aynı konuyu, aynı hikâyeyi, aynı düşünceyi tekrarlamak. Ve bu, bir yorgunluktur. Tekrar, ilgiyi azaltır.',
+          'Dördüncü neden, enerji eksikliğidir. Düz bir ses, düz bir yüz, düz bir beden. Ve bu, bir mesajdır. Enerji, ilgiyi besler.',
+          'Beşinci neden, karşılıklılık eksikliğidir. Soru sormamak, ilgi göstermemek. Ve bu, bir kopukluktur. Karşılıklılık, sohbeti canlı tutar.',
+          'Sıkıcı olmamak, bir “performans” değildir. Sürekli eğlendirmek zorunda değilsiniz. Ve bu, bir rahatlamadır. Dengeli bir enerji, yeterlidir.',
+          'Sıkıcı olmamak, bir “değişim” meselesidir. Konu, ton ve tempo değişmeli. Ve bu, bir ritimdir. Değişim, ilgiyi korur.',
+          'Sıkıcı olmamak, bir “kısalık” meselesidir. Az ve öz konuşmak. Ve bu, bir disiplindir. Kısa anlatım, daha etkilidir.',
+          'Sıkıcı olmamak, bir “soru” meselesidir. Karşı tarafı sohbete katmak. Ve bu, bir davettir. Soru, monoloğu kırar.',
+          'Sıkıcı olmamak, bir “mizah” meselesidir. Hafif bir espri, havayı değiştirir. Ve bu, bir sıcaklıktır. Mizah, sıkıcılığı kırar.',
+          'Sıkıcı olmamak, bir “farkındalık” meselesidir. Karşı tarafın tepkisini okumak. Ve bu, bir empatidir. Tepki, yön gösterir.',
+          'Sıkıcı olmamak, bir “pratik” meselesidir. Zamanla, anlatım canlanır. Ve bu, bir gelişimdir. Her sohbet, bir pratiktir.',
+          'Sonuçta sıkıcı olmamak, monologdan çıkmaktır. Kısalık, değişim ve karşılıklılık, temel unsurlardır. Ve anlatım değişince, sıkıcılık kaybolur.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Sıkıcılık nedenleri',
+        columns: [
+          { key: 'neden', label: 'Neden' },
+          { key: 'belirti', label: 'Belirti' },
+          { key: 'cozum', label: 'Çözüm' },
+        ],
+        rows: [
+          { neden: 'Monolog', belirti: 'Tek taraflı', cozum: 'Soru sor' },
+          { neden: 'Detay', belirti: 'Uzun anlatım', cozum: 'Kısalt' },
+          { neden: 'Tekrar', belirti: 'Aynı konu', cozum: 'Değiştir' },
+          { neden: 'Enerji', belirti: 'Düz ses', cozum: 'Canlan' },
+          { neden: 'Karşılıklılık', belirti: 'İlgisizlik', cozum: 'Kat' },
+        ],
+        note: 'Sıkıcılık konunun değil anlatımın sorunudur; kısalık ve karşılıklılık çözer.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'Tepkiyi oku',
+        body: 'Karşı tarafın gözleri kayıyorsa, telefonuna bakıyorsa veya kısa cevaplar veriyorsa, anlatımı kısaltın veya konuyu değiştirin.',
+      },
+    ],
+  },
+
+  {
+    id: 'sohbet-enerjisi',
+    title: 'Sohbet Enerjisi: Ritim ve Ton',
+    kicker: 'Enerji · Ritim · Uyum',
+    intro:
+      'Sohbetin enerjisi, sözcüklerden çok ritimde ve tonda saklıdır. Ve enerji, bulaşıcıdır.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Sohbetin bir enerjisi vardır. Bu enerji, ses tonunda, konuşma hızında ve beden dilinde kendini gösterir. Ve bu enerji, bulaşıcıdır. Düşük enerji, karşı tarafı da düşürür; yüksek enerji, karşı tarafı da canlandırır.',
+          'Enerjinin ilk unsuru, sestir. Sesin yüksekliği, hızı ve tonu. Alçak ve sakin bir ses, güven verir. Yüksek ve hızlı bir ses, heyecan veya kaygı gösterebilir. Ve bu, bir dengedir. Ses, enerjiyi taşır.',
+          'İkinci unsur, tempodur. Konuşma hızı, sohbetin ritmini belirler. Çok hızlı konuşmak, karşı tarafı yorar. Çok yavaş konuşmak, sabırsızlık yaratır. Ve bu, bir uyumdur. Tempo, karşı tarafa uymalıdır.',
+          'Üçüncü unsur, duraklamadır. Konuşmada kısa duraklamalar, vurgu yaratır. Ve bu, bir etkidir. Duraklama, sözcüklere ağırlık katar.',
+          'Dördüncü unsur, bedendir. Duruş, jest ve yüz ifadesi. Ve bu, bir yansımadır. Beden, enerjiyi gösterir.',
+          'Beşinci unsur, ilgidir. Karşı tarafa gerçekten ilgi göstermek. Ve bu, bir yakıttır. İlgi, enerjiyi canlı tutar.',
+          'Sohbet enerjisi, bir “performans” değildir. Sürekli yüksek enerji, yorucudur. Ve bu, bir gerçektir. Dengeli enerji, sürdürülebilirdir.',
+          'Sohbet enerjisi, bir “uyum” meselesidir. Karşı tarafın enerjisine uymak. Ve bu, bir empatidir. Uyum, bağ kurar.',
+          'Sohbet enerjisi, bir “değişim” meselesidir. Konuya göre enerji değişir. Ciddi bir konuda sakin, eğlenceli bir konuda canlı. Ve bu, bir esnekliktir.',
+          'Sohbet enerjisi, bir “farkındalık” meselesidir. Kendi enerjinizi fark etmek. Ve bu, bir pratiktir. Farkındalık, kontrolü artırır.',
+          'Sohbet enerjisi, bir “dinlenme” meselesidir. Bazen enerji düşer. Ve bu, normaldir. Dinlenmek, enerjiyi yeniler.',
+          'Sohbet enerjisi, bir “cesaret” meselesidir. Enerji göstermek, kırılganlık ister. Ve bu, bir güvendir. Enerji, bağ kurar.',
+          'Sohbet enerjisi, bir “pratik” meselesidir. Zamanla, enerji yönetimi gelişir. Ve bu, bir gelişimdir. Her sohbet, bir pratiktir.',
+          'Sonuçta sohbet enerjisi, ritim ve tondur. Ses, tempo ve beden, temel unsurlardır. Ve enerji, sohbeti canlı kılar.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Enerji unsurları',
+        columns: [
+          { key: 'unsur', label: 'Unsur' },
+          { key: 'uygulama', label: 'Uygulama' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { unsur: 'Ses', uygulama: 'Alçak, sakin', etki: 'Güven' },
+          { unsur: 'Tempo', uygulama: 'Karşı tarafa uy', etki: 'Uyum' },
+          { unsur: 'Duraklama', uygulama: 'Kısa vurgu', etki: 'Etki' },
+          { unsur: 'Beden', uygulama: 'Açık duruş', etki: 'Yansıma' },
+          { unsur: 'İlgi', uygulama: 'Gerçek merak', etki: 'Yakıt' },
+        ],
+        note: 'Sohbet enerjisi ritim ve tondadır; karşı tarafın enerjisine uymak bağ kurar.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Enerji bulaşıcı',
+        body: 'Düşük enerji karşı tarafı düşürür, yüksek enerji canlandırır. Dengeli ve sıcak bir enerji, sohbeti taşır.',
+      },
+    ],
+  },
+
+  {
+    id: 'eglenceli-olmak',
+    title: 'Eğlenceli Biri Olmak: İçten Gelen Neşe',
+    kicker: 'Neşe · Oyun · Samimiyet',
+    intro:
+      'Eğlenceli olmak, sürekli şaka yapmak değil; hayata oyun gözüyle bakmaktır.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Eğlenceli biri olmak, birçok erkeğin arzu ettiği bir özelliktir. Ancak eğlenceli olmak, sürekli şaka yapmak veya performans sergilemek değildir. Hayata oyun gözüyle bakmaktır. Ve bu, bir içsel duruştur.',
+          'Eğlenceli olmanın ilk unsuru, neşedir. İçten gelen bir neşe, çevreye yayılır. Ve bu, bir enerjidir. Neşe, bulaşıcıdır. Ve bu, bir gerçektir.',
+          'İkinci unsur, oyundur. Hayatı fazla ciddiye almamak. Küçük şeylerden keyif almak. Ve bu, bir hafifliktir. Oyun, sohbeti canlandırır.',
+          'Üçüncü unsur, meraktır. Yeni şeylere açık olmak. Ve bu, bir ilgidir. Merak, konuları zenginleştirir.',
+          'Dördüncü unsur, samimiyettir. Yapay bir neşe, hissedilir. Ve bu, bir tuzaktır. Gerçek neşe, samimidir.',
+          'Beşinci unsur, esprilidir. Hafif ve zekice espriler, havayı ısıtır. Ve bu, bir sıcaklıktır. Mizah, eğlencenin parçasıdır.',
+          'Eğlenceli olmak, bir “gösteri” değildir. Sürekli eğlendirmek zorunda değilsiniz. Ve bu, bir rahatlamadır. Sadece keyif almak, yeterlidir.',
+          'Eğlenceli olmak, bir “kaçış” değildir. Zor duygulardan kaçmak için espri yapmak, sağlıklı değildir. Ve bu, bir sınırdır. Duygular da konuşulmalıdır.',
+          'Eğlenceli olmak, bir “kibir” değildir. Kendini göstermek için eğlendirmek, itici olabilir. Ve bu, bir tuzaktır. Alçakgönüllülük, eğlenceyi güçlendirir.',
+          'Eğlenceli olmak, bir “paylaşım” meselesidir. Neşeyi paylaşmak, bağı güçlendirir. Ve bu, bir kazançtır.',
+          'Eğlenceli olmak, bir “denge” meselesidir. Ciddi anlarda ciddi olmak. Ve bu, bir olgunluktur. Denge, eğlenceyi anlamlı kılar.',
+          'Eğlenceli olmak, bir “pratik” meselesidir. Zamanla, neşe doğallaşır. Ve bu, bir gelişimdir. Her sohbet, bir pratiktir.',
+          'Eğlenceli olmak, bir “bağ” meselesidir. Neşeli insanlar, çevresine çeker. Ve bu, bir gerçektir. Neşe, bağ kurar.',
+          'Sonuçta eğlenceli biri olmak, içten gelen neşedir. Oyun, merak ve samimiyet, temel unsurlardır. Ve neşe, sohbeti ısıtır.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Eğlence unsurları',
+        columns: [
+          { key: 'unsur', label: 'Unsur' },
+          { key: 'uygulama', label: 'Uygulama' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { unsur: 'Neşe', uygulama: 'İçten gülümseme', etki: 'Yayılma' },
+          { unsur: 'Oyun', uygulama: 'Hafiflik', etki: 'Canlılık' },
+          { unsur: 'Merak', uygulama: 'Yeni şey', etki: 'Zenginlik' },
+          { unsur: 'Samimiyet', uygulama: 'Yapay değil', etki: 'Güven' },
+          { unsur: 'Denge', uygulama: 'Ciddi an', etki: 'Olgunluk' },
+        ],
+        note: 'Eğlenceli olmak sürekli şaka değil, içten gelen neşe ve hafifliktir.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'Küçük keyifler',
+        body: 'Küçük şeylerden keyif alın: bir kahve, bir espri, bir sohbet. Neşe, büyük olaylarda değil, küçük anlarda saklıdır.',
+      },
+    ],
+  },
+]

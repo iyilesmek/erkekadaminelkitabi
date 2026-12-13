@@ -1,0 +1,36 @@
+{
+  "id": "sohbet-ve-iletisim",
+  "index": "15",
+  "title": "Sohbet Sanatı",
+  "subtitle": "Akıcı ve Eğlenceli",
+  "tagline": "Aç, ilerlet, bitir; herkesle konuş.",
+  "description": "Sohbet açmak, ilerletmek ve bitirmek; erkek arkadaşlarla, kadınlarla, büyüklerle ve küçüklerle konuşmak. Akıcılık, hazır cevaplılık, mizah ve eğlenceli olmak üzerine pratik rehber.",
+  "image": "",
+  "icon": "MessageCircle",
+  "accent": "#8fb3c9",
+  "category": "zihin",
+  "path": "/sohbet-ve-iletisim",
+  "tags": [
+    "sohbet",
+    "iletişim",
+    "muhabbet",
+    "hazır cevap",
+    "mizah",
+    "flört",
+    "networking"
+  ],
+  "stats": [
+    [
+      "86",
+      "bölüm"
+    ],
+    [
+      "55.000",
+      "kelime"
+    ],
+    [
+      "4",
+      "ortam"
+    ]
+  ]
+}

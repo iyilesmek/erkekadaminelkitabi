@@ -27,6 +27,7 @@ const SITES = [
   'mentalite-ve-liderlik',
   'uyusturucu-ve-bagimlilik',
   'eril-enerji-ve-maskulanite',
+  'sohbet-ve-iletisim',
 ]
 
 // GitHub Pages alt dizininde görsel/bağlantı yolları mutlak olmalı.
