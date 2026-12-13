@@ -1,0 +1,313 @@
+export const erilParts9 = [
+  {
+    id: 'duygusal-kisitlama',
+    title: 'Duygusal Kısıtlama: “Ağlama”nın Bedeli',
+    kicker: 'Bastırma · Beden · İyileşme',
+    intro:
+      '“Ağlama” cümlesi bir duyguyu değil, bir insanın iç dünyasının kapısını kapatır; bedeli yıllar sürer.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          '“Ağlama, erkekler ağlamaz” cümlesi, çoğu erkeğin çocuklukta duyduğu ilk duygusal yasaklardan biridir. Bu cümle, üzüntüyü değil, üzüntünün ifadesini yasaklar. Erkek çocuk, ağladığında utandırılır veya görmezden gelinir. Zamanla ağlamayı değil, ağlamamayı öğrenir. Oysa bastırılan duygu yok olmaz; sadece başka bir biçimde geri döner. Ve o biçim, çoğu zaman çok daha yıkıcıdır.',
+          'Duygusal kısıtlama, erkeğin kendi iç dünyasını okuyamaz hâle gelmesine yol açar. “Ne hissediyorsun?” sorusuna “iyiyim” veya “bir şey yok” cevabı otomatikleşir. Bu duruma aleksitimi denir: duyguları tanıma ve adlandırma güçlüğü. Duyguyu tanımayan erkek, onu yönetemez; yönetemediği duygu ise onu yönetir. Farkındalık, bu otomatik cevabın arkasındaki gerçeği görmektir.',
+          'Bastırılan duygular bedende birikir. Omuzlarda gerginlik, midede düğüm, uykusuzluk, baş ağrısı, çarpıntı. Erkek, “fiziksel bir sorunum var” diye doktora gider; ama asıl kaynak ifade edilmemiş kederdir. Beden, zihnin sustuğu yerde konuşur. Kronik gerginlik, çoğu zaman kronik bir duygusal yükün işaretidir. Bedeni dinlemek, duyguyu dinlemenin başka bir yoludur.',
+          'Öfke, bastırılmış duyguların en yaygın çıkış kapısıdır. Üzüntüsünü ifade edemeyen erkek, kırgınlığını öfke olarak dışa vurur. Çünkü öfke, toplum tarafından erkeğe daha “uygun” görülen tek duygudur. Ama öfkenin altında çoğu zaman incinmişlik, korku veya yalnızlık vardır. Öfkeyi yönetmek, altındaki duyguyu görmekle başlar. Aksi hâlde öfke, tek iletişim kanalı olur.',
+          'İlişkilerde duygusal kısıtlama, sessiz bir mesafe yaratır. Partner, erkeğin ne hissettiğini bilemez; tahmin etmeye çalışır ve yorulur. Erkek, “ben zaten anlatıyorum” der; ama anlattığı çoğu zaman olaylardır, duygular değil. Yakınlık, duygu paylaşımıyla kurulur. Paylaşılmayan duygu, ilişkide görünmez bir duvar örer. Ve o duvar, zamanla iki insanı birbirine yabancılaştırır.',
+          'Babalıkta bu kısıtlama kuşaklar arası aktarılır. Duygularını göstermeyen baba, oğluna da aynı modeli sunar. “Adam gibi dur” diyen baba, aslında kendi çocukluğundaki yasağı tekrarlıyordur. Oğul, babasının sertliğini güç sanır; oysa bu, çözülmemiş bir acının mirasıdır. Bu mirası fark eden erkek, çocuğuna farklı bir model verebilir. Döngü, farkındalıkla kırılır.',
+          'Yas ve kayıp, duygusal kısıtlamanın en çok zorlandığı alandır. Bir yakınını kaybeden erkek, “güçlü durmalıyım” diyerek yasını erteler. Oysa yas, ertelendiğinde kaybolmaz; donar. Yıllar sonra beklenmedik bir anda, küçük bir olayla yüzeye çıkar. Yasını yaşamak, zayıflık değil; sevginin doğal bir devamıdır. Ağlamak, kaybı onurlandırmanın en insani biçimidir.',
+          'Duygusal kısıtlama, erkekler arasındaki yalnızlık salgınının da kaynağıdır. Erkek, derdini anlatamadığı için arkadaşlarıyla yüzeysel sohbetlerde kalır. “Nasılsın?” sorusuna “iyi” demek kolaydır; gerçeği söylemek cesaret ister. Oysa paylaşılan acı, azalan bir yük değil; çoğalan bir bağdır. Yalnızlık, güçlü görünmenin değil, görünmez kalmanın bedelidir. Bağ kurmak, duyguyu paylaşmaktan geçer.',
+          '“Güçlü ve sessiz erkek” imgesi, çoğu zaman bir yanılsamadır. Sessizlik, bilgelik olabileceği gibi korku da olabilir. Aradaki fark, sessizliğin bir seçim mi yoksa bir kaçış mı olduğudur. Duygusunu ifade edebilen erkek, sessiz kaldığında da güçlüdür; çünkü susmayı seçmiştir, susmaya mahkûm değildir. Gerçek güç, hangi duyguyu ne zaman göstereceğini bilmektir.',
+          'Duyguları yeniden öğrenmek mümkündür. Küçük adımlarla başlanır: günde bir kez “şu an ne hissediyorum?” diye sormak. Duyguyu yargılamadan adlandırmak: “kırgınım”, “kaygılıyım”, “yalnızım.” Bir günlük tutmak, duyguyu yazıya dökmek, onu somutlaştırır. Bu pratikler, yılların sessizliğini bir anda çözmez; ama kapıyı aralar. Ve aralanan kapıdan, gerçek bir hayat girer.',
+          'Ağlamanın fizyolojisi bile iyileşmeyi destekler. Duygusal gözyaşı, stres hormonlarının bir kısmını taşır ve bedeni rahatlatır. Ağlamak, sinir sistemini sakinleştiren bir mekanizmadır. Bunu “zayıflık” olarak kodlayan kültür, aslında bedenin doğal onarım aracını yasaklar. Ağlayabilen erkek, duygusal olarak daha esnektir. Esneklik, sertliğin değil; dayanıklılığın göstergesidir. Bu, bedenin bilgeliğidir.',
+          'Profesyonel destek, bu yolculukta önemli bir rol oynar. Terapist, erkeğin yıllardır bastırdığı duyguları güvenli bir ortamda açmasına yardımcı olur. Terapi, “sorunlu” olanlar için değil; daha iyi yaşamak isteyenler içindir. Erkek, terapiye gitmeyi zayıflık olarak görüyorsa, bu inanç da öğrenilmiştir. Yardım istemek, duygusal cesaretin en somut hâlidir. Ve cesaret, öğrenilebilir bir beceridir.',
+          'Çocuklara duygusal ifadeyi öğretmek, kuşağı değiştirir. Oğlunuz ağladığında “geçer” demek yerine yanında oturun. “Üzgünsün, burada olduğunu görüyorum” demek, duyguyu onaylar ama abartmaz. Çocuk, duygusunun kabul edildiğini öğrenir; kendini değersiz hissetmez. Ebeveynin sakin varlığı, çocuğa güvenli bir liman sunar. Ve o liman, ömür boyu taşınan bir iç güven kaynağı olur.',
+          'Sonuçta “ağlama”nın bedeli, bastırılmış bir hayattır. Duygularını gösteremeyen erkek, sevincini de tam yaşayamaz. Kısıtlanan yalnızca acı değildir; tüm duygusal yelpazedir. Erkek, ağlamayı öğrendiğinde zayıflamaz; aksine kendine daha yakın, ilişkilerine daha açık ve hayata daha dayanıklı hâle gelir. Gerçek güç, gözyaşını saklamak değil; onu taşıyabilmektir. Taşımak, dönüştürmektir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Bastırmanın bedeli, ifadenin getirisi',
+        columns: [
+          { key: 'a', label: 'Alan' },
+          { key: 'b', label: 'Bastırma' },
+          { key: 'c', label: 'İfade' },
+        ],
+        rows: [
+          { a: 'Beden', b: 'Gerginlik, uykusuzluk.', c: 'Rahatlama' },
+          { a: 'Öfke', b: 'Patlamalar.', c: 'Altındaki duygu' },
+          { a: 'İlişki', b: 'Mesafe, tahmin.', c: 'Yakınlık' },
+          { a: 'Yas', b: 'Donma, erteleme.', c: 'Sağlıklı vedalaşma' },
+          { a: 'Çocuk', b: 'Aynı yasağı aktarma.', c: 'Yeni model' },
+        ],
+        note: 'Bastırılan duygu yok olmaz; sadece daha maliyetli bir biçimde geri döner.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'Duyguyu adlandır',
+        body: 'Günde bir kez, yargılamadan “şu an ne hissediyorum?” diye sorun. Adlandırılan duygu, yönetilebilir hâle gelir; adlandırılmayan ise davranışı ele geçirir.',
+      },
+    ],
+  },
+
+  {
+    id: 'alkol-risk',
+    title: 'Alkol ve Erkeklik: Sosyal İçicilikten Bağımlılığa',
+    kicker: 'Norm · Sınır · Yardım',
+    intro:
+      'Alkol, erkeklik kültüründe bir bağ kurma aracı gibi sunulur; oysa çizgi sessizce bağımlılığa kayar.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Alkol, birçok kültürde erkekliğin sosyal ritüeline dönüşmüştür. “Bir kadeh içelim”, “erkek erkeğe sohbet”, “kafayı dağıt” gibi ifadeler, içmeyi bir bağ kurma biçimi olarak sunar. Genç erkek, bu ritüele uyum sağlamak için içmeye başlar. Zamanla alkol, sohbetin değil, sohbetin ön koşulunun yerine geçer. Sosyal içicilik, fark edilmeden bir alışkanlığa dönüşür. Ve alışkanlık, sınır tanımadan büyür.',
+          'Erkeklerin alkole yönelmesinin ardında birkaç ortak neden vardır: stresi bastırmak, yalnızlığı unutmak, sosyal ortamda rahatlamak ve “erkek gibi” görünmek. Alkol, bu ihtiyaçlara hızlı ama geçici bir cevap verir. Sorun, çözümün kalıcı sanılmasıdır. Her içki, sorunu erteler; ama ortadan kaldırmaz. Ertelenen sorun, ertesi gün daha büyük bir yük olarak geri döner. Ve döngü, her seferinde biraz daha derinleşir.',
+          'Bağımlılık, bir anda değil; bir spektrum üzerinde gelişir. İlk aşama sosyal içiciliktir: haftada bir, kontrollü, keyif için. Sonra sıklık artar; stresli günlerde “ihtiyaç” hâline gelir. Ardından tolerans gelişir: aynı etki için daha fazlası gerekir. Son aşamada alkol, hayatın merkezine yerleşir. Bu geçişler çoğu zaman fark edilmez; çünkü her aşama bir öncekine göre “normal” görünür. Farkındalık, spektrumun neresinde olduğunuzu görmektir.',
+          'Tolerans, bağımlılığın en sessiz işaretidir. Eskiden iki kadeh yeterken, zamanla beş kadeh gerekir. Erkek, bunu “metabolizmam alıştı” diye açıklar; oysa beden, alkole karşı duyarsızlaşmaktadır. Tolerans arttıkça, aynı rahatlama için daha fazla alkol gerekir. Bu, kontrolün yavaşça kaybedildiğinin göstergesidir. “Ben istediğimde bırakırım” inancı, tam da bu noktada zayıflar. Çünkü beden artık daha fazlasını ister.',
+          'Alkolün sağlık üzerindeki etkileri geniş bir yelpazede görülür. Karaciğer, kalp, mide, uyku düzeni ve bağışıklık sistemi etkilenir. Uzun vadede kaygı ve depresyon riski artar; çünkü alkol, ilk rahatlamanın ardından sinir sistemini daha da hassaslaştırır. Uyku, alkolle birlikte daha kısa ve daha verimsizdir. Erkek, “uyumama yardımcı oluyor” der; oysa alkol uykuyu bozar. Beden, sessizce faturayı biriktirir. Ve fatura, genellikle beklenmedik bir anda gelir.',
+          '“İstediğimde bırakırım” inancı, bağımlılığın en güçlü savunma mekanizmasıdır. Bu inanç, kişiyi gerçek durumdan korur; ama aynı zamanda yardım almayı geciktirir. Test etmek kolaydır: bir ay boyunca hiç içmemek. Eğer bu bir ay kaygı, huzursuzluk, uykusuzluk veya yoğun istek yaratıyorsa, ilişki artık keyif değil, bağımlılıktır. Bırakabilmek, irade meselesi değil; çoğu zaman destek meselesidir. Ve destek istemek, yenilgi değildir.',
+          'Alkolün sosyal maliyeti de yüksektir. İş performansı düşer, ilişkiler gerilir, güven sarsılır. Erkek, içtiği gece söylediği sözleri hatırlamaz; ama karşısındaki hatırlar. Sabah yaşanan utanç, bir sonraki içkiyle bastırılır. Bu kısır döngü, sosyal hayatı yavaşça daraltır. Davetler azalır, arkadaşlar mesafe koyar. Yalnızlık artar; yalnızlık da içmeyi tetikler. Döngü, kendi kendini besleyen bir mekanizmaya dönüşür.',
+          'Aile üzerindeki etkisi, çoğu zaman görünenden daha derindir. Çocuklar, ebeveynin ruh hâlini okumayı öğrenir; evdeki gerginliği hisseder. Eş, sürekli bir tetikte olma hâli yaşar. Alkol, aile içinde güveni aşındırır; sözler tutulmaz, planlar iptal edilir. Erkek, “benim içmem kimseye zarar vermiyor” der; oysa zarar, çoğu zaman sessiz ve dolaylıdır. Aile, alkolü değil; alkolün getirdiği belirsizliği taşır. Ve belirsizlik, en yorucu yüktür.',
+          'Erkeklik kültürü, yardım istemeyi zorlaştırır. “Ben hallederim” inancı, bağımlılıkta en tehlikeli cümledir. Oysa bağımlılık, tek başına çözülmesi çok zor bir durumdur. Profesyonel destek, tıbbi ve psikolojik yardım gerekir. Erkek, yardım istediğinde “zayıf” değil; sorunu ciddiye alan biri olur. Güç, sorunu inkâr etmek değil; onunla yüzleşmektir. Ve yüzleşme, iyileşmenin ilk adımıdır.',
+          'Bağımlılığın uyarı işaretlerini tanımak önemlidir. İçmeyi kontrol edememek, bırakmayı deneyip başaramamak, iş ve ilişkilerde sorun yaşamak, toleransın artması, yoksunluk belirtileri, alkolü gizlemek. Bu işaretlerden birkaçı varsa, durum ciddiye alınmalıdır. Erken müdahale, tedaviyi kolaylaştırır. Geç kalmak, bedeli artırır. Kendine dürüst olmak, bu listedeki maddeleri savunmadan okumaktır. Ve dürüstlük, değişimin kapısını aralar.',
+          'Alkolü bırakmak, bazı durumlarda tıbbi destek gerektirir. Özellikle yoğun kullanımda aniden bırakmak tehlikeli olabilir; yoksunluk nöbetleri görülebilir. Bu yüzden doktora danışmak kritik önemdedir. Tedavi, yalnızca “içmeyi bırakmak” değil; altta yatan nedenleri ele almak demektir. Stres, travma, yalnızlık veya kaygı çözülmeden alkolün yerini başka bir kaçış doldurabilir. Bütüncül yaklaşım, kalıcı değişimi sağlar. Ve kalıcı değişim, sabır ister.',
+          'Zarar azaltma yaklaşımı, herkes için tek bir hedef belirlemez. Bazıları tamamen bırakmayı seçer; bazıları kontrollü içmeyi öğrenir. Önemli olan, kişinin kendi durumunu dürüstçe değerlendirmesidir. “Azaltacağım” demek, ölçülebilir bir plan gerektirir: haftada kaç gün, kaç kadeh, hangi ortamlarda. Plansız irade beyanı, çoğu zaman kısa sürede çöker. Plan, destek ve takip, kalıcı sonuç üretir. Ve her küçük ilerleme, bir zaferdir.',
+          'Bir arkadaşınızın alkol sorunu olduğunu düşünüyorsanız, yargılamadan konuşun. “Sen alkoliksin” demek yerine, gözlemlediğiniz davranışı anlatın: “Son zamanlarda içtikten sonra kendini kötü hissediyorsun, seni merak ediyorum.” Suçlama, savunmaya yol açar; gözlem, diyalog açar. Destek teklif edin, ama zorlamayın. Değişim, kişinin kendi kararıyla başlar. Sizin göreviniz, kapıyı açık tutmaktır. Ve açık kapı, bazen hayat kurtarır.',
+          'Sonuçta alkol, erkeklik değildir; bir maddeyle kurulan ilişkidir. Bu ilişki, keyiften bağımlılığa uzanan bir çizgide ilerler. Erkek, bu çizgide nerede durduğunu dürüstçe görebilirse, seçim yapma özgürlüğünü korur. İçmemek de bir erkeklik biçimidir; ölçülü içmek de. Önemli olan, maddenin değil, kişinin karar vermesidir. Ve gerçek özgürlük, bağımlı olmadan seçebilmektir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Alkol kullanımının aşamaları',
+        columns: [
+          { key: 'a', label: 'Aşama' },
+          { key: 'b', label: 'Belirti' },
+          { key: 'c', label: 'Risk' },
+        ],
+        rows: [
+          { a: 'Sosyal', b: 'Haftada bir, kontrollü.', c: 'Düşük' },
+          { a: 'Alışkanlık', b: 'Stresle içme isteği.', c: 'Orta' },
+          { a: 'Tolerans', b: 'Aynı etki için daha fazla.', c: 'Yüksek' },
+          { a: 'Bağımlılık', b: 'Kontrol kaybı, gizleme.', c: 'Çok yüksek' },
+          { a: 'Yoksunluk', b: 'İçmeyince titreme, kaygı.', c: 'Tıbbi risk' },
+        ],
+        note: 'Her aşama bir öncekine “normal” görünür; bu yüzden dürüst bir öz değerlendirme şarttır.',
+      },
+      {
+        type: 'callout',
+        tone: 'warning',
+        title: 'Bir ay testi',
+        body: 'Alkolle ilişkinizi merak ediyorsanız bir ay boyunca hiç içmeyin. Bu ay sizi zorluyorsa, sorun irade değil; bağımlılık olabilir. Profesyonel destek alın.',
+      },
+    ],
+  },
+
+  {
+    id: 'kumar',
+    title: 'Kumar ve Bahis: Erkeklerin Gizli Çöküşü',
+    kicker: 'Kayıp · Döngü · Kurtuluş',
+    intro:
+      'Kumar, görünür bir kayıp değil; sessizce biriken borç, yalan ve utançla ilerleyen gizli bir çöküştür.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Kumar bağımlılığı, çoğu zaman görünmez başlar. Bir maç, bir kupon, “sadece eğlence” diye atılan küçük bir adım. Erkek, kazandığında heyecanı, kaybettiğinde ise “bir dahaki sefere” umudunu yaşar. Kumar, kaybetme korkusunu değil, kazanma hayalini besler. Bu yüzden ilk kayıplar uyarı değil, davet gibi algılanır. Ve çöküş, çoğu zaman en yakın insanlar bile fark etmeden ilerler.',
+          'Kumarın tasarımı, beynin ödül sistemini hedefler. Belirsizlik, dopamin salınımını artırır; kazanma ihtimali, kazanmanın kendisinden daha çekici olabilir. Bu yüzden kumar, “büyük kazanç” anlarıyla değil, “az kaldı” hissiyle bağımlılık yapar. Kaybetmek, beyni daha da uyarır; çünkü bir sonraki denemede kazanma umudu vardır. Sistem, kaybetmeyi kazanç kadar heyecanlı hâle getirir. Ve bu, iradeyle değil, biyolojiyle ilgili bir tuzaktır.',
+          'Spor bahisleri, kumarın en normalleştirilmiş biçimidir. “Maç yorumlamak” veya “istatistik bilmek” gibi sunulur; oysa özünde bir şans oyunudur. Genç erkekler, futbol bilgisiyle para kazanabileceğine inandırılır. İlk kazanç, bu inancı güçlendirir; sonraki kayıplar “şanssızlık” diye açıklanır. Yorum ve analiz, kumara entelektüel bir kılıf giydirir. Ama ev her zaman kazanır; çünkü oranlar, uzun vadede oyuncunun aleyhine kuruludur.',
+          'Kayıpları kovalamak, kumar bağımlılığının en tehlikeli aşamasıdır. “Zararı çıkarayım” düşüncesi, daha büyük bahisler yapmaya iter. Kaybettikçe, geri kazanma umudu artar; umut arttıkça, kayıp büyür. Matematik açıktır: kaybı kovalamak, kaybı katlar. Ama bağımlı beyin, matematiği değil, duyguyu dinler. Bu döngü, bir borç sarmalına dönüşür. Ve her yeni bahis, çıkış kapısını biraz daha uzaklaştırır.',
+          'Kumar, yalanlarla büyür. “Az kaybettim”, “bu sondu”, “iş için harcadım.” Erkek, ailesinden, eşinden ve arkadaşlarından saklar. Utanç, yalanı; yalan, daha fazla kumarı besler. Saklanan borç, faiziyle büyür; saklanan kayıp, güveni yıkar. Kumar bağımlısı, çoğu zaman iki hayat yaşar: görünen ve gizlenen. Bu ikilik, psikolojik yükü artırır. Ve yük arttıkça, kaçış ihtiyacı da artar. Kaçış yeri ise yine kumardır.',
+          'Online kumar, erişimi kolaylaştırdığı için riski büyütür. Gece yarısı, telefonunuzdan, kimse görmeden bahis oynayabilirsiniz. Fiziksel bir mekâna gitmek gerekmez; utanç duygusu da azalır. Algoritmalar, kaybettiğinizde size yeni fırsatlar sunar; kazandığınızda ise devam etmeniz için teşvik eder. Tasarım, sizi tutmak için optimize edilmiştir. Bu yüzden “irade” tek başına yeterli değildir. Erişimi kısıtlamak, ilk savunma hattıdır.',
+          'Kumar bağımlısı, kendini “stratejist” olarak görür. “Sistemim var, istatistik biliyorum, sadece sabırlıyım.” Bu anlatı, kaybı bir beceri sorunu gibi gösterir; oysa kumar, beceri değil, şans oyunudur. Uzun vadede kazanan yoktur; sadece kazandığını sananlar vardır. “Sistem” inancı, kaybı kişiselleştirir ve daha çok denemeye iter. Gerçek, acı ama nettir: Kumar, matematiksel olarak kaybetmeye programlıdır. Ve bu gerçeği kabul etmek, iyileşmenin başlangıcıdır.',
+          'Kumarın aile üzerindeki etkisi yıkıcıdır. Biriken borçlar, satılan eşyalar, biten güven. Eş, sürekli bir belirsizlik içinde yaşar; çocuklar, evdeki gerginliği hisseder. Kumar bağımlısı, “ben sadece kendime zarar veriyorum” der; oysa zarar, tüm aileye yayılır. Güven, bir kez kırıldığında onarması yıllar alır. Ama iyileşme mümkündür; şart, dürüstlük ve sorumluluktur. Aile, suçlamadan değil, sınır koyarak destek olmalıdır. Ve bağımlı, sonuçları üstlenmelidir.',
+          'Kumar bağımlılığının işaretlerini tanımak gerekir. Bahis miktarını artırma, kaybı kovalama, kumar hakkında sürekli düşünme, yalan söyleme, borçlanma, iş ve ilişkilerde bozulma, kumarı bırakamama. Bu işaretlerden birkaçı varsa, durum ciddidir. Utanç, yardım almayı geciktirir; oysa utanç, tedavinin düşmanıdır. Bağımlılık bir ahlak sorunu değil, sağlık sorunudur. Ve sağlık sorunları, tedaviyle ele alınır. Yardım istemek, cesaretin en somut hâlidir.',
+          'Kumar bağımlılığından kurtulmak için profesyonel destek şarttır. Terapi, davranışsal müdahaleler ve destek grupları etkili olabilir. Finansal danışmanlık da önemlidir; borç yönetimi, kumarın tetikleyicilerini azaltır. Ama ilk adım, sorunu kabul etmektir. “Kontrol bende” inancı, iyileşmenin önündeki en büyük engeldir. “Kontrolü kaybettim ve yardım istiyorum” demek, yenilgi değil; yeni bir başlangıçtır. Ve her başlangıç, bir karar anıyla başlar.',
+          'Erişimi kısıtlamak, pratik ve etkili bir adımdır. Bahis sitelerini engellemek, kumar uygulamalarını silmek, banka kartlarını sınırlamak, güvenilir birine mali kontrolü devretmek. Bu önlemler, irade zayıf olduğu anda sizi korur. Amaç, kendinizi küçültmek değil; kendinize bir tampon bölge yaratmaktır. Tampon bölge, dürtüyle davranış arasına zaman koyar. Ve zaman, çoğu zaman en iyi kararı verir. Erişim azaldıkça, dürtü de zayıflar.',
+          'Borç, kumarın en ağır sonuçlarından biridir. Borcu gizlemek, faizi ve utancı büyütür. Açık bir borç listesi yapmak, ödeme planı oluşturmak ve gerekiyorsa yapılandırma talep etmek gerekir. Borç, tek başına çözülmez; ama görünür olduğunda yönetilebilir hâle gelir. Aileyle dürüst bir konuşma, kısa vadede zor ama uzun vadede rahatlatıcıdır. Borç, kumarın nedeni değil; sonucudur. Nedeni tedavi etmeden sonucu çözmek kalıcı olmaz.',
+          'Gençleri kumardan korumak, ailede ve okulda başlar. Kumarı “eğlence” olarak sunan reklamlar, spor yayınları ve sosyal medya içerikleri güçlü bir etki yaratır. Genç erkek, hızlı para kazanma hayaliyle kolayca tuzağa düşer. Bu yüzden finansal okuryazarlık, olasılık bilgisi ve eleştirel düşünme öğretilmelidir. “Ev her zaman kazanır” gerçeği, erken yaşta anlatılmalıdır. Ve kumar, bir erkeklik göstergesi değil; bir risk davranışı olarak tanımlanmalıdır.',
+          'Sonuçta kumar, erkeklerin gizli çöküşüdür. Görünen kayıp para; görünmeyen kayıp güven, zaman ve benliktir. Ama çöküş, son durak değildir. Kurtuluş, dürüstlükle, destekle ve erişimi kısıtlayan somut adımlarla mümkündür. Erkek, kaybettiğini kabul ettiğinde kazanmaya başlar. Gerçek kazanç, bahis kuponunda değil; yeniden inşa edilen hayattadır. Ve o hayat, her şeyden değerlidir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Kumar döngüsünün aşamaları',
+        columns: [
+          { key: 'a', label: 'Aşama' },
+          { key: 'b', label: 'Düşünce' },
+          { key: 'c', label: 'Sonuç' },
+        ],
+        rows: [
+          { a: 'Deneme', b: '“Sadece eğlence.”', c: 'Küçük kayıp' },
+          { a: 'Kazanç', b: '“Şansım açıldı.”', c: 'Yanlış güven' },
+          { a: 'Kayıp', b: '“Zararı çıkarırım.”', c: 'Büyük bahis' },
+          { a: 'Gizleme', b: '“Kimse bilmeyecek.”', c: 'Borç ve yalan' },
+          { a: 'Çöküş', b: '“Kontrol bende.”', c: 'Güven kaybı' },
+        ],
+        note: 'Kumar, kazanma umuduyla beslenir; kurtuluş ise bu umudu bırakmakla başlar.',
+      },
+      {
+        type: 'callout',
+        tone: 'warning',
+        title: 'Kaybı kovalamayın',
+        body: '“Zararı çıkarayım” düşüncesi, kaybı büyüten en güçlü dürtüdür. O anda durun, erişimi kısıtlayın ve güvenilir birine durumu açın.',
+      },
+    ],
+  },
+
+  {
+    id: 'rekabet-toksik',
+    title: 'Toksik Rekabet: Herkesi Rakip Görmek',
+    kicker: 'Kıyas · İş Birliği · Ölçü',
+    intro:
+      'Rekabet gelişimi besleyebilir; herkesi rakip görmek ise güveni, dostluğu ve huzuru yok eder.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Rekabet, doğal ve çoğu zaman faydalı bir dürtüdür. Daha iyi olmak, kendini geliştirmek, hedefe ulaşmak için motivasyon sağlar. Sorun rekabetin kendisi değil; herkesi rakip görmektir. Sağlıklı rekabet, “daha iyi olayım” der. Toksik rekabet, “o kaybetsin” der. Birincisi gelişimi, ikincisi düşmanlığı besler. Aradaki fark, niyetin nereye yöneldiğinde saklıdır. Ve bu fark, hayatın tonunu belirler.',
+          'Toksik rekabetin temelinde sıfır toplamlı bir dünya görüşü yatar: “Ben kazanırsam, sen kaybedersin.” Bu görüş, hayatı bir yarış tablosuna indirger. Oysa çoğu alanda kazanç paylaşılabilir; bilgi, sevgi ve başarı çoğaldıkça artar. Sıfır toplamlı bakış, iş birliğini imkânsız kılar. Herkesin birbirini potansiyel tehdit olarak gördüğü bir ortamda güven oluşmaz. Güven olmadan da gerçek başarı sürdürülemez.',
+          'Karşılaştırma, toksik rekabetin yakıtıdır. Sosyal medya, herkesin en iyi anını sergilediği bir vitrine dönüşmüştür. Erkek, kendi hayatının ham hâlini başkalarının parlak görüntüleriyle kıyaslar. Bu dengesiz kıyas, sürekli bir yetersizlik duygusu üretir. Oysa herkesin yolu, hızı ve yükü farklıdır. Kendi ilerlemenizi başkasının zirvesiyle ölçmek, adil bir kıyas değildir. Adil kıyas, dünkü hâlinizle bugünkü hâliniz arasındadır.',
+          'Arkadaşlık, toksik rekabette en çok zarar gören alandır. Bir arkadaşın başarısı, sevinç yerine kıskançlık üretir. “O benden daha iyi mi?” sorusu, dostluğun yerini yarışa bırakır. Oysa gerçek dostluk, başarının paylaşıldığı yerdir. Arkadaşınızın yükselişi, sizin değerinizi düşürmez. Aksine, size yeni bir ufuk açabilir. Kıskançlık, dostluğu kemirir; paylaşılan sevinç ise güçlendirir. Ve güçlenen dostluk, rekabetin zehrini temizler.',
+          'İş hayatında toksik rekabet, kısa vadede performansı artırabilir; uzun vadede ekibi çürütür. Bilgi saklanır, ekip arkadaşları birbirini sabote eder, başarı sahiplenilir. Ortak hedef kaybolur; herkes kendi görünürlüğü için çalışır. Bu ortamda yenilik azalır, hata gizlenir, güven çöker. Sağlıklı ekip, rekabeti dışarıya karşı değil, ortak hedefe karşı kullanır. İçeride rekabet değil, iş birliği gerekir. Ve iş birliği, sürdürülebilir başarının temelidir.',
+          'Statü sembolleri, toksik rekabetin görünür işaretleridir. Araba, saat, telefon, unvan, tatil fotoğrafları. Erkek, bu sembollerle değerini kanıtlamaya çalışır. Oysa statü, geçici bir yarıştır; her zaman daha yükseği vardır. Bugünün en iyisi, yarın geride kalır. Bu yarışın sonu yoktur; sadece tükeniş vardır. Gerçek değer, sahip olduklarıyla değil, olduğu kişiyle ölçülür. Ve o değer, hiçbir arabanın kaportasında yazmaz.',
+          '“Kazanmak için her yol mübah” anlayışı, toksik rekabetin ahlaki çöküşüdür. Kural çiğnemek, başkasını sabote etmek, yalan söylemek; bunlar kısa vadede avantaj sağlayabilir. Ama itibar, uzun vadede en değerli sermayedir. Hileyle kazanılan zafer, güveni kaybettirir. Güven kaybı, bir sonraki fırsatı da yok eder. Gerçek rekabet, kural içinde kazanmayı ve kaybetmeyi onurla karşılamayı gerektirir. Ve onur, her madalyadan değerlidir.',
+          'Toksik rekabet, başkasının başarısından sevinememeye yol açar. Erkek, arkadaşının terfisini, kardeşinin mutluluğunu veya meslektaşının ödülünü içten kutlayamaz. Her başarı, kendi eksikliğini hatırlatır. Bu, yalnızca ilişkileri değil, kişinin kendi iç huzurunu da bozar. Sevinmek, paylaşmak ve takdir etmek, rekabetin panzehiridir. Başkasının ışığı, sizin gölgenizi büyütmez. Aksine, ışığın olduğu yerde herkes daha iyi görür.',
+          'Toksik rekabetin sonucu yalnızlıktır. Herkes rakip olduğunda, kimse dost kalmaz. Erkek, sürekli tetikte yaşar; kimseye güvenemez, kimseye açılamaz. Başarı, paylaşılacak biri olmadığında anlamsızlaşır. Yalnızlık, rekabetin en sessiz faturasıdır. Oysa hayat, birlikte daha anlamlıdır. Zaferi paylaşan bir dost, madalyanın kendisinden daha değerlidir. Ve bu gerçeği gören erkek, yarışı değil, bağı seçer.',
+          'İş birliği, rekabetin alternatifi değil; tamamlayıcısıdır. En güçlü ekipler, içeride iş birliği, dışarıda rekabet eden ekiplerdir. Bilgi paylaşımı, güven ve ortak hedef, başarıyı büyütür. Erkek, “ben tek başıma yaparım” inancından vazgeçtiğinde daha fazlasını başarır. İş birliği, güç kaybı değil; güç çoğaltmadır. Ve çoğalan güç, paylaşılan bir zaferin en sağlam temelidir.',
+          'Sağlıklı rekabetin ölçütü, kendinizle yarışmaktır. Dünkü performansınızı geçmek, bugünkü hedefinize yaklaşmak. Bu rekabet, kimseyi düşman yapmaz; çünkü rakip sizsiniz. Kendiyle yarışan erkek, başkasının başarısından tehdit hissetmez. Aksine, öğrenecek bir şey görür. Gelişim, kıyastan değil, meraktan beslenir. Ve merak, rekabetin en sağlıklı biçimidir. Kendiyle yarışan erkek, hem daha hızlı hem daha huzurlu ilerler.',
+          'Başarıyı yeniden tanımlamak gerekir. Başarı, yalnızca birinci olmak değildir. Sağlıklı bir beden, derin bir dostluk, anlamlı bir iş, huzurlu bir aile de başarıdır. Bu tanım, yarışın ölçeğini değiştirir. Erkek, yalnızca dışarıdan görünen başarıyı kovaladığında iç dünyası boş kalır. Oysa gerçek başarı, içeriden hissedilen bütünlüktür. Ve bütünlük, hiçbir sıralamada ölçülemez. Ama hayatın en sağlam temelidir.',
+          'İlişkilerde toksik rekabet, yakınlığı yok eder. Partnerin başarısı, kıskançlık veya yetersizlik duygusu tetiklerse, ilişki bir güç mücadelesine dönüşür. Oysa sağlıklı ilişki, iki kişinin birbirini yükselttiği bir ortaklıktır. “Sen kazanırsan, ben de kazanırım” anlayışı, rekabeti iş birliğine çevirir. Eşin başarısını kutlayan erkek, kendi değerini kaybetmez; aksine, güveni büyütür. Ve güven, en büyük ortak kazançtır.',
+          'Sonuçta rekabet, amaç değil; araçtır. Herkesi rakip görmek, hayatı bir savaş alanına çevirir. Oysa hayat, birlikte inşa edilen bir bahçedir. Erkek, rekabeti kendini geliştirmek için kullanır, başkasını ezmek için değil. Başarıyı paylaşır, sevinci çoğaltır, yenilgiyi onurla karşılar. Ve böylece hem daha güçlü hem daha bağlı bir hayat kurar. Gerçek kazanç, yarışın sonunda değil; yolculuğun kendisindedir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Sağlıklı ve toksik rekabet',
+        columns: [
+          { key: 'a', label: 'Alan' },
+          { key: 'b', label: 'Toksik rekabet' },
+          { key: 'c', label: 'Sağlıklı rekabet' },
+        ],
+        rows: [
+          { a: 'Amaç', b: 'Rakibi yenmek.', c: 'Kendini geliştirmek.' },
+          { a: 'Kıyas', b: 'Başkasının zirvesi.', c: 'Dünkü hâlin.' },
+          { a: 'Başarı', b: 'Sahiplenmek.', c: 'Paylaşmak.' },
+          { a: 'Yenilgi', b: 'Tehdit, utanç.', c: 'Ders, bilgi.' },
+          { a: 'İlişki', b: 'Güç mücadelesi.', c: 'Ortak yükseliş.' },
+        ],
+        note: 'Rekabetin zehri, rakibin kim olduğunda değil; niyetin ne olduğunda saklıdır.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Kendinle yarış',
+        body: 'Bir sonraki kıyasta kendinize sorun: “Bu kişiyle değil, dünkü hâlimle yarışsam ne değişirdi?” Bu soru, rekabeti gelişime çevirir.',
+      },
+    ],
+  },
+
+  {
+    id: 'narsisizm',
+    title: 'Narsisizm: Aynada Kaybolmak',
+    kicker: 'Ego · Empati · Ayna',
+    intro:
+      'Narsisizm, kendini çok sevmek değil; kendini yalnızca aynada görmek ve gerçek benliği kaybetmektir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Narsisizm, çoğu zaman “kendini çok sevmek” olarak yanlış anlaşılır. Oysa narsisizm, sağlıklı öz sevginin abartılı ve kırılgan bir taklidi olabilir. Narsisistik kişi, kendini üstün gösterirken içten içe değersizlik hissedebilir. Dışarıya sunduğu büyüklük, içerideki boşluğu örter. Bu yüzden narsisizm, bir güven fazlası değil; çoğu zaman güven eksikliğinin sahnelenmesidir. Ve sahne, hiçbir zaman gerçek bir huzur vermez.',
+          'Narsisizmin merkezinde büyüklük ve kırılganlık aynı anda bulunur. Kişi, özel olduğuna, hak ettiğine ve anlaşılmadığına inanır. Eleştiri geldiğinde ise çöker veya saldırır. Büyüklük, bir zırh gibidir; altında derin bir utanç yatar. Bu ikilik, ilişkilerde öngörülemezlik yaratır. Bir gün hayranlık bekleyen kişi, ertesi gün en küçük sözle yaralanır. Ve çevresi, bu gelgitler arasında yorulur. Kırılganlık ne kadar derinse, zırh o kadar kalın olur.',
+          'Empati eksikliği, narsisizmin en belirgin işaretidir. Kişi, karşısındakinin duygularını anlamakta zorlanır; çünkü odağında kendi ihtiyaçları vardır. Konuşmalar, kendi hikâyesine döner; karşısındakinin acısı, kendi acısıyla kıyaslanır. Bu, kötü niyet değil; kapasite eksikliği olabilir. Ama etkisi aynıdır: yanında olan kişi görünmez hisseder. Empati, ilişkinin havasıdır; yoksa boğulma başlar. Ve görünmez kalan kişi, zamanla uzaklaşır.',
+          'Hayranlık açlığı, narsisizmin yakıtıdır. Kişi, sürekli övgü, onay ve ilgi bekler. Övgü geldiğinde geçici olarak rahatlar; gelmediğinde huzursuzlaşır. Bu açlık, hiçbir zaman doymaz; çünkü içerideki boşluk dışarıdan doldurulamaz. Sosyal medya, bu açlığı besleyen bir mekanizmadır. Beğeniler, takipçiler ve yorumlar, geçici bir değer hissi verir. Ama sayılar arttıkça ihtiyaç da artar. Ve kişi, kendi değerini ekranlardan okumaya başlar.',
+          'Narsisistik ilişkiler, genellikle yoğun bir başlangıçla başlar. Kişi, partnerini idealleştirir; ona hayranlık, ilgi ve mükemmellik sunar. Bu “balayı” dönemi, karşı tarafı büyüler. Ancak zamanla eleştiri, küçümseme ve değersizleştirme başlar. İdealleştirme ile değersizleştirme arasındaki bu salınım, mağdurda kafa karışıklığı yaratır. Kişi, “başta böyle değildi” diye düşünür. Oysa başlangıç, gerçek değil; bir performanstı. Ve performans, sahne bitince sona erer.',
+          'Gaslighting, narsisistik ilişkilerde sık görülen bir manipülasyon biçimidir. Kişi, karşısındakinin algısını sorgulatır: “Böyle bir şey olmadı, sen yanlış hatırlıyorsun, abartıyorsun.” Zamanla mağdur, kendi hafızasına ve algısına güvenemez. Bu, psikolojik şiddetin en sinsi biçimidir. Gerçeklik duygusu, yavaşça aşınır. Mağdur, “belki ben gerçekten sorunluyum” demeye başlar. Oysa sorun, kendi algısında değil; karşısındakinin manipülasyonundadır. Ve bu gerçeği görmek, kurtuluşun ilk adımıdır.',
+          'İş hayatında narsisizm, kısa vadede parlak görünebilir. Kişi, kendini iyi sunar, risk alır, liderlik iddiasında bulunur. Ancak ekip, zamanla yorulur; çünkü tüm başarılar sahiplenilir, tüm hatalar başkasına yüklenir. Emek görülmez, katkı küçümsenir. Narsisistik lider, kendisine hayran bir ekip ister; gerçeği söyleyen bir ekip değil. Bu yüzden eleştiri susar, sorunlar gizlenir. Ve kurum, en tepede yalnız kalan bir liderle çöker. Sürdürülebilir liderlik, hayranlık değil, güven ister.',
+          'Narsisistik kişinin egosu, göründüğü kadar sağlam değildir. En küçük eleştiri, en büyük öfkeyi tetikleyebilir. Çünkü eleştiri, zırhın altındaki yaraya dokunur. Kişi, kendini korumak için saldırır, inkâr eder veya konuyu değiştirir. Bu tepkiler, dışarıdan kibir gibi görünür; içeriden ise korku gibi hissedilir. Ego, bir balon gibidir: ne kadar şişerse, patlama riski o kadar artar. Ve patlama, çevresindekileri de yaralar. Sağlam benlik, eleştiriyle çökmez; ondan öğrenir.',
+          'Narsisizm ile sağlıklı öz saygı arasındaki fark, kaynağındadır. Sağlıklı öz saygı, içeriden gelen bir değer duygusudur. Narsisizm ise dışarıdan gelen onayla ayakta durur. Öz saygısı sağlam kişi, övgü olmadan da değerlidir. Narsisistik kişi, övgü gelmediğinde çöker. Narsisizm, öz sevgi değil; yokluğunu örten bir maskedir. Maskeyi çıkarmak acı verir; ama altındaki gerçek yüzle tanışmak, iyileşmenin başlangıcıdır. Ve gerçek yüz, maskeden çok daha değerlidir.',
+          'Kendinizde narsisistik eğilimler olup olmadığını anlamak için dürüst sorular sorun. Eleştiri geldiğinde savunmaya mı geçiyorum? Konuşmaları kendime mi çeviriyorum? Başkalarının duygularını gerçekten merak ediyor muyum? Övgü gelmediğinde huzursuz oluyor muyum? Bu sorulara verilen dürüst cevaplar, farkındalığın kapısını aralar. Narsisizm bir etiket değil, bir spektrumdur; herkesin bazı özellikleri taşıyabilir. Önemli olan, fark etmek ve çalışmaktır. Ve farkındalık, değişimin ilk tuğlasıdır.',
+          'Narsisizmle çalışmak, uzun ve zorlu bir süreçtir. Terapi, kişinin kırılgan benliğini güvenli bir ortamda keşfetmesine yardımcı olur. Amaç, kişiyi “düzeltmek” değil; daha sağlam bir öz değer inşa etmektir. Bu süreçte, dışarıdan gelen onayın yerini içeriden gelen bir denge alır. Kişi, kusurlarıyla barışmayı ve başkalarını gerçekten görmeyi öğrenir. Değişim, bir anda değil; küçük farkındalıklarla gerçekleşir. Ve her farkındalık, maskeyi biraz daha inceltir.',
+          'Narsisistik bir kişiyle ilişki içindeyseniz, sınırlar hayati önemdedir. Suçlamaları üstlenmeyin, gerçekliğinizi koruyun, destek alın. Manipülasyon, yalnızlıkta güçlenir; bağlantıda zayıflar. Kendi algınıza güvenin ve önemli konuşmaları kayıt altına alın. Ayrılmayı düşünüyorsanız, güvenli bir plan yapın. Narsisistik kişi, kontrolü kaybettiğinde tepki verebilir. Profesyonel destek, bu süreçte yol gösterir. Ve kendi iyiliğinizi önceliklendirmek, bencillik değildir.',
+          'Çocuklarda narsisistik eğilimler, çoğu zaman ebeveyn tutumlarıyla şekillenir. Aşırı övülen ama duygusal olarak ihmal edilen çocuk, değerini performansla kanıtlamayı öğrenir. Ya da sürekli eleştirilen çocuk, kendini korumak için büyüklük maskesi geliştirir. Ebeveynin görevi, çocuğu hem sevmek hem sınır koymaktır. Koşulsuz sevgi, sağlıklı öz değerin temelidir. Ama sevgi, her davranışı onaylamak değildir. Denge, çocuğun gerçek benliğini geliştirmesini sağlar.',
+          'Sonuçta narsisizm, aynada kaybolmaktır. Kişi, kendi yansımasına o kadar odaklanır ki, gerçek insanları ve gerçek bağları göremez. Aynadan çıkmak, dışarıdaki dünyaya bakmayı gerektirir. Bu, kırılganlık ister; ama özgürlük de getirir. Gerçek değer, yansımada değil; ilişkide, emekte ve dürüstlükte ortaya çıkar. Ve aynadan çıkan erkek, nihayet kendisiyle ve başkalarıyla gerçek bir bağ kurabilir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Narsisizm ve sağlıklı öz değer',
+        columns: [
+          { key: 'a', label: 'Alan' },
+          { key: 'b', label: 'Narsisizm' },
+          { key: 'c', label: 'Sağlıklı öz değer' },
+        ],
+        rows: [
+          { a: 'Kaynak', b: 'Dış onay.', c: 'İç denge.' },
+          { a: 'Eleştiri', b: 'Saldırı olarak görür.', c: 'Bilgi olarak alır.' },
+          { a: 'Empati', b: 'Sınırlı.', c: 'Gelişmiş.' },
+          { a: 'İlişki', b: 'İdealleştirme, değersizleştirme.', c: 'Tutarlılık.' },
+          { a: 'Övgü', b: 'Zorunlu ihtiyaç.', c: 'Hoş ama şart değil.' },
+        ],
+        note: 'Narsisizm kendini sevmek değil, kendini dışarıdan onaylatma zorunluluğudur.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Aynadan çık',
+        body: 'Bir konuşmada kaç kez “ben” dediğinizi ve karşınızdakinin duygusunu kaç kez sorduğunuzu fark edin. Denge, farkındalıkla kurulur.',
+      },
+    ],
+  },
+
+  {
+    id: 'kontrol',
+    title: 'Kontrol: Güvenin Yerine Geçen Korku',
+    kicker: 'Belirsizlik · Güven · Bırakma',
+    intro:
+      'Kontrol, hayatın belirsizliğine karşı bir savunmadır; ama güvenin yerini aldığında kaygıyı büyütür.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Kontrol ihtiyacı, çoğu zaman kaygının ürünüdür. İnsan, belirsizlikten rahatsız olur; kontrol, bu rahatsızlığı geçici olarak azaltır. Erkek, işini, ilişkisini, çocuğunu veya geleceğini kontrol etmeye çalışır. Ama hayat, kontrol edilemeyecek kadar karmaşıktır. Kontrol arttıkça, belirsizlik de artar; çünkü kontrol edilemeyen alanlar daha görünür hâle gelir. Ve kaygı, kısır bir döngüde büyür. Kontrol, çözüm değil; kaygının kısa vadeli ilacıdır.',
+          'Kontrolün en büyük yanılsaması, güvenlik sağladığına inanmaktır. Oysa kontrol, dış dünyayı değil; yalnızca kişinin kendi davranışlarını yönetebilir. Başkalarının kararları, doğal olaylar ve gelecek, hiçbir zaman tam olarak kontrol edilemez. Bu gerçeği kabul etmek, zayıflık değil; olgunluktur. Kontrolü bırakmak, sorumluluğu bırakmak değildir. Sorumluluk, kendi alanınıza odaklanmak; gerisini kabullenmektir. Ve bu kabulleniş, gerçek özgürlüğün kapısıdır.',
+          'Mikro kontrol, gündelik hayatta sık görülür. Her detayı yönetmek, her kararı onaylamak, her şeyin “doğru” yapılmasını istemek. Erkek, iş yerinde her e-postayı kontrol eder; evde her işin kendi istediği gibi yapılmasını bekler. Bu, mükemmeliyetçilikle beslenir. Ama mikro kontrol, çevresindekileri yorar ve kişinin kendi enerjisini tüketir. Ekip, inisiyatif alamaz; aile, kendi kararlarını veremez. Sonunda herkes yavaşlar; kontrol eden ise daha çok yorulur.',
+          'Kıskançlık, kontrolün ilişkideki en yaygın biçimidir. Erkek, partnerinin nerede olduğunu, kiminle konuştuğunu, ne giydiğini bilmek ister. Bu, sevgi gibi görünse de özünde güvensizliktir. Kıskançlık, karşı tarafı değil; kişinin kendi korkusunu yönetmeye çalışır. Ama kontrol, güveni üretmez; sadece geçici bir rahatlama sağlar. Ve her kontrol, ilişkide biraz daha mesafe yaratır. Sağlıklı ilişki, bilgi paylaşımına dayanır; zorunlu raporlamaya değil. Ve paylaşım, gönüllü olduğunda değer kazanır.',
+          'Bilgi kontrolü, kontrol ihtiyacının sessiz biçimidir. Bazı erkekler, kararları tek başına alır; bilgiyi saklar; “ben bilirim” tavrıyla hareket eder. Bu, güç gibi görünür; ama aslında güvensizliktir. Bilgiyi paylaşmamak, kontrolü korumak için kullanılır. Oysa şeffaflık, güveni büyütür. Ortak karar, daha yavaş ama daha sağlamdır. Ve paylaşılan bilgi, ilişkiyi güçlendirir. Kontrol eden erkek, yalnız kalır; paylaşan erkek, birlikte büyür. Ve birlikte büyümek, gerçek gücün göstergesidir.',
+          'Çocuklar üzerindeki kontrol, en hassas alandır. Ebeveyn, çocuğun her adımını yönetmeye çalıştığında, çocuğun özerkliğini elinden alır. “Benim dediğim olacak” yaklaşımı, kısa vadede düzen sağlar; uzun vadede bağımlılık veya isyan üretir. Çocuk, kendi kararlarını vermeyi öğrenmelidir. Ebeveynin görevi, kontrol etmek değil; rehberlik etmektir. Sınırlar net olmalı, ama alan da bırakılmalıdır. Ve bırakılan alan, çocuğun özgüvenini besler. Kontrol edilen çocuk, kendi ayakları üzerinde durmayı öğrenemez.',
+          'İş hayatında kontrol, delegasyon korkusuna dönüşebilir. Erkek, “ben yaparsam daha iyi olur” diyerek her işi kendisi yapar. Bu, kısa vadede kalite sağlar; uzun vadede tükenmişlik ve ekip gelişiminin durması demektir. İyi lider, kontrolü değil; güveni yönetir. Görev devredilir, sorumluluk paylaşılır, hata yapma alanı tanınır. Ekip, hata yaparak öğrenir; lider, kontrolü bırakarak büyür. Ve büyüyen ekip, liderin yükünü hafifletir. Kontrolü bırakmak, kaos değil; olgunluk demektir.',
+          'Kontrolü bırakmak, kayıtsızlık değildir. Bırakmak, kontrol edilemeyeni kabullenmek; kontrol edilebilene odaklanmaktır. Erkek, kendi tepkilerini, sınırlarını ve alışkanlıklarını yönetebilir. Başkalarının duygularını, kararlarını ve hayatlarını yönetemez. Bu ayrımı yapmak, iç huzurun temelidir. “Benim elimde olan ne?” sorusu, kaygıyı azaltır. Ve bu soru, kişiyi çaresizlikten çıkarıp eyleme geçirir. Eylem, kaygının panzehiridir. Ama doğru eylem, yalnızca kendi alanınızda mümkündür.',
+          'Güven, kontrolün alternatifidir. Güven, belirsizliğe rağmen bağ kurmayı seçmektir. Partnerinize, çocuğunuza veya ekibinize güvenmek, onların hata yapabileceğini kabul etmek demektir. Bu, risk almak gibi görünür; ama ilişkinin büyümesi için gereklidir. Güven, bir kez kurulmaz; tekrar tekrar seçilir. Ve her güven, kontrol ihtiyacını biraz daha azaltır. Güvenilen kişi, sorumluluk alır; kontrol edilen kişi, direnir. Ve sorumluluk alan kişi, daha güvenilir olur.',
+          'Belirsizliğe tolerans, öğrenilebilir bir beceridir. Hayatın her alanında netlik beklemek, sürekli hayal kırıklığı üretir. Erkek, “her şey plana uygun olmalı” dediğinde, hayatın doğal dalgalanmalarını tehdit olarak görür. Oysa belirsizlik, yeni fırsatların da kaynağıdır. Bilinmeyene açık olmak, kaygıyı artırabilir; ama aynı zamanda merakı besler. Merak, kaygının panzehiridir. “Ne olacak?” sorusunu “Ne öğreneceğim?” sorusuna çevirmek, bakış açısını değiştirir.',
+          'Öz kontrol ile dış kontrolü ayırmak kritik önemdedir. Öz kontrol, kendi dürtülerini, duygularını ve davranışlarını yönetmektir. Dış kontrol, başkalarını ve olayları yönetmeye çalışmaktır. Sağlıklı erkek, öz kontrolü güçlendirir; dış kontrolü bırakır. Öfkesini yönetir, ama partnerinin duygularını kontrol etmez. Zamanını planlar, ama herkesin planına uymasını bekleyemez. Bu ayrım, hem özgürlük hem sorumluluk getirir. Ve bu denge, olgunluğun göstergesidir.',
+          'İlişkide kontrolü bırakmak, yakınlığı artırır. Partnerin kendi kararlarını verebilmesi, ona duyulan güvenin göstergesidir. “Sen bilirsin” demek, ilgisizlik değil; saygıdır. Kontrol edilen kişi, kendini güvende hissetmez; sürekli onay arar. Özgür bırakılan kişi, ilişkiye daha istekli bağlanır. Çünkü bağ, zorunluluktan değil; seçimden doğar. Ve seçimle kurulan bağ, en sağlam bağdır. Kontrolü bırakan erkek, kaybetmez; aksine, gerçek bir ortaklık kazanır.',
+          'Kabullenme, kontrolün panzehiridir. Her şeyi değiştiremeyeceğinizi kabul etmek, çaresizlik değil; gerçekçiliktir. Bazı insanlar sizi sevmeyecek, bazı planlar bozulacak, bazı hastalıklar gelecek. Bu gerçeklerle savaşmak, enerjinizi tüketir. Kabullenmek, enerjinizi doğru yere yönlendirmenizi sağlar. Ve doğru yere yönelen enerji, değişim yaratır. Kabullenme, pasiflik değil; aktif bir seçimdir. Ve bu seçim, iç huzurun temelidir. Kontrol edemediğinizi bırakmak, kontrol edebileceğinize güç verir.',
+          'Sonuçta kontrol, güvenin yerine geçen korkudur. Ne kadar kontrol etmeye çalışırsanız, o kadar kaygılanırsınız. Güven ise kontrol ihtiyacını azaltır; çünkü güven, belirsizliği taşıyabilme kapasitesidir. Erkek, kontrolü bıraktıkça daha sakin, daha esnek ve daha güçlü olur. Hayat, kontrol edilemez; ama yaşanabilir. Ve gerçek özgürlük, kontrol etmek değil; güvenmeyi seçebilmektir. Bu seçim, en zor ama en özgürleştirici adımdır.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Kontrol ve güven karşılaştırması',
+        columns: [
+          { key: 'a', label: 'Alan' },
+          { key: 'b', label: 'Kontrol' },
+          { key: 'c', label: 'Güven' },
+        ],
+        rows: [
+          { a: 'Belirsizlik', b: 'Kaygı üretir.', c: 'Taşınabilir.' },
+          { a: 'İlişki', b: 'Raporlama ister.', c: 'Alan açar.' },
+          { a: 'İş', b: 'Her işi kendisi yapar.', c: 'Devreder.' },
+          { a: 'Çocuk', b: 'Her adımı yönetir.', c: 'Rehberlik eder.' },
+          { a: 'Sonuç', b: 'Tükenmişlik.', c: 'Olgunluk.' },
+        ],
+        note: 'Kontrol, güvenlik yanılsaması verir; güven ise gerçek dayanıklılığı inşa eder.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'İki liste yap',
+        body: '“Elimde olanlar” ve “Elimde olmayanlar” diye iki liste yazın. Enerjinizi ilk listeye yönlendirin; ikinci listeyi kabullenin. Bu basit ayrım, kaygıyı azaltır.',
+      },
+    ],
+  },
+];

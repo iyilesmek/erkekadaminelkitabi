@@ -1,0 +1,313 @@
+export const erilParts23 = [
+  {
+    id: 'karar-verme',
+    title: 'Karar Verme: Belirsizlikte Yön',
+    kicker: 'Karar · Değer · Sorumluluk',
+    intro:
+      'Hayat, kesin bilgiyle değil, belirsizlikle yönetilir. Ve erkek, belirsizlikte karar verebilmelidir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Karar verme, bir erkeğin hayatının her alanında karşılaştığı bir süreçtir. İş, ilişki, para, sağlık. Ancak karar verme, kesin bilgiyle değil, belirsizlikle yapılır. Ve erkek, belirsizlikte karar verebilmelidir.',
+          'Karar vermenin ilk adımı, durumu netleştirmektir. Ne oluyor, neyi biliyorum, neyi bilmiyorum? Ve bu, bir farkındalıktır. Belirsizlik, bilinmeyenin kabulüdür.',
+          'İkinci adım, değerlerdir. Ne önemli? Aile, sağlık, dürüstlük, güvenlik. Ve bu, bir pusuladır. Değerler, kararın yönünü belirler.',
+          'Üçüncü adım, seçeneklerdir. En az üç seçenek. Ve bu, bir esnekliktir. Tek seçenek, çıkmaz sokaktır.',
+          'Dördüncü adım, sonuçlardır. Her seçeneğin olası sonuçları. Kısa ve uzun vadeli. Ve bu, bir analizdir.',
+          'Beşinci adım, danışmadır. Güvenilir bir kişi, bir uzman, bir mentor. Ve bu, bir perspektiftir.',
+          'Altıncı adım, karardır. Bir seçenek seçmek ve sorumluluğunu almak. Ve bu, bir cesarettir.',
+          'Yedinci adım, uygulamadır. Kararı eyleme dönüştürmek. Ve bu, bir disiplindir.',
+          'Sekizinci adım, gözden geçirmedir. Karar işe yaradı mı? Ve bu, bir öğrenmedir.',
+          'Karar verme, bir “mükemmel” karar değildir. Mükemmel karar yoktur. Zamanında ve sorumlu karar vardır. Ve bu, bir gerçektir.',
+          'Karar verme, bir “pişmanlık” riski taşır. Her karar, bir vazgeçiştir. Ve bu, bir kabulleniştir.',
+          'Karar verme, bir “cesaret”tir. Belirsizlikte adım atmak. Ve bu, bir olgunluktur.',
+          'Karar verme, bir “sorumluluk”tur. Sonuçları üstlenmek. Ve bu, bir erkekliktir.',
+          'Sonuçta karar verme, belirsizlikte yön bulmaktır. Netleştirme, değerler ve seçenekler, temel adımlardır. Ve karar, sorumlulukla anlam kazanır.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Karar adımları',
+        columns: [
+          { key: 'adim', label: 'Adım' },
+          { key: 'soru', label: 'Soru' },
+          { key: 'cikti', label: 'Çıktı' },
+        ],
+        rows: [
+          { adim: 'Netleştirme', soru: 'Ne biliyorum?', cikti: 'Durum' },
+          { adim: 'Değer', soru: 'Ne önemli?', cikti: 'Yön' },
+          { adim: 'Seçenek', soru: 'Alternatifler?', cikti: 'Liste' },
+          { adim: 'Sonuç', soru: 'Ne olabilir?', cikti: 'Analiz' },
+          { adim: 'Karar', soru: 'Hangisi?', cikti: 'Eylem' },
+        ],
+        note: 'Karar verme belirsizlikte yön bulmaktır; değerler ve seçenekler kararı güçlendirir.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Mükemmel karar yok',
+        body: 'Mükemmel karar yoktur; zamanında ve sorumlu karar vardır. Belirsizlikte beklemek de bir karardır.',
+      },
+    ],
+  },
+
+  {
+    id: 'belirsizlik',
+    title: 'Belirsizlik: Kontrolsüz Alanda Yürümek',
+    kicker: 'Belirsizlik · Kaygı · Kabul',
+    intro:
+      'Belirsizlik, bir tehdit değil, hayatın doğal hâlidir. Ve onu kabul etmek, kaygıyı azaltır.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Belirsizlik, hayatın kaçınılmaz bir parçasıdır. Gelecek, bilinmez. İş, sağlık, ilişki. Ve erkek, bu belirsizlikle yaşamayı öğrenmelidir. Ancak belirsizlik, bir tehdit değil, hayatın doğal hâlidir.',
+          'Belirsizlik, kaygı yaratır. Zihin, bilinmeyeni doldurmak için senaryolar üretir. Ve bu senaryolar, çoğu zaman olumsuzdur. Ve bu, bir kaygıdır.',
+          'Belirsizlikle baş etmenin ilk adımı, kabuldür. “Bilmiyorum” demek. Ve bu, bir rahatlamadır. Bilmediğini kabul eden erkek, kontrol illüzyonundan kurtulur.',
+          'İkinci adım, kontrol ayrımıdır. Neyi kontrol edebiliyorum, neyi edemiyorum? Ve bu, bir netliktir. Enerji, kontrol edilebilene yönlendirilir.',
+          'Üçüncü adım, hazırlıktır. Belirsizliğe rağmen hazırlanmak. Bir plan, bir birikim, bir beceri. Ve bu, bir güvenliktir.',
+          'Dördüncü adım, esnekliktir. Plan değiştiğinde uyum sağlamak. Ve bu, bir dayanıklılıktır.',
+          'Beşinci adım, sabırdır. Belirsizlik, zamanla netleşir. Ve bu, bir güvendir.',
+          'Altıncı adım, destektir. Belirsizliği paylaşmak. Ve bu, bir bağdır.',
+          'Belirsizlik, bir “zayıflık” değildir. Herkes belirsizlikle yaşar. Ve bu, bir eşitliktir.',
+          'Belirsizlik, bir “tehlike” değildir. Bazen fırsat, bazen ders. Ve bu, bir bakış açısıdır.',
+          'Belirsizlik, bir “sınav” değildir. Hayat, bir sınav değildir. Ve bu, bir özgürleşmedir.',
+          'Belirsizlik, bir “kaygı” kaynağıdır. Ancak kaygı, yönetilebilir. Ve bu, bir beceridir.',
+          'Belirsizlik, bir “fırsat”tır. Yeni yollar, yeni keşifler. Ve bu, bir umuttur.',
+          'Sonuçta belirsizlik, hayatın doğal hâlidir. Kabul, kontrol ayrımı ve hazırlık, kaygıyı azaltır. Ve belirsizlikte yürümek, cesarettir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Belirsizlikle baş etme',
+        columns: [
+          { key: 'adim', label: 'Adım' },
+          { key: 'eylem', label: 'Eylem' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { adim: 'Kabul', eylem: '“Bilmiyorum”', etki: 'Rahatlama' },
+          { adim: 'Kontrol', eylem: 'Ayrım', etki: 'Netlik' },
+          { adim: 'Hazırlık', eylem: 'Plan', etki: 'Güvenlik' },
+          { adim: 'Esneklik', eylem: 'Uyum', etki: 'Dayanıklılık' },
+          { adim: 'Destek', eylem: 'Paylaşım', etki: 'Bağ' },
+        ],
+        note: 'Belirsizlik hayatın doğal hâlidir; kabul ve kontrol ayrımı kaygıyı azaltır.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Bilmiyorum demek',
+        body: '“Bilmiyorum” demek zayıflık değil, dürüstlüktür. Bilinmeyeni kabul etmek, kontrol illüzyonundan kurtarır.',
+      },
+    ],
+  },
+
+  {
+    id: 'kayip',
+    title: 'Kayıp: Hayatın Boşluğu',
+    kicker: 'Kayıp · Yas · Anlam',
+    intro:
+      'Kayıp, hayatın kaçınılmaz bir parçasıdır. Ve erkek, kayıpla yaşamayı öğrenmelidir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Kayıp, bir erkeğin hayatında kaçınılmazdır. Ölüm, ayrılık, iş kaybı, sağlık kaybı, hayal kaybı. Ve her kayıp, bir yas gerektirir. Ancak erkekler, yas tutmayı çoğu zaman öğrenmez.',
+          'Kayıp, bir “boşluk” yaratır. Hayat, eskisi gibi olmaz. Ve bu, bir gerçektir. Boşluğu inkâr etmek, yası erteler.',
+          'Kayıpla baş etmenin ilk adımı, kabuldür. “Kaybettim” demek. Ve bu, bir başlangıçtır.',
+          'İkinci adım, yastır. Acıyı hissetmek, ağlamak, konuşmak. Ve bu, bir iyileşmedir.',
+          'Üçüncü adım, anlamdır. “Bu kayıp bana ne öğretti?” Ve bu, bir dönüşümdür.',
+          'Dördüncü adım, destektir. Aile, dost, grup, terapist. Ve bu, bir bağdır.',
+          'Beşinci adım, zamandır. Yas, zaman alır. Ve bu, bir sabırdır.',
+          'Altıncı adım, devamdır. Hayat, kayıpla birlikte devam eder. Ve bu, bir kabulleniştir.',
+          'Kayıp, bir “zayıflık” değildir. Kayıp, insan olmanın bir parçasıdır. Ve bu, bir gerçektir.',
+          'Kayıp, bir “son” değildir. Yeni bir başlangıç olabilir. Ve bu, bir umuttur.',
+          'Kayıp, bir “sınav” değildir. Hayat, bir sınav değildir. Ve bu, bir özgürleşmedir.',
+          'Kayıp, bir “yalnızlık” yaratabilir. Ancak destek, yalnızlığı kırar. Ve bu, bir güçtür.',
+          'Kayıp, bir “hatıra” bırakır. Ve hatıra, kaybı yaşatır. Ve bu, bir onurdur.',
+          'Sonuçta kayıp, hayatın boşluğudur. Kabul, yas ve anlam, iyileşmeyi sağlar. Ve kayıpla yaşamak, olgunluktur.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Kayıp ve yas',
+        columns: [
+          { key: 'asama', label: 'Aşama' },
+          { key: 'eylem', label: 'Eylem' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { asama: 'Kabul', eylem: '“Kaybettim”', etki: 'Başlangıç' },
+          { asama: 'Yas', eylem: 'Hissetmek', etki: 'İyileşme' },
+          { asama: 'Anlam', eylem: 'Ders', etki: 'Dönüşüm' },
+          { asama: 'Destek', eylem: 'Paylaşım', etki: 'Bağ' },
+          { asama: 'Devam', eylem: 'Yeni hayat', etki: 'Umut' },
+        ],
+        note: 'Kayıp yas gerektirir; kabul, hissetme ve anlam iyileşmeyi sağlar.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Yas zayıflık değil',
+        body: 'Yas tutmak kaybı onurlandırmaktır. Bastırılan yas ağırlaşır; paylaşılan yas hafifler.',
+      },
+    ],
+  },
+
+  {
+    id: 'basarisizlik',
+    title: 'Başarısızlık: Düşmek Değil, Kalmak',
+    kicker: 'Başarısızlık · Ders · Toparlanma',
+    intro:
+      'Başarısızlık, bir erkeğin değerini belirlemez. Ama başarısızlıkla nasıl baş ettiği belirler.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Başarısızlık, bir hedefe ulaşamama veya bir beklentiyi karşılayamama durumudur. Ancak başarısızlık, bir erkeğin değerini belirlemez. Başarısızlıkla nasıl baş ettiği belirler. Ve bu, bir karakter sınavıdır.',
+          'Başarısızlık, bir “utanç” yaratabilir. Erkek, kendini yetersiz hisseder. Ve bu, bir duygudur. Ancak utanç, başarısızlığı büyütür.',
+          'Başarısızlıkla baş etmenin ilk adımı, kabuldür. “Başarısız oldum” demek. Ve bu, bir dürüstlüktür.',
+          'İkinci adım, analizdir. Neden başarısız oldum? Ne öğrenebilirim? Ve bu, bir derstir.',
+          'Üçüncü adım, sorumluluktur. Kendi payını kabul etmek. Ve bu, bir olgunluktur.',
+          'Dördüncü adım, toparlanmadır. Yeniden denemek. Ve bu, bir cesarettir.',
+          'Beşinci adım, destektir. Yardım istemek. Ve bu, bir güçtür.',
+          'Altıncı adım, perspektiftir. Başarısızlık, hayatın tamamı değildir. Ve bu, bir denge dir.',
+          'Başarısızlık, bir “son” değildir. Bir ders, bir dönemeç. Ve bu, bir fırsattır.',
+          'Başarısızlık, bir “kimlik” değildir. “Başarısızım” demek, “başarısız oldum” demekten farklıdır. Ve bu, bir ayrımdır.',
+          'Başarısızlık, bir “zayıflık” değildir. Herkes başarısız olur. Ve bu, bir eşitliktir.',
+          'Başarısızlık, bir “öğretmen”dir. En iyi dersler, başarısızlıktan gelir. Ve bu, bir gerçektir.',
+          'Başarısızlık, bir “hikâye”dir. Her başarı hikâyesi, başarısızlıklarla doludur. Ve bu, bir ilhamdır.',
+          'Sonuçta başarısızlık, düşmek değil, kalkmamaktır. Kabul, analiz ve toparlanma, iyileşmeyi sağlar. Ve başarısızlık, bir ders olabilir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Başarısızlıkla baş etme',
+        columns: [
+          { key: 'adim', label: 'Adım' },
+          { key: 'eylem', label: 'Eylem' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { adim: 'Kabul', eylem: '“Başarısız oldum”', etki: 'Dürüstlük' },
+          { adim: 'Analiz', eylem: 'Neden?', etki: 'Ders' },
+          { adim: 'Sorumluluk', eylem: 'Pay', etki: 'Olgunluk' },
+          { adim: 'Toparlanma', eylem: 'Yeniden dene', etki: 'Cesaret' },
+          { adim: 'Perspektif', eylem: 'Hayatın tamamı değil', etki: 'Denge' },
+        ],
+        note: 'Başarısızlık değeri belirlemez; kabul, analiz ve toparlanma karakteri gösterir.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Düşmek değil kalmak',
+        body: 'Başarısızlık düşmek değil, kalkmamaktır. Her düşüş, bir ders ve yeni bir başlangıçtır.',
+      },
+    ],
+  },
+
+  {
+    id: 'yeniden-baslama',
+    title: 'Yeniden Başlamak: Sıfırdan Değil, Deneyimle',
+    kicker: 'Başlangıç · Deneyim · Umut',
+    intro:
+      'Yeniden başlamak, sıfırdan başlamak değildir. Deneyimle, bilgelikle ve umutla başlamaktır.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Yeniden başlamak, bir erkeğin hayatında yeni bir sayfa açmasıdır. Ancak yeniden başlamak, sıfırdan başlamak değildir. Deneyimle, bilgelikle ve umutla başlamaktır. Ve bu, bir fırsattır.',
+          'Yeniden başlamanın ilk adımı, geçmişi kabul etmektir. “Bunu yaşadım.” Ve bu, bir rahatlamadır.',
+          'İkinci adım, dersleri almaktır. Ne öğrendim? Ve bu, bir bilgeliktir.',
+          'Üçüncü adım, affetmektir. Kendini ve başkalarını. Ve bu, bir özgürleşmedir.',
+          'Dördüncü adım, yeni hedeflerdir. Ne istiyorum? Ve bu, bir yöndür.',
+          'Beşinci adım, küçük adımlardır. Büyük hedef, küçük adımlarla. Ve bu, bir ilerlemedir.',
+          'Altıncı adım, destektir. Yardım istemek. Ve bu, bir güçtür.',
+          'Yeniden başlamak, bir “kayıp” değildir. Deneyim, bir kazançtır. Ve bu, bir gerçektir.',
+          'Yeniden başlamak, bir “utanç” değildir. Herkes yeniden başlar. Ve bu, bir eşitliktir.',
+          'Yeniden başlamak, bir “geç” değildir. Hiçbir şey çok geç değildir. Ve bu, bir umuttur.',
+          'Yeniden başlamak, bir “cesaret”tir. Belirsizliğe adım atmak. Ve bu, bir olgunluktur.',
+          'Yeniden başlamak, bir “hikâye”dir. Yeni bir bölüm. Ve bu, bir ilhamdır.',
+          'Yeniden başlamak, bir “seçim”dir. Her gün, yeniden başlayabilirsiniz. Ve bu, bir özgürlüktür.',
+          'Sonuçta yeniden başlamak, sıfırdan değil deneyimle başlamaktır. Kabul, ders ve küçük adımlar, yeni bir başlangıç sağlar. Ve bu, mümkündür.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Yeniden başlama',
+        columns: [
+          { key: 'adim', label: 'Adım' },
+          { key: 'eylem', label: 'Eylem' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { adim: 'Kabul', eylem: 'Geçmiş', etki: 'Rahatlama' },
+          { adim: 'Ders', eylem: 'Öğrenme', etki: 'Bilgelik' },
+          { adim: 'Affetme', eylem: 'Kendini', etki: 'Özgürlük' },
+          { adim: 'Hedef', eylem: 'Yön', etki: 'Motivasyon' },
+          { adim: 'Adım', eylem: 'Küçük', etki: 'İlerleme' },
+        ],
+        note: 'Yeniden başlamak sıfırdan değil deneyimle başlamaktır; hiçbir şey çok geç değildir.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Hiçbir şey çok geç değil',
+        body: 'Yeniden başlamak için yaş, geçmiş veya koşullar engel değildir. Her gün yeni bir başlangıçtır.',
+      },
+    ],
+  },
+
+  {
+    id: 'dayaniklilik-kriz',
+    title: 'Krizde Dayanıklılık: Sarsılmadan Değil, Toparlanarak',
+    kicker: 'Kriz · Toparlanma · Umut',
+    intro:
+      'Dayanıklılık, sarsılmamak değil, sarsıldıktan sonra toparlanmaktır.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Kriz, bir erkeğin hayatında kaçınılmazdır. Hastalık, kayıp, iş kaybı, ayrılık, maddi çöküş. Ve kriz, dayanıklılığı test eder. Ancak dayanıklılık, sarsılmamak değil, sarsıldıktan sonra toparlanmaktır.',
+          'Krizin ilk etkisi, şoktur. İnkâr, öfke, korku. Ve bu, bir tepkidir. Şok, doğaldır.',
+          'İkinci etki, kaostur. Planlar bozulur, rutinler çöker. Ve bu, bir belirsizliktir.',
+          'Krizle baş etmenin ilk adımı, kabuldür. “Bu oluyor.” Ve bu, bir başlangıçtır.',
+          'İkinci adım, güvenliktir. Temel ihtiyaçlar: barınma, gıda, sağlık. Ve bu, bir önceliktir.',
+          'Üçüncü adım, destektir. Aile, dost, uzman. Ve bu, bir güçtür.',
+          'Dördüncü adım, küçük adımlardır. Büyük kriz, küçük eylemlerle yönetilir. Ve bu, bir ilerlemedir.',
+          'Beşinci adım, anlamdır. “Bu kriz bana ne öğretiyor?” Ve bu, bir dönüşümdür.',
+          'Altıncı adım, sabırdır. Kriz, zaman alır. Ve bu, bir gerçektir.',
+          'Kriz, bir “son” değildir. Bir dönemeç. Ve bu, bir fırsattır.',
+          'Kriz, bir “kimlik” değildir. “Krizdeyim” demek, “ben krizim” demek değildir. Ve bu, bir ayrımdır.',
+          'Kriz, bir “yalnızlık” yaratabilir. Ancak destek, yalnızlığı kırar. Ve bu, bir bağdır.',
+          'Kriz, bir “öğretmen”dir. En derin dersler, krizden gelir. Ve bu, bir bilgeliktir.',
+          'Sonuçta krizde dayanıklılık, toparlanmaktır. Kabul, güvenlik ve destek, temel adımlardır. Ve kriz, bir dönüşüm olabilir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Kriz adımları',
+        columns: [
+          { key: 'adim', label: 'Adım' },
+          { key: 'eylem', label: 'Eylem' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { adim: 'Kabul', eylem: '“Bu oluyor”', etki: 'Başlangıç' },
+          { adim: 'Güvenlik', eylem: 'Temel ihtiyaç', etki: 'Koruma' },
+          { adim: 'Destek', eylem: 'Yardım', etki: 'Güç' },
+          { adim: 'Adım', eylem: 'Küçük eylem', etki: 'İlerleme' },
+          { adim: 'Anlam', eylem: 'Ders', etki: 'Dönüşüm' },
+        ],
+        note: 'Krizde dayanıklılık sarsılmamak değil toparlanmaktır; kabul, güvenlik ve destek temeldir.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Kriz dönemeç',
+        body: 'Kriz bir son değil, bir dönemeçtir. Destekle ve küçük adımlarla toparlanmak mümkündür.',
+      },
+    ],
+  },
+]

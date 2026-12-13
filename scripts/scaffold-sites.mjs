@@ -26,6 +26,7 @@ const CONTENT_DIR = {
   'kondisyon-ve-ilk-yardim': 'kondisyon',
   'mentalite-ve-liderlik': 'mentalite',
   'uyusturucu-ve-bagimlilik': 'uyusturucu',
+  'eril-enerji-ve-maskulanite': 'eril',
 }
 
 const escapeAttr = (v) =>

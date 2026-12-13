@@ -1,0 +1,313 @@
+export const erilParts15 = [
+  {
+    id: 'baba-rolu',
+    title: 'Babanın Rolü: Görünmez Mimari',
+    kicker: 'Varlık · Model · Sınır',
+    intro:
+      'Baba, çocuğun hayatında bir “mimari” kurar: güven, sınır ve dünya ile ilişki. Ve bu mimari, ömür boyu taşınır.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Baba, çocuğun hayatında kritik bir figürdür. Ancak babanın rolü, çoğu zaman “geçindirici” ile sınırlanır. Oysa baba, çocuğun dünyayla ilişkisini şekillendiren bir mimardır. Güven, sınır, cesaret ve aidiyet, bu mimarinin taşlarıdır.',
+          'Babanın ilk rolü, varlıktır. Fiziksel ve duygusal varlık. Çocuğun yanında olmak, onu dinlemek, onunla oynamak. Ancak birçok baba, “çalışıyorum, geçindiriyorum” diyerek duygusal varlığı ihmal eder. Oysa çocuk, parayı değil, babasını ister.',
+          'Babanın ikinci rolü, model olmaktır. Çocuk, babasını izleyerek erkekliği öğrenir. Baba nasıl konuşur, nasıl öfkelenir, nasıl sevgi gösterir, nasıl sorumluluk alır. Bu gözlem, çocuğun bilinçdışına yerleşir. Ve yetişkinlikte tekrarlanır.',
+          'Babanın üçüncü rolü, sınır koymaktır. Sınır, sevginin bir ifadesidir. “Hayır” demek, “burada dur” demek, “bu doğru değil” demek. Ancak sınır, ceza değildir. Sınır, güvenli bir alan yaratmaktır. Ve bu, çocuğun dünyayı anlamasını sağlar.',
+          'Babanın dördüncü rolü, cesaret vermektir. Çocuğu yeni şeyler denemeye teşvik etmek, başarısızlıktan korkmamayı öğretmek. “Dene, olmazsa tekrar deneriz” demek. Bu, çocuğun özgüvenini inşa eder. Ve bu, hayat boyu taşınır.',
+          'Babanın beşinci rolü, korumadır. Çocuğu fiziksel ve duygusal tehlikelerden korumak. Ancak koruma, aşırı kontrole dönüşmemelidir. Çocuk, korunurken öğrenmeli ve büyümelidir. Ve bu, denge meselesidir.',
+          'Babanın altıncı rolü, saygıdır. Çocuğun annesine, çevresine ve kendisine saygı göstermek. Baba, annesiyle nasıl konuşuyorsa, çocuk da kadınlarla öyle konuşur. Ve bu, en güçlü öğretidir.',
+          'Babanın yedinci rolü, duygusal destektir. Çocuğun duygularını kabul etmek, dinlemek ve teselli etmek. “Ağlama” demek yerine, “üzgünsün, anlıyorum” demek. Bu, çocuğun duygusal zekâsını besler. Ve bu, sağlıklı bir erkeklik modelidir.',
+          'Babanın rolü, kültürden kültüre değişir. Bazı kültürlerde baba otorite, bazılarında arkadaş, bazılarında uzak figür. Ancak ortak nokta, babanın çocuğun hayatında bir “yön” oluşturmasıdır. Ve bu yön, hem olumlu hem olumsuz olabilir.',
+          'Babanın rolü, “mükemmellik” değildir. Baba hata yapar, yorulur, sinirlenir. Ancak önemli olan, hatayı kabul etmek, özür dilemek ve devam etmektir. Bu, çocuğa “insan olmayı” öğretir. Ve bu, en değerli derstir.',
+          'Babanın rolü, “tek başına” değildir. Anne, aile ve toplum, bu rolü paylaşır. Ancak babanın varlığı, benzersizdir. Ve bu varlık, çocuğun hayatında derin izler bırakır.',
+          'Babanın rolü, bir “görev” değil, bir “ilişki”dir. Görev, yerine getirilir ve biter. İlişki, sürer ve dönüşür. Ve bu ilişki, çocuğun ömür boyu taşıdığı bir mirastır.',
+          'Babanın rolü, bir “yük” değil, bir “fırsat”tır. Çocuğun hayatına dokunmak, ona rehberlik etmek, onunla büyümek. Bu, bir erkeğin hayatındaki en anlamlı deneyimlerden biridir. Ve bu, bir ayrıcalıktır.',
+          'Sonuçta babanın rolü, görünmez bir mimaridir. Varlık, model, sınır, cesaret, koruma, saygı ve destek. Bu mimari, çocuğun ömür boyu taşıdığı bir mirastır. Ve bu, bir erkeğin en büyük sorumluluğudur.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Babanın rolleri',
+        columns: [
+          { key: 'rol', label: 'Rol' },
+          { key: 'pratik', label: 'Pratik' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { rol: 'Varlık', pratik: 'Zaman, dinleme', etki: 'Güven' },
+          { rol: 'Model', pratik: 'Davranış', etki: 'Öğrenme' },
+          { rol: 'Sınır', pratik: '“Hayır”', etki: 'Güvenlik' },
+          { rol: 'Cesaret', pratik: 'Denemeye teşvik', etki: 'Özgüven' },
+          { rol: 'Saygı', pratik: 'Anneye saygı', etki: 'İlişki modeli' },
+        ],
+        note: 'Baba çocuğun dünyayla ilişkisini şekillendirir; varlık, model, sınır ve saygı en güçlü öğretilerdir.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Çocuk parayı değil babayı ister',
+        body: '“Çalışıyorum, geçindiriyorum” demek duygusal varlığın yerini tutmaz. Çocuk, parayı değil, babasının zamanını ve ilgisini ister.',
+      },
+    ],
+  },
+
+  {
+    id: 'kiz-cocuk',
+    title: 'Kız Çocuk ve Baba: İlk Erkek Modeli',
+    kicker: 'Değer · Güven · Sınır',
+    intro:
+      'Bir kız çocuğu için babası, “erkekler nasıldır” sorusunun ilk cevabıdır. Ve bu cevap, ömür boyu taşınır.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Bir kız çocuğu için babası, hayatındaki ilk erkek figürüdür. Bu figür, kızın “erkekler nasıldır”, “ben nasıl değerliyim”, “sınırlarım nasıl korunur” sorularına verdiği ilk cevaptır. Ve bu cevap, ömür boyu taşınır.',
+          'Babanın kızına en büyük hediyesi, değer duygusudur. “Sen değerlisin”, “sen yeterlisin”, “seni olduğun gibi seviyorum” demek. Bu, kızın öz-değerini inşa eder. Ve bu, sağlıklı ilişkiler kurmasının temelidir.',
+          'Babanın kızına ikinci hediyesi, güvendir. Baba, güvenilir bir figür olduğunda, kız “erkekler güvenilir olabilir” diye öğrenir. Ancak baba güvenilmezse, kız “erkeklere güvenilmez” diye öğrenir. Ve bu, ilişkilerini etkiler.',
+          'Babanın kızına üçüncü hediyesi, sınırdır. Baba, kızının sınırlarına saygı gösterdiğinde, kız “sınırlarım önemlidir” diye öğrenir. Ancak baba sınırları ihlal ederse, kız “sınırlarım yok sayılabilir” diye öğrenir. Ve bu, istismara açık hâle getirir.',
+          'Baba, kızına nasıl davranıyorsa, kız da erkeklerden benzer bir davranış bekler. Sevgi, saygı ve şefkat gören kız, bu davranışları normal kabul eder. İhmal, şiddet veya kontrol gören kız, bunları normalleştirebilir. Ve bu, kuşaklar arası bir döngüdür.',
+          'Baba, kızına “koruma” ile “kontrol” arasındaki farkı öğretmelidir. Koruma, güvenliği sağlar; kontrol, özgürlüğü kısıtlar. “Neredesin, kiminle?” sorusu, koruma olabilir; ama sürekli takip, kontrol olur. Ve kız, bu farkı babasından öğrenir.',
+          'Baba, kızına beden sınırlarını öğretmelidir. “Hayır” demeyi, rahatsız olduğunda söylemeyi, kendi bedeni üzerinde söz sahibi olduğunu. Bu, kızın cinsel sağlığını ve güvenliğini korur. Ve bu, babanın sorumluluğudur.',
+          'Baba, kızına cesaret vermelidir. “Yapabilirsin”, “dene”, “başarabilirsin”. Kızın spor, bilim, sanat veya iş hayatında cesaretlenmesi. Bu, kızın potansiyelini gerçekleştirmesini sağlar. Ve bu, babanın desteğidir.',
+          'Baba, kızına duygusal destek vermelidir. Kızın duygularını dinlemek, kabul etmek ve teselli etmek. “Ağlama” demek yerine, “üzgünsün, yanındayım” demek. Bu, kızın duygusal zekâsını besler. Ve bu, sağlıklı bir bağ kurar.',
+          'Baba, kızına saygı göstermelidir. Kızın fikirlerine, tercihlerine ve sınırlarına. Bu, kızın kendine saygı duymasını öğretir. Ve bu, sağlıklı ilişkilerin temelidir.',
+          'Baba, kızına “hayır” demeyi de öğretmelidir. Ancak bu “hayır”, ceza değil, sınır olmalıdır. “Bu davranış kabul edilemez” demek, kızın sınırları öğrenmesini sağlar. Ve bu, güvenli bir çerçeve sunar.',
+          'Baba, kızına kendi hatalarını da göstermelidir. Baba, hata yaptığında özür dilerse, kız “hata yapmak normal, özür dilemek olgunluk” diye öğrenir. Ve bu, kızın ilişkilerinde sağlıklı bir model oluşturur.',
+          'Baba-kız ilişkisi, bir “sahiplenme” değildir. Kız, babanın mülkü değildir. O, kendi hayatı olan bir insandır. Baba, rehberlik eder; ama kontrol etmez. Ve bu, sağlıklı bir ilişkidir.',
+          'Sonuçta kız çocuk ve baba ilişkisi, ilk erkek modelidir. Değer, güven, sınır ve saygı, bu ilişkinin temelidir. Baba, kızına nasıl davranırsa, kız da hayatında benzerini arar. Ve bu, babanın en büyük sorumluluğudur.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Baba-kız ilişkisi',
+        columns: [
+          { key: 'hediye', label: 'Hediye' },
+          { key: 'pratik', label: 'Pratik' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { hediye: 'Değer', pratik: '“Değerlisin”', etki: 'Öz-değer' },
+          { hediye: 'Güven', pratik: 'Tutarlılık', etki: 'Güven modeli' },
+          { hediye: 'Sınır', pratik: 'Saygı', etki: 'Korunma' },
+          { hediye: 'Cesaret', pratik: 'Teşvik', etki: 'Potansiyel' },
+          { hediye: 'Duygu', pratik: 'Dinleme', etki: 'Duygusal zekâ' },
+        ],
+        note: 'Baba kızı için ilk erkek modelidir; değer, güven ve sınır bu ilişkide öğrenilir.',
+      },
+      {
+        type: 'callout',
+        tone: 'warning',
+        title: 'Koruma ve kontrol',
+        body: 'Koruma güvenliği sağlar, kontrol özgürlüğü kısıtlar. Kızınız bu farkı sizden öğrenir.',
+      },
+    ],
+  },
+
+  {
+    id: 'erkek-cocuk',
+    title: 'Erkek Çocuk ve Baba: Erkekliği Öğrenmek',
+    kicker: 'Model · Sınav · Şefkat',
+    intro:
+      'Bir erkek çocuk, erkekliği babasından öğrenir. Ama bu öğrenme, sadece taklit değil, hesaplaşmadır.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Bir erkek çocuk, erkekliği babasından öğrenir. Ancak bu öğrenme, basit bir taklit değildir. Oğul, babasını izler, onunla özdeşleşir, ona karşı çıkar ve kendi erkekliğini inşa eder. Bu süreç, hem sevgi hem çatışma içerir.',
+          'Baba, oğula bir “model” sunar. Nasıl konuşur, nasıl çalışır, nasıl öfkelenir, nasıl sever. Oğul, bu modeli içselleştirir. Ancak bu model, her zaman olumlu değildir. Şiddet, ihmal veya duygusal kopukluk, oğula aktarılabilir.',
+          'Baba, oğula bir “sınav” da sunar. Onay, kabul ve takdir. Oğul, babasının onayını kazanmak için çabalar. Ancak onay hiç gelmezse, oğul kendini yetersiz hisseder. Ve bu yetersizlik, yetişkinlikte devam eder.',
+          'Baba, oğula “şefkat” de göstermelidir. Erkek çocuk, şefkat görürse, şefkat göstermeyi öğrenir. Ancak şefkat görmeyen oğul, şefkati zayıflık sanabilir. Ve bu, duygusal kopukluğa yol açar.',
+          'Baba, oğula “sınır” da öğretmelidir. “Hayır” demek, “dur” demek, “bu doğru değil” demek. Ancak sınır, ceza değil, rehberlik olmalıdır. Ve bu, oğulun dünyayı anlamasını sağlar.',
+          'Baba, oğula “cesaret” de vermelidir. “Dene”, “başarabilirsin”, “düşersen kalkarsın”. Bu, oğulun özgüvenini inşa eder. Ancak cesaret, pervasızlık değildir. Risk hesabı, cesaretin parçasıdır.',
+          'Baba, oğula “sorumluluk” da öğretmelidir. Bir işi bitirmek, bir sözü tutmak, bir hatayı kabul etmek. Bu, oğulun karakterini inşa eder. Ve bu, erkekliğin temelidir.',
+          'Baba, oğula “duygu” da öğretmelidir. “Üzgünüm”, “korkuyorum”, “seviyorum” demek. Bu, oğulun duygusal zekâsını besler. Ve bu, sağlıklı bir erkeklik modelidir.',
+          'Baba-oğul ilişkisi, bir “rekabet” de olabilir. Baba, oğulun büyümesini tehdit olarak görebilir. Oğul, babanın otoritesine isyan edebilir. Ancak sağlıklı ilişki, rekabeti değil, iş birliğini hedefler. Ve bu, olgunluk gerektirir.',
+          'Baba-oğul ilişkisi, bir “onay” arayışıdır. Oğul, babasının onayını ister. Ancak baba, onayı vermezse, oğul başka yerlerde arar. Ve bu, sağlıksız arayışlara yol açabilir.',
+          'Baba-oğul ilişkisi, bir “hesaplaşma”dır. Oğul, babasının gölgesinden çıkmalıdır. Ancak bu, babayı inkâr etmek değil, onu aşmaktır. Ve bu, olgunlaşmanın göstergesidir.',
+          'Baba-oğul ilişkisi, bir “barışma”dır. Oğul, babasını affetmeyi öğrenir. Baba, oğlundan özür dilemeyi öğrenir. Ve bu, kuşaklar arası bir iyileşmedir.',
+          'Baba-oğul ilişkisi, bir “miras”tır. Oğul, babasının değerlerini, alışkanlıklarını ve yaralarını devralır. Ancak bu mirası dönüştürmek, oğulun sorumluluğudur. Ve bu, yeni bir başlangıçtır.',
+          'Sonuçta erkek çocuk ve baba ilişkisi, erkekliğin öğrenildiği yerdir. Model, sınav, şefkat ve sorumluluk, bu ilişkinin temelidir. Oğul, babasını aşarak kendi erkekliğini inşa eder. Ve bu, bir yolculuktur.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Baba-oğul ilişkisi',
+        columns: [
+          { key: 'boyut', label: 'Boyut' },
+          { key: 'saglikli', label: 'Sağlıklı' },
+          { key: 'sagliksiz', label: 'Sağlıksız' },
+        ],
+        rows: [
+          { boyut: 'Model', saglikli: 'Şefkat + sınır', sagliksiz: 'Şiddet/ihmal' },
+          { boyut: 'Onay', saglikli: 'Takdir', sagliksiz: 'Yok sayma' },
+          { boyut: 'Rekabet', saglikli: 'İş birliği', sagliksiz: 'Kıskançlık' },
+          { boyut: 'Duygu', saglikli: 'İfade', sagliksiz: 'Bastırma' },
+          { boyut: 'Miras', saglikli: 'Dönüşüm', sagliksiz: 'Tekrar' },
+        ],
+        note: 'Oğul erkekliği babasından öğrenir; sağlıklı ilişki şefkat, sınır ve onayla kurulur.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Babanın onayı',
+        body: 'Oğul babasının onayını ister. Onay gelmezse başka yerlerde arar. Bu yüzden baba, takdirini esirgememelidir.',
+      },
+    ],
+  },
+
+  {
+    id: 'disiplin-ve-ceza',
+    title: 'Disiplin ve Ceza: Aradaki Fark',
+    kicker: 'Disiplin · Ceza · Sınır',
+    intro:
+      'Disiplin, çocuğa yol göstermektir; ceza, çocuğa acı çektirmektir. Ve bu ikisi, çoğu zaman karıştırılır.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Disiplin ve ceza, çoğu zaman aynı şey sanılır. Oysa ikisi temelden farklıdır. Disiplin, çocuğa sınır ve sorumluluk öğretmektir. Ceza ise, çocuğa acı çektirerek itaat sağlamaktır. Ve ceza, çoğu zaman disiplin değil, öfkenin ifadesidir.',
+          'Disiplinin amacı, öğretmektir. Çocuk, bir davranışın sonucunu öğrenir ve içsel bir sınır geliştirir. Ceza ise, korku yaratır. Çocuk, cezadan kaçınmak için itaat eder; ama içsel bir sınır geliştirmez. Ve ceza ortadan kalktığında, davranış geri döner.',
+          'Disiplin, tutarlıdır. Kurallar net, sonuçlar öngörülebilir. Ceza ise, tutarsızdır. Aynı davranış, bir gün cezalandırılır, başka gün görmezden gelinir. Bu tutarsızlık, çocuğu güvensiz yapar. Ve bu, kafa karışıklığı yaratır.',
+          'Disiplin, saygılıdır. Çocuğa açıklama yapılır, nedeni anlatılır. Ceza ise, saygısızdır. “Çünkü ben öyle dedim” denir, neden açıklanmaz. Ve bu, çocuğun özgüvenini zedeler.',
+          'Disiplin, ölçülüdür. Sonuç, davranışla orantılıdır. Ceza ise, ölçüsüzdür. Küçük bir hata, büyük bir ceza alabilir. Ve bu, çocuğun adalet duygusunu zedeler.',
+          'Fiziksel ceza, asla disiplin değildir. Şiddet, çocuğa zarar verir, güveni yıkar ve öfke öğretir. Ve bu, yasal ve ahlaki bir ihlaldir. Disiplin, şiddet olmadan da mümkündür.',
+          'Aşağılama, tehdit ve sevgiyi geri çekme, duygusal cezadır. “Seni sevmiyorum”, “seni bırakırım”, “utanç veriyorsun”. Bu, çocuğun öz-değerini zedeler. Ve bu, uzun vadeli hasar yaratır.',
+          'Sağlıklı disiplin, doğal sonuçlara dayanır. Oyuncak dağıtılırsa, toplanır. Ödev yapılmazsa, sorumluluğu taşınır. Bu, çocuğun sonuçları öğrenmesini sağlar. Ve bu, içsel disiplini inşa eder.',
+          'Sağlıklı disiplin, seçim sunar. “Bunu şimdi mi, beş dakika sonra mı yapmak istersin?” Çocuk, sınır içinde özerklik kazanır. Ve bu, iş birliğini artırır.',
+          'Sağlıklı disiplin, tutarlılık ister. Anne ve baba aynı kuralları uygulamalıdır. Aksi hâlde, çocuk kafa karışır ve sınırları test eder. Ve bu, kaos yaratır.',
+          'Sağlıklı disiplin, sevgiyle sunulur. “Hayır” derken bile sıcak bir ton. Çocuk, sınırın sevgiden geldiğini hisseder. Ve bu, güveni korur.',
+          'Disiplin, çocuğun yaşına uygun olmalıdır. Küçük çocuk, somut ve basit kurallar ister. Ergen, daha fazla özerklik ve müzakere ister. Ve bu, gelişimsel bir yaklaşımdır.',
+          'Disiplin, babanın da sorumluluğudur. Baba, sadece “otorite” değil, aynı zamanda “rehber”dir. Ve bu, disiplinin en sağlıklı hâlidir.',
+          'Sonuçta disiplin ve ceza, farklı şeylerdir. Disiplin öğretir, ceza korkutur. Saygı, tutarlılık ve sevgi, disiplinin temelidir. Ve sağlıklı disiplin, çocuğun içsel sınırını inşa eder.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Disiplin ve ceza',
+        columns: [
+          { key: 'boyut', label: 'Boyut' },
+          { key: 'disiplin', label: 'Disiplin' },
+          { key: 'ceza', label: 'Ceza' },
+        ],
+        rows: [
+          { boyut: 'Amaç', disiplin: 'Öğretmek', ceza: 'Acı çektirmek' },
+          { boyut: 'Sonuç', disiplin: 'İçsel sınır', ceza: 'Korku' },
+          { boyut: 'Tutarlılık', disiplin: 'Öngörülebilir', ceza: 'Tutarsız' },
+          { boyut: 'Saygı', disiplin: 'Açıklama', ceza: '“Çünkü ben dedim”' },
+          { boyut: 'Ölçü', disiplin: 'Orantılı', ceza: 'Ölçüsüz' },
+        ],
+        note: 'Disiplin öğretir, ceza korkutur; saygı, tutarlılık ve sevgi sağlıklı disiplinin temelidir.',
+      },
+      {
+        type: 'callout',
+        tone: 'warning',
+        title: 'Fiziksel ceza disiplin değil',
+        body: 'Şiddet çocuğa zarar verir, güveni yıkar ve öfke öğretir. Disiplin şiddet olmadan da mümkündür.',
+      },
+    ],
+  },
+
+  {
+    id: 'bosanma-ve-babalik',
+    title: 'Boşanma ve Babalık: Ayrılıkta Ebeveynlik',
+    kicker: 'Ayrılık · Düzen · İş birliği',
+    intro:
+      'Boşanma, bir ilişkiyi bitirir; ama ebeveynliği bitirmez. Ve çocuk, iki ebeveyne de ihtiyaç duyar.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Boşanma, bir evliliğin veya ilişkinin sona ermesidir. Ancak boşanma, ebeveynliğin sona ermesi değildir. Çocuk, iki ebeveyne de ihtiyaç duyar. Ve baba, ayrılıkta da babalığını sürdürmelidir.',
+          'Boşanmanın ilk kuralı, çocuğu çatışmanın dışında tutmaktır. Çocuk, anne ve baba arasındaki savaşta bir “silah” veya “mesajcı” olmamalıdır. “Annen şöyle yaptı” demek, çocuğu yaralar. Ve bu, sadakat çatışması yaratır.',
+          'İkinci kural, düzeni korumaktır. Boşanma, çocuğun hayatında büyük bir belirsizlik yaratır. Bu yüzden rutinler, kurallar ve ilişkiler mümkün olduğunca korunmalıdır. Ve bu, çocuğa güven verir.',
+          'Üçüncü kural, iletişimdir. Anne ve baba, çocuk hakkında konuşmalıdır. Okul, sağlık, etkinlikler. Ancak bu iletişim, çatışma değil, iş birliği olmalıdır. Ve bu, çocuğun yararınadır.',
+          'Dördüncü kural, varlıktır. Baba, ayrılıkta da çocuğun hayatında olmalıdır. Düzenli görüşme, arama, etkinlikler. Ancak bu, bir “hak” değil, bir “sorumluluk”tur. Ve bu, çocuğun ihtiyacıdır.',
+          'Beşinci kural, saygıdır. Baba, çocuğun annesine saygı göstermelidir. Anneyi kötülemek, çocuğun bir parçasını kötülemektir. Ve bu, çocuğun öz-değerini zedeler.',
+          'Altıncı kural, duygusal destektir. Çocuk, boşanma sürecinde korku, öfke, üzüntü ve suçluluk hissedebilir. Baba, bu duyguları dinlemeli ve kabul etmelidir. “Bu senin suçun değil” demek, çocuğu rahatlatır.',
+          'Yedinci kural, yeni hayattır. Baba, ayrılık sonrası yeni bir hayat kurar. Ancak bu yeni hayat, çocuğu dışlamamalıdır. Yeni ev, yeni ilişki, yeni rutin; çocuk, bu hayatın bir parçası olmalıdır.',
+          'Sekizinci kural, sınırlardır. Yeni partner, çocuğun annesi değildir. Ve çocuk, yeni partneri kabul etmeye zorlanmamalıdır. Saygı ve zaman, bu ilişkinin temelidir. Ve bu, sabır ister.',
+          'Dokuzuncu kural, hukuktur. Velayet, nafaka ve görüşme hakları, hukuki süreçlerdir. Baba, haklarını bilmeli ve sorumluluklarını yerine getirmelidir. Ancak hukuk, çocuğun yararını öncelemelidir.',
+          'Onuncu kural, esnekliktir. Planlar değişebilir. Hastalık, iş, taşınma. Baba, esnek olmalı ve çocuğun ihtiyaçlarına uyum sağlamalıdır. Ve bu, olgunluk gerektirir.',
+          'On birinci kural, sabırdır. Boşanma sonrası ilişki, zamanla oturur. Çocuk, uyum sağlamak için zamana ihtiyaç duyar. Ve baba, bu süreçte sabırlı olmalıdır.',
+          'On ikinci kural, umuttur. Boşanma, bir son değil, bir dönüşümdür. Çocuk, sağlıklı bir ayrılık modeli görürse, ileride sağlıklı ilişkiler kurabilir. Ve bu, en değerli mirastır.',
+          'Sonuçta boşanma ve babalık, ayrılıkta ebeveynliktir. Çocuğu çatışmanın dışında tutmak, düzeni korumak ve varlığını sürdürmek, temel kurallardır. Ve baba, ayrılıkta da babadır.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Ayrılıkta babalık',
+        columns: [
+          { key: 'kural', label: 'Kural' },
+          { key: 'uygulama', label: 'Uygulama' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { kural: 'Çatışma dışı', uygulama: 'Çocuğu kullanma', etki: 'Güven' },
+          { kural: 'Düzen', uygulama: 'Rutin', etki: 'İstikrar' },
+          { kural: 'İletişim', uygulama: 'İş birliği', etki: 'Uyum' },
+          { kural: 'Varlık', uygulama: 'Düzenli görüşme', etki: 'Bağ' },
+          { kural: 'Saygı', uygulama: 'Anneyi kötülememe', etki: 'Öz-değer' },
+        ],
+        note: 'Boşanma ebeveynliği bitirmez; çocuğu çatışmanın dışında tutmak ve varlığı sürdürmek temeldir.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Çocuk silah değil',
+        body: 'Çocuğu anne-baba arasında mesajcı veya silah yapmak onu yaralar. Çocuk, çatışmanın dışında tutulmalıdır.',
+      },
+    ],
+  },
+
+  {
+    id: 'miras-ve-ates',
+    title: 'Miras: Babadan Oğula Aktarılan',
+    kicker: 'Miras · Döngü · Dönüşüm',
+    intro:
+      'Her baba, oğluna bir miras bırakır: değerler, yaralar ve alışkanlıklar. Ve bu mirası dönüştürmek, oğulun işidir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Her baba, oğluna bir miras bırakır. Bu miras, sadece maddi değildir. Değerler, alışkanlıklar, yaralar ve korkular da mirastır. Oğul, bu mirası devralır; ama dönüştürmek zorunda değildir. Ve bu, olgunlaşmanın temelidir.',
+          'Mirasın ilk katmanı, değerlerdir. Dürüstlük, çalışkanlık, sadakat, cesaret. Baba, bu değerleri yaşayarak aktarır. Oğul, bu değerleri benimser veya reddeder. Ancak bu değerler, oğulun karakterini şekillendirir.',
+          'Mirasın ikinci katmanı, alışkanlıklardır. Nasıl konuşulur, nasıl yemek yenir, nasıl para harcanır, nasıl öfkelenilir. Bu alışkanlıklar, bilinçdışı olarak aktarılır. Ve oğul, farkında olmadan bunları tekrarlar.',
+          'Mirasın üçüncü katmanı, yaralardır. İhmal, şiddet, yokluk, kayıp. Baba, kendi yaralarını oğula aktarabilir. Oğul, bu yaraları devralır ve kendi hayatında tekrarlayabilir. Ancak bu döngü, farkındalıkla kırılabilir.',
+          'Mirasın dördüncü katmanı, korkulardır. Başarısızlık korkusu, reddedilme korkusu, yetersizlik korkusu. Baba, bu korkuları oğula aktarabilir. Oğul, bu korkularla büyür ve hayatını sınırlar. Ancak bu korkular, yüzleşmeyle dönüşebilir.',
+          'Mirası dönüştürmek, inkâr etmek değildir. Oğul, babasını inkâr ederek mirastan kurtulamaz. Aksine, mirası tanımalı, anlamalı ve dönüştürmelidir. Ve bu, bir süreçtir.',
+          'Dönüşümün ilk adımı, farkındalıktır. “Babamdan ne aldım?” sorusu. Değerler, alışkanlıklar, yaralar ve korkular. Bu liste, mirası görünür kılar. Ve görünür olan, dönüştürülebilir.',
+          'Dönüşümün ikinci adımı, kabuldür. “Babam bunu yaptı, ben de etkilendim.” Kabul, suçlamak değil, gerçeği görmektir. Ve bu, iyileşmenin başlangıcıdır.',
+          'Dönüşümün üçüncü adımı, sorumluluktur. “Ben yetişkinim, kendi seçimlerimi yapabilirim.” Oğul, mirası bahane etmeyi bırakır ve kendi hayatını kurar. Ve bu, özgürleşmedir.',
+          'Dönüşümün dördüncü adımı, terapidir. Travma, bağımlılık ve tekrarlayan kalıplar için profesyonel destek gerekir. Terapi, mirası dönüştürmenin en etkili yoludur. Ve bu, bir yatırımdır.',
+          'Dönüşümün beşinci adımı, yeni mirastır. Oğul, kendi çocuğuna yeni bir miras bırakabilir. Daha sağlıklı değerler, daha az yara, daha fazla sevgi. Ve bu, kuşaklar arası iyileşmedir.',
+          'Miras, bir “kader” değildir. Oğul, babasının hayatını tekrarlamak zorunda değildir. Aksine, mirası dönüştürerek kendi hayatını yazabilir. Ve bu, en büyük özgürlüktür.',
+          'Miras, bir “yük” değil, bir “fırsat”tır. Değerleri korumak, yaraları iyileştirmek ve yeni bir miras bırakmak. Bu, bir erkeğin hayatındaki en anlamlı iştir. Ve bu, bir sorumluluktur.',
+          'Sonuçta miras, babadan oğula aktarılan değerler, yaralar ve alışkanlıklardır. Farkındalık, kabul, sorumluluk ve terapi, mirası dönüştürür. Ve oğul, kendi mirasını yazabilir. Bu, kuşaklar arası bir iyileşmedir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Miras katmanları',
+        columns: [
+          { key: 'katman', label: 'Katman' },
+          { key: 'ornek', label: 'Örnek' },
+          { key: 'donusum', label: 'Dönüşüm' },
+        ],
+        rows: [
+          { katman: 'Değer', ornek: 'Dürüstlük', donusum: 'Korumak' },
+          { katman: 'Alışkanlık', ornek: 'Öfke', donusum: 'Fark etmek' },
+          { katman: 'Yara', ornek: 'İhmal', donusum: 'Terapi' },
+          { katman: 'Korku', ornek: 'Yetersizlik', donusum: 'Yüzleşme' },
+          { katman: 'Yeni miras', ornek: 'Sevgi', donusum: 'Aktarmak' },
+        ],
+        note: 'Miras kader değildir; farkındalık, kabul ve terapi ile dönüştürülür ve yeni bir miras yazılır.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Mirası dönüştür',
+        body: 'Babanızın mirasını inkâr etmek sizi kurtarmaz. Mirası tanıyın, anlayın ve dönüştürün. Bu, kuşaklar arası iyileşmedir.',
+      },
+    ],
+  },
+]

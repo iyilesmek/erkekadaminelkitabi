@@ -1,0 +1,313 @@
+export const erilParts21 = [
+  {
+    id: 'terapi-nedir',
+    title: 'Terapi: Erkekler İçin Neden Zor, Neden Değerli?',
+    kicker: 'Terapi · Güven · Dönüşüm',
+    intro:
+      'Terapi, bir “zayıflık itirafı” değil, bir “kendini tanıma” sürecidir. Ve erkekler için bu süreç, özellikle değerlidir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Terapi, bir ruh sağlığı uzmanıyla düzenli görüşmeler yoluyla duygusal, bilişsel ve davranışsal sorunları ele alma sürecidir. Ancak birçok erkek için terapi, bir “zayıflık itirafı” gibi görünür. “Ben sorunumu kendim çözerim” inancı, terapiyi erteler.',
+          'Oysa terapi, bir zayıflık değil, bir sorumluluktur. Kendine ve ilişkilerine yatırım yapmaktır. Ve bu, en olgun adımlardan biridir.',
+          'Terapi, bir “konuşma”dan fazlasıdır. Terapist, eğitimli bir profesyoneldir. Duyguları, düşünceleri ve davranışları analiz eder. Ve yeni beceriler kazandırır. Bu, bir rehberliktir.',
+          'Terapi, bir “güvenli alan”dır. Yargılanmadan, eleştirilmeden ve sırlarınızı paylaşabileceğiniz bir yer. Ve bu, erkekler için özellikle değerlidir. Çünkü erkekler, çoğu zaman böyle bir alan bulamaz.',
+          'Terapi, bir “zaman” ister. Haftada bir, bir saat. Ve bu, bir yatırımdır.',
+          'Terapi, bir “çeşitlilik”tir. Bireysel terapi, çift terapisi, grup terapisi, aile terapisi. Ve bu, bir seçimdir.',
+          'Terapi, bir “yöntem” meselesidir. Bilişsel davranışçı terapi, psikodinamik terapi, şema terapi, EMDR. Her yöntem, farklı bir ihtiyaca cevap verir. Ve bu, bir uzmanlıktır.',
+          'Terapi, bir “süreç”tir. Birkaç seansta çözülmez. Zaman, sabır ve emek ister. Ve bu, bir gerçektir.',
+          'Terapi, bir “açıklık” ister. Terapist, sadece sizin anlattığınız kadarını bilir. Dürüstlük, sürecin temelidir. Ve bu, bir cesarettir.',
+          'Terapi, bir “değişim”dir. Düşünce, duygu ve davranış kalıpları değişir. Ve bu, bir dönüşümdür.',
+          'Terapi, bir “ilişki”dir. Terapist ve danışan arasındaki güven, iyileşmenin temelidir. Ve bu, bir bağdır.',
+          'Terapi, bir “erkeklik” meselesi değildir. Terapi, herkes için geçerlidir. Ve bu, bir eşitliktir.',
+          'Terapi, bir “umut”tur. Değişim mümkündür. Ve terapi, bu değişimin aracıdır.',
+          'Sonuçta terapi, erkekler için zor ama değerlidir. Güven, zaman ve açıklık, sürecin temelidir. Ve terapi, kendini tanımanın ve dönüşmenin yoludur.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Terapi türleri',
+        columns: [
+          { key: 'tur', label: 'Tür' },
+          { key: 'odak', label: 'Odak' },
+          { key: 'kim', label: 'Kim için' },
+        ],
+        rows: [
+          { tur: 'Bireysel', odak: 'Kendilik', kim: 'Herkes' },
+          { tur: 'Çift', odak: 'İlişki', kim: 'Çiftler' },
+          { tur: 'Grup', odak: 'Paylaşım', kim: 'Benzer sorunlar' },
+          { tur: 'Aile', odak: 'Dinamik', kim: 'Aileler' },
+          { tur: 'EMDR', odak: 'Travma', kim: 'Travma' },
+        ],
+        note: 'Terapi zayıflık değil sorumluluktur; güven, zaman ve açıklık sürecin temelidir.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Terapi zayıflık değil',
+        body: 'Terapi bir zayıflık itirafı değil, kendine ve ilişkilerine yatırımdır. Ve bu, en olgun adımlardan biridir.',
+      },
+    ],
+  },
+
+  {
+    id: 'ilk-seans',
+    title: 'İlk Seans: Ne Beklemeli?',
+    kicker: 'Beklenti · Süreç · Güven',
+    intro:
+      'İlk seans, bir tanışma ve değerlendirme görüşmesidir. Ve bu, bir başlangıçtır.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'İlk terapi seansı, çoğu erkek için kaygı vericidir. “Ne söyleyeceğim?”, “yargılanacak mıyım?”, “işe yarayacak mı?”. Bu kaygılar doğaldır. Ancak ilk seans, bir tanışma ve değerlendirme görüşmesidir. Ve bu, bir başlangıçtır.',
+          'İlk seansta terapist, sizi tanımaya çalışır. Neden geldiğinizi, ne yaşadığınızı ve ne istediğinizi sorar. Ve bu, bir değerlendirmedir.',
+          'İlk seansta siz de terapisti tanırsınız. Yaklaşımı, tarzı ve güven verip vermediği. Ve bu, bir seçimdir.',
+          'İlk seansta her şeyi anlatmak zorunda değilsiniz. Kendinizi hazır hissettiğiniz kadarını paylaşın. Ve bu, bir sınırdır.',
+          'İlk seansta hedefler konuşulur. Ne değişmek istiyorsunuz? Ne elde etmek istiyorsunuz? Ve bu, bir yöndür.',
+          'İlk seansta süreç açıklanır. Sıklık, süre, ücret, gizlilik. Ve bu, bir çerçevedir.',
+          'İlk seansta güven oluşmayabilir. Bu normaldir. Güven, zamanla inşa edilir. Ve bu, bir süreçtir.',
+          'İlk seansta terapist size uygun gelmeyebilir. Bu da normaldir. Başka bir terapist arayabilirsiniz. Ve bu, bir haktır.',
+          'İlk seansta ağlamak, susmak veya sinirlenmek olabilir. Her tepki geçerlidir. Ve bu, bir insanlıktır.',
+          'İlk seansta not almak, sorular sormak veya ara vermek isteyebilirsiniz. Ve bu, bir özerkliktir.',
+          'İlk seans, bir “sınav” değildir. Performans göstermeniz gerekmez. Sadece kendiniz olun. Ve bu, bir rahatlamadır.',
+          'İlk seans, bir “sonuç” değildir. Bir başlangıçtır. Ve bu, bir umuttur.',
+          'İlk seans, bir “cesaret”tir. Terapiye gitmek, en zor adımdır. Ve bu, bir zaferdir.',
+          'Sonuçta ilk seans, bir tanışma ve değerlendirmedir. Kaygı doğaldır; ancak süreç, güven ve açıklıkla ilerler. Ve ilk adım, en cesur adımdır.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'İlk seans',
+        columns: [
+          { key: 'konu', label: 'Konu' },
+          { key: 'beklenti', label: 'Beklenti' },
+          { key: 'not', label: 'Not' },
+        ],
+        rows: [
+          { konu: 'Tanışma', beklenti: 'Değerlendirme', not: 'Doğal ol' },
+          { konu: 'Hedef', beklenti: 'Yön', not: 'Netleştir' },
+          { konu: 'Güven', beklenti: 'Zaman', not: 'Acele etme' },
+          { konu: 'Sınır', beklenti: 'Kendini aç', not: 'Hazır olduğunca' },
+          { konu: 'Seçim', beklenti: 'Uygunluk', not: 'Değiştirebilirsin' },
+        ],
+        note: 'İlk seans tanışma ve değerlendirmedir; performans değil, kendin olmak yeterlidir.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'Hazır olduğunca',
+        body: 'İlk seansta her şeyi anlatmak zorunda değilsiniz. Kendinizi hazır hissettiğiniz kadarını paylaşın.',
+      },
+    ],
+  },
+
+  {
+    id: 'ilac-tedavisi',
+    title: 'İlaç Tedavisi: Damgalama ve Gerçek',
+    kicker: 'İlaç · Denge · Hekim',
+    intro:
+      'İlaç, bir “zayıflık” değil, bir araçtır. Ancak doğru kullanıldığında işe yarar.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Psikiyatrik ilaçlar, depresyon, kaygı, bipolar bozukluk ve diğer ruh sağlığı sorunlarında kullanılır. Ancak birçok erkek için ilaç, bir “zayıflık” veya “bağımlılık” korkusu yaratır. Bu, bir damgalamadır.',
+          'İlaç, bir “sihirli hap” değildir. Tek başına sorunu çözmez. Terapi, yaşam tarzı ve destekle birlikte çalışır. Ve bu, bir bütünlüktür.',
+          'İlaç, bir “kişilik değişimi” değildir. Sizi başka biri yapmaz. Sadece belirtileri azaltır ve işlevselliği artırır. Ve bu, bir araçtır.',
+          'İlaç, bir “bağımlılık” değildir. Çoğu psikiyatrik ilaç, bağımlılık yapmaz. Ancak bazı ilaçlar (benzodiazepinler) dikkatli kullanılmalıdır. Ve bu, bir hekim kararıdır.',
+          'İlaç, bir “ömür boyu” olmak zorunda değildir. Bazı kişiler kısa süre kullanır; bazıları uzun süre. Ve bu, bir değerlendirmedir.',
+          'İlaç, bir “hekim” kararıdır. Psikiyatrist, dozu ve süreyi belirler. Ve düzenli takip gerekir. Ve bu, bir güvenliktir.',
+          'İlaç, bir “yan etki” riski taşır. Bulantı, uyku değişimi, cinsel işlev. Ve bu, bir bilgidir.',
+          'İlaç, bir “sabır” ister. Etkisi, haftalar içinde görülür. Ve bu, bir süreçtir.',
+          'İlaç, bir “iletişim” ister. Hekimle açık konuşmak, yan etkileri bildirmek. Ve bu, bir sorumluluktur.',
+          'İlaç, bir “damgalama” konusudur. “İlaç kullanan erkek zayıftır” inancı, yanlıştır. İlaç, bir tedavidir. Ve bu, bir gerçektir.',
+          'İlaç, bir “seçim”dir. Herkes ilaç kullanmak zorunda değildir. Terapi, yaşam tarzı ve destek de etkilidir. Ve bu, bir özerkliktir.',
+          'İlaç, bir “umut”tur. Belirtiler azaldığında, hayat kolaylaşır. Ve bu, bir fırsattır.',
+          'İlaç, bir “araç”tır. Amaç değil. Ve bu, bir denge meselesidir.',
+          'Sonuçta ilaç tedavisi, bir araçtır. Damgalama ve korku, ilacı engeller. Hekim kararı, düzenli takip ve açık iletişim, ilacı güvenli kılar. Ve ilaç, hayat kalitesini artırabilir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'İlaç gerçekleri',
+        columns: [
+          { key: 'konu', label: 'Konu' },
+          { key: 'mit', label: 'Mit' },
+          { key: 'gercek', label: 'Gerçek' },
+        ],
+        rows: [
+          { konu: 'Zayıflık', mit: 'İlaç zayıflık', gercek: 'Tedavi' },
+          { konu: 'Bağımlılık', mit: 'Hepsi bağımlılık', gercek: 'Çoğu değil' },
+          { konu: 'Kişilik', mit: 'Seni değiştirir', gercek: 'Belirti azaltır' },
+          { konu: 'Süre', mit: 'Ömür boyu', gercek: 'Değişken' },
+          { konu: 'Tek başına', mit: 'Yeterli', gercek: 'Terapiyle' },
+        ],
+        note: 'İlaç bir araçtır; damgalama yanlıştır, hekim kararı ve düzenli takip güvenli kılar.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'İlaç zayıflık değil',
+        body: '“İlaç kullanan erkek zayıftır” yanlıştır. İlaç bir tedavidir; hekim kararı ve takip gerekir.',
+      },
+    ],
+  },
+
+  {
+    id: 'destek-gruplari-erkek',
+    title: 'Erkek Destek Grupları: Yalnız Değilsin',
+    kicker: 'Grup · Paylaşım · Aidiyet',
+    intro:
+      'Bir grup erkek, bir aynadır. Ve o aynada, “yalnız değilim” gerçeği görünür.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Erkek destek grupları, benzer sorunları yaşayan erkeklerin bir araya geldiği topluluklardır. Depresyon, kaygı, bağımlılık, kayıp, boşanma. Bu gruplar, yalnızlığı azaltır ve umut verir.',
+          'Erkek destek gruplarının ilk faydası, aidiyettir. Erkek, “benim gibi insanlar var” der. Ve bu, yalnızlığı kırar.',
+          'İkinci fayda, paylaşımdır. Erkek, deneyimini anlatır ve başkalarının deneyimini dinler. Ve bu, bir öğrenmedir.',
+          'Üçüncü fayda, normalleşmedir. Erkek, “bende bir sorun var” yerine, “bu yaygın bir deneyim” der. Ve bu, utancı azaltır.',
+          'Dördüncü fayda, hesap verebilirliktir. Grup, erkeğin taahhütlerini takip eder. Ve bu, bir disiplindir.',
+          'Beşinci fayda, umuttur. Erkek, iyileşen insanları görür. Ve bu, bir motivasyondur.',
+          'Erkek destek grupları, çeşitli olabilir. Bağımlılık, kayıp, babalık, öfke. Ve bu, bir seçimdir.',
+          'Destek grupları, profesyonel tedavinin yerini tutmaz. Ancak onu tamamlar. Ve bu, bir bütünlüktür.',
+          'Destek grupları, gizlilik ilkesine dayanır. Paylaşılanlar, grup dışına taşınmaz. Ve bu, bir güvendir.',
+          'Destek grupları, yargısız bir ortam sunar. Eleştiri, küçümseme ve baskı yoktur. Ve bu, bir güvenliktir.',
+          'Destek grupları, çevrim içi veya yüz yüze olabilir. Çevrim içi, erişimi kolaylaştırır; yüz yüze, bağı güçlendirir. Ve bu, bir esnekliktir.',
+          'Destek grupları, bir “erkeklik” sınavı değildir. “Erkek erkeğe” klişesi, açılmayı engeller. Oysa gerçek erkeklik, paylaşabilmektir. Ve bu, bir cesarettir.',
+          'Destek grupları, bir “umut”tur. “Yalnız değilsin” mesajı, iyileşmenin başlangıcıdır. Ve bu, bir güçtür.',
+          'Sonuçta erkek destek grupları, aidiyet ve umut sunar. Paylaşım, normalleşme ve hesap verebilirlik, temel faydalardır. Ve grup, yalnızlığı kırar.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Grup faydaları',
+        columns: [
+          { key: 'fayda', label: 'Fayda' },
+          { key: 'etki', label: 'Etki' },
+          { key: 'ornek', label: 'Örnek' },
+        ],
+        rows: [
+          { fayda: 'Aidiyet', etki: 'Yalnızlık azalır', ornek: '“Benim gibi”' },
+          { fayda: 'Paylaşım', etki: 'Öğrenme', ornek: 'Deneyim' },
+          { fayda: 'Normalleşme', etki: 'Utanç azalır', ornek: '“Yaygın”' },
+          { fayda: 'Hesap', etki: 'Disiplin', ornek: 'Taahhüt' },
+          { fayda: 'Umut', etki: 'Motivasyon', ornek: 'İyileşen' },
+        ],
+        note: 'Erkek destek grupları aidiyet ve umut sunar; paylaşım ve normalleşme utancı azaltır.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'Yalnız değilsin',
+        body: 'Destek grubu, “benim gibi insanlar var” duygusunu yaratır. Bu, yalnızlığı kırar ve umut verir.',
+      },
+    ],
+  },
+
+  {
+    id: 'danismanlik',
+    title: 'Danışmanlık: Yol Gösterme',
+    kicker: 'Danışmanlık · Yön · Karar',
+    intro:
+      'Danışmanlık, terapi değildir. Ama doğru yerde, doğru kararı kolaylaştırır.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Danışmanlık, bir uzmanın bilgi ve deneyimiyle yol göstermesidir. Terapi değildir; ama tamamlayıcıdır. Kariyer, hukuk, finans, aile. Ve bu, bir rehberliktir.',
+          'Danışmanlığın ilk faydası, perspektiftir. Erkek, kendi durumunu dışarıdan görür. Ve bu, bir farkındalıktır.',
+          'İkinci fayda, bilgidir. Uzman, doğru bilgiyi sunar. Ve bu, bir güvendir.',
+          'Üçüncü fayda, karardır. Erkek, seçenekleri görür ve karar verir. Ve bu, bir özerkliktir.',
+          'Dördüncü fayda, sorumluluktur. Erkek, kararın sorumluluğunu üstlenir. Ve bu, bir olgunluktur.',
+          'Danışmanlık, bir “emir” değildir. Uzman, kararı sizin yerinize vermez. Sadece yol gösterir. Ve bu, bir saygıdır.',
+          'Danışmanlık, bir “sihirli çözüm” değildir. Zaman, emek ve uygulama ister. Ve bu, bir süreçtir.',
+          'Danışmanlık, bir “gizlilik”tir. Paylaşılan bilgiler, korunur. Ve bu, bir güvendir.',
+          'Danışmanlık, bir “ücret” meselesidir. Bazı hizmetler ücretsizdir; bazıları ücretlidir. Ve bu, bir gerçektir.',
+          'Danışmanlık, bir “seçim”dir. Hangi uzman, hangi alan? Ve bu, bir araştırmadır.',
+          'Danışmanlık, bir “erkeklik” meselesi değildir. Yardım almak, herkes için geçerlidir. Ve bu, bir eşitliktir.',
+          'Danışmanlık, bir “umut”tur. Doğru yön, doğru karar. Ve bu, bir fırsattır.',
+          'Danışmanlık, bir “araç”tır. Amaç değil. Ve bu, bir denge meselesidir.',
+          'Sonuçta danışmanlık, yol göstermedir. Perspektif, bilgi ve karar, temel faydalardır. Ve danışmanlık, doğru kararı kolaylaştırır.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Danışmanlık alanları',
+        columns: [
+          { key: 'alan', label: 'Alan' },
+          { key: 'konu', label: 'Konu' },
+          { key: 'fayda', label: 'Fayda' },
+        ],
+        rows: [
+          { alan: 'Kariyer', konu: 'Yön', fayda: 'Plan' },
+          { alan: 'Hukuk', konu: 'Haklar', fayda: 'Koruma' },
+          { alan: 'Finans', konu: 'Bütçe', fayda: 'Denge' },
+          { alan: 'Aile', konu: 'İletişim', fayda: 'Uyum' },
+          { alan: 'Sağlık', konu: 'Bilgi', fayda: 'Karar' },
+        ],
+        note: 'Danışmanlık terapi değil yol göstermedir; perspektif, bilgi ve karar kolaylaşır.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Danışmanlık emir değil',
+        body: 'Danışman kararı sizin yerinize vermez; seçenekleri gösterir. Karar ve sorumluluk sizindir.',
+      },
+    ],
+  },
+
+  {
+    id: 'iyilesme-yolculugu',
+    title: 'İyileşme Yolculuğu: Düz Çizgi Değil',
+    kicker: 'Süreç · Nüks · Umut',
+    intro:
+      'İyileşme, bir varış noktası değil, bir yolculuktur. Ve bu yolculuk, düz bir çizgi değildir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'İyileşme, ruhsal ve duygusal bir dönüşüm sürecidir. Ancak iyileşme, düz bir çizgi değildir. Dalgalanmalar, gerilemeler ve nüksler olabilir. Ve bu, sürecin doğal bir parçasıdır.',
+          'İyileşmenin ilk aşaması, farkındalıktır. Erkek, sorununu tanır. Ve bu, bir başlangıçtır.',
+          'İkinci aşama, kabuldür. Erkek, sorununu inkâr etmeyi bırakır. Ve bu, bir rahatlamadır.',
+          'Üçüncü aşama, eylemdir. Terapi, destek, yaşam tarzı değişikliği. Ve bu, bir çabadır.',
+          'Dördüncü aşama, sürdürmedir. Değişim, günlük pratiklerle korunur. Ve bu, bir disiplindir.',
+          'Beşinci aşama, anlamdır. Erkek, deneyimini anlamlandırır. Ve bu, bir dönüşümdür.',
+          'İyileşme, bir “zaman” ister. Haftalar, aylar, yıllar. Ve bu, bir sabırdır.',
+          'İyileşme, bir “destek” ister. Terapist, aile, dost, grup. Ve bu, bir bağdır.',
+          'İyileşme, bir “öz-şefkat” ister. Erkek, kendine nazik olmalıdır. Ve bu, bir şifadır.',
+          'İyileşme, bir “nüks” riski taşır. Nüks, başarısızlık değil, bilgidir. Ve bu, bir derstir.',
+          'İyileşme, bir “umut”tur. Değişim mümkündür. Ve bu, bir gerçektir.',
+          'İyileşme, bir “yolculuk”tur. Varış değil, süreç. Ve bu, bir yaşamdır.',
+          'İyileşme, bir “erkeklik” meselesi değildir. Herkes iyileşebilir. Ve bu, bir eşitliktir.',
+          'Sonuçta iyileşme yolculuğu, düz bir çizgi değildir. Farkındalık, eylem ve sürdürme, aşamalarıdır. Nüks, bir ders; umut, bir gerçektir. Ve iyileşme, mümkündür.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'İyileşme aşamaları',
+        columns: [
+          { key: 'asama', label: 'Aşama' },
+          { key: 'eylem', label: 'Eylem' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { asama: 'Farkındalık', eylem: 'Tanıma', etki: 'Başlangıç' },
+          { asama: 'Kabul', eylem: 'İnkârı bırakma', etki: 'Rahatlama' },
+          { asama: 'Eylem', eylem: 'Terapi', etki: 'Değişim' },
+          { asama: 'Sürdürme', eylem: 'Pratik', etki: 'Kalıcılık' },
+          { asama: 'Anlam', eylem: 'Dönüşüm', etki: 'Bütünlük' },
+        ],
+        note: 'İyileşme düz bir çizgi değildir; farkındalık, eylem ve sürdürme ile ilerler, nüks bir derstir.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Nüks ders',
+        body: 'Nüks başarısızlık değil, bilgidir. Ne zaman, neden olduğunu anlamak, bir sonraki denemeyi güçlendirir.',
+      },
+    ],
+  },
+]

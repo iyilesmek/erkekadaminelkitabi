@@ -1,0 +1,313 @@
+export const erilParts12 = [
+  {
+    id: 'testosteron',
+    title: 'Testosteron: Mitler ve Gerçekler',
+    kicker: 'Hormon · Denge · Sağlık',
+    intro:
+      'Testosteron bir sihirli değnek değil, bir sistemin parçasıdır; onu mitlerden arınarak anlamak gerekir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Testosteron, erkek bedeninin en çok konuşulan ama en az anlaşılan hormonudur. Etrafında bir sürü mit dolaşır; saldırganlığın kaynağı olduğu, saç döktüğü, kas yaptığı, yaşlandıkça bittiği söylenir. Oysa testosteron, tek bir şeyin değil, birçok sistemin parçasıdır. Onu anlamak, mitlerden arınmak ve gerçeğe bakmakla başlar. Ve gerçek, çoğu zaman mitlerden daha sade ve daha az sansasyoneldir.',
+          'Testosteron, temel olarak bir hormon değil, bir düzenleyicidir. Kas kütlesi, kemik yoğunluğu, cinsel istek, ruh hâli, enerji ve üreme sağlığı üzerinde etkisi vardır. Ama bu etkiler tek başına değil, diğer hormonlar, beslenme, uyku ve yaşam tarzıyla birlikte çalışır. Yani testosteron bir sihirli değnek değildir; bir sistemin parçasıdır. Onu tek başına yüceltmek ya da suçlamak, gerçeği basitleştirmektir.',
+          '“Testosteron yüksekse erkek saldırgan olur” miti yaygındır. Oysa araştırmalar, ilişkinin bu kadar basit olmadığını gösterir. Testosteron, saldırganlığı tek başına üretmez; sosyal bağlam, öğrenilmiş davranışlar ve psikolojik faktörler belirleyicidir. Hatta bazı çalışmalar, testosteronun statü arayışıyla ve sosyal hiyerarşideki konumla ilişkili olabileceğini öne sürer. Yani hormon, bir davranışın tek nedeni değil, birçok faktörden biridir.',
+          '“Testosteron yaşla birlikte tamamen biter” de bir mittir. Testosteron seviyeleri, otuzlu yaşlardan sonra yavaş yavaş azalır; ama bu, bir anda sıfırlanma değildir. Düşüş kademelidir ve yaşam tarzından büyük ölçüde etkilenir. Uyku, beslenme, egzersiz, stres yönetimi, bu düşüşün hızını değiştirebilir. Yani yaş bir faktördür; ama kader değildir. Ve “yaşlandım, bitti” düşüncesi, çoğu zaman bir bahane olarak kullanılır.',
+          'Testosteron, uykuyla doğrudan ilişkilidir. Testosteronun büyük bir kısmı, gece uykusunda, özellikle derin uyku evresinde üretilir. Yetersiz uyku, seviyeleri belirgin biçimde düşürebilir. Birkaç gece kötü uyku, kendini yorgunluk, isteksizlik ve düşük motivasyon olarak gösterebilir. Yani uyku, testosteronun en sessiz ama en güçlü destekçisidir. Hormon takviyesi aramadan önce, uykuyu düzeltmek gerekir.',
+          'Testosteron, egzersizle de ilişkilidir. Özellikle direnç antrenmanları ve yüksek yoğunluklu egzersizler, kısa vadede testosteronda artışa yol açabilir. Ama bu artışlar geçicidir; kalıcı fayda, düzenli antrenman ve genel yaşam tarzından gelir. Aşırı antrenman ise ters etki yapabilir; vücut, sürekli stres altında testosteron üretimini azaltabilir. Denge, her şeyde olduğu gibi burada da anahtardır.',
+          'Beslenme, testosteronun ham maddesini sağlar. Yağlar, kolesterol ve protein, hormon üretiminin temel bileşenleridir. Aşırı düşük yağlı diyetler, hormonal dengeyi bozabilir. Yeterli protein, çinko, D vitamini ve sağlıklı yağlar, testosteron üretimini destekler. Ama “mucize besin” yoktur; tek bir gıda, hormonal dengeyi sihirli biçimde değiştirmez. Beslenme bir bütündür; ve bütün, parçalardan daha önemlidir.',
+          'Stres, testosteronun sessiz düşmanıdır. Kronik stres, kortizol seviyelerini yükseltir; yüksek kortizol ise testosteron üretimini baskılayabilir. Bu, evrimsel bir mekanizmadır; tehlike anında vücut, hayatta kalmaya odaklanır, üreme ve kas inşası geri plana düşer. Ama modern hayatta stres süreklidir; bu yüzden vücut, sürekli bir tehlike modunda kalır. Stres yönetimi, bu yüzden hormonal sağlığın bir parçasıdır.',
+          'Testosteron takviyeleri, hızlı bir çözüm gibi sunulur; ama riskleri vardır. Dışarıdan alınan testosteron, vücudun kendi üretimini baskılayabilir; kısırlık, karaciğer sorunları, kalp-damar riskleri ve ruh hâli dalgalanmaları gibi yan etkiler görülebilir. Bu yüzden takviye, ancak bir doktor gözetiminde ve gerçek bir eksiklik durumunda düşünülmelidir. “Daha erkeksi olmak” için hormon almak, çoğu zaman bir yanılsamadır.',
+          'Testosteron, ruh hâlini de etkiler; ama bu etki sanıldığı kadar basit değildir. Düşük testosteron; yorgunluk, isteksizlik, depresif belirtiler ve libido kaybıyla ilişkilendirilebilir. Ama bu belirtiler başka nedenlerden de kaynaklanabilir; uyku, stres, ilişki sorunları, depresyon. Bu yüzden bir belirtiyi tek bir hormona bağlamak, yanıltıcı olabilir. Doğru yaklaşım, bütüncül bir değerlendirmedir. Ve bu, bir doktorun işidir.',
+          'Testosteron ve erkeklik arasındaki ilişki, kültürel olarak abartılmıştır. Hormon, bir erkeğin değerini, cesaretini veya karakterini belirlemez. Bir erkeği erkek yapan şey, hormon seviyesi değil, davranışları, değerleri ve ilişkileridir. Testosteronu bir kimlik göstergesi sanmak, indirgemeci bir yaklaşımdır. Ve bu yaklaşım, hem kadınları hem de erkekleri yanlış yönlendirir. Erkeklik, biyolojiden çok daha fazlasıdır.',
+          'Testosteron hakkında doğru bilgiye ulaşmak, mitlerden arınmayı gerektirir. İnternette, sosyal medyada ve reklamlarda dolaşan bilgilerin çoğu, bilimsel değil, ticari motivasyonludur. “Testosteronunu iki katına çıkar” gibi vaatler, genellikle bir ürün satmak içindir. Güvenilir bilgi, bilimsel kaynaklardan ve hekimlerden gelir. Ve bu bilgi, çoğu zaman daha sade, daha az heyecan verici ama daha doğrudur.',
+          'Hormonal sağlık, bir bütün olarak yaşam tarzıyla ilgilidir. Uyku, beslenme, egzersiz, stres yönetimi, alkol ve sigara gibi faktörler, testosteron dahil birçok hormonu etkiler. Tek bir değere odaklanmak yerine, genel sağlığı iyileştirmek daha etkilidir. Ve bu iyileşme, sadece hormonları değil, enerjiyi, ruh hâlini ve yaşam kalitesini de artırır. Bütüncül yaklaşım, en sağlam yaklaşımdır.',
+          'Sonuçta testosteron, mitlerle değil, gerçeklerle anlaşılmalıdır. Bir sihirli değnek değil, bir sistemin parçasıdır. Saldırganlığın tek nedeni değil, yaşla birlikte tamamen bitmez, takviyeler risksiz değildir. Doğru yaklaşım; uykuyu, beslenmeyi, egzersizi ve stres yönetimini düzeltmek, gerektiğinde hekime danışmaktır. Ve asıl mesele hormon değil, sağlıklı ve dengeli bir hayattır. Çünkü gerçek güç, bedenin bütününden gelir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Testosteron mitleri ve gerçekler',
+        columns: [
+          { key: 'mit', label: 'Mit' },
+          { key: 'gercek', label: 'Gerçek' },
+          { key: 'etki', label: 'Pratik Etki' },
+        ],
+        rows: [
+          { mit: 'Yüksek testosteron saldırgan yapar', gercek: 'Saldırganlık çok faktörlüdür', etki: 'Bağlam belirleyicidir' },
+          { mit: 'Yaşla tamamen biter', gercek: 'Kademeli ve yaşam tarzına bağlı azalır', etki: 'Yönetilebilir' },
+          { mit: 'Takviye zararsızdır', gercek: 'Ciddi yan etki ve risk taşır', etki: 'Hekim gözetimi gerekir' },
+          { mit: 'Sadece kas için önemlidir', gercek: 'Ruh hâli, kemik ve libidoyu da etkiler', etki: 'Bütüncül sağlık' },
+          { mit: 'Erkekliği belirler', gercek: 'Karakter ve davranış belirler', etki: 'Kimlik hormona bağlı değil' },
+        ],
+        note: 'Testosteron bir sistemin parçasıdır; tek başına ne kahraman ne de suçludur.',
+      },
+      {
+        type: 'callout',
+        tone: 'warning',
+        title: 'Takviyeden önce',
+        body: 'Hormon takviyesi düşünmeden önce uyku, beslenme ve stresi düzeltin. Çoğu düşüş, yaşam tarzıyla ilişkilidir; hekime danışmak şarttır.',
+      },
+    ],
+  },
+
+  {
+    id: 'uyku',
+    title: 'Uyku: Erkeğin Gizli Gücü',
+    kicker: 'Onarım · Hormon · Denge',
+    intro:
+      'Uyku bir lüks değil, bedenin sessiz onarım zamanıdır; en güçlü kaynak gecede saklıdır.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Uyku, bir erkeğin en çok ihmal ettiği ama en çok ihtiyaç duyduğu şeydir. Modern hayat, uykuyu bir lüks gibi sunar; “az uyuyan daha çok başarır” miti, erkeği sürekli yorgun bir hayata iter. Oysa uyku, bedenin ve zihnin onarım zamanıdır. Ve bu onarım ertelenemez. Her gece ertelenen uyku, bir sonraki güne borç olarak eklenir. Ve bu borç, zamanla faiziyle geri döner.',
+          'Uyku, hormonları düzenler. Büyüme hormonu, testosteron, kortizol ve açlık hormonları, uyku sırasında dengelenir. Yetersiz uyku, bu dengeyi bozar; iştah artar, stres hormonları yükselir, testosteron düşer. Bu yüzden uykusuz bir gece, sadece yorgunluk değil, hormonal bir kaos yaratır. Ve bu kaos, bir sonraki günün kararlarını, ruh hâlini ve performansını etkiler. Uyku, bedenin sessiz ama en güçlü ilacıdır.',
+          'Uyku, beyni temizler. Uyku sırasında beyin, gün içinde biriken atık maddeleri temizler; öğrenmeyi pekiştirir, anıları düzenler. Yetersiz uyku, hafızayı zayıflatır, dikkati dağıtır, karar verme yeteneğini bozar. Bir erkek, uykusuzken daha sinirli, daha tepkisel ve daha az yaratıcı olur. Bu bir karakter kusuru değil, bir biyolojik sonuçtur. Ve bu sonuç, uykuyla düzeltilebilir.',
+          'Uyku, duygusal dengeyi de etkiler. Yetersiz uyku, amigdala adı verilen duygu merkezini daha aktif hâle getirir; bu da öfke, kaygı ve tepkiselliği artırır. Uykusuz bir erkek, küçük bir soruna büyük bir tepki verebilir. Bu, çoğu zaman kişilik değil, yorgunluktur. Uyku, duyguların düzenlenmesinde sessiz bir kahramandır. Ve bu kahraman, çoğu zaman göz ardı edilir.',
+          'Uyku, bağışıklık sistemini güçlendirir. Uyku sırasında vücut, enfeksiyonlarla savaşan hücreleri üretir ve onarır. Yetersiz uyku, bağışıklığı zayıflatır; hastalıklara yakalanma riski artar. Bir erkek sürekli hasta oluyorsa, uykusunu sorgulamalıdır. Bağışıklık, sadece vitaminlerle değil, uykuyla da inşa edilir. Ve bu, en ucuz ve en etkili sağlık yatırımlarından biridir.',
+          'Uyku, kalp sağlığını korur. Uyku sırasında kan basıncı düşer, kalp dinlenir. Yetersiz uyku, kan basıncını yüksek tutar; uzun vadede kalp-damar hastalıkları riskini artırır. Bu, sessiz bir süreçtir; yıllar içinde birikir. Ve bir gün, bir kalp kriziyle kendini gösterir. Uyku, kalbin en sessiz koruyucusudur. Onu ihmal etmek, kalbi yalnız bırakmaktır.',
+          'Uyku hijyeni, iyi uykunun temelidir. Düzenli bir uyku saati, karanlık ve serin bir oda, ekransız bir saat, kafein ve alkolün sınırlanması; bunlar uyku kalitesini artırır. Uyku bir alışkanlıktır; ve alışkanlıklar küçük tekrarlarla inşa edilir. Bir gecede mükemmel uyku beklemek gerçekçi değildir; ama her gece biraz daha iyi uyumak mümkündür. Ve bu küçük iyileşme, zamanla büyük bir fark yaratır.',
+          'Alkol, uykuyu bozan en yaygın tuzaklardan biridir. Alkol, uykuya dalmayı kolaylaştırır gibi görünür; ama uykunun kalitesini bozar. Derin uykuyu ve REM uykusunu azaltır; gece boyunca sık uyanmalara yol açar. Bu yüzden alkolle uyumak, uyumak değil, bir tür bayılmadır. Sabah yorgun uyanmak, bunun en açık göstergesidir. Uyku için alkol bir dost değil, bir sahte dosttur.',
+          'Kafein, uyanıklığı artırır; ama yanlış zamanda alındığında uykuyu bozar. Kafeinin etkisi saatlerce sürebilir; öğleden sonra içilen bir kahve, gece uykusunu etkileyebilir. Bu kişiden kişiye değişir; ama genel kural, öğleden sonra kafeini sınırlamaktır. Kafein bir enerji kaynağı değil, bir borç erteleme aracıdır. Gerçek enerji uykudan gelir. Ve kafeinle uyku borcunu ödemek mümkün değildir.',
+          'Ekranlar, uykuyu iki şekilde bozar. Birincisi, mavi ışık melatonin üretimini baskılar; bu da uykuya dalmayı zorlaştırır. İkincisi, ekran içeriği zihni uyarır; sosyal medya, haberler, videolar, beyni sürekli aktif tutar. Yatmadan önce ekranı bırakmak, uykuya geçişi kolaylaştırır. Bu basit bir alışkanlık değişikliğidir; ama etkisi büyüktür. Ve bu değişiklik bir gecede değil, zamanla yerleşir.',
+          'Uyku bir erkeklik meselesi değildir; ama eril kültür, uykuyu zayıflık gibi sunar. “Az uyuyorum, çok çalışıyorum” bir gurur kaynağı hâline gelir. Oysa bu, çoğu zaman bir tükenmişlik yarışıdır. Gerçek güç, bedeni hor görmek değil, ona saygı duymaktır. Uyuyan erkek zayıf değildir; aksine, kendine ve işine saygı duyan bir erkektir. Uyku bir lüks değil, bir sorumluluktur.',
+          'Uyku sorunları, bazen altta yatan bir sorunun işaretidir. Kronik uykusuzluk; depresyon, kaygı, uyku apnesi veya hormonal bir sorunla ilişkili olabilir. Bu yüzden uyku sorunları, sadece “daha erken yat” ile çözülmeyebilir. Bir hekime danışmak gerekli olabilir. Uyku apnesi gibi durumlar, tedavi edilmediğinde ciddi sağlık sorunlarına yol açabilir. Ve bu, göz ardı edilmemelidir.',
+          'İyi uyku bir yaşam biçimidir. Sadece geceyle ilgili değildir; gün içindeki seçimlerle de ilgilidir. Gün içinde hareket etmek, güneş ışığı almak, düzenli yemek yemek, stresi yönetmek; bunlar gece uykusunu doğrudan etkiler. Uyku günün bir parçasıdır; günün geri kalanından ayrı düşünülemez. Ve iyi bir gün iyi bir geceyi, iyi bir gece iyi bir günü besler. Bu bir döngüdür; ve döngü bilinçle yönetilebilir.',
+          'Sonuçta uyku, erkeğin gizli gücüdür. Hormonları düzenler, beyni temizler, duyguları dengeler, bağışıklığı güçlendirir, kalbi korur. Ve bütün bunlar sessizce, her gece olur. Uykuyu ihmal eden erkek, en güçlü kaynağını ihmal eder. İyi uyku bir lüks değil, bir temeldir. Ve bu temel üzerine inşa edilen hayat, daha sağlıklı, daha dengeli ve daha güçlü olur. Çünkü gerçek güç, dinlenmeyi bilmekle başlar.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Uykunun bedene etkileri',
+        columns: [
+          { key: 'alan', label: 'Alan' },
+          { key: 'etki', label: 'Etki' },
+          { key: 'ipucu', label: 'İpucu' },
+        ],
+        rows: [
+          { alan: 'Hormonlar', etki: 'Denge ve üretim', ipucu: 'Düzenli uyku saati' },
+          { alan: 'Beyin', etki: 'Temizlik ve hafıza', ipucu: 'Ekransız bir saat' },
+          { alan: 'Duygular', etki: 'Düzenleme', ipucu: 'Yedi-dokuz saat' },
+          { alan: 'Bağışıklık', etki: 'Güçlenme', ipucu: 'Karanlık ve serin oda' },
+          { alan: 'Kalp', etki: 'Dinlenme', ipucu: 'Kafeini sınırlamak' },
+        ],
+        note: 'Uyku her gece sessizce bedeni onarır; onu ihmal etmek en güçlü kaynağı ihmal etmektir.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'Bir saat öne al',
+        body: 'Bu hafta yatış saatinizi sadece bir saat öne alın. Küçük bir değişiklik bile enerji ve ruh hâlinde belirgin fark yaratabilir.',
+      },
+    ],
+  },
+
+  {
+    id: 'antrenman',
+    title: 'Antrenman: Bedeni İnşa Etmek',
+    kicker: 'Disiplin · Süreklilik · Denge',
+    intro:
+      'Antrenman kas inşa eder; ama asıl inşa ettiği şey disiplin ve karakterdir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Antrenman, bedeni inşa etmenin en somut yoludur. Ama antrenman sadece kas yapmak değildir; bedenle kurulan bir ilişkidir. Düzenli antrenman, erkeğe disiplin, sabır ve dayanıklılık öğretir. Ve bu dersler hayatın her alanına yansır. Antrenman bir ayna gibidir; erkeğin kendine nasıl davrandığını gösterir. Ve bu aynaya bakmak, çoğu zaman dönüştürücüdür.',
+          'Antrenman bir hedefle başlar. Ama hedef sadece “daha büyük kas” olmamalıdır. Sağlık, enerji, güç, dayanıklılık, zihinsel berraklık; bunlar da hedef olabilir. Hedef ne olursa olsun, net olmalıdır. Belirsiz bir hedef, belirsiz bir sonuç verir. Ve bir erkek, neden antrenman yaptığını bilmelidir. Çünkü motivasyon hedefin netliğinden gelir. Ve net hedef, sürdürülebilir bir alışkanlığın temelidir.',
+          'Antrenman süreklilik ister. Haftada bir yapılan yoğun antrenman, her gün yapılan hafif bir antrenmandan daha az etkilidir. Beden düzenli uyarana uyum sağlar; tek seferlik çaba kalıcı değişim yaratmaz. Bu yüzden sürdürülebilirlik yoğunluktan daha önemlidir. Bir erkek kendine gerçekçi bir program yapmalıdır; hayatına uyum sağlayan bir program. Çünkü en iyi program, devam ettirilebilen programdır.',
+          'Direnç antrenmanı, kas ve kemik sağlığı için temeldir. Ağırlık kaldırmak, vücuda “daha güçlü ol” sinyali verir; kaslar ve kemikler bu sinyale uyum sağlar. Bu, yaşla birlikte azalan kas kütlesini ve kemik yoğunluğunu yavaşlatır. Ve bu sadece gençler için değil, her yaş için geçerlidir. Direnç antrenmanı bir erkek için uzun vadeli bir sağlık yatırımıdır. Ve bu yatırım her yaşta yapılabilir.',
+          'Kardiyo, kalp ve akciğer sağlığı için önemlidir. Ama kardiyo sadece koşu bandında saatler geçirmek değildir. Yürüyüş, bisiklet, yüzme, ip atlama; hepsi kardiyodur. Önemli olan kalbi düzenli olarak çalıştırmaktır. Ve kardiyo zihinsel sağlık için de faydalıdır; stresi azaltır, ruh hâlini iyileştirir. Bir erkek, kardiyoyu bir ceza değil, bir bakım olarak görmelidir. Çünkü kalp en sadık çalışandır.',
+          'Esneklik ve mobilite, çoğu zaman ihmal edilir. Ama esneklik sakatlanma riskini azaltır, hareket kalitesini artırır ve günlük hayatı kolaylaştırır. Bir erkek sadece güçlü değil, aynı zamanda esnek olmalıdır. Esneklik bir zayıflık değil, bir akıllılıktır. Ve mobilite çalışmaları kısa sürede büyük fark yaratabilir. Bu yüzden antrenman programına esneklik eklemek, akıllıca bir yatırımdır.',
+          'Dinlenme, antrenmanın bir parçasıdır. Kaslar antrenman sırasında değil, dinlenme sırasında büyür. Sürekli antrenman bedeni tüketir; dinlenme ise onarım sağlar. Bu yüzden uyku antrenman kadar önemlidir. Ve dinlenme günleri bir lüks değil, bir gerekliliktir. Aşırı antrenman sakatlanma ve tükenmişlik riskini artırır. Bir erkek bedenini dinlemeyi öğrenmelidir. Çünkü beden en iyi öğretmendir.',
+          'Beslenme, antrenmanın yakıtıdır. Yeterli protein kas onarımı için gereklidir; yeterli karbonhidrat enerji sağlar; sağlıklı yağlar hormonal dengeyi destekler. Antrenman yapıp yetersiz beslenmek, boşuna kürek çekmektir. Beslenme ve antrenman bir bütündür; biri olmadan diğeri eksik kalır. Ve bu bütün bir yaşam biçimidir. Geçici bir diyet değil, sürdürülebilir bir alışkanlıktır.',
+          'Antrenman zihinsel dayanıklılığı da inşa eder. Zor bir set, bir koşu, bir ağırlık; bunlar zihne “zorlukla baş edebilirim” mesajı verir. Bu mesaj hayatın diğer alanlarına taşınır. Antrenman yapan erkek stresle daha iyi baş eder, daha sabırlı olur, daha disiplinli olur. Bu kaslardan çok daha değerli bir kazanımdır. Ve bu kazanım, antrenmanın en gizli faydasıdır.',
+          'Antrenman bir topluluk da yaratabilir. Bir spor salonu, bir koşu grubu, bir takım; bunlar erkeklerin bir araya geldiği ve birbirini desteklediği ortamlardır. Bu yalnız antrenman yapmaktan farklı bir motivasyon sağlar. Ve erkekler için bir topluluğa ait olmak güçlü bir ihtiyaçtır. Antrenman bu ihtiyacı sağlıklı bir şekilde karşılayabilir. Ve bu hem bedeni hem de ruhu besler.',
+          'Antrenman bir kimlik meselesi hâline gelebilir. Bazı erkekler antrenmanı bir takıntıya dönüştürür; beden bir takıntı nesnesi olur. Oysa antrenman bir araç olmalıdır; bir amaç değil. Sağlıklı bir beden, sağlıklı bir zihinle birlikte anlam kazanır. Takıntılı antrenman çoğu zaman bir güvensizliğin göstergesidir. Ve bu bir uyarı işaretidir. Denge her şeyde olduğu gibi burada da önemlidir.',
+          'Antrenman yaşla birlikte uyum sağlamalıdır. Gençlikte yapılan yoğun antrenman, ilerleyen yaşlarda aynı şekilde sürdürülemez. Beden değişir; ihtiyaçlar değişir. Bir erkek yaşına uygun bir program yapmalıdır. Bu bir geri çekilme değil, bir bilgeliktir. Antrenman bir ömür boyu süren yolculuktur; ve her dönemin kendi kuralları vardır. Bu kurallara uyum sağlamak, sürdürülebilirliğin anahtarıdır.',
+          'Antrenman öz bakımın bir parçasıdır. Kendine zaman ayırmak, bedenine yatırım yapmak, sağlığını önemsemek; bunlar bir erkeğin kendine verdiği değerin göstergesidir. Antrenman bir ceza değil, bir armağandır. Ve bu armağan her gün yeniden verilir. Bir erkek bedenine ne kadar iyi bakarsa, hayatına da o kadar iyi bakabilir. Çünkü beden hayatın taşıyıcısıdır. Ve taşıyıcıya iyi bakmak, taşınanı da korur.',
+          'Sonuçta antrenman bedeni inşa etmektir; ama aynı zamanda karakteri de inşa eder. Disiplin, sabır, dayanıklılık, öz saygı; bunlar antrenmanın sessiz kazanımlarıdır. Antrenman bir hedefe ulaşmak değil, bir süreci yaşamaktır. Ve bu süreç bir erkeği dönüştürür. Beden güçlenirken zihin de güçlenir. Ve bu bütünsel güç, gerçek güçtür. Çünkü gerçek güç, bedenle zihnin uyumundan doğar.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Antrenmanın bileşenleri',
+        columns: [
+          { key: 'bilesen', label: 'Bileşen' },
+          { key: 'amac', label: 'Amaç' },
+          { key: 'ornek', label: 'Örnek' },
+        ],
+        rows: [
+          { bilesen: 'Direnç', amac: 'Kas ve kemik', ornek: 'Ağırlık çalışması' },
+          { bilesen: 'Kardiyo', amac: 'Kalp ve akciğer', ornek: 'Tempolu yürüyüş' },
+          { bilesen: 'Esneklik', amac: 'Hareket kalitesi', ornek: 'Germe ve mobilite' },
+          { bilesen: 'Dinlenme', amac: 'Onarım', ornek: 'Uyku ve ara günler' },
+          { bilesen: 'Beslenme', amac: 'Yakıt', ornek: 'Yeterli protein' },
+        ],
+        note: 'En iyi program devam ettirilebilen programdır; süreklilik yoğunluktan daha önemlidir.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Küçük başla',
+        body: 'Haftada üç gün, yirmi dakikalık bir rutin, hiç başlamamaktan çok daha iyidir. Alışkanlık kurulduktan sonra yoğunluk kendiliğinden gelir.',
+      },
+    ],
+  },
+
+  {
+    id: 'beslenme',
+    title: 'Beslenme: Yakıt ve Denge',
+    kicker: 'Yakıt · Denge · Alışkanlık',
+    intro:
+      'Beslenme bir kısıtlama değil, bedene doğru yakıtı seçme sanatıdır.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Beslenme, bir erkeğin en temel yakıtıdır. Ama beslenme sadece kalori almak değildir; bedeni doğru yakıtla beslemektir. Yanlış yakıt motoru bozar; doğru yakıt performansı artırır. Modern hayat işlenmiş gıdalarla dolu; bu da beslenmeyi zorlaştırır. Ama zorluk imkânsızlık değildir. Bilinçli seçimler, küçük değişiklikler ve sürdürülebilir alışkanlıklar büyük fark yaratır. Ve bu fark enerjide, ruh hâlinde ve sağlıkta görülür.',
+          'Beslenme bir denge meselesidir. Protein, karbonhidrat ve yağ; üçü de gereklidir. Karbonhidratı tamamen kesmek, yağı sıfırlamak, proteini abartmak; bunlar moda diyetlerin tuzaklarıdır. Oysa beden üç makro besine de ihtiyaç duyar. Önemli olan miktar ve kalite dengesidir. Ve bu denge kişiden kişiye değişir; yaş, cinsiyet, aktivite düzeyi ve hedeflere göre. Tek bir doğru diyet yoktur; kişiye uygun bir denge vardır.',
+          'Protein, kas ve doku onarımı için temeldir. Özellikle antrenman yapan erkekler için protein kas gelişimini destekler. Ama protein sadece sporcular için değildir; herkes için gereklidir. Yeterli protein tokluk hissini artırır, kan şekerini dengeler, yaşlanmayla oluşan kas kaybını yavaşlatır. Protein kaynakları çeşitlendirilmelidir; et, balık, yumurta, baklagiller, süt ürünleri. Ve kalite, miktar kadar önemlidir.',
+          'Karbonhidrat, enerjinin ana kaynağıdır. Ama tüm karbonhidratlar eşit değildir. İşlenmiş şekerler hızlı bir enerji verir; ama ardından bir çöküş gelir. Kompleks karbonhidratlar ise yavaş salınır, uzun süreli enerji sağlar. Tam tahıllar, sebzeler, meyveler; bunlar daha sağlıklı karbonhidrat kaynaklarıdır. Bir erkek karbonhidratı düşman değil, bir yakıt olarak görmelidir. Doğru yakıt, doğru performans getirir.',
+          'Yağlar, hormonal sağlık için gereklidir. Testosteron dahil birçok hormon yağlardan üretilir. Aşırı düşük yağlı diyetler hormonal dengeyi bozabilir. Sağlıklı yağlar; zeytinyağı, avokado, kuruyemiş, yağlı balık. Bu yağlar kalp sağlığını da destekler. Yağ bir düşman değildir; doğru yağ bir dosttur. Ve bu dost, ölçülü tüketildiğinde en değerli müttefiklerden biridir.',
+          'Sebzeler ve meyveler, mikro besinlerin kaynağıdır. Vitaminler, mineraller, antioksidanlar; bunlar bedenin düzgün çalışması için gereklidir. Yeterli sebze ve meyve tüketimi bağışıklığı güçlendirir, sindirimi iyileştirir, hastalık riskini azaltır. Ama çoğu erkek yeterli sebze yemez. Bu bir alışkanlık meselesidir; ve alışkanlıklar değiştirilebilir. Küçük eklemeler zamanla büyük fark yaratır.',
+          'Su, en çok ihmal edilen besindir. Bedenin büyük bir kısmı sudur; ve su her hücresel işlev için gereklidir. Yetersiz su tüketimi yorgunluk, baş ağrısı, konsantrasyon kaybı ve düşük performans yaratır. Bir erkek susamayı beklememelidir; düzenli su içmelidir. Su bir alışkanlık hâline getirilebilir; bir şişe, bir hatırlatıcı. Ve bu basit alışkanlık enerjiyi ve sağlığı doğrudan etkiler.',
+          'İşlenmiş gıdalar, modern beslenmenin en büyük tuzağıdır. Paketli ürünler genellikle şeker, tuz ve sağlıksız yağlar açısından zengindir; besin değeri ise düşüktür. Bu gıdalar hızlı bir tatmin verir; ama uzun vadede sağlığı bozar. Bir erkek işlenmiş gıdayı tamamen kesmek zorunda değildir; ama sınırlamalıdır. Ve bu sınırlama bir yoksunluk değil, bir seçimdir. Bilinçli bir seçim, sağlıklı bir hayatın temelidir.',
+          'Porsiyon kontrolü, beslenmenin sessiz kahramanıdır. Ne yediğiniz kadar, ne kadar yediğiniz de önemlidir. Aşırı porsiyonlar en sağlıklı gıdayı bile sorunlu hâle getirebilir. Bir erkek kendi bedenini dinlemeyi öğrenmelidir; tokluk sinyallerini fark etmelidir. Yavaş yemek, tabağı küçültmek, duygusal açlıkla fiziksel açlığı ayırt etmek; bunlar porsiyon kontrolünün araçlarıdır. Ve bu araçlar sürdürülebilir bir denge sağlar.',
+          'Duygusal yeme, çoğu erkeğin fark etmediği bir tuzaktır. Stres, can sıkıntısı, yalnızlık, öfke; bunlar yemeğe yönelmeye yol açabilir. Oysa yemek bu duyguların çözümü değildir; sadece üstünü örter. Bir erkek yemek yerken kendine sormalıdır: Aç mıyım, yoksa bir duyguyu mu bastırıyorum? Bu soru duygusal yemeyi fark etmenin ilk adımıdır. Ve fark etmek, değiştirmenin başlangıcıdır.',
+          'Beslenme bir sosyal meseledir. Aile yemekleri, arkadaş buluşmaları, kutlamalar; yemek çoğu zaman bir araya gelmenin aracıdır. Bu yüzden beslenmeyi bir yasaklar listesi hâline getirmek sosyal hayatı da bozabilir. Sağlıklı beslenme esneklik içermelidir. Ara sıra bir tatlı, bir kutlama, bir keyif; bunlar bir diyetin parçası olabilir. Önemli olan genel denge ve sürdürülebilirliktir. Mükemmellik değil, tutarlılık hedeftir.',
+          'Beslenme bir bilgi meselesidir. İnternette, sosyal medyada bir sürü çelişkili bilgi vardır. Bir gün yumurta iyidir, ertesi gün kötü; bir gün kahve şifadır, ertesi gün zehir. Bu bilgi kirliliği kafa karışıklığı yaratır. Güvenilir bilgi bilimsel kaynaklardan ve uzmanlardan gelir. Ve genel ilkeler çoğu zaman basittir: gerçek gıda, denge, ölçü. Moda diyetler değil, temel ilkeler kalıcıdır. Ve temel ilkeler en sağlam rehberdir.',
+          'Beslenme bir öz bakım biçimidir. Bedenine ne verdiğini seçmek, kendine değer vermenin bir göstergesidir. Bir erkek bedenini bir çöp kutusu gibi görmemelidir; ona saygı duymalıdır. Sağlıklı beslenme bir ceza değil, bir armağandır. Ve bu armağan her gün, her öğünde yeniden verilir. Beslenme bir yaşam biçimidir; bir diyet değil. Ve bu yaşam biçimi hem bedeni hem de zihni besler.',
+          'Sonuçta beslenme yakıt ve dengedir. Doğru yakıt bedeni güçlendirir; denge sağlığı korur. Protein, karbonhidrat, yağ, sebze, meyve, su; hepsi bir bütünün parçasıdır. Ve bu bütün bir erkeğin enerjisini, ruh hâlini ve uzun vadeli sağlığını belirler. Beslenme bir kısıtlama değil, bir seçimdir. Ve bilinçli seçimler sağlıklı bir hayatın temelini oluşturur. Çünkü beden neyle beslenirse, o şekilde yaşar.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Beslenmenin temel taşları',
+        columns: [
+          { key: 'besin', label: 'Besin' },
+          { key: 'gorev', label: 'Görev' },
+          { key: 'kaynak', label: 'Kaynak' },
+        ],
+        rows: [
+          { besin: 'Protein', gorev: 'Onarım', kaynak: 'Et, balık, baklagil' },
+          { besin: 'Karbonhidrat', gorev: 'Enerji', kaynak: 'Tam tahıl, sebze' },
+          { besin: 'Yağ', gorev: 'Hormonal denge', kaynak: 'Zeytinyağı, kuruyemiş' },
+          { besin: 'Sebze ve meyve', gorev: 'Mikro besin', kaynak: 'Mevsim ürünleri' },
+          { besin: 'Su', gorev: 'Taşıma ve denge', kaynak: 'Düzenli içme' },
+        ],
+        note: 'Tek bir mucize besin yoktur; sağlık, günlük seçimlerin toplamından doğar.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'Bir öğünü değiştir',
+        body: 'Her şeyi bir anda değiştirmeyin. Günde tek bir öğünü daha sağlıklı hâle getirmek, kalıcı bir alışkanlığın ilk adımıdır.',
+      },
+    ],
+  },
+
+  {
+    id: 'beden-imaji',
+    title: 'Beden İmajı: Ayna ve Öz Değer',
+    kicker: 'Algı · Kabul · Barış',
+    intro:
+      'Ayna bedeni gösterir; ama bedenin değerini belirleyen, kişinin ona yüklediği anlamdır.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Beden imajı, bir erkeğin kendi bedenine dair zihinsel resmidir. Bu resim, gerçek bedenden çok, kişinin bedenini nasıl algıladığıyla ilgilidir. Ve bu algı çoğu zaman gerçeklikten uzaktır. Bir erkek aynaya baktığında gördüğü şey bazen kendi bedeni değil, başkalarının beklentileridir. Beden imajı bir ayna değil, bir yorumdur. Ve bu yorum değiştirilebilir. Ama önce yorumun farkına varmak gerekir.',
+          'Beden imajı çocuklukta şekillenmeye başlar. Aile, akranlar, medya; hepsi bir erkeğin bedenine dair bir fikir oluşturur. “Zayıf”, “şişman”, “kısa”, “güçsüz” gibi etiketler bir çocuğun kendine bakışını şekillendirir. Bu etiketler yetişkinlikte bir iç ses hâline gelir. Ve bu iç ses sürekli bir eleştiri olarak çalışır. Bir erkek bu sesi fark ettiğinde, onun kendi sesi olmadığını görebilir. Ve bu farkındalık özgürleşmenin başlangıcıdır.',
+          'Erkeklerde beden imajı genellikle kas ve güç üzerinden kurulur. Toplum erkeği güçlü, kaslı ve dayanıklı görmek ister. Bu beklenti bir baskı yaratır; ve bu baskı çoğu zaman sessizce taşınır. Erkekler bedenleri hakkında konuşmayı genellikle öğrenmemiştir; çünkü bu bir zayıflık gibi görülür. Oysa beden imajı sorunları erkeklerde de yaygındır. Ve konuşulmadığında daha da derinleşir.',
+          'Beden imajı öz değerle doğrudan bağlantılıdır. Bir erkek bedenini yetersiz bulduğunda kendini de yetersiz hissedebilir. “Kaslı değilsem değerli değilim” gibi bir inanç bilinçsizce yerleşebilir. Oysa beden bir değer ölçüsü değildir. Bir erkeğin değeri bedeninin şekliyle değil, karakteriyle, davranışlarıyla ve ilişkileriyle ilgilidir. Bu ayrımı yapmak, beden imajı sorununun çözümünde temel bir adımdır. Ve bu adım kolay değildir ama gereklidir.',
+          'Sosyal medya, beden imajı üzerinde güçlü bir etkiye sahiptir. Sürekli idealize edilmiş bedenler görmek, kişinin kendi bedenini yetersiz bulmasına yol açar. Oysa bu görüntüler çoğu zaman gerçek değildir; ışık, açı, filtre ve düzenleme ile oluşturulur. Bir erkek sosyal medyayı bir referans olarak almamalıdır. Çünkü orada görülen gerçek değil, bir performanstır. Ve bu performans gerçek hayatın ölçüsü olamaz.',
+          'Beden imajı sporla ilişkili olabilir. Antrenman sağlıklı bir beden imajını destekleyebilir; ama takıntıya dönüştüğünde tam tersi etki yapabilir. Sürekli aynaya bakmak, kasları ölçmek, kendini başkalarıyla karşılaştırmak; bunlar bir takıntının işaretleridir. Sağlıklı antrenman bedeni sever; takıntılı antrenman bedenden nefret eder. Aradaki fark niyettir. Ve niyet fark edildiğinde dönüştürülebilir.',
+          'Yaşlanma, beden imajını zorlayan bir süreçtir. Erkek yaşlandıkça bedeni değişir; kas kaybı, kilo değişimi, cilt değişimi. Bu değişimler bir kayıp gibi hissedilebilir. Oysa yaşlanma bir kayıp değil, bir dönüşümdür. Beden zamanla değişir; ama bu değerini kaybettiği anlamına gelmez. Bir erkek bedenini bir proje olarak değil, bir yol arkadaşı olarak görmeyi öğrenmelidir. Ve bu yol arkadaşı her yaşta değerlidir.',
+          'Beden imajı kültürden de etkilenir. Bazı kültürlerde iri beden güç göstergesidir; bazılarında ince beden estetik. Bir erkek içinde yaşadığı kültürün beklentilerini fark etmelidir. Çünkü bu beklentiler çoğu zaman kişinin kendi istekleri değildir. Gerçek beden imajı, kişinin kendi bedeniyle barışık olmasıdır; başkalarının beklentilerine uyması değil. Ve bu barış dışarıdan değil, içeriden gelir.',
+          'Beden imajı bir ilişki meselesidir de. Bir erkek partnerinin bedeni hakkındaki yorumlarından etkilenebilir. Ama sağlıklı bir ilişkide beden bir değerlendirme nesnesi değildir. Sevgi bedenin şekline değil, kişinin bütününe yönelir. Bir erkek bedenini sevgiyle kabul eden bir ilişkide kendi bedenine bakışını da dönüştürebilir. Çünkü kabul iyileştiricidir. Ve kabul edilen beden daha sağlıklı bir bedene dönüşebilir.',
+          'Beden imajını iyileştirmek bedeni tanımakla başlar. Erkek bedenini bir yabancı gibi değil, bir dost gibi tanımalıdır. Neyi sever, neyi sevmez; neye ihtiyaç duyar, neye değil. Bu tanıma aynada saatler geçirmek değildir; bedeni hissetmek, dinlemek, anlamaktır. Ve bu tanıma yargısız olmalıdır. Yargı değişimi engeller; kabul ise değişimi başlatır. Bu yüzden bedenle dostluk iyileşmenin temelidir.',
+          'Beden imajı zihinsel sağlıkla da bağlantılıdır. Olumsuz beden imajı kaygı, depresyon ve yeme bozukluklarıyla ilişkili olabilir. Bu yüzden beden imajı sorunları ciddiye alınmalıdır. Bir erkek bu sorunlarla tek başına baş edemiyorsa profesyonel destek almalıdır. Yardım istemek zayıflık değildir; bir sorumluluktur. Ve bu sorumluluk kişinin kendine karşıdır. Kendine karşı sorumluluk en temel sorumluluktur.',
+          'Beden imajı bir süreçtir; bir varış noktası değil. Bir erkek bir günde bedeniyle barışamaz; ama her gün biraz daha yaklaşabilir. Küçük adımlar; bir olumlu cümle, bir yargısız bakış, bir şükran. Bu adımlar zamanla birikir. Ve bu birikim yeni bir bakış açısı yaratır. Beden bir düşman değil, bir müttefik hâline gelir. Ve bu dönüşüm en derin dönüşümlerden biridir. Çünkü beden kişinin evidir.',
+          'Beden imajı erkeklik kültürüyle de kesişir. “Güçlü görün” baskısı erkeği sürekli bir performans içine iter. Ama gerçek güç bedenin şekli değil, bedenle kurulan sağlıklı ilişkidir. Bir erkek bedenini bir gösteri aracı olarak değil, bir yaşam aracı olarak görmelidir. Ve bu araç sevgiyle bakılmayı hak eder. Bedenine sevgiyle bakan erkek hayatına da sevgiyle bakar. Çünkü beden hayatın bir yansımasıdır.',
+          'Sonuçta beden imajı ayna ile öz değer arasındaki ilişkidir. Ayna gerçeği gösterir; ama yorum kişiye aittir. Bir erkek bedenini olduğu gibi kabul ettiğinde onu değiştirme gücünü de kazanır. Kabul teslimiyet değildir; bir başlangıçtır. Ve bu başlangıçta beden bir düşman değil, bir dost olur. Bedeniyle barışan erkek kendisiyle de barışır. Ve bu barış en değerli barıştır.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Beden imajını etkileyen faktörler',
+        columns: [
+          { key: 'faktor', label: 'Faktör' },
+          { key: 'etki', label: 'Etki' },
+          { key: 'donusum', label: 'Dönüşüm' },
+        ],
+        rows: [
+          { faktor: 'Aile', etki: 'Etiketler', donusum: 'Yeni bir iç ses' },
+          { faktor: 'Medya', etki: 'İdeal baskısı', donusum: 'Bilinçli tüketim' },
+          { faktor: 'Spor', etki: 'Sağlık ya da takıntı', donusum: 'Niyeti netleştirmek' },
+          { faktor: 'Yaş', etki: 'Değişim', donusum: 'Kabullenmek' },
+          { faktor: 'İlişki', etki: 'Yansıma', donusum: 'Sevgiyle bakmak' },
+        ],
+        note: 'Ayna yansıtır ama yargılamaz; bedenin değerini belirleyen yorum, kişinin kendisine aittir.',
+      },
+      {
+        type: 'callout',
+        tone: 'warning',
+        title: 'Takıntı sınırı',
+        body: 'Aynada geçirilen süre artıyor ve her bakışta yetersizlik hissi büyüyorsa, bu sağlıklı bir öz bakım değil, bir takıntı olabilir. Destek alın.',
+      },
+    ],
+  },
+
+  {
+    id: 'bakim',
+    title: 'Bakım: Erkeğin Kendine Özeni',
+    kicker: 'Özen · Rutin · Saygı',
+    intro:
+      'Bakım bir lüks ya da gösteriş değil, erkeğin kendine duyduğu saygının günlük hâlidir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Bakım, bir erkeğin kendine özen göstermesidir. Ama bakım çoğu zaman bir lüks ya da bir kadınsılık gibi sunulur. Oysa bakım bir temel ihtiyaçtır. Bir erkek bedenine, zihnine ve ruhuna bakmadığında tükenir. Bakım bir zayıflık değil, bir sorumluluktur. Ve bu sorumluluk kişinin kendine karşıdır. Kendine bakan erkek başkalarına da daha iyi bakabilir. Çünkü dolu bir insan verebilir; boş bir insan ise veremez.',
+          'Bakım küçük alışkanlıklarla başlar. Düzenli uyku, sağlıklı beslenme, hareket, temizlik, düzen. Bunlar basit ama güçlü temellerdir. Bir erkek büyük değişimler beklemek yerine küçük alışkanlıklarla başlamalıdır. Ve bu alışkanlıklar zamanla bir yaşam biçimine dönüşür. Bakım bir anda olmaz; ama her gün biraz daha iyi olabilir. Ve bu küçük iyileşme zamanla büyük bir fark yaratır.',
+          'Cilt bakımı, erkeğin en çok ihmal ettiği alanlardan biridir. Cilt bedenin en büyük organıdır; ve bakım ister. Temel bir cilt bakımı; temizleme, nemlendirme ve güneş koruması. Bu üç adım kırışıklığı yavaşlatır, cilt sağlığını korur, kendini iyi hissetmeyi destekler. Cilt bakımı bir gösteriş değil, bir sağlık yatırımıdır. Ve bu yatırım her yaşta yapılabilir. Basit ama düzenli bir bakım en etkili bakımdır.',
+          'Ağız ve diş sağlığı, bakımın temel bir parçasıdır. Düzenli fırçalama, diş ipi, hekim kontrolü; bunlar sadece dişleri değil, genel sağlığı da korur. Ağız sağlığı kalp sağlığıyla bile ilişkilidir. Bir erkek dişlerini ihmal ettiğinde sadece estetik değil, sağlık da kaybeder. Ve bu kayıp sessizce ilerler. Düzenli bakım bu kaybı önler. Ve bu en kolay ve en etkili öz bakım alışkanlıklarından biridir.',
+          'Saç ve sakal bakımı, bir erkeğin kendine verdiği değerin göstergesidir. Ama bu pahalı ürünler ya da karmaşık rutinler anlamına gelmez. Temizlik, düzenli kesim, uygun bakım; bu yeterlidir. Önemli olan özen göstermektir; mükemmellik değil. Bakımlı görünmek bir gösteriş değil, bir saygıdır; hem kendine hem de karşısındakine. Ve bu saygı küçük detaylarda kendini gösterir. Detaylar bütünü oluşturur.',
+          'Zihinsel bakım, en az bedensel bakım kadar önemlidir. Bir erkek zihnine de özen göstermelidir; dinlenme, okuma, öğrenme, sessizlik. Modern hayat zihni sürekli uyaranlarla doldurur; bu da tükenmişlik yaratır. Zihinsel bakım bu uyaranlardan uzaklaşmayı, kendine zaman ayırmayı gerektirir. Bir yürüyüş, bir kitap, bir meditasyon; bunlar zihni dinlendirir. Ve dinlenen zihin daha berrak, daha yaratıcı ve daha dengeli olur.',
+          'Duygusal bakım, bir erkeğin en çok kaçındığı alandır. Ama duygular da bakım ister. Bir erkek duygularını fark etmeli, adlandırmalı ve ifade etmelidir. Bu bir terapiyle, bir günlükle, bir dostla ya da bir sanatla olabilir. Duygusal bakım bir zayıflık değil, bir olgunluktur. Ve bu olgunluk ilişkileri de iyileştirir. Çünkü duygularını tanıyan erkek kendini ve başkalarını daha iyi anlar. Ve anlayış bağın temelidir.',
+          'Sosyal bakım, bir erkeğin ilişkilerine özen göstermesidir. Arkadaşlıklar, aile bağları, topluluk; bunlar bir erkeğin hayatını zenginleştirir. Ama bu ilişkiler bakım ister; zaman, ilgi, emek. Bir erkek yoğun hayatında ilişkilerini ihmal edebilir. Oysa yalnızlık en büyük sağlık risklerinden biridir. Sosyal bakım bu riski azaltır. Ve bu bakım karşılıklıdır; verilen ilgi, ilgi olarak geri döner. İlişkiler bir yatırımdır; ve bu yatırım en değerli yatırımdır.',
+          'Bakım bir sınır meselesidir de. Bir erkek kendine zaman ayırmak için sınır koymalıdır. “Hayır” demek bencillik değildir; bir öz bakım biçimidir. Sürekli başkalarına evet diyen erkek, kendine hayır demiş olur. Ve bu zamanla bir tükenmişliğe yol açar. Sağlıklı sınırlar bakımın temelidir. Ve bu sınırlar hem kendiyi hem de ilişkileri korur. Çünkü sınır bir duvar değil, bir çerçevedir.',
+          'Bakım bir rutin meselesidir. İyi niyet yeterli değildir; bakım düzenli bir rutine dönüşmelidir. Sabah rutini, akşam rutini, haftalık rutinler; bunlar bakımı otomatikleştirir. Ve otomatikleşen bakım sürdürülebilir olur. Bir erkek bakımı bir yapılacaklar listesi hâline getirmemelidir; ama bir alışkanlık hâline getirmelidir. Alışkanlık iradeyi gereksiz kılar. Ve irade tükenir; alışkanlık ise kalır.',
+          'Bakım bir kendine saygı meselesidir. Bir erkek kendine nasıl davranıyorsa başkalarına da o şekilde davranmaya eğilimlidir. Kendini ihmal eden erkek başkalarını da ihmal edebilir. Kendine özen gösteren erkek başkalarına da özen gösterir. Bakım bir aynadır; kişinin kendine bakışını yansıtır. Ve bu ayna ilişkilere de yansır. Kendine saygı duyan erkek saygı görür; çünkü saygı önce içeriden gelir.',
+          'Bakım bir erkeklik meselesi değildir; ama eril kültür bakımı bir zayıflık gibi sunar. Oysa bakım bir güçtür. Kendine bakan erkek daha enerjik, daha sağlıklı, daha dengeli olur. Ve bu hem kendisi hem de çevresi için bir kazançtır. Bakımı bir lüks olarak görmek bir yanılsamadır. Bakım bir temel ihtiyaçtır. Ve bu ihtiyaç göz ardı edildiğinde bedeli ağır olur. Bedel sağlıkta ve ilişkilerde ödenir.',
+          'Bakım bir yolculuktur; bir varış noktası değil. Bir erkek bir günde mükemmel bir bakım rutini kuramaz; ama her gün biraz daha iyi olabilir. Küçük adımlar; bir bardak su, biraz erken uyku, bir yürüyüş, bir dost sohbeti. Bu adımlar zamanla birikir. Ve bu birikim yeni bir yaşam biçimi yaratır. Bakım bir disiplin değil, bir sevgidir; kendine duyulan sevgi. Ve bu sevgi her gün yeniden ifade edilebilir.',
+          'Sonuçta bakım, erkeğin kendine özen göstermesidir. Bedenine, zihnine, duygularına ve ilişkilerine özen göstermek; bir bütün olarak kendine değer vermek. Bakım bir lüks değil, bir sorumluluktur. Ve bu sorumluluk en temel sorumluluktur; çünkü kendine bakmayan erkek başkalarına da tam olarak bakamaz. Bakım bir zayıflık değil, bir güçtür. Ve bu güç sessizce, her gün inşa edilir. Çünkü gerçek güç, kendine iyi bakmaktan başlar.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Bakımın alanları',
+        columns: [
+          { key: 'alan', label: 'Alan' },
+          { key: 'uygulama', label: 'Uygulama' },
+          { key: 'fayda', label: 'Fayda' },
+        ],
+        rows: [
+          { alan: 'Cilt', uygulama: 'Temizle ve nemlendir', fayda: 'Sağlık ve koruma' },
+          { alan: 'Ağız', uygulama: 'Fırçala ve kontrol ettir', fayda: 'Genel sağlık' },
+          { alan: 'Zihin', uygulama: 'Dinlen, oku, sessizleş', fayda: 'Berraklık' },
+          { alan: 'Duygu', uygulama: 'Fark et ve ifade et', fayda: 'Denge' },
+          { alan: 'İlişki', uygulama: 'Zaman ayır', fayda: 'Bağ ve destek' },
+        ],
+        note: 'Bakım gösteriş değil, kendine duyulan saygının günlük ve sürdürülebilir hâlidir.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Tek bir alışkanlık',
+        body: 'Bakımı bir listeye dönüştürmeyin. Bu hafta sadece tek bir alışkanlık seçin; küçük ve düzenli bir adım, en kalıcı başlangıçtır.',
+      },
+    ],
+  },
+];

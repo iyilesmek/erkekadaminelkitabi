@@ -1,0 +1,312 @@
+export const erilParts6 = [
+  {
+    id: 'duygusal-olgunluk',
+    title: 'Duygusal Olgunluk: Hissetmek ve Yönetmek',
+    kicker: 'Farkındalık · Düzenleme · İfade',
+    intro:
+      'Duygusal olgunluk, duygusuzluk değil; duyguyu hissetmek, tanımak ve yönetmektir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Duygusal olgunluk, bir erkeğin duygularıyla kurduğu ilişkidir. Ancak bu, duyguları bastırmak veya görmezden gelmek değildir. Aksine, duyguları hissetmek, tanımak, adlandırmak ve yönetmektir. Duygusal olgunluk, eril enerjinin en az konuşulan ama en belirleyici boyutudur.',
+          'İlk adım, farkındalıktır. Erkek, ne hissettiğini bilmelidir. “Sinirliyim” demek kolaydır; ama altında korku, utanç, yalnızlık veya hayal kırıklığı olabilir. Farkındalık, yüzeydeki duygunun altındaki gerçek duyguyu görmektir.',
+          'İkinci adım, adlandırmadır. Duyguyu adlandırmak, onu kontrol altına almanın ilk adımıdır. “Öfkeliyim”, “kırgınım”, “korkuyorum”, “utanıyorum”, “yalnızım”. Bu kelimeler, duyguyu somutlaştırır ve anlaşılır kılar. Adlandırılmayan duygu, kontrolsüz davranışa dönüşür.',
+          'Üçüncü adım, kabuldür. Duyguyu kabul etmek, onaylamak değildir. “Öfkeliyim” demek, “öfkelenmek doğru” demek değildir. Kabul, duyguyu inkâr etmemektir. İnkâr edilen duygu, gölgeye yerleşir ve oradan yönetir. Kabul edilen duygu, yönetilebilir hâle gelir.',
+          'Dördüncü adım, düzenlemedir. Duyguyu düzenlemek, bastırmak değildir. Nefes almak, mola vermek, yürümek, konuşmak, yazmak. Düzenleme, duygunun yoğunluğunu azaltmak ve düşünme alanı açmaktır. Duygu düzenlenmediğinde, tepki otomatikleşir.',
+          'Beşinci adım, ifadedir. Duyguyu ifade etmek, patlamak değildir. “Şu an öfkeliyim, biraz zamana ihtiyacım var” demek, ifadedir. İfade, karşı tarafı suçlamadan, kendi duygusunu paylaşmaktır. Ve bu, ilişkiyi güçlendirir.',
+          'Duygusal olgunluk, kırılganlığı kapsar. Erkek, korktuğunu, incindiğini, yalnız olduğunu söyleyebilmelidir. Bu, zayıflık değil, güvendir. Kırılganlık, güvenli bir ilişkide ortaya çıkar. Ve güven, kırılganlıkla inşa edilir.',
+          'Duygusal olgunluk, sorumluluğu da kapsar. Erkek, kendi duygularından sorumludur. “Beni sinirlendirdin” demek, sorumluluğu karşı tarafa atmaktır. “Sinirlendim, bununla nasıl baş edeceğim?” demek, sorumluluğu üstlenmektir. Ve bu, olgunluğun göstergesidir.',
+          'Duygusal olgunluk, zamanla gelişir. Çocuklukta bastırılan duygular, yetişkinlikte öğrenilebilir. Terapi, farkındalık pratiği, günlük yazma ve güvenli ilişkiler, bu gelişimi destekler. Ve her adım, erkeği kendine yaklaştırır.',
+          'Duygusal olgunluk, çevreyi de etkiler. Duygusal olarak olgun bir erkek, daha iyi bir partner, baba, dost ve lider olur. Çünkü duyguları yönetebilen kişi, ilişkileri de yönetebilir. Ve bu, gerçek gücün göstergesidir.',
+          'Duygusal olgunluk, mükemmellik değildir. Erkek, bazen duygularına kapılır, bazen hata yapar. Ancak olgun erkek, bu hataları fark eder, özür diler ve öğrenir. Mükemmellik değil, farkındalık hedeftir.',
+          'Duygusal olgunluk, bir “yumuşama” değildir. Aksine, duygularını tanıyan erkek, daha net sınırlar koyar, daha sağlıklı kararlar verir ve daha güçlü ilişkiler kurar. Duygusal olgunluk, gücün olgunlaşmış hâlidir.',
+          'Duygusal olgunluk, bir “dişilik” değildir. Duygular insanidir; cinsiyetle ilgili değildir. Duygularını tanıyan erkek, “kadınsı” olmaz; sadece insan olur. Ve bu, en büyük özgürlüktür.',
+          'Sonuçta duygusal olgunluk, hissetmek ve yönetmektir. Farkındalık, adlandırma, kabul, düzenleme ve ifade, adımlarıdır. Duygusal olgun erkek, duygularının efendisi değil, onlarla iş birliği yapan bir yol arkadaşıdır. Ve bu, gerçek güçtür.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Duygusal olgunluk adımları',
+        columns: [
+          { key: 'adim', label: 'Adım' },
+          { key: 'eylem', label: 'Eylem' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { adim: 'Farkındalık', eylem: 'Ne hissediyorum?', etki: 'Bilinç' },
+          { adim: 'Adlandırma', eylem: 'Duyguyu söyle', etki: 'Kontrol' },
+          { adim: 'Kabul', eylem: 'İnkâr etme', etki: 'Rahatlama' },
+          { adim: 'Düzenleme', eylem: 'Nefes, mola', etki: 'Sakinlik' },
+          { adim: 'İfade', eylem: 'Ben dili', etki: 'Bağ' },
+        ],
+        note: 'Duygusal olgunluk duyguyu bastırmak değil, fark etmek, adlandırmak, kabul etmek ve yönetmektir.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'Duygunun altını sor',
+        body: '“Sinirliyim” dediğinizde bir soru daha sorun: “Altında ne var?” Çoğu zaman korku, utanç veya yalnızlık vardır.',
+      },
+    ],
+  },
+
+  {
+    id: 'ofke-yonetimi',
+    title: 'Öfke: Güçlü Ama Tehlikeli Bir Enerji',
+    kicker: 'Tetikleyici · Mola · İfade',
+    intro:
+      'Öfke, doğal bir duygudur. Tehlikeli olan öfke değil, onun kontrolsüz ifadesidir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Öfke, bir tehdit veya haksızlık karşısında ortaya çıkan doğal bir duygudur. Ancak öfke, çoğu zaman yıkıcı bir güç olarak görülür. Oysa sorun öfke değil, öfkenin kontrolsüz ifadesidir. Öfke, doğru yönetildiğinde bir enerji ve motivasyon kaynağı olabilir.',
+          'Öfkenin altında çoğu zaman başka bir duygu vardır: korku, utanç, yalnızlık, hayal kırıklığı veya değersizlik. Öfke, bu duyguların üstünü örten bir kalkan gibidir. Bu yüzden öfkeyi yönetmek, önce altındaki duyguyu tanımaktır.',
+          'Öfkenin tetikleyicileri kişiye özeldir. Bazıları için eleştiri, bazıları için reddedilme, bazıları için kontrol kaybı. Tetikleyicileri bilmek, öfkeyi önceden fark etmeyi sağlar. Ve farkındalık, kontrolün başlangıcıdır.',
+          'Öfkenin bedensel işaretleri vardır: kalp hızının artması, kasların gerilmesi, yumruk sıkma, sesin yükselmesi, yüzün kızarması. Bu işaretler, “dur” sinyalidir. Bedeni fark eden erkek, patlamadan önce durabilir.',
+          'İlk müdahale, moladır. Öfke yoğunlaştığında, ortamdan kısa süreliğine uzaklaşmak gerekir. “Şu an sakinleşmem gerekiyor, birazdan konuşalım” demek, kaçmak değil, sorumluluk almaktır. Mola, öfkeyi beslemez; tam tersine, düşürür.',
+          'İkinci müdahale, nefestir. Yavaş ve derin nefes, sinir sistemini sakinleştirir. 4 saniye al, 4 saniye tut, 6 saniye ver. Birkaç tur, öfkenin yoğunluğunu azaltır. Nefes, her yerde kullanılabilen bir araçtır.',
+          'Üçüncü müdahale, fiziksel boşaltımdır. Yürüyüş, koşu, ağırlık çalışması veya basit bir germe. Fiziksel aktivite, öfke enerjisini boşaltır ve kimyasal dengeyi sağlar. Ancak bu, öfkeyi bastırmak değil, dönüştürmektir.',
+          'Dördüncü müdahale, ifadedir. Öfkeyi ifade etmek, bağırmak değildir. “Bu davranış beni öfkelendirdi, çünkü...” demek, ifadedir. Ben dili, suçlamayı azaltır ve iletişimi açar. Ve ifade, öfkenin yıkıcı gücünü azaltır.',
+          'Öfke, ilişkilerde en çok zarar veren duygudur. Kontrolsüz öfke, güveni yıkar, korku yaratır ve ilişkiyi bitirir. Ancak sağlıklı ifade edilen öfke, sınırları netleştirir ve ilişkiyi güçlendirir. Fark, ifade biçimindedir.',
+          'Öfke, bir “güç” göstergesi değildir. Bağıran, tehdit eden, vuran erkek, güçlü değil, korkmuş bir erkektir. Gerçek güç, öfkeyi yönetebilmektir. Ve bu, en zor ama en değerli beceridir.',
+          'Öfke, çocuklukta öğrenilir. Öfkeli bir baba, öfkeli bir çocuk yetiştirir. Ancak bu döngü kırılabilir. Farkındalık, terapi ve yeni beceriler, öfke kalıbını dönüştürebilir. Ve bu, kuşaklar arası bir iyileşmedir.',
+          'Öfke, bazen bir “adalet” arayışıdır. Haksızlığa uğrayan erkek, öfkelenir. Bu öfke, doğru yönlendirildiğinde, değişim için bir motivasyon olabilir. Ancak yanlış yönlendirildiğinde, şiddete dönüşür. Yön, belirleyicidir.',
+          'Öfke, bir “sinyal”dir. Bir ihtiyacın karşılanmadığını, bir sınırın ihlal edildiğini veya bir değerin çiğnendiğini gösterir. Öfkeyi bastırmak, sinyali görmezden gelmektir. Öfkeyi dinlemek, ihtiyacı anlamaktır. Ve bu, öfkenin sağlıklı kullanımıdır.',
+          'Sonuçta öfke, güçlü ama tehlikeli bir enerjidir. Tetikleyicileri tanımak, mola vermek, nefes almak ve ifade etmek, yönetimin temelidir. Öfkesini yöneten erkek, hem kendini hem çevresini korur. Ve bu, gerçek güçtür.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Öfke yönetimi',
+        columns: [
+          { key: 'adim', label: 'Adım' },
+          { key: 'eylem', label: 'Eylem' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { adim: 'Fark et', eylem: 'Bedensel işaret', etki: 'Uyarı' },
+          { adim: 'Mola', eylem: 'Ortamdan uzaklaş', etki: 'Sakinleşme' },
+          { adim: 'Nefes', eylem: '4-4-6', etki: 'Denge' },
+          { adim: 'Boşalt', eylem: 'Hareket', etki: 'Enerji' },
+          { adim: 'İfade', eylem: 'Ben dili', etki: 'İletişim' },
+        ],
+        note: 'Öfke doğaldır; yönetim farkındalık, mola, nefes ve sağlıklı ifadeyle mümkündür.',
+      },
+      {
+        type: 'callout',
+        tone: 'warning',
+        title: 'Öfke güç değil',
+        body: 'Bağıran, tehdit eden veya vuran erkek güçlü değil, korkmuş bir erkektir. Gerçek güç öfkeyi yönetmektir.',
+      },
+    ],
+  },
+
+  {
+    id: 'korku-ve-cesaret',
+    title: 'Korku: Bastırılan Duygu',
+    kicker: 'Korku · Yüzleşme · Büyüme',
+    intro:
+      'Korku, erkeklerin en çok bastırdığı duygudur. Ve bastırılan korku, en çok zarar verendir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Korku, bir tehdit algısına verilen doğal bir tepkidir. Ancak erkekler, çoğu zaman korkuyu bastırmaya teşvik edilir. “Korkma”, “erkek adam korkmaz”, “korkak olma”. Bu mesajlar, korkuyu yasaklar. Ve yasaklanan korku, gölgeye yerleşir.',
+          'Korkunun birçok yüzü vardır: başarısızlık korkusu, reddedilme korkusu, yetersizlik korkusu, kaybetme korkusu, ölüm korkusu, kontrolü kaybetme korkusu. Her korku, bir ihtiyaca işaret eder. Başarısızlık korkusu, değer görme ihtiyacını; reddedilme korkusu, bağ kurma ihtiyacını gösterir.',
+          'Korkuyu bastırmak, onu yok etmez. Aksine, güçlendirir. Bastırılan korku, öfke, kontrol, mükemmeliyetçilik veya kaçınma olarak ortaya çıkar. Korkusunu inkâr eden erkek, korkusunun yönettiği erkektir. Bunu fark etmez bile.',
+          'Korkuyla yüzleşmek, cesaretin başlangıcıdır. “Korkuyorum” demek, zayıflık değil, dürüstlüktür. Korkuyu adlandırmak, onu küçültür. Ve küçülen korku, yönetilebilir hâle gelir.',
+          'Korku, büyümenin işaretidir. Konfor alanının dışına çıkan erkek, korku hisseder. Bu, bir sorun değil, bir göstergedir. Korku yoksa, büyüme de yoktur. Ancak korku, felç etmemelidir. Korkuyla yürümek, cesarettir.',
+          'Korku, bedende yaşar. Kalp çarpıntısı, terleme, kas gerginliği, mide bulantısı. Bedeni fark etmek, korkuyu erken tanımayı sağlar. Ve erken tanıma, müdahale fırsatı verir.',
+          'Korkuyla baş etmenin yolları vardır: nefes, hazırlık, küçük adımlar, destek ve bilişsel yeniden çerçeveleme. “Ya olursa?” yerine “olursa ne yapabilirim?” sorusu, korkuyu eyleme dönüştürür. Ve eylem, korkuyu azaltır.',
+          'Korku, ilişkilerde de görünür. Yakınlık korkusu, bağlanma korkusu, terk edilme korkusu. Bu korkular, kaçınma veya kontrol olarak ortaya çıkar. Ancak korkuyu paylaşmak, yakınlığı derinleştirir. “Korkuyorum ama yanındayım” demek, güveni güçlendirir.',
+          'Korku, babalıkta da önemlidir. Baba, çocuğuna korkuyu yönetmeyi öğretir. “Korkma” demek yerine, “korkuyorsun, hadi birlikte bakalım” demek, çocuğa korkuyla baş etmeyi öğretir. Ve bu, kuşaklar arası bir aktarımdır.',
+          'Korku, bir “düşman” değildir. Korku, bir koruma mekanizmasıdır. Tehlikeden kaçınmamızı sağlar. Ancak korku, aşırılaştığında, hayatı kısıtlar. Denge, korkuyu dinlemek ama ona teslim olmamaktır.',
+          'Korku, erkeklikle çelişmez. Korkan erkek, “erkek değil” değildir. Aksine, korkusunu kabul eden erkek, daha dürüst, daha cesur ve daha olgundur. Korkusuzluk bir mit; korkuyla yürümek ise gerçek.',
+          'Korku, paylaşıldıkça azalır. Bir dostla, bir partnerle veya bir terapistle konuşmak, korkunun yükünü hafifletir. Yalnız taşınan korku, büyür; paylaşılan korku, küçülür. Ve bu, bağın gücüdür.',
+          'Korku, bir “öğretmen”dir. Bize neyin önemli olduğunu, neyi kaybetmekten korktuğumuzu gösterir. Korkuyu dinlemek, değerlerimizi keşfetmektir. Ve değerler, hayatın pusulasıdır.',
+          'Sonuçta korku, bastırılan bir duygudur. Bastırıldıkça güçlenir; kabul edildikçe küçülür. Korkuyla yüzleşmek, cesaretin başlangıcıdır. Ve korkusunu kabul eden erkek, gerçek gücünü keşfeder.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Korku yüzleri',
+        columns: [
+          { key: 'korku', label: 'Korku' },
+          { key: 'ihtiyac', label: 'İhtiyaç' },
+          { key: 'cozum', label: 'Çözüm' },
+        ],
+        rows: [
+          { korku: 'Başarısızlık', ihtiyac: 'Değer görme', cozum: 'Küçük hedef' },
+          { korku: 'Reddedilme', ihtiyac: 'Bağ', cozum: 'Kırılganlık' },
+          { korku: 'Yetersizlik', ihtiyac: 'Yeterlilik', cozum: 'Öğrenme' },
+          { korku: 'Kaybetme', ihtiyac: 'Güvenlik', cozum: 'Hazırlık' },
+          { korku: 'Kontrol', ihtiyac: 'Güven', cozum: 'Bırakma' },
+        ],
+        note: 'Korku bastırıldıkça güçlenir; adlandırma, kabul ve küçük adımlar onu yönetilebilir kılar.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Korkan erkek erkek değil mi?',
+        body: 'Korku erkeklikle çelişmez. Korkusunu kabul eden erkek daha dürüst, daha cesur ve daha olgundur.',
+      },
+    ],
+  },
+
+  {
+    id: 'utanc-ve-deger',
+    title: 'Utanç: Değersizlik Duygusunun Kökü',
+    kicker: 'Utanç · Suçluluk · Değer',
+    intro:
+      'Utanç, “kötü bir şey yaptım” değil, “ben kötüyüm” duygusudur. Ve erkeklerin çoğu bunu taşır.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Utanç, insanın en derin ve en yıkıcı duygularından biridir. Suçluluk “kötü bir şey yaptım” derken, utanç “ben kötüyüm” der. Suçluluk onarımı teşvik eder; utanç ise saklanmayı. Ve erkekler, utancı en çok taşıyan gruptur.',
+          'Erkeklerin utancı, çoğu zaman “yeterli olamama” etrafında şekillenir. Yeterince güçlü değilim, yeterince başarılı değilim, yeterince para kazanmıyorum, yeterince erkek değilim. Bu “yetersizlik” duygusu, birçok erkeğin iç dünyasını yönetir.',
+          'Utanç, çocuklukta öğrenilir. “Ağlama, utanç veriyorsun”, “erkek gibi ol”, “beceriksiz”. Bu mesajlar, çocuğun kendini değersiz hissetmesine yol açar. Ve bu duygu, yetişkinlikte devam eder. Erkek, ne kadar başarılı olursa olsun, içindeki “yetersizim” sesi susmaz.',
+          'Utanç, birçok toksik davranışın kökenindedir. Kontrol, kıskançlık, öfke, rekabet, alkol, başarı takıntısı. Erkek, utancını bastırmak için bu davranışlara yönelir. Ancak bu davranışlar, utancı daha da derinleştirir. Ve döngü, kısırlaşır.',
+          'Utanç, yakınlığı engeller. Utanç duyan erkek, kendini göstermekten korkar. “Beni tanırsa, beni sevmez” diye düşünür. Bu yüzden maske takar, mesafe koyar, kaçar. Ancak maske, gerçek bağı engeller. Ve yalnızlık, utancı büyütür.',
+          'Utançla baş etmenin ilk adımı, farkındalıktır. “Utanıyorum” demek, utancı küçültür. Utanç, karanlıkta büyür; ışığa çıktığında küçülür. Ve bu ışık, kabuldür.',
+          'İkinci adım, öz-şefkattir. Utanç, sert bir iç sesle beslenir. Öz-şefkat, bu sesi yumuşatır. “Hata yaptım, ama değersiz değilim” demek, utancın panzehiridir. Ve bu, öğrenilebilir bir beceridir.',
+          'Üçüncü adım, paylaşmaktır. Utanç, gizlilikte büyür. Güvenilir bir kişiyle paylaşılan utanç, küçülür. “Ben de aynı şeyi hissediyorum” diyen birini duymak, utancı normalleştirir. Ve normalleşen utanç, gücünü kaybeder.',
+          'Dördüncü adım, onarımdır. Utanç, geçmişe takılır. Onarım, şimdiye odaklanır. “Ne yapabilirim?”, “kimi arayabilirim?”, “nasıl düzeltebilirim?” Onarım, utancın yerine eylemi koyar. Ve eylem, değer duygusunu güçlendirir.',
+          'Utanç, erkeklikle ilgili bir “sınav” değildir. Erkek, “yeterince erkek” olmak zorunda değildir. Erkek olmak, bir performans değil, bir varoluştur. Ve her erkek, olduğu gibi değerlidir. Bu, utancın en güçlü panzehiridir.',
+          'Utanç, babalıkta da aktarılır. Utanç duyan baba, utancı çocuğuna aktarır. Ancak utançla yüzleşen baba, döngüyü kırar. Ve bu, kuşaklar arası bir iyileşmedir. En değerli miras, utançsız bir benliktir.',
+          'Utanç, bir “zayıflık” değildir. Utanç, insan olmanın bir parçasıdır. Herkes utanır. Önemli olan, utancın hayatı yönetmesine izin vermemektir. Ve bu, farkındalık ve öz-şefkatle mümkündür.',
+          'Sonuçta utanç, değersizlik duygusunun köküdür. Yetersizlik, bastırma ve yakınlık korkusu, utancın yüzleridir. Farkındalık, öz-şefkat, paylaşım ve onarım, utancı dönüştürür. Ve bu, erkeğin en derin iyileşmesidir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Utanç ve suçluluk',
+        columns: [
+          { key: 'duygu', label: 'Duygu' },
+          { key: 'mesaj', label: 'Mesaj' },
+          { key: 'sonuc', label: 'Sonuç' },
+        ],
+        rows: [
+          { duygu: 'Suçluluk', mesaj: 'Kötü bir şey yaptım', sonuc: 'Onarım' },
+          { duygu: 'Utanç', mesaj: 'Ben kötüyüm', sonuc: 'Saklanma' },
+          { duygu: 'Yetersizlik', mesaj: 'Yeterli değilim', sonuc: 'Performans' },
+          { duygu: 'Öz-şefkat', mesaj: 'Hata yaptım ama değerliyim', sonuc: 'İyileşme' },
+          { duygu: 'Paylaşım', mesaj: 'Yalnız değilim', sonuc: 'Normalleşme' },
+        ],
+        note: 'Utanç “ben kötüyüm” der ve saklanmaya iter; öz-şefkat ve paylaşım onu dönüştürür.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Erkek olmak performans değil',
+        body: '“Yeterince erkek” olmak zorunda değilsiniz. Erkek olmak bir performans değil, bir varoluştur; her erkek olduğu gibi değerlidir.',
+      },
+    ],
+  },
+
+  {
+    id: 'yas-ve-kayip',
+    title: 'Yas: Kaybı Taşımak',
+    kicker: 'Kayıp · Yas · Anlam',
+    intro:
+      'Erkekler yas tutmayı öğrenmez; öğretilmez. Ama yas, iyileşmenin kaçınılmaz parçasıdır.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Yas, bir kayıp karşısında verilen doğal bir tepkidir. Ancak erkekler, yas tutmayı çoğu zaman öğrenmez. “Ağlama”, “güçlü ol”, “devam et” mesajları, yası bastırmayı öğretir. Ve bastırılan yas, iyileşmez; ertelenir.',
+          'Kayıp, sadece ölüm değildir. Bir ilişkinin bitişi, bir işin kaybı, bir hayalin çöküşü, bir sağlığın kaybı, bir çocukluk döneminin sonu. Her kayıp, bir yas gerektirir. Ancak erkekler, genellikle yası “zayıflık” olarak görür.',
+          'Yasın aşamaları vardır: inkâr, öfke, pazarlık, depresyon ve kabul. Ancak bu aşamalar doğrusal değildir. Erkek, bir gün öfkeli, ertesi gün kabullenmiş, sonra tekrar inkârda olabilir. Bu, bir süreçtir; bir düzen değil.',
+          'Yas, bazen öfke olarak ortaya çıkar. Erkek, kaybın acısını öfkeye dönüştürür. İş yerinde patlar, trafikte sinirlenir, ilişkide çatışma yaratır. Ancak öfkenin altında yas vardır. Ve yası görmek, öfkeyi yumuşatır.',
+          'Yas, bazen işkoliklik olarak ortaya çıkar. Erkek, acıyı hissetmemek için kendini işe verir. Sürekli çalışır, sürekli meşgul olur. Ancak bu, yası ertelemektir; yok etmek değil. Ve ertelenen yas, bir gün geri döner.',
+          'Yas, bazen sessizlik olarak ortaya çıkar. Erkek, konuşmaz, içine kapanır, kimseyle görüşmez. Bu, bir tür yastır. Ancak izolasyon, yası derinleştirir. Paylaşılan yas, taşınabilir hâle gelir.',
+          'Yas tutmak, bir “zayıflık” değildir. Yas tutmak, kaybı onurlandırmaktır. Sevilen birini, kaybedilen bir şeyi hatırlamak, onun değerini kabul etmektir. Ve bu, insan olmanın bir parçasıdır.',
+          'Yas, zaman ister. “Artık geçti” demek, yası inkâr etmektir. Yas, kişiye göre değişen bir süredir. Bazı kayıplar yıllar alır; bazıları ömür boyu taşınır. Ancak yas, taşındıkça hafifler; bastırıldıkça ağırlaşır.',
+          'Yas, anlamla dönüşür. “Bu kayıp bana ne öğretti?”, “hayatımda neyi değiştirmek istiyorum?” Yas, bir anlam arayışına dönüşebilir. Ve bu, kaybı anlamsızlaştırmak değil, anlamlı kılmaktır.',
+          'Yas, destekle kolaylaşır. Bir dost, bir aile, bir destek grubu veya bir terapist. Yalnız yas, yüktür; paylaşılan yas, hafifler. Ve bu, bağın gücüdür.',
+          'Yas, çocuklara da öğretilmelidir. Baba, çocuğuna yas tutmayı öğretirse, çocuk duygularını ifade etmeyi öğrenir. “Üzgünüm, çünkü...” demek, çocuğa yasın normal olduğunu gösterir. Ve bu, kuşaklar arası bir iyileşmedir.',
+          'Yas, bir “bitiş” değildir. Yas, kaybı hayatın bir parçası hâline getirmektir. Sevilen kişi, hayatta olmasa da hatırası yaşar. Ve bu, kaybı taşımanın en sağlıklı yoludur.',
+          'Yas, erkeğin duygusal olgunluğunun bir sınavıdır. Yas tutabilen erkek, duygularını bastırmaz; onlarla yaşamayı öğrenir. Ve bu, gerçek güçtür.',
+          'Sonuçta yas, kaybı taşımaktır. Aşamalar, öfke, işkoliklik ve sessizlik, yasın yüzleridir. Zaman, anlam ve destek, yası dönüştürür. Ve yas tutan erkek, kaybı onurlandırır ve hayata devam eder.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Yas yüzleri',
+        columns: [
+          { key: 'gorunum', label: 'Görünüm' },
+          { key: 'altinda', label: 'Altında' },
+          { key: 'destek', label: 'Destek' },
+        ],
+        rows: [
+          { gorunum: 'Öfke', altinda: 'Acı', destek: 'Konuşma' },
+          { gorunum: 'İşkoliklik', altinda: 'Kaçış', destek: 'Mola' },
+          { gorunum: 'Sessizlik', altinda: 'Yas', destek: 'Bağ' },
+          { gorunum: 'İnkâr', altinda: 'Korku', destek: 'Kabul' },
+          { gorunum: 'Anlam', altinda: 'Dönüşüm', destek: 'Paylaşım' },
+        ],
+        note: 'Yas öfke, işkoliklik veya sessizlik olarak görünebilir; zaman, anlam ve destek onu taşınabilir kılar.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Yas zayıflık değil',
+        body: 'Yas tutmak kaybı onurlandırmaktır. Bastırılan yas ağırlaşır; taşınan ve paylaşılan yas hafifler.',
+      },
+    ],
+  },
+
+  {
+    id: 'yalnizlik',
+    title: 'Erkek Yalnızlığı: Sessiz Salgın',
+    kicker: 'İzolasyon · Bağ · Yardım',
+    intro:
+      'Erkekler, en çok yalnız kalan ve bunu en az söyleyen gruptur. Ve yalnızlık, bir salgın gibi yayılıyor.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Erkek yalnızlığı, modern dünyanın sessiz salgınıdır. Araştırmalar, erkeklerin arkadaş sayısının azaldığını, duygusal destek ağlarının zayıfladığını ve yalnızlık hissinin arttığını gösteriyor. Ancak erkekler, bu yalnızlığı nadiren dile getirir.',
+          'Yalnızlık, sadece fiziksel izolasyon değildir. Kalabalık bir odada bile yalnız hissedilebilir. Duygusal yalnızlık, “beni anlayan biri yok” hissidir. Ve birçok erkek, bu hissi taşır ama söylemez.',
+          'Erkek yalnızlığının kökenleri vardır. Duygusal kısıtlama, “erkek adam duygularını anlatmaz”. Rekabet, herkesi rakip görmek. İşkoliklik, ilişkilere zaman ayırmamak. Ve bağlanma korkusu, yakınlıktan kaçmak.',
+          'Yalnızlık, sağlığı da etkiler. Kalp hastalığı, depresyon, anksiyete ve erken ölüm riski, yalnızlıkla ilişkilidir. Yalnızlık, sigara kadar zararlı olabilir. Ancak erkekler, bu riski genellikle bilmez.',
+          'Yalnızlık, toksik davranışları besler. Yalnız erkek, alkole, kumara, pornografiye veya işe sığınabilir. Bu, kısa süreli bir rahatlama sağlar; ama yalnızlığı derinleştirir. Ve döngü, kısırlaşır.',
+          'Yalnızlığı kırmanın ilk adımı, kabuldür. “Yalnızım” demek, zayıflık değil, dürüstlüktür. Yalnızlığı inkâr eden erkek, onu besler. Kabul eden erkek, değişim için ilk adımı atar.',
+          'İkinci adım, bağlantıdır. Bir arkadaşı aramak, bir gruba katılmak, bir kursa gitmek. Bağlantı, küçük adımlarla başlar. Mükemmel bir dostluk beklemeden, küçük etkileşimlerle başlamak gerekir.',
+          'Üçüncü adım, derinliktir. Yüzeysel sohbetler, yalnızlığı kırmaz. Derin sohbetler, gerçek duyguların paylaşıldığı anlar. “Nasılsın?” sorusuna “iyiyim” demek yerine, gerçekten nasıl olduğunu söylemek. Ve bu, cesaret ister.',
+          'Dördüncü adım, vermektir. Yalnızlık, çoğu zaman “almak” odaklıdır. Ancak bağ, vermekle kurulur. Birine yardım etmek, birine kulak vermek, bir topluluğa katkı sunmak. Vermek, yalnızlığı azaltır. Ve bu, karşılıklıdır.',
+          'Beşinci adım, sürdürmedir. Bağ, bir kerelik değildir. Düzenli görüşmek, aramak, yazmak. İlişki, bir bahçe gibidir; sulanmazsa kurur. Ve erkek, bu bahçeyi düzenli olarak sulamalıdır.',
+          'Yalnızlık, bir “kader” değildir. Erkek, yalnızlığını değiştirebilir. Ancak bu, çaba ve cesaret ister. Ve en zor adım, ilk adımdır: “Yalnızım” demek ve yardım istemek.',
+          'Yalnızlık, bir “güç” göstergesi değildir. “Ben kendi başımayım” demek, güç değil, korkudur. Gerçek güç, bağ kurabilmektir. Ve bu, en cesur adımdır.',
+          'Yalnızlık, paylaşıldıkça azalır. Bir dost, bir aile, bir grup, bir terapist. Yalnız taşınan yalnızlık, ağırlaşır; paylaşılan yalnızlık, hafifler. Ve bu, bağın gücüdür.',
+          'Sonuçta erkek yalnızlığı, sessiz bir salgındır. İzolasyon, rekabet ve duygusal kısıtlama, yalnızlığı besler. Kabul, bağlantı, derinlik ve sürdürme, yalnızlığı kırar. Ve bağ kuran erkek, gerçek gücünü keşfeder.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Yalnızlıkla baş etme',
+        columns: [
+          { key: 'adim', label: 'Adım' },
+          { key: 'eylem', label: 'Eylem' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { adim: 'Kabul', eylem: '“Yalnızım” de', etki: 'Dürüstlük' },
+          { adim: 'Bağlantı', eylem: 'Ara, katıl', etki: 'Temas' },
+          { adim: 'Derinlik', eylem: 'Gerçek duygu', etki: 'Yakınlık' },
+          { adim: 'Verme', eylem: 'Yardım et', etki: 'Anlam' },
+          { adim: 'Sürdürme', eylem: 'Düzenli temas', etki: 'Bağ' },
+        ],
+        note: 'Erkek yalnızlığı sessiz bir salgındır; kabul, bağlantı ve derinlik onu kırar.',
+      },
+      {
+        type: 'callout',
+        tone: 'warning',
+        title: 'Yalnızlık sağlığa zararlı',
+        body: 'Kronik yalnızlık, kalp hastalığı, depresyon ve erken ölüm riskini artırır. Sigara kadar ciddiye alınmalıdır.',
+      },
+    ],
+  },
+]

@@ -1,0 +1,313 @@
+export const erilParts26 = [
+  {
+    id: 'kavga-onleme',
+    title: 'Kavgayı Önlemek: Gerçek Güç',
+    kicker: 'Önleme · Sakinlik · Kaçınma',
+    intro:
+      'Kavga kazanmak, erkeklik değildir. Kavga çıkarmamak, gerçek güçtür. Ve çoğu kavga, önlenebilir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Kavga, birçok erkeğin hayatında kaçınılmaz gibi görünür. Ancak kavga kazanmak, erkeklik değildir. Kavga çıkarmamak, gerçek güçtür. Ve çoğu kavga, önlenebilir. Bunun için önce kavganın neden çıktığını anlamak gerekir.',
+          'Kavganın ilk nedeni, gururdur. “Bana yanlış baktı”, “bana laf attı”. Gurur, en küçük kıvılcımı yangına dönüştürür. Ve bu, bir tuzaktır. Gerçek gurur, kavgadan kaçınmaktır.',
+          'İkinci neden, alkoldür. Alkol, dürtü kontrolünü zayıflatır ve saldırganlığı artırır. Ve bu, bir risk faktörüdür. Alkol etkisi altında kavga, ölümcül olabilir.',
+          'Üçüncü neden, kalabalıktır. Seyirci, erkeği kavgaya iter. “Herkesin önünde geri adım atamam.” Ve bu, bir tuzaktır. Seyirci, bir gün sonra unutur; ama yaralar kalır.',
+          'Dördüncü neden, aidiyettir. Grup, erkeği kavgaya teşvik eder. Ve bu, bir baskıdır. Grubun onayı, kendi güvenliğinden değerli değildir.',
+          'Kavgayı önlemenin ilk adımı, sakinleşmektir. Derin nefes, geri adım, ses tonunu düşürmek. Ve bu, bir kontrolüdür. Sakin kalan erkek, kavgayı önler.',
+          'İkinci adım, ortamdan uzaklaşmaktır. Kavga riski varsa, mekânı terk etmek. Ve bu, bir cesarettir. Kaçmak değil, güvenliği seçmek.',
+          'Üçüncü adım, konuşmaktır. Sakin bir sesle, “benimle sorunun ne?” diye sormak. Ve bu, bir açıklıktır. Çoğu kavga, yanlış anlamadan çıkar.',
+          'Dördüncü adım, özürdür. Gerekirse özür dilemek, kavgayı önler. Ve bu, bir olgunluktur. Gurur, özürden daha mı değerli?',
+          'Beşinci adım, yardımdır. Güvenlik görevlisi, polis veya bir arkadaş. Ve bu, bir destektir. Tek başına kavgaya girmek, riski artırır.',
+          'Kavgayı önlemek, bir “korkaklık” değildir. Cesaret, kavga etmek değil, kavgadan kaçınmaktır. Ve bu, bir gerçektir.',
+          'Kavgayı önlemek, bir “erkeklik” meselesi değildir. “Erkek kavga eder” klişesi, bir tuzaktır. Gerçek erkeklik, kontrol ve sorumluluktur.',
+          'Kavgayı önlemek, bir “hayat kurtarma”dır. Kavga, yaralanma, ölüm ve hapis riski taşır. Ve bu, bir gerçektir.',
+          'Sonuçta kavgayı önlemek, gerçek güçtür. Sakinlik, uzaklaşma ve konuşma, temel adımlardır. Ve kavgadan kaçınmak, en akıllı seçimdir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Kavga önleme',
+        columns: [
+          { key: 'adim', label: 'Adım' },
+          { key: 'eylem', label: 'Eylem' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { adim: 'Sakinleş', eylem: 'Nefes, geri adım', etki: 'Kontrol' },
+          { adim: 'Uzaklaş', eylem: 'Mekânı terk et', etki: 'Güvenlik' },
+          { adim: 'Konuş', eylem: 'Sakin soru', etki: 'Açıklık' },
+          { adim: 'Özür', eylem: 'Gerekirse', etki: 'Olgunluk' },
+          { adim: 'Yardım', eylem: 'Güvenlik, polis', etki: 'Destek' },
+        ],
+        note: 'Kavga kazanmak erkeklik değildir; sakinlik ve kaçınma gerçek güçtür.',
+      },
+      {
+        type: 'callout',
+        tone: 'warning',
+        title: 'Seyirci tuzağı',
+        body: '“Herkesin önünde geri adım atamam” tuzağına düşmeyin. Seyirci unutur, yaralar kalır.',
+      },
+    ],
+  },
+
+  {
+    id: 'savunma-temel',
+    title: 'Kişisel Savunma: Son Çare',
+    kicker: 'Savunma · Güvenlik · Kaçış',
+    intro:
+      'Savunma, kavga kazanmak değil, güvenli biçimde uzaklaşmaktır. Ve en iyi savunma, kaçmaktır.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Kişisel savunma, bir saldırı karşısında kendini koruma becerisidir. Ancak savunma, kavga kazanmak değil, güvenli biçimde uzaklaşmaktır. Ve en iyi savunma, kaçmaktır. Bu, bir öncelik sırasıdır.',
+          'Savunmanın ilk kuralı, farkındalıktır. Çevreyi gözlemlemek, riskli durumlardan kaçınmak. Ve bu, bir önlemedir. En iyi savunma, tehlikeden uzak durmaktır.',
+          'İkinci kural, kaçmaktır. Saldırı durumunda, koşmak en güvenli seçenektir. Ve bu, bir cesarettir. Gurur değil, güvenlik.',
+          'Üçüncü kural, ses çıkarmaktır. Bağırmak, dikkat çekmek ve yardım çağırmak. Ve bu, bir savunmadır. Saldırgan, dikkat çekmekten kaçınır.',
+          'Dördüncü kural, mesafedir. Saldırganla araya mesafe koymak, eller açık ve yukarıda. Ve bu, bir savunmadır. Mesafe, saldırıyı zorlaştırır.',
+          'Beşinci kural, hedef seçimidir. Zorunlu kalırsa, savunma amaçlı vuruş. Ancak bu, son çaredir. Ve hukuki sonuçları vardır.',
+          'Savunma eğitimi, bir “kavga” eğitimi değildir. Savunma eğitimi, farkındalık, kaçış ve güvenlik üzerinedir. Ve bu, bir beceridir.',
+          'Savunma, bir “erkeklik” göstergesi değildir. “Erkek dövüşür” klişesi, bir tuzaktır. Gerçek erkeklik, güvenliği seçmektir.',
+          'Savunma, bir “hak”tır. Kendini korumak, yasal bir haktır. Ancak savunma, ölçülü olmalıdır. Aşırı güç, suç olabilir.',
+          'Savunma, bir “son çare”dir. Kavga, kaçış mümkün değilse. Ve bu, bir sıralamadır.',
+          'Savunma, bir “travma” riski taşır. Kavga, yaralanma ve psikolojik hasar bırakabilir. Ve bu, bir gerçektir.',
+          'Savunma, bir “hukuk” meselesidir. Meşru müdafaa, yasal sınırlar içinde olmalıdır. Ve bu, bir bilgidir.',
+          'Savunma, bir “önleme” meselesidir. Riskli yerlerden, kişilerden ve durumlardan kaçınmak. Ve bu, en etkili savunmadır.',
+          'Sonuçta kişisel savunma, son çaredir. Farkındalık, kaçış ve mesafe, temel ilkelerdir. Ve en iyi savunma, kavgaya girmemektir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Savunma ilkeleri',
+        columns: [
+          { key: 'ilke', label: 'İlke' },
+          { key: 'uygulama', label: 'Uygulama' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { ilke: 'Farkındalık', uygulama: 'Çevre gözlemi', etki: 'Önleme' },
+          { ilke: 'Kaçış', uygulama: 'Koşmak', etki: 'Güvenlik' },
+          { ilke: 'Ses', uygulama: 'Bağırmak', etki: 'Yardım' },
+          { ilke: 'Mesafe', uygulama: 'Eller yukarı', etki: 'Savunma' },
+          { ilke: 'Son çare', uygulama: 'Ölçülü güç', etki: 'Yasal' },
+        ],
+        note: 'Kişisel savunma son çaredir; farkındalık, kaçış ve mesafe en güvenli yoldur.',
+      },
+      {
+        type: 'callout',
+        tone: 'warning',
+        title: 'Kaçmak cesarettir',
+        body: 'Saldırıdan kaçmak korkaklık değil, cesarettir. Gurur değil, güvenlik önceliklidir.',
+      },
+    ],
+  },
+
+  {
+    id: 'acil-durum-plani',
+    title: 'Acil Durum Planı: Hazırlıklı Olmak',
+    kicker: 'Plan · Hazırlık · Güvenlik',
+    intro:
+      'Acil durum, haber vermeden gelir. Ve hazırlıklı olan, panik yerine eylem yapar.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Acil durum, bir erkeğin hayatında beklenmedik anda ortaya çıkar. Yangın, deprem, trafik kazası, sağlık krizi. Ve hazırlıklı olan, panik yerine eylem yapar. Acil durum planı, bu hazırlığın temelidir.',
+          'Acil durum planının ilk unsuru, bilgidir. Acil numaralar, en yakın hastane, toplanma alanı. Ve bu, bir hazırlıktır. Bilgi, panik anında zaman kazandırır.',
+          'İkinci unsur, çantadır. Acil durum çantası: su, gıda, ilaç, fener, düdük, belgeler. Ve bu, bir güvencedir. Çanta, 72 saatlik ihtiyacı karşılamalıdır.',
+          'Üçüncü unsur, plandır. Aile üyeleriyle buluşma noktası, iletişim yöntemi. Ve bu, bir koordinasyondur. Plan, kaosu azaltır.',
+          'Dördüncü unsur, eğitimdir. İlk yardım, yangın söndürme, temel afet bilinci. Ve bu, bir beceridir. Eğitim, hayat kurtarır.',
+          'Beşinci unsur, sigortadır. Sağlık, konut, araç sigortası. Ve bu, bir korumadır. Sigorta, maddi yükü azaltır.',
+          'Altıncı unsur, iletişimdir. Aile ve dostlarla iletişim planı. Ve bu, bir bağdır. Kriz anında iletişim, hayatidir.',
+          'Yedinci unsur, güvenliktir. Evde yangın alarmı, gaz dedektörü, ilk yardım çantası. Ve bu, bir önlemedir. Önlem, krizden önce başlar.',
+          'Acil durum planı, bir “paranoya” değildir. Hazırlıklı olmak, korkmak değil, sorumluluk almaktır. Ve bu, bir olgunluktur.',
+          'Acil durum planı, bir “erkeklik” meselesi değildir. Herkes hazırlıklı olmalıdır. Ve bu, bir eşitliktir.',
+          'Acil durum planı, bir “aile” meselesidir. Tüm aile, planı bilmeli ve prova etmelidir. Ve bu, bir iş birliğidir.',
+          'Acil durum planı, bir “zaman” meselesidir. Plan yapmak, saatler alır; ama hayat kurtarır. Ve bu, bir yatırımdır.',
+          'Acil durum planı, bir “güncelleme” meselesidir. Adres, telefon, ihtiyaçlar değişir. Ve bu, bir süreçtir. Plan, güncel olmalıdır.',
+          'Sonuçta acil durum planı, hazırlıklı olmaktır. Bilgi, çanta ve plan, temel unsurlardır. Ve hazırlık, hayat kurtarır.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Acil durum planı',
+        columns: [
+          { key: 'unsur', label: 'Unsur' },
+          { key: 'icerik', label: 'İçerik' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { unsur: 'Bilgi', icerik: 'Numara, adres', etki: 'Hız' },
+          { unsur: 'Çanta', icerik: 'Su, ilaç, fener', etki: 'Güvence' },
+          { unsur: 'Plan', icerik: 'Buluşma noktası', etki: 'Koordinasyon' },
+          { unsur: 'Eğitim', icerik: 'İlk yardım', etki: 'Beceri' },
+          { unsur: 'Sigorta', icerik: 'Sağlık, konut', etki: 'Koruma' },
+        ],
+        note: 'Acil durum planı hazırlıklı olmaktır; bilgi, çanta ve plan hayat kurtarır.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: '72 saat çantası',
+        body: 'Acil durum çantası en az 72 saatlik ihtiyacı karşılamalıdır: su, gıda, ilaç, fener, düdük ve belgeler.',
+      },
+    ],
+  },
+
+  {
+    id: 'risk-yonetimi',
+    title: 'Risk Yönetimi: Akıllı Cesaret',
+    kicker: 'Risk · Hesap · Cesaret',
+    intro:
+      'Cesaret, risk almamak değil, riski yönetmektir. Ve akıllı erkek, riski hesaplar.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Risk yönetimi, bir erkeğin kararlarını risk ve ödül dengesine göre vermesidir. Ancak risk yönetimi, korkaklık değildir. Akıllı cesarettir. Ve akıllı erkek, riski hesaplar.',
+          'Riskin ilk boyutu, olasılıktır. Bu risk ne kadar olası? Ve bu, bir tahmindir. Olasılık, deneyim ve bilgiyle değerlendirilir.',
+          'İkinci boyut, etkidir. Risk gerçekleşirse, ne olur? Küçük bir kayıp mı, büyük bir felaket mi? Ve bu, bir değerlendirmedir.',
+          'Üçüncü boyut, geri dönüşebilirliktir. Risk gerçekleşirse, geri dönebilir miyim? Ve bu, bir esnekliktir. Geri dönüşü olmayan riskler, daha dikkatli alınmalıdır.',
+          'Dördüncü boyut, ödüldür. Riskin karşılığında ne kazanacağım? Ve bu, bir motivasyondur. Ödül, riske değer mi?',
+          'Beşinci boyut, alternatiftir. Daha düşük riskli bir yol var mı? Ve bu, bir yaratıcılıktır. Her zaman alternatif vardır.',
+          'Risk yönetimi, bir “cesaretsizlik” değildir. Cesaret, riski hesaplayarak adım atmaktır. Ve bu, bir olgunluktur.',
+          'Risk yönetimi, bir “kontrol” değildir. Her risk kontrol edilemez. Ancak risk, yönetilebilir. Ve bu, bir gerçekçiliktir.',
+          'Risk yönetimi, bir “deneyim” meselesidir. Deneyim, risk değerlendirmesini geliştirir. Ve bu, bir öğrenmedir.',
+          'Risk yönetimi, bir “bilgi” meselesidir. Bilgi, belirsizliği azaltır. Ve bu, bir güvendir.',
+          'Risk yönetimi, bir “erkeklik” meselesi değildir. “Erkek risk alır” klişesi, pervasızlığı teşvik eder. Gerçek erkeklik, akıllı cesarettir.',
+          'Risk yönetimi, bir “sorumluluk” meselesidir. Risk, sadece sizi değil, çevrenizi de etkiler. Ve bu, bir farkındalıktır.',
+          'Risk yönetimi, bir “denge” meselesidir. Ne çok riskli, ne çok güvenli. Ve bu, bir sanattır.',
+          'Sonuçta risk yönetimi, akıllı cesarettir. Olasılık, etki ve alternatif, temel boyutlardır. Ve akıllı erkek, riski hesaplar.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Risk boyutları',
+        columns: [
+          { key: 'boyut', label: 'Boyut' },
+          { key: 'soru', label: 'Soru' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { boyut: 'Olasılık', soru: 'Ne kadar olası?', etki: 'Tahmin' },
+          { boyut: 'Etki', soru: 'Ne olur?', etki: 'Değerlendirme' },
+          { boyut: 'Dönüş', soru: 'Geri dönebilir miyim?', etki: 'Esneklik' },
+          { boyut: 'Ödül', soru: 'Değer mi?', etki: 'Motivasyon' },
+          { boyut: 'Alternatif', soru: 'Başka yol?', etki: 'Yaratıcılık' },
+        ],
+        note: 'Risk yönetimi korkaklık değil akıllı cesarettir; olasılık ve etki hesaplanır.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Akıllı cesaret',
+        body: 'Cesaret risk almamak değil, riski yönetmektir. Pervasızlık cesaret değildir.',
+      },
+    ],
+  },
+
+  {
+    id: 'ilk-yardim',
+    title: 'İlk Yardım: Temel Bilgi, Hayat Kurtarır',
+    kicker: 'İlk yardım · 112 · Güvenlik',
+    intro:
+      'İlk yardım, kahramanlık değil, temel bir beceridir. Ve her erkek, temel ilk yardımı bilmelidir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'İlk yardım, bir kaza veya acil durumda, profesyonel yardım gelene kadar yapılan müdahaledir. Ancak ilk yardım, kahramanlık değil, temel bir beceridir. Ve her erkek, temel ilk yardımı bilmelidir. Bu, bir sorumluluktur.',
+          'İlk yardımın ilk adımı, güvenliktir. Olay yerinde sizin ve yaralının güvenliği. Trafik, ateş, elektrik, kimyasal. Ve bu, bir önceliktir. Kendinizi riske atmadan yardım edemezsiniz.',
+          'İkinci adım, 112’dir. Acil durumda, hemen 112 aranmalıdır. Adres, durum ve yaralı sayısı bildirilir. Ve bu, bir iletişimdir. Erken arama, hayat kurtarır.',
+          'Üçüncü adım, bilinç kontrolüdür. Yaralıya seslenmek, omzuna dokunmak. Ve bu, bir değerlendirmedir. Bilinç, ilk göstergedir.',
+          'Dördüncü adım, solunum kontrolüdür. Nefes alıp almadığını gözlemlemek. Ve bu, bir hayati kontrolüdür. Solunum yoksa, temel yaşam desteği gerekir.',
+          'Beşinci adım, kanamadır. Kanama varsa, temiz bezle baskı uygulamak. Ve bu, bir müdahaledir. Kanama, hayati risk taşır.',
+          'Altıncı adım, pozisyondur. Bilinçsiz ama nefes alan kişi, yan yatırılır. Ve bu, bir korumadır. Dil ve kusma, hava yolunu tıkayabilir.',
+          'Yedinci adım, şoktur. Yaralı, sıcak tutulur ve sakinleştirilir. Ve bu, bir destektir. Şok, hayati risk taşır.',
+          'İlk yardım, bir “doktorluk” değildir. Teşhis ve tedavi değil, temel destek. Ve bu, bir sınırlamadır. Profesyonel yardım, her zaman gerekir.',
+          'İlk yardım, bir “erkeklik” meselesi değildir. Herkes ilk yardım öğrenebilir. Ve bu, bir eşitliktir.',
+          'İlk yardım, bir “eğitim” meselesidir. Kızılay, sağlık kuruluşları ve online kurslar. Ve bu, bir fırsattır.',
+          'İlk yardım, bir “cesaret” meselesidir. Müdahale etmek, cesaret ister. Ancak yanlış müdahale, zarar verebilir. Ve bu, bir bilgi meselesidir.',
+          'İlk yardım, bir “sorumluluk” meselesidir. Aile, iş yeri, sokak. Ve bu, bir vatandaşlık görevidir.',
+          'Sonuçta ilk yardım, hayat kurtarır. Güvenlik, 112 ve temel müdahale, ana adımlardır. Ve her erkek, temel ilk yardımı bilmelidir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'İlk yardım adımları',
+        columns: [
+          { key: 'adim', label: 'Adım' },
+          { key: 'eylem', label: 'Eylem' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { adim: 'Güvenlik', eylem: 'Ortam kontrolü', etki: 'Koruma' },
+          { adim: '112', eylem: 'Ara', etki: 'Yardım' },
+          { adim: 'Bilinç', eylem: 'Seslen', etki: 'Değerlendirme' },
+          { adim: 'Solunum', eylem: 'Gözle', etki: 'Hayati' },
+          { adim: 'Kanama', eylem: 'Baskı', etki: 'Kontrol' },
+        ],
+        note: 'İlk yardım kahramanlık değil temel beceridir; güvenlik, 112 ve temel müdahale hayat kurtarır.',
+      },
+      {
+        type: 'callout',
+        tone: 'warning',
+        title: 'Önce güvenlik',
+        body: 'Kendinizi riske atmadan yardım edemezsiniz. Önce olay yerinin güvenliğini sağlayın, sonra müdahale edin.',
+      },
+    ],
+  },
+
+  {
+    id: 'cesaret-pratigi',
+    title: 'Cesaret Pratiği: Küçük Adımlar',
+    kicker: 'Cesaret · Pratik · Büyüme',
+    intro:
+      'Cesaret, bir anda gelmez. Küçük adımlarla inşa edilir. Ve her adım, bir sonrakini kolaylaştırır.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Cesaret, korkuya rağmen harekete geçme becerisidir. Ancak cesaret, bir anda gelmez. Küçük adımlarla inşa edilir. Ve her adım, bir sonrakini kolaylaştırır. Cesaret, bir pratiktir.',
+          'Cesaret pratiğinin ilk adımı, küçük risklerdir. Toplantıda fikrini söylemek, yeni bir aktivite denemek, birine hayır demek. Ve bu, bir başlangıçtır. Küçük adımlar, güven kazandırır.',
+          'İkinci adım, başarısızlığı göze almaktır. Her deneme başarılı olmaz. Ancak başarısızlık, cesareti bitirmez. Ve bu, bir derstir.',
+          'Üçüncü adım, kendini ödüllendirmektir. Cesur bir adım attığında, kendini takdir etmek. Ve bu, bir motivasyondur.',
+          'Dördüncü adım, destek almaktır. Bir dost, bir mentor, bir grup. Ve bu, bir güçtür.',
+          'Beşinci adım, model almaktır. Cesur birini gözlemlemek ve öğrenmek. Ve bu, bir ilhamdır.',
+          'Altıncı adım, yüzleşmektir. Korktuğun şeyle yüzleşmek. Ve bu, bir dönüşümdür.',
+          'Cesaret pratiği, bir “pervasızlık” değildir. Cesaret, riski hesaplar. Ve bu, bir denge meselesidir.',
+          'Cesaret pratiği, bir “erkeklik” meselesi değildir. Herkes cesur olabilir. Ve bu, bir eşitliktir.',
+          'Cesaret pratiği, bir “zaman” meselesidir. Cesaret, zamanla gelişir. Ve bu, bir sabırdır.',
+          'Cesaret pratiği, bir “alışkanlık” meselesidir. Her gün küçük bir cesaret. Ve bu, bir rutindir.',
+          'Cesaret pratiği, bir “büyüme” meselesidir. Cesaret, konfor alanını genişletir. Ve bu, bir gelişimdir.',
+          'Cesaret pratiği, bir “umut” meselesidir. Cesaret, yeni kapılar açar. Ve bu, bir fırsattır.',
+          'Sonuçta cesaret pratiği, küçük adımlardır. Risk, başarısızlık ve destek, temel unsurlardır. Ve cesaret, bir alışkanlık olarak inşa edilir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Cesaret pratiği',
+        columns: [
+          { key: 'adim', label: 'Adım' },
+          { key: 'eylem', label: 'Eylem' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { adim: 'Küçük risk', eylem: 'Fikrini söyle', etki: 'Güven' },
+          { adim: 'Başarısızlık', eylem: 'Kabul', etki: 'Ders' },
+          { adim: 'Destek', eylem: 'Mentor', etki: 'Güç' },
+          { adim: 'Yüzleşme', eylem: 'Korkuyla', etki: 'Dönüşüm' },
+          { adim: 'Alışkanlık', eylem: 'Her gün', etki: 'Büyüme' },
+        ],
+        note: 'Cesaret bir anda gelmez; küçük adımlar ve pratikle inşa edilir.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'Küçük cesaret',
+        body: 'Her gün küçük bir cesaret adımı atın. Zamanla bu adımlar, büyük bir dönüşüme dönüşür.',
+      },
+    ],
+  },
+]

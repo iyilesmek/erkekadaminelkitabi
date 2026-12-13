@@ -1,0 +1,313 @@
+export const erilParts13 = [
+  {
+    id: 'flort-temelleri',
+    title: 'Flört: İlgi mi, Baskı mı?',
+    kicker: 'Karşılıklılık · Saygı · Belirsizlik',
+    intro:
+      'Flört, bir “av” değil, iki insanın birbirini tanıma sürecidir. Ve sağlıklı flört, karşılıklılıkla başlar.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Flört, bir erkeğin bir kadına duyduğu ilgiyi ifade etme sürecidir. Ancak kültürümüzde flört, çoğu zaman bir “av” veya “fetih” olarak sunulur. Bu metafor, ilişkiyi bir güç oyununa dönüştürür. Oysa sağlıklı flört, iki insanın karşılıklı tanıma sürecidir.',
+          'Flörtün ilk kuralı, karşılıklılıktır. İlgi, iki taraflı olmalıdır. Erkek, ilgisini gösterir; karşı taraf da ilgi gösteriyorsa süreç ilerler. Ancak tek taraflı ısrar, flört değil, baskıdır. Ve baskı, saygısızlıktır.',
+          'İkinci kural, saygıdır. Flört, karşı tarafın sınırlarına saygı duymayı gerektirir. “Hayır” cevabı, bir “belki” değildir. Bir kadının ilgisizliği, bir “ikna edilecek direnç” değil, bir sınırdır. Saygı, bu sınırı kabul etmektir.',
+          'Üçüncü kural, belirsizliği yönetmektir. Flört, doğası gereği belirsizdir. Karşı taraf ilgili mi, değil mi? Bu belirsizlik, kaygı yaratır. Ancak belirsizlik, bir “oyun”a dönüşmemelidir. Açık iletişim, belirsizliği azaltır.',
+          'Flörtte “oyun” kültürü, toksik bir mirastır. “Üç gün bekle”, “ilgini belli etme”, “kıskandır”. Bu taktikler, güveni değil, kaygıyı besler. Ve kaygı üzerine kurulu ilişki, sağlıklı olmaz. Açık ve dürüst flört, daha kalıcıdır.',
+          'Flört, bir “performans” değildir. Erkek, kendini olduğundan farklı göstermemelidir. Abartılı hikâyeler, sahte ilgi alanları, yapay özgüven. Bunlar, kısa vadede etkili olabilir; ama uzun vadede çöker. Dürüstlük, en güçlü çekimdir.',
+          'Flört, bir “mülkiyet” değildir. Bir kadın, bir erkeğin “hedefi” veya “ödülü” değildir. O, kendi hayatı, kendi kararları ve kendi sınırları olan bir insandır. Bu bilinç, flörtü saygılı kılar.',
+          'Flört, reddedilmeyi göze almayı gerektirir. Her ilgi karşılık bulmaz. Reddedilme, bir “başarısızlık” değil, bir bilgidir. Erkek, reddedilmeyi olgunlukla karşılamalıdır. Öfke, ısrar veya intikam, toksik tepkilerdir.',
+          'Flört, kendini tanımayı gerektirir. Erkek, ne istediğini, ne aradığını ve neyi kabul etmeyeceğini bilmelidir. Kısa vadeli bir ilişki mi, uzun vadeli bir bağ mı? Bu netlik, flörtü yönlendirir. Ve belirsizlik, iki tarafı da yorar.',
+          'Flört, güvenlik meselesidir. Özellikle kadınlar için flört, bir risk taşır. Erkek, bu riski anlamalı ve güvenli bir ortam yaratmalıdır. Buluşma yerini açık tutmak, sarhoşluktan kaçınmak, sınırlara saygı göstermek. Bunlar, temel sorumluluklardır.',
+          'Flört, bir “sınav” değildir. Erkek, kadını “etkilemek” için bir sınavda değildir. İki insan, birbirini tanır ve uyum olup olmadığına bakar. Uyum yoksa, bu bir “kayıp” değil, bir “bilgi”dir.',
+          'Flört, bir “zafer” değildir. Bir kadınla birlikte olmak, bir “kazanç” değildir. İlişki, iki insanın ortak kararıdır. Bu karar, karşılıklı saygı ve ilgiyle alınır. Ve bu, flörtün en sağlıklı hâlidir.',
+          'Flört, bir “süreç”tir. İlk tanışmadan ilişkiye, bir geçiş vardır. Bu geçiş, acele edilmemelidir. Her adım, karşılıklı rızayla atılmalıdır. Ve bu, güvenin temelidir.',
+          'Sonuçta flört, ilgi mi baskı mı sorusuyla başlar. Karşılıklılık, saygı ve açık iletişim, sağlıklı flörtün temelidir. Oyun, performans ve ısrar, toksik mirastır. Ve saygılı flört, sağlıklı ilişkinin başlangıcıdır.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Sağlıklı ve toksik flört',
+        columns: [
+          { key: 'boyut', label: 'Boyut' },
+          { key: 'saglikli', label: 'Sağlıklı' },
+          { key: 'toksik', label: 'Toksik' },
+        ],
+        rows: [
+          { boyut: 'İlgi', saglikli: 'Karşılıklı', toksik: 'Tek taraflı ısrar' },
+          { boyut: 'Cevap', saglikli: '“Hayır”a saygı', toksik: '“Belki” sanmak' },
+          { boyut: 'İletişim', saglikli: 'Açık', toksik: 'Oyun' },
+          { boyut: 'Kimlik', saglikli: 'Dürüst', toksik: 'Performans' },
+          { boyut: 'Red', saglikli: 'Olgunluk', toksik: 'Öfke' },
+        ],
+        note: 'Sağlıklı flört karşılıklılık ve saygıya dayanır; oyun, ısrar ve performans toksik mirastır.',
+      },
+      {
+        type: 'callout',
+        tone: 'warning',
+        title: '“Hayır” belki değildir',
+        body: 'Bir kadının “hayır”ı, ikna edilecek bir direnç değil, bir sınırdır. Israr, flört değil baskıdır.',
+      },
+    ],
+  },
+
+  {
+    id: 'ilk-temas',
+    title: 'İlk Temas: Yaklaşma Sanatı',
+    kicker: 'Yaklaşma · Beden dili · Sınır',
+    intro:
+      'İlk temas, bir performans değil, bir merhabadır. Ve merhaba, saygıyla başlar.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'İlk temas, bir erkeğin bir kadına yaklaşma anıdır. Bu an, çoğu erkek için kaygı vericidir. Reddedilme korkusu, yetersizlik hissi ve “ne söyleyeceğim” kaygısı. Ancak ilk temas, bir performans değil, bir merhabadır. Ve merhaba, saygıyla başlar.',
+          'İlk kural, doğallıktır. Ezberlenmiş replikler, yapay taktikler ve “açılış cümleleri”, çoğu zaman yapay durur. Doğal bir merhaba, bir gözlem veya bir soru, daha etkilidir. “Merhaba, ben...” demek, yeterince güçlüdür.',
+          'İkinci kural, bağlamdır. Yaklaşma, ortama uygun olmalıdır. Bir kafede, bir etkinlikte veya bir iş ortamında yaklaşma biçimi farklıdır. Bağlamı okumak, saygının parçasıdır. Ve yanlış bağlam, rahatsızlık yaratır.',
+          'Üçüncü kural, beden dilidir. Dik durmak, göz teması kurmak, sakin bir ses ve rahat bir duruş. Ancak beden dili, bir “baskı” aracı olmamalıdır. Çok yaklaşmak, uzun süre bakmak veya fiziksel temas, karşı tarafı rahatsız edebilir. Mesafe, saygıdır.',
+          'Dördüncü kural, karşılıklılıktır. Karşı taraf ilgi gösteriyorsa, sohbet ilerler. İlgisizse, geri çekilmek gerekir. Bir kadının kısa cevapları, bedenini geri çekmesi veya ortamdan uzaklaşması, bir “hayır”dır. Bu sinyalleri okumak, saygının parçasıdır.',
+          'Beşinci kural, hafifliktir. İlk temas, bir “hayat memat meselesi” değildir. Hafif, gülümseyen ve rahat bir yaklaşım, daha etkilidir. Ağır, ısrarcı veya “kaderimsin” yaklaşımı, çoğu zaman rahatsızlık yaratır.',
+          'Altıncı kural, sınırlardır. Fiziksel temas, ancak karşı tarafın açık rızasıyla olur. El tutmak, sarılmak veya öpmek, bir “hak” değildir. Her adım, karşılıklı rızayla atılır. Ve rıza, sözlü veya açık bir işaretle olmalıdır.',
+          'Yedinci kural, reddedilmeyi kabul etmektir. Reddedilme, bir “aşağılanma” değildir. Bir uyumsuzluk bilgisidir. Erkek, reddedilmeyi olgunlukla karşılamalı, ısrar etmemeli ve öfke göstermemelidir. Bu, karakterin göstergesidir.',
+          'İlk temas, bir “av” değildir. Kadın, bir “hedef” değildir. O, kendi hayatı olan bir insandır. Bu bilinç, yaklaşımı saygılı kılar. Ve saygı, en güçlü çekimdir.',
+          'İlk temas, kendine güveni gerektirir. Ancak özgüven, kibir değildir. Özgüven, “ben değerliyim, o da değerli” demektir. Kibir, “ben üstünüm” demektir. Ve kibir, çoğu zaman güvensizliğin maskesidir.',
+          'İlk temas, bir “sonuç” değil, bir “deneyim”dir. Her yaklaşım, bir sonuç vermez. Ancak her yaklaşım, bir deneyim kazandırır. Erkek, deneyimlerden öğrenir ve gelişir. Ve bu, sosyal becerinin gelişimidir.',
+          'İlk temas, bir “cesaret” gerektirir. Yaklaşmak, reddedilme riskini göze almaktır. Bu, cesarettir. Ancak cesaret, pervasızlık değildir. Cesur erkek, riski hesaplar ve saygılı davranır.',
+          'İlk temas, bir “hikâye” başlatır. Ancak bu hikâye, iki kişinin ortak hikâyesidir. Tek taraflı bir hikâye, ilişki değil, takıntıdır. Ve sağlıklı ilişki, ortak yazılan bir hikâyedir.',
+          'Sonuçta ilk temas, saygıyla başlayan bir merhabadır. Doğallık, bağlam, beden dili, karşılıklılık ve sınırlar, temel kurallardır. Reddedilmeyi olgunlukla karşılamak, karakteri gösterir. Ve saygılı ilk temas, sağlıklı bir başlangıçtır.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'İlk temas kuralları',
+        columns: [
+          { key: 'kural', label: 'Kural' },
+          { key: 'uygulama', label: 'Uygulama' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { kural: 'Doğallık', uygulama: 'Basit merhaba', etki: 'Samimiyet' },
+          { kural: 'Bağlam', uygulama: 'Ortamı oku', etki: 'Saygı' },
+          { kural: 'Beden dili', uygulama: 'Mesafe, sakinlik', etki: 'Güven' },
+          { kural: 'Karşılıklılık', uygulama: 'Sinyalleri oku', etki: 'Uyum' },
+          { kural: 'Rıza', uygulama: 'Temasta izin', etki: 'Güvenlik' },
+        ],
+        note: 'İlk temas bir performans değil merhabadır; doğallık, bağlam ve rıza saygılı yaklaşımın temelidir.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'Sinyalleri oku',
+        body: 'Kısa cevaplar, geri çekilme ve ortamdan uzaklaşma bir “hayır”dır. Bu sinyalleri okumak ve geri çekilmek saygıdır.',
+      },
+    ],
+  },
+
+  {
+    id: 'iliski-dinamigi',
+    title: 'İlişki Dinamiği: İki Ben, Bir Biz',
+    kicker: 'Bağ · Özerklik · Denge',
+    intro:
+      'Sağlıklı ilişki, iki benliğin kaybolduğu bir erime değil, iki benliğin birlikte büyüdüğü bir ortaklıktır.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'İlişki, iki insanın bir araya gelerek bir “biz” oluşturmasıdır. Ancak sağlıklı ilişki, iki benliğin kaybolduğu bir erime değildir. Aksine, iki benliğin birlikte büyüdüğü bir ortaklıktır. Denge, ilişkinin temelidir.',
+          'İlk denge, bağ ve özerklik arasındadır. İlişki, bağ kurmayı gerektirir; ama özerkliği de korumalıdır. Her iki tarafın kendi arkadaşları, hobileri ve alanları olmalıdır. Bağımlı bir ilişki, zamanla boğucu olur.',
+          'İkinci denge, verme ve alma arasındadır. İlişki, karşılıklılık üzerine kuruludur. Sürekli veren taraf tükenir; sürekli alan taraf doyumsuzlaşır. Denge, her iki tarafın da hem verdiği hem aldığı bir ilişkidir.',
+          'Üçüncü denge, yakınlık ve mesafe arasındadır. Yakınlık, duygusal ve fiziksel bağdır. Mesafe, kişisel alan ve mahremiyettir. Sağlıklı ilişki, ikisini de barındırır. Sürekli yakınlık, boğucu; sürekli mesafe, soğuk olur.',
+          'Dördüncü denge, çatışma ve uyum arasındadır. Çatışma, ilişkinin doğal bir parçasıdır. Ancak çatışma, yıkıcı değil, yapıcı olmalıdır. Uyum, her zaman aynı fikirde olmak değil, farklılıkları yönetmektir.',
+          'İlişkide güven, en temel unsurdur. Güven, sözleri tutmak, dürüst olmak ve tutarlı davranmakla inşa edilir. Güven bir kez sarsıldığında, yeniden inşa etmek zaman alır. Ve bu, sabır ister.',
+          'İlişkide saygı, güvenin ikizidir. Saygı, karşı tarafın sınırlarına, fikirlerine ve duygularına değer vermektir. Saygısız ilişki, sevgiyle bile ayakta kalamaz. Çünkü sevgi, saygı olmadan tahakküme dönüşür.',
+          'İlişkide iletişim, köprüdür. Açık, dürüst ve yargısız iletişim, yanlış anlamaları önler. Ancak iletişim, sadece konuşmak değil, dinlemektir. Ve dinlemek, çoğu zaman konuşmaktan daha zordur.',
+          'İlişkide ortak hedefler, bağı güçlendirir. Birlikte bir gelecek planlamak, ortak değerler belirlemek, ortak projeler üretmek. Ancak ortak hedefler, bireysel hedefleri yok saymamalıdır. Denge, ortak ve bireysel arasındadır.',
+          'İlişkide cinsellik, ayrı bir boyuttur. Cinsellik, bir “görev” veya “pazarlık aracı” değildir. Karşılıklı rıza, istek ve saygı üzerine kuruludur. Ve cinsellik, ilişkinin tamamı değil, bir parçasıdır.',
+          'İlişkide krizler, kaçınılmazdır. Hastalık, iş kaybı, kayıp, çatışma. Kriz, ilişkiyi test eder. Ancak kriz, aynı zamanda bir fırsattır. Birlikte kriz yöneten çiftler, daha güçlü bağlar kurar.',
+          'İlişkide büyüme, süreklidir. İki insan, zamanla değişir. İlişki, bu değişime uyum sağlamalıdır. Katı bir ilişki, değişimle kırılır. Esnek bir ilişki, değişimle büyür.',
+          'İlişkide son, her zaman “birlikte” değildir. Bazı ilişkiler biter. Ancak bitiş, bir “başarısızlık” değil, bir “öğrenme”dir. Ve sağlıklı bitiş, saygıyla olur.',
+          'Sonuçta ilişki dinamiği, iki ben ve bir biz arasındaki dengedir. Bağ ve özerklik, verme ve alma, yakınlık ve mesafe. Güven, saygı ve iletişim, temel unsurlardır. Ve sağlıklı ilişki, birlikte büyümektir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'İlişki dengeleri',
+        columns: [
+          { key: 'denge', label: 'Denge' },
+          { key: 'saglikli', label: 'Sağlıklı' },
+          { key: 'sagliksiz', label: 'Sağlıksız' },
+        ],
+        rows: [
+          { denge: 'Bağ/özerklik', saglikli: 'Alan + birlikte', sagliksiz: 'Bağımlılık' },
+          { denge: 'Verme/alma', saglikli: 'Karşılıklı', sagliksiz: 'Tek taraflı' },
+          { denge: 'Yakınlık/mesafe', saglikli: 'Esnek', sagliksiz: 'Boğucu/soğuk' },
+          { denge: 'Çatışma/uyum', saglikli: 'Yapıcı', sagliksiz: 'Yıkıcı' },
+          { denge: 'Ortak/bireysel', saglikli: 'Dengeli', sagliksiz: 'Baskı' },
+        ],
+        note: 'Sağlıklı ilişki iki benliğin birlikte büyüdüğü ortaklıktır; bağ, özerklik ve karşılıklılık dengelenir.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Erime değil ortaklık',
+        body: 'Sağlıklı ilişki iki benliğin kaybolduğu bir erime değil, iki benliğin birlikte büyüdüğü bir ortaklıktır.',
+      },
+    ],
+  },
+
+  {
+    id: 'catisma-cozme',
+    title: 'Çatışma: Yıkmadan Tartışmak',
+    kicker: 'Tartışma · Dinleme · Onarım',
+    intro:
+      'Çatışma, ilişkinin sonu değil; ilişkinin sınavıdır. Ve doğru yönetilen çatışma, bağı güçlendirir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Çatışma, iki insanın ihtiyaç, değer veya beklenti farklılıklarından doğan gerilimdir. Ancak çatışma, ilişkinin sonu değildir. Aksine, ilişkinin sınavıdır. Ve doğru yönetilen çatışma, bağı güçlendirir.',
+          'Çatışmanın ilk kuralı, saygıdır. Tartışma sırasında bile saygı korunmalıdır. Hakaret, aşağılama, tehdit ve şiddet, çatışma değil, istismardır. Saygı, tartışmanın sınırıdır.',
+          'İkinci kural, konuya odaklanmaktır. Çatışma, tek bir konudan başlar; ama çoğu zaman geçmişe ve başka konulara yayılır. “Sen hep böylesin”, “geçen de böyle yapmıştın”. Bu, çatışmayı büyütür. Konuya odaklanmak, çözümü kolaylaştırır.',
+          'Üçüncü kural, ben dilidir. “Sen beni sinirlendirdin” yerine, “bu davranış beni üzdü” demek. Ben dili, suçlamayı azaltır ve savunmayı düşürür. Ve bu, iletişimi açar.',
+          'Dördüncü kural, dinlemektir. Çatışmada çoğu insan, karşı tarafı dinlemez; cevap hazırlar. Oysa dinlemek, anlamaktır. “Seni doğru anladım mı?” diye sormak, yanlış anlamayı önler. Ve bu, empatiyi gösterir.',
+          'Beşinci kural, mola vermektir. Çatışma kızıştığında, kısa bir mola vermek gerekir. “Şu an sakinleşmem gerekiyor, birazdan konuşalım” demek, kaçmak değil, sorumluluk almaktır. Mola, çatışmayı düşürür.',
+          'Altıncı kural, duyguları tanımaktır. Çatışmanın altında çoğu zaman korku, yalnızlık veya değersizlik vardır. “Öfkeliyim” demek yerine, “kendimi yalnız hissediyorum” demek, gerçek sorunu açar. Ve bu, çözümü kolaylaştırır.',
+          'Yedinci kural, ortak çözüm aramaktır. Çatışma, bir “kazan-kaybet” oyunu değildir. Amaç, iki tarafın da ihtiyacını karşılayan bir çözüm bulmaktır. Bu, müzakere ve esneklik gerektirir. Ve bu, ilişkiyi güçlendirir.',
+          'Sekizinci kural, onarımdır. Çatışma sonrası, onarım gerekir. Özür dilemek, sarılmak, konuşmak. Onarım, ilişkiyi yeniden bağlar. Ancak onarım, sadece “özür” değildir; davranış değişikliğidir. Ve bu, güveni yeniden inşa eder.',
+          'Dokuzuncu kural, tekrarları fark etmektir. Aynı çatışma, sürekli tekrarlanıyorsa, altta yatan bir sorun vardır. Bu sorun, konuşulmalı ve çözülmelidir. Aksi hâlde, çatışma döngüsü devam eder. Ve bu, ilişkiyi yorar.',
+          'Onuncu kural, profesyonel destek almaktır. Bazı çatışmalar, çiftin tek başına çözemeyeceği kadar derindir. Çift terapisi, bu durumlarda etkilidir. Yardım istemek, zayıflık değil, sorumluluktur.',
+          'Çatışma, bir “güç savaşı” değildir. Kimin haklı olduğu değil, ilişkinin nasıl iyileşeceği önemlidir. Bu bakış açısı, çatışmayı dönüştürür. Ve bu, olgunluğun göstergesidir.',
+          'Çatışma, bir “yakınlık” fırsatıdır. Duyguların paylaşıldığı, ihtiyaçların açıldığı bir an. Doğru yönetilen çatışma, iki insanı birbirine yaklaştırır. Ve bu, ilişkinin derinliğidir.',
+          'Sonuçta çatışma, yıkmadan tartışmaktır. Saygı, odak, ben dili, dinleme ve onarım, temel kurallardır. Çatışma bir savaş değil, bir fırsattır. Ve doğru yönetilen çatışma, ilişkiyi güçlendirir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Çatışma kuralları',
+        columns: [
+          { key: 'kural', label: 'Kural' },
+          { key: 'uygulama', label: 'Uygulama' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { kural: 'Saygı', uygulama: 'Hakaret yok', etki: 'Güven' },
+          { kural: 'Odak', uygulama: 'Tek konu', etki: 'Çözüm' },
+          { kural: 'Ben dili', uygulama: '“Ben üzüldüm”', etki: 'Savunma azalır' },
+          { kural: 'Dinleme', uygulama: 'Anladım mı?', etki: 'Empati' },
+          { kural: 'Onarım', uygulama: 'Özür, değişim', etki: 'Bağ' },
+        ],
+        note: 'Çatışma yıkıcı değil yapıcı olabilir; saygı, odak, dinleme ve onarım ilişkiyi güçlendirir.',
+      },
+      {
+        type: 'callout',
+        tone: 'warning',
+        title: 'Hakaret çatışma değil',
+        body: 'Hakaret, aşağılama, tehdit ve şiddet çatışma değil istismardır. Saygı, tartışmanın sınırıdır.',
+      },
+    ],
+  },
+
+  {
+    id: 'kiskanclik',
+    title: 'Kıskançlık: Sevgi mi, Kontrol mü?',
+    kicker: 'Kıskançlık · Güven · Sınır',
+    intro:
+      'Kıskançlık, sevginin kanıtı değildir. Çoğu zaman güvensizliğin sesidir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Kıskançlık, bir ilişkide değerli birinin kaybedileceği korkusudur. Ancak kıskançlık, çoğu zaman “sevginin kanıtı” olarak sunulur. Oysa kıskançlık, sevgi değil, güvensizliğin sesidir. Ve kontrolsüz kıskançlık, ilişkiyi yıkar.',
+          'Kıskançlığın iki yüzü vardır. Sağlıklı kıskançlık, bir kayıp korkusudur ve sınırlıdır. Kontrolsüz kıskançlık ise, takıntıya, kontrole ve şiddete dönüşür. Aradaki fark, kıskançlığın davranışa nasıl yansıdığıdır.',
+          'Kıskançlığın kökeni, çoğu zaman çocuklukta yatar. Güvensiz bağlanma, terk edilme korkusu, değersizlik duygusu. Bu duygular, yetişkinlikte kıskançlık olarak ortaya çıkar. Ve partner, bu duyguların kaynağı değil, tetikleyicisidir.',
+          'Kıskançlık, kontrol olarak ortaya çıktığında toksikleşir. Telefon kontrolü, sosyal medya takibi, arkadaş kısıtlaması, sürekli hesap sorma. Bunlar, sevgi değil, kontrol davranışlarıdır. Ve kontrol, güveni yıkar.',
+          'Kıskançlık, öfke olarak ortaya çıktığında tehlikelidir. Suçlama, bağırma, tehdit, şiddet. Bu davranışlar, ilişkiyi bir güvenlik sorununa dönüştürür. Ve bu, kabul edilemez.',
+          'Kıskançlıkla baş etmenin ilk adımı, farkındalıktır. “Kıskanıyorum” demek, duyguyu tanımaktır. Ancak bu, kıskançlığı davranışa dökmek için bir izin değildir. Duygu ile davranış arasında bir seçim vardır.',
+          'İkinci adım, kaynağı görmektir. Kıskançlık, partnerin davranışından mı, yoksa kendi güvensizliğinden mi kaynaklanıyor? Çoğu zaman ikincisi. Bu ayrım, sorumluluğu doğru yere koyar.',
+          'Üçüncü adım, iletişimdir. Kıskançlığı suçlamadan ifade etmek. “Senin X yapman beni kaygılandırıyor” demek, “sen şöylesin” demekten farklıdır. Ve bu, diyaloğu açar.',
+          'Dördüncü adım, güven inşa etmektir. Güven, kontrolle değil, tutarlılıkla inşa edilir. Şeffaflık, sözünü tutmak ve dürüstlük. Ancak şeffaflık, mahremiyetin yok olması değildir. Denge, güven ve mahremiyet arasındadır.',
+          'Beşinci adım, kendine bakmaktır. Kıskançlık, çoğu zaman öz-değer eksikliğinden beslenir. Kendine güvenen erkek, daha az kıskanır. Ve bu, bir tehdit değil, bir güvendir.',
+          'Kıskançlık, bir “sevgi göstergesi” değildir. “Kıskanıyorsa seviyordur” inancı, toksik bir mittir. Sevgi, güven ve saygıyla gösterilir; kontrolle değil. Ve bu mit, birçok ilişkiyi zehirler.',
+          'Kıskançlık, bir “hak” değildir. Partnerin hayatı, senin mülkün değildir. O, kendi kararlarını veren bir insandır. Bu gerçeği kabul etmek, ilişkiyi özgürleştirir.',
+          'Kıskançlık, bir “sinyal” olabilir. Bazen partnerin davranışları, gerçekten güven sarsıcıdır. Ancak bu durumda bile, tepki kontrol edilmeli ve konuşulmalıdır. Şiddet veya kontrol, asla çözüm değildir.',
+          'Sonuçta kıskançlık, sevgi mi kontrol mü sorusuyla başlar. Sağlıklı kıskançlık sınırlıdır; kontrolsüz kıskançlık yıkıcıdır. Farkındalık, iletişim ve güven inşası, bu duyguyu yönetir. Ve güven, kıskançlığın panzehiridir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Kıskançlık türleri',
+        columns: [
+          { key: 'tur', label: 'Tür' },
+          { key: 'gorunum', label: 'Görünüm' },
+          { key: 'sonuc', label: 'Sonuç' },
+        ],
+        rows: [
+          { tur: 'Sağlıklı', gorunum: 'Kayıp korkusu', sonuc: 'Konuşma' },
+          { tur: 'Kontrol', gorunum: 'Telefon takibi', sonuc: 'Güven kaybı' },
+          { tur: 'Öfke', gorunum: 'Suçlama', sonuc: 'Şiddet riski' },
+          { tur: 'Kaynağı', gorunum: 'Güvensizlik', sonuc: 'Öz-değer' },
+          { tur: 'Çözüm', gorunum: 'İletişim', sonuc: 'Güven' },
+        ],
+        note: 'Kıskançlık sevgi kanıtı değildir; kontrol ve öfkeye dönüştüğünde ilişkiyi yıkar, güven panzehirdir.',
+      },
+      {
+        type: 'callout',
+        tone: 'warning',
+        title: 'Kıskançlık sevgi değil',
+        body: '“Kıskanıyorsa seviyordur” toksik bir mittir. Sevgi güven ve saygıyla gösterilir; kontrolle değil.',
+      },
+    ],
+  },
+
+  {
+    id: 'aldatma',
+    title: 'Aldatma: Güvenin Kırılması',
+    kicker: 'İhanet · Neden · Onarım',
+    intro:
+      'Aldatma, bir ilişki kuralının ihlalidir. Ve ihanet, sadece cinsel değil, duygusal da olabilir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Aldatma, bir ilişkide kararlaştırılan sadakat sınırının ihlalidir. Ancak aldatma, sadece fiziksel bir eylem değildir. Duygusal aldatma, gizli ilişkiler, yalanlar ve ihanet de aldatmadır. Ve her aldatma, güveni kırar.',
+          'Aldatmanın birçok nedeni vardır: tatminsizlik, yalnızlık, öz-değer eksikliği, kaçış, heyecan arayışı, intikam. Ancak hiçbir neden, aldatmayı meşrulaştırmaz. Nedenler, anlamak içindir; mazeret değildir.',
+          'Aldatma, çoğu zaman bir “kaçış”tır. Erkek, ilişkideki bir sorundan kaçmak için başka birine yönelir. Ancak bu, sorunu çözmez; büyütür. Ve kaçış, yeni bir sorun yaratır.',
+          'Aldatma, bir “öz-değer” arayışı olabilir. Erkek, başka birinde onay ve hayranlık arar. Ancak bu, geçici bir tatmin sağlar; gerçek öz-değeri inşa etmez. Ve döngü, kısırlaşır.',
+          'Aldatma, bir “intikam” olabilir. Partnerin bir davranışına karşılık olarak aldatmak. Ancak intikam, ilişkiyi onarmaz; daha da yıkar. Ve iki taraf da yaralanır.',
+          'Aldatmanın en büyük bedeli, güvenin kaybıdır. Güven, bir kez kırıldığında, yeniden inşa etmek çok zordur. Ve bu, yıllar alabilir. Hatta bazen hiç onarılmaz.',
+          'Aldatma sonrası, iki yol vardır: ayrılık veya onarım. Ayrılık, bazı durumlarda en sağlıklı seçimdir. Onarım ise, her iki tarafın da çabasıyla mümkündür. Ancak onarım, kolay değildir.',
+          'Onarım için ilk adım, dürüstlüktür. Aldatan taraf, tüm gerçeği paylaşmalıdır. Parça parça itiraflar, güveni daha da yıkar. Dürüstlük, onarımın temelidir.',
+          'İkinci adım, sorumluluktur. Aldatan taraf, sorumluluğu üstlenmelidir. “Sen yaptın” demek, sorumluluktan kaçmaktır. “Ben yaptım, benim hatam” demek, onarımın başlangıcıdır.',
+          'Üçüncü adım, şeffaflıktır. Aldatan taraf, güveni yeniden inşa etmek için şeffaf olmalıdır. Ancak bu, sürekli bir kontrol değildir; gönüllü bir açıklıktır. Ve bu, zamanla azalır.',
+          'Dördüncü adım, terapidir. Aldatma sonrası onarım, çoğu zaman profesyonel destek gerektirir. Çift terapisi, güveni yeniden inşa etmeye yardımcı olur. Ve bu, bir yatırımdır.',
+          'Beşinci adım, zamandır. Güven, bir anda onarılmaz. Zaman, sabır ve tutarlılık gerekir. Ve bu, her iki tarafın da kabul etmesi gereken bir gerçektir.',
+          'Aldatma, bir “hak” değildir. İlişki sorunları, aldatmayı meşrulaştırmaz. Sorunlar, konuşarak veya ayrılarak çözülür; ihanetle değil.',
+          'Sonuçta aldatma, güvenin kırılmasıdır. Nedenler anlamak içindir, mazeret değil. Ayrılık veya onarım, iki yoldur. Onarım dürüstlük, sorumluluk ve zaman gerektirir. Ve güven, en değerli şeydir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Aldatma ve onarım',
+        columns: [
+          { key: 'asama', label: 'Aşama' },
+          { key: 'eylem', label: 'Eylem' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { asama: 'İtiraf', eylem: 'Dürüstlük', etki: 'Başlangıç' },
+          { asama: 'Sorumluluk', eylem: 'Sahiplenme', etki: 'Güven' },
+          { asama: 'Şeffaflık', eylem: 'Gönüllü açıklık', etki: 'Onarım' },
+          { asama: 'Terapi', eylem: 'Profesyonel destek', etki: 'Rehberlik' },
+          { asama: 'Zaman', eylem: 'Sabır', etki: 'Yeniden inşa' },
+        ],
+        note: 'Aldatma güveni kırar; onarım dürüstlük, sorumluluk, şeffaflık, terapi ve zaman gerektirir.',
+      },
+      {
+        type: 'callout',
+        tone: 'warning',
+        title: 'Sorun mazeret değil',
+        body: 'İlişki sorunları aldatmayı meşrulaştırmaz. Sorunlar konuşarak veya ayrılarak çözülür; ihanetle değil.',
+      },
+    ],
+  },
+]

@@ -1,0 +1,313 @@
+export const erilParts19 = [
+  {
+    id: 'sosyal-medya-baskisi',
+    title: 'Sosyal Medya: Kıyaslama Makinesi',
+    kicker: 'Kıyaslama · Gösteri · Öz-değer',
+    intro:
+      'Sosyal medya, bir ayna değil, bir vitrindir. Ve vitrin, gerçeği değil, seçilmişi gösterir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Sosyal medya, modern erkeğin hayatının merkezindedir. Ancak sosyal medya, bir ayna değil, bir vitrindir. İnsanlar, hayatlarının en iyi anlarını, en güzel fotoğraflarını ve en başarılı hikâyelerini paylaşır. Ve erkek, bu vitrinle kendi gerçeğini kıyaslar.',
+          'Kıyaslama, sosyal medyanın en zararlı etkisidir. Başkalarının tatilleri, arabaları, ilişkileri, bedenleri. Erkek, kendi hayatını “yetersiz” görür. Ve bu, öz-değeri zedeler.',
+          'Sosyal medya, bir “performans”tır. Erkek, kendini olduğundan farklı gösterir. Başarılar abartılır, zayıflıklar gizlenir. Ve bu, sahte bir kimlik yaratır. Sahte kimlik, gerçek bağları engeller.',
+          'Sosyal medya, bir “onay” arayışıdır. Beğeni, yorum, takipçi. Erkek, bu onayla kendini değerli hisseder. Ancak onay, geçicidir. Ve onay bağımlılığı, kaygıyı besler.',
+          'Sosyal medya, bir “zaman” hırsızıdır. Saatlerce kaydırma, gerçek hayattan çalar. İş, ilişki, uyku, hobi. Ve bu, bir kayıptır.',
+          'Sosyal medya, bir “beden imajı” sorunudur. Erkekler, kaslı, zengin ve başarılı bedenlerle karşılaşır. Ve kendi bedenlerinden memnun olmazlar. Bu, kas dismorfisi ve steroid kullanımına yol açabilir. Ve bu, bir risktir.',
+          'Sosyal medya, bir “ilişki” sorunudur. Çiftler, ilişkilerini vitrine taşır. Ancak vitrin, gerçek ilişkiyi yansıtmaz. Ve bu, kıyaslama ve memnuniyetsizlik yaratır.',
+          'Sosyal medya, bir “siber zorbalık” alanıdır. Erkekler de zorbalığa uğrayabilir. Ancak erkekler, bunu dile getirmekte zorlanır. Ve bu, bir sessiz acıdır.',
+          'Sosyal medya, bir “bilgi” kaynağıdır. Ancak bilgi, her zaman doğru değildir. Yanlış bilgi, zararlı tavsiye. Ve bu, bir risk faktörüdür.',
+          'Sosyal medyayla baş etmenin ilk adımı, farkındalıktır. “Bu vitrin, gerçek değil.” Ve bu, bir bilinçtir.',
+          'İkinci adım, sınırdır. Ekran süresi, bildirimler, takip listesi. Ve bu, bir disiplindir.',
+          'Üçüncü adım, gerçek bağdır. Yüz yüze görüşmek, gerçek sohbetler. Ve bu, bir alternatiftir.',
+          'Dördüncü adım, öz-değerdir. Değer, beğeniyle değil, karakterle ölçülür. Ve bu, bir temeldir.',
+          'Sonuçta sosyal medya, bir kıyaslama makinesidir. Gösteri, onay ve kıyaslama, öz-değeri zedeler. Farkındalık, sınır ve gerçek bağ, dengeyi kurar. Ve erkek, vitrinin değil, hayatın içinde yaşamalıdır.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Sosyal medya etkileri',
+        columns: [
+          { key: 'alan', label: 'Alan' },
+          { key: 'etki', label: 'Etki' },
+          { key: 'cozum', label: 'Çözüm' },
+        ],
+        rows: [
+          { alan: 'Kıyaslama', etki: 'Yetersizlik', cozum: 'Farkındalık' },
+          { alan: 'Onay', etki: 'Bağımlılık', cozum: 'Öz-değer' },
+          { alan: 'Beden', etki: 'Dismorfi', cozum: 'Kabul' },
+          { alan: 'Zaman', etki: 'Kayıp', cozum: 'Sınır' },
+          { alan: 'İlişki', etki: 'Kıyaslama', cozum: 'Gerçek bağ' },
+        ],
+        note: 'Sosyal medya bir vitrindir, ayna değil; farkındalık, sınır ve gerçek bağ dengeyi kurar.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'Vitrin gerçek değil',
+        body: 'Sosyal medyada gördüğünüz hayat, seçilmiş anlardan oluşur. Kıyaslamak yerine kendi hayatınıza odaklanın.',
+      },
+    ],
+  },
+
+  {
+    id: 'red-pill',
+    title: 'Red Pill ve Manosphere: Yanlış Reçete',
+    kicker: 'İdeoloji · Kızgınlık · Yanılsama',
+    intro:
+      'Red pill, erkeğin acısını görür; ama yanlış bir reçete sunar. Ve bu reçete, yalnızlığı derinleştirir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          '“Red pill” ve “manosphere”, internet üzerinde yayılan erkeklik ideolojileridir. Bu akımlar, erkeklerin yaşadığı yalnızlığı, reddedilmeyi ve değersizlik duygusunu görür. Ancak sundukları reçete, yanlıştır. Ve bu reçete, yalnızlığı derinleştirir.',
+          'Red pill ideolojisinin temel iddiası, toplumun erkeklere karşı “adil olmadığı”dır. Bu, kısmen doğrudur. Erkekler, duygusal olarak ihmal edilir, yardım aramakta zorlanır ve intihar oranları yüksektir. Ancak bu acı, kadın düşmanlığıyla açıklanamaz.',
+          'Red pill, kadınları “hesapçı” ve “güvenilmez” olarak resmeder. Bu, bir klişedir. Ve bu klişe, gerçek ilişkileri zehirler. Erkek, kadına güvenmediğinde, sağlıklı bir bağ kuramaz. Ve bu, yalnızlığa yol açar.',
+          'Red pill, “alpha male” kavramını yüceltir. Baskın, duygusuz ve kontrolcü erkek. Ancak bu, sağlıklı erkeklik değil, toksik maskülanitedir. Ve bu, hem erkeğe hem çevresine zarar verir.',
+          'Red pill, “hipergami” gibi kavramlarla ilişkileri bir “pazar” olarak görür. Ancak ilişki, bir pazar değil, bir bağdır. Ve bu bakış, yakınlığı engeller.',
+          'Red pill, erkeğe “duygularını gösterme” der. Ancak bu, duygusal kısıtlamadır. Ve duygusal kısıtlama, yalnızlığı ve öfkeyi besler. Ve bu, bir kısır döngüdür.',
+          'Red pill, erkeğe “kendini geliştir” der. Bu, kısmen doğrudur. Ancak gelişim, başkalarını manipüle etmek için değil, kendin olmak için olmalıdır. Ve bu, bir ayrımdır.',
+          'Red pill’in çekiciliği, erkeğin acısını “anlamlandırması”dır. Erkek, “neden yalnızım?” sorusuna bir cevap bulur. Ancak bu cevap, yanlıştır. Ve yanlış cevap, yanlış davranışa yol açar.',
+          'Red pill’in alternatifi, sağlıklı erkekliktir. Sorumluluk, ölçü, şefkat ve saygı. Ve bu, gerçek güçtür.',
+          'Red pill’in alternatifi, gerçek bağdır. Kadınlarla, erkeklerle ve toplulukla. Ve bu, yalnızlığı kırar.',
+          'Red pill’in alternatifi, yardım aramaktır. Terapi, destek grupları, mentorluk. Ve bu, bir cesarettir.',
+          'Red pill, bir “kızgınlık” ideolojisidir. Kızgınlık, anlaşılabilir; ama yönlendirilmelidir. Ve bu, bir sorumluluktur.',
+          'Red pill, bir “yanılsama”dır. Gerçek güç, kontrol değil, bağdır. Ve bu, bir gerçektir.',
+          'Sonuçta red pill ve manosphere, erkeğin acısını görür ama yanlış reçete sunar. Kadın düşmanlığı, duygusal kısıtlama ve kontrol, yalnızlığı derinleştirir. Sağlıklı erkeklik ve gerçek bağ, alternatiftir. Ve bu, mümkündür.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Red pill ve sağlıklı yol',
+        columns: [
+          { key: 'konu', label: 'Konu' },
+          { key: 'redpill', label: 'Red pill' },
+          { key: 'saglikli', label: 'Sağlıklı' },
+        ],
+        rows: [
+          { konu: 'Kadın', redpill: 'Güvenilmez', saglikli: 'Birey' },
+          { konu: 'Güç', redpill: 'Baskınlık', saglikli: 'Sorumluluk' },
+          { konu: 'Duygu', redpill: 'Bastırma', saglikli: 'İfade' },
+          { konu: 'İlişki', redpill: 'Pazar', saglikli: 'Bağ' },
+          { konu: 'Gelişim', redpill: 'Manipülasyon', saglikli: 'Kendin olmak' },
+        ],
+        note: 'Red pill erkeğin acısını görür ama yanlış reçete sunar; sağlıklı erkeklik ve gerçek bağ alternatiftir.',
+      },
+      {
+        type: 'callout',
+        tone: 'warning',
+        title: 'Kızgınlık yönlendirilmeli',
+        body: 'Erkeklerin acısı gerçektir, ancak kadın düşmanlığı bu acıyı çözmez, derinleştirir. Kızgınlığı sağlıklı yöne kanalize edin.',
+      },
+    ],
+  },
+
+  {
+    id: 'influencer-kulturu',
+    title: 'Influencer Kültürü: Sahte Modeller',
+    kicker: 'Model · Gösteri · Gerçeklik',
+    intro:
+      'Influencer’lar, erkeklere “nasıl erkek olunur” öğretiyor. Ama çoğu, gerçek değil, bir marka.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Influencer kültürü, sosyal medyada “model” erkekler yaratır. Kaslı bedenler, lüks arabalar, güzel kadınlar, başarı hikâyeleri. Ve genç erkekler, bu modelleri taklit eder. Ancak bu modeller, çoğu zaman gerçek değil, bir markadır.',
+          'Influencer, bir “performans”tır. Kamera açıldığında başlar, kapandığında biter. Ancak izleyici, sadece performansı görür. Ve bu performansı gerçek sanır. Bu, bir yanılsamadır.',
+          'Influencer, bir “reklam”dır. Ürünler, hizmetler, kurslar. Ve bu reklam, çoğu zaman “erkeklik” vaadiyle sunulur. “Bu kursu alırsan, kadınlar seni sever.” Ve bu, bir yanıltmacadır.',
+          'Influencer, bir “kıyaslama” kaynağıdır. Erkek, kendini influencer’la kıyaslar ve yetersiz hisseder. Ancak influencer’ın hayatı, seçilmiş ve kurgulanmıştır. Ve bu, bir gerçektir.',
+          'Influencer, bir “tüketim” kültürüdür. Sürekli daha fazla: daha fazla kas, daha fazla para, daha fazla statü. Ve bu, bir doyumsuzluk yaratır.',
+          'Influencer, bir “kimlik” satar. Erkek, influencer gibi olmak için kendi kimliğinden vazgeçer. Ve bu, bir kayıptır.',
+          'Influencer, bir “topluluk” yaratabilir. Ancak bu topluluk, çoğu zaman bir “kült”e dönüşebilir. Ve bu, bir tehlikedir.',
+          'Influencer, bir “ilham” da olabilir. Gerçek başarılar, gerçek değerler, gerçek hikâyeler. Ancak bu, istisnadır. Ve bu, bir ayrımdır.',
+          'Influencer kültürüyle baş etmenin ilk adımı, eleştirel bakıştır. “Bu gerçek mi, marka mı?” Ve bu, bir bilinçtir.',
+          'İkinci adım, gerçek modellerdir. Baba, mentor, dost, öğretmen. Ve bu, bir rehberliktir.',
+          'Üçüncü adım, öz-değerdir. Değer, takipçi veya kasla değil, karakterle ölçülür. Ve bu, bir temeldir.',
+          'Dördüncü adım, sınırdır. Tüketim, takip, kıyaslama. Ve bu, bir disiplindir.',
+          'Beşinci adım, gerçek hayattır. İlişkiler, iş, hobi, topluluk. Ve bu, bir alternatiftir.',
+          'Sonuçta influencer kültürü, sahte modeller sunar. Performans, reklam ve tüketim, yanılsama yaratır. Eleştirel bakış, gerçek modeller ve öz-değer, dengeyi kurar. Ve erkek, markanın değil, kendisinin olmalıdır.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Influencer ve gerçek',
+        columns: [
+          { key: 'boyut', label: 'Boyut' },
+          { key: 'gosteri', label: 'Gösteri' },
+          { key: 'gercek', label: 'Gerçek' },
+        ],
+        rows: [
+          { boyut: 'Beden', gosteri: 'Kurgu', gercek: 'Çeşitlilik' },
+          { boyut: 'Başarı', gosteri: 'Seçilmiş', gercek: 'Süreç' },
+          { boyut: 'İlişki', gosteri: 'Vitrin', gercek: 'Emek' },
+          { boyut: 'Değer', gosteri: 'Takipçi', gercek: 'Karakter' },
+          { boyut: 'Model', gosteri: 'Marka', gercek: 'Mentor' },
+        ],
+        note: 'Influencer kültürü sahte modeller sunar; eleştirel bakış, gerçek modeller ve öz-değer dengeyi kurar.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Marka mı, gerçek mi?',
+        body: 'Sosyal medyada gördüğünüz “model erkek” çoğu zaman bir markadır. Gerçek modeller hayatınızda olan insanlardır.',
+      },
+    ],
+  },
+
+  {
+    id: 'algoritma-ve-ozsaygi',
+    title: 'Algoritma: Dikkat Ekonomisi',
+    kicker: 'Dikkat · Bağımlılık · Sınır',
+    intro:
+      'Algoritma, ne göreceğinizi değil, ne kadar kalacağınızı hesaplar. Ve bu, dikkatinizi satar.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Algoritma, sosyal medya platformlarının içerik seçme sistemidir. Ancak algoritma, ne göreceğinizi değil, ne kadar kalacağınızı hesaplar. Ve bu, dikkatinizi satar.',
+          'Algoritma, bir “dikkat ekonomisi”dir. Platformlar, dikkatinizi ne kadar tutarsa, o kadar kazanır. Bu yüzden algoritma, sizi bağımlı kılacak içerikleri öne çıkarır. Ve bu, bir tasarımdır.',
+          'Algoritma, bir “balon” yaratır. Sadece ilginizi çeken içerikleri görürsünüz. Farklı görüşler, farklı hayatlar görünmez olur. Ve bu, bir daralma yaratır.',
+          'Algoritma, bir “kızgınlık” üretir. Öfke, etkileşimi artırır. Bu yüzden algoritma, sizi kızdıran içerikleri öne çıkarır. Ve bu, bir toksik döngüdür.',
+          'Algoritma, bir “kıyaslama”yı besler. Başarılı, güzel ve zengin içerikler, sürekli önünüze gelir. Ve bu, öz-değeri zedeler.',
+          'Algoritma, bir “zaman” hırsızıdır. “Sadece beş dakika” derken, saatler geçer. Ve bu, bir kayıptır.',
+          'Algoritma, bir “bağımlılık”tır. Değişken ödül, dopamin sistemini uyarır. Ve bu, bir kısır döngüdür.',
+          'Algoritma, bir “manipülasyon”dur. Ne gördüğünüz, nasıl hissettiğiniz ve ne satın aldığınız. Ve bu, bir kontroldür.',
+          'Algoritmayla baş etmenin ilk adımı, farkındalıktır. “Bu içerik, beni tutmak için tasarlandı.” Ve bu, bir bilinçtir.',
+          'İkinci adım, sınırdır. Bildirimleri kapatmak, süre sınırı koymak, uygulamaları silmek. Ve bu, bir disiplindir.',
+          'Üçüncü adım, çeşitliliktir. Farklı kaynaklar, farklı görüşler. Ve bu, bir genişlemedir.',
+          'Dördüncü adım, gerçek hayattır. Yüz yüze ilişkiler, hobi, doğa. Ve bu, bir alternatiftir.',
+          'Beşinci adım, öz-değerdir. Değer, ekrandan değil, hayattan gelir. Ve bu, bir temeldir.',
+          'Sonuçta algoritma, dikkat ekonomisidir. Bağımlılık, balon ve kıyaslama, öz-değeri zedeler. Farkındalık, sınır ve gerçek hayat, dengeyi kurar. Ve erkek, ekranın değil, hayatın sahibi olmalıdır.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Algoritma etkileri',
+        columns: [
+          { key: 'etki', label: 'Etki' },
+          { key: 'mekanizma', label: 'Mekanizma' },
+          { key: 'cozum', label: 'Çözüm' },
+        ],
+        rows: [
+          { etki: 'Bağımlılık', mekanizma: 'Değişken ödül', cozum: 'Sınır' },
+          { etki: 'Balon', mekanizma: 'Kişiselleştirme', cozum: 'Çeşitlilik' },
+          { etki: 'Kızgınlık', mekanizma: 'Etkileşim', cozum: 'Farkındalık' },
+          { etki: 'Kıyaslama', mekanizma: 'Vitrin', cozum: 'Öz-değer' },
+          { etki: 'Zaman', mekanizma: 'Sonsuz kaydırma', cozum: 'Gerçek hayat' },
+        ],
+        note: 'Algoritma dikkatinizi satar; farkındalık, sınır ve gerçek hayat dengeyi kurar.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'Tasarım farkındalığı',
+        body: 'Sosyal medya uygulamaları sizi tutmak için tasarlanmıştır. Bu tasarımı fark etmek, kontrolü geri almanın ilk adımıdır.',
+      },
+    ],
+  },
+
+  {
+    id: 'dijital-flort',
+    title: 'Dijital Flört: Ekran Arkası',
+    kicker: 'Mesaj · Beklenti · Güvenlik',
+    intro:
+      'Dijital flört, yeni bir dil yarattı. Ama aynı dil, yeni riskler de taşıyor.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Dijital flört, tanışma, mesajlaşma ve ilişki kurma sürecinin çevrim içi hâlidir. Uygulamalar, sosyal medya ve mesajlaşma. Bu, yeni bir dil yarattı. Ama aynı dil, yeni riskler de taşıyor.',
+          'Dijital flörtün ilk riski, “yanlış temsil”dir. Fotoğraflar, bilgiler ve hikâyeler, gerçeği yansıtmayabilir. Ve erkek, karşısındakinin kim olduğunu bilemeyebilir. Bu, bir güven sorunudur.',
+          'İkinci risk, “beklenti”dir. Mesajlaşma, hızlı ve yoğun bir bağ yaratabilir. Ancak bu bağ, yüz yüze tanışınca çökebilir. Ve bu, bir hayal kırıklığıdır.',
+          'Üçüncü risk, “güvenlik”tir. Özellikle kadınlar için dijital flört, bir risk taşır. Dolandırıcılık, taciz, tehdit. Ve erkek, bu riski anlamalı ve güvenli bir ortam yaratmalıdır.',
+          'Dördüncü risk, “oyun”dur. Mesajı bekleme, cevap vermeme, kıskandırma. Bu taktikler, güveni değil, kaygıyı besler. Ve bu, toksik bir mirastır.',
+          'Beşinci risk, “pornografi”dir. Dijital flört, cinsel içerik talebiyle karışabilir. Ve bu, onam ve saygı sorunudur.',
+          'Dijital flörtün olumlu yanı, “erişim”dir. Farklı çevrelerden insanlarla tanışmak, kolaylaşır. Ve bu, bir fırsattır.',
+          'Olumlu yanı, “iletişim”dir. Mesajlaşma, duyguları ifade etmeyi kolaylaştırabilir. Ancak bu, yüz yüze iletişimin yerini tutmamalıdır.',
+          'Dijital flörtte ilk kural, dürüstlüktür. Fotoğraf, bilgi ve niyet. Ve bu, bir saygıdır.',
+          'İkinci kural, güvenliktir. İlk buluşma, halka açık bir yerde. Ve bu, bir sorumluluktur.',
+          'Üçüncü kural, sınırdır. Mesajlaşma sıklığı, içerik ve beklenti. Ve bu, bir denge meselesidir.',
+          'Dördüncü kural, gerçek hayattır. Dijital, bir başlangıç olabilir; ama ilişki, yüz yüze büyür. Ve bu, bir gerçektir.',
+          'Beşinci kural, onamdır. Cinsel içerik, fotoğraf ve buluşma. Ve bu, bir temeldir.',
+          'Sonuçta dijital flört, yeni bir dildir. Yanlış temsil, beklenti ve güvenlik riskleri taşır. Dürüstlük, güvenlik ve sınır, dengeyi kurar. Ve ilişki, ekranın ötesinde büyür.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Dijital flört',
+        columns: [
+          { key: 'risk', label: 'Risk' },
+          { key: 'ornek', label: 'Örnek' },
+          { key: 'cozum', label: 'Çözüm' },
+        ],
+        rows: [
+          { risk: 'Yanlış temsil', ornek: 'Fotoğraf', cozum: 'Dürüstlük' },
+          { risk: 'Beklenti', ornek: 'Hızlı bağ', cozum: 'Gerçekçilik' },
+          { risk: 'Güvenlik', ornek: 'İlk buluşma', cozum: 'Halka açık yer' },
+          { risk: 'Oyun', ornek: 'Cevap bekletme', cozum: 'Açıklık' },
+          { risk: 'Onam', ornek: 'Cinsel içerik', cozum: 'Saygı' },
+        ],
+        note: 'Dijital flört yeni bir dildir; dürüstlük, güvenlik ve onam dengeyi kurar.',
+      },
+      {
+        type: 'callout',
+        tone: 'warning',
+        title: 'İlk buluşma güvenliği',
+        body: 'İlk buluşmayı halka açık bir yerde yapın ve güvendiğiniz birine haber verin. Güvenlik, flörtün temelidir.',
+      },
+    ],
+  },
+
+  {
+    id: 'siber-zorbalik',
+    title: 'Siber Zorbalık: Erkeklerin Sessiz Acısı',
+    kicker: 'Zorbalık · Utanç · Destek',
+    intro:
+      'Zorbalık sadece okul koridorunda olmaz. Ekranda da olur; ve erkekler bunu en az söyleyen gruptur.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Siber zorbalık, dijital ortamda yapılan kasıtlı ve tekrarlayan zarar verme davranışıdır. Hakaret, tehdit, dedikodu, mahremiyet ihlali, dışlama. Ve erkekler, bu zorbalığa uğradığında bunu en az söyleyen gruptur.',
+          'Siber zorbalık, bir “güç” oyunudur. Zorba, dijital mesafeyi kullanarak kendini güçlü hisseder. Ancak bu, gerçek güç değil, korkaklıktır. Ve bu, bir yanılsamadır.',
+          'Siber zorbalık, bir “utanç” yaratır. Erkek, zorbalığa uğradığını söylemekten utanır. “Erkek adam bunu kaldırır” mesajı, sessizliği besler. Ve bu, bir tuzaktır.',
+          'Siber zorbalık, bir “yalnızlık” yaratır. Erkek, destek aramaz ve izole olur. Ve bu, ruh sağlığını etkiler.',
+          'Siber zorbalık, bir “mahremiyet” ihlalidir. Fotoğraf, mesaj ve video paylaşımı. Ve bu, ciddi bir suçtur.',
+          'Siber zorbalık, bir “hukuk” meselesidir. Türkiye’de siber zorbalık, çeşitli suçları kapsar. Ve bu, bir yasal süreçtir.',
+          'Siber zorbalıkla baş etmenin ilk adımı, kanıt toplamaktır. Ekran görüntüsü, mesaj, tarih. Ve bu, bir korumadır.',
+          'İkinci adım, engellemektir. Zorbayı engellemek, şikâyet etmek ve platforma bildirmek. Ve bu, bir sınırdır.',
+          'Üçüncü adım, destektir. Aile, arkadaş, okul, iş yeri veya hukuk. Ve bu, bir güvencedir.',
+          'Dördüncü adım, öz-değerdir. Zorbalık, sizin değerinizi belirlemez. Ve bu, bir gerçektir.',
+          'Beşinci adım, sessizliği kırmaktır. “Bana bu yapıldı” demek, zayıflık değil, cesarettir. Ve bu, bir dayanışmadır.',
+          'Siber zorbalık, bir “erkeklik” sınavı değildir. Zorbalığa uğramak, erkekliği etkilemez. Ve bu, bir özgürleşmedir.',
+          'Siber zorbalık, bir “toplum” sorunudur. Okul, aile ve platformlar, bu sorunu ciddiye almalıdır. Ve bu, bir sorumluluktur.',
+          'Sonuçta siber zorbalık, erkeklerin sessiz acısıdır. Utanç, yalnızlık ve mahremiyet ihlali, bu acıyı büyütür. Kanıt, engelleme ve destek, koruma sağlar. Ve sessizliği kırmak, en cesur adımdır.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Siber zorbalık',
+        columns: [
+          { key: 'adim', label: 'Adım' },
+          { key: 'eylem', label: 'Eylem' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { adim: 'Kanıt', eylem: 'Ekran görüntüsü', etki: 'Koruma' },
+          { adim: 'Engelle', eylem: 'Şikâyet', etki: 'Sınır' },
+          { adim: 'Destek', eylem: 'Aile, hukuk', etki: 'Güvence' },
+          { adim: 'Öz-değer', eylem: 'Kabul', etki: 'Dayanıklılık' },
+          { adim: 'Sessizlik', eylem: 'Paylaş', etki: 'Cesaret' },
+        ],
+        note: 'Siber zorbalık erkeklerin sessiz acısıdır; kanıt, engelleme ve destek koruma sağlar.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Sessizliği kır',
+        body: 'Zorbalığa uğradığınızı söylemek zayıflık değil cesarettir. Paylaşmak, hem sizi hem başkalarını korur.',
+      },
+    ],
+  },
+]

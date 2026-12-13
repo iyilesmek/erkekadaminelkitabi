@@ -1,0 +1,313 @@
+export const erilParts17 = [
+  {
+    id: 'erkek-arkadasligi',
+    title: 'Erkek Arkadaşlığı: Sessiz Dayanışma',
+    kicker: 'Dostluk · Sadakat · Açıklık',
+    intro:
+      'Erkek arkadaşlığı, çoğu zaman yan yana susmakla kurulur. Ama gerçek dostluk, o sessizliğe bir kelime eklemektir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Erkek arkadaşlığı, çoğu zaman “yan yana susmak” olarak tanımlanır. Birlikte maç izlemek, balığa çıkmak, araba tamir etmek. Bu, bir tür dayanışmadır. Ancak gerçek dostluk, bu sessizliğe bir kelime eklemektir.',
+          'Erkek arkadaşlığının gücü, sadakattedir. Zor günde yanında olmak, sözünü tutmak, ihanet etmemek. Bu sadakat, yıllar içinde inşa edilir. Ve bu, bir hazinedir.',
+          'Ancak erkek arkadaşlığının zayıflığı, duygusal açıklıktır. Erkekler, birbirine “nasılsın?” diye sorar; ama çoğu zaman “iyiyim” cevabıyla yetinir. Oysa gerçek dostluk, “gerçekten nasılsın?” diye sormaktır. Ve cevabı dinlemektir.',
+          'Erkek arkadaşlığı, bir “faaliyet” etrafında kurulur. Spor, oyun, iş, hobi. Bu faaliyet, sohbeti kolaylaştırır. Ancak faaliyet bittiğinde, ilişki de bitebilir. Derin dostluk, faaliyetin ötesine geçer.',
+          'Erkek arkadaşlığı, bir “rekabet” içerebilir. Kim daha güçlü, daha başarılı, daha zeki. Bu rekabet, eğlenceli olabilir; ama dostluğu gölgelememelidir. Ve bu, denge meselesidir.',
+          'Erkek arkadaşlığı, bir “sır” taşır. Erkek, dostuna en derin sırrını emanet eder. Bu güven, kutsaldır. Ve bu güveni korumak, dostluğun temelidir.',
+          'Erkek arkadaşlığı, bir “yardım”dır. Bir taşınma, bir tamir, bir borç. Erkek, dostuna yardım eder; ama yardım istemekte zorlanır. Oysa yardım istemek, dostluğun parçasıdır. Ve bu, karşılıklıdır.',
+          'Erkek arkadaşlığı, bir “kriz”de test edilir. Hastalık, kayıp, boşanma, iş kaybı. Gerçek dost, krizde yanında olandır. Ve bu, dostluğun gerçek değerini gösterir.',
+          'Erkek arkadaşlığı, bir “zaman” ister. Düzenli görüşmek, aramak, yazmak. Dostluk, bir bahçe gibidir; sulanmazsa kurur. Ve erkek, bu bahçeyi düzenli olarak sulamalıdır.',
+          'Erkek arkadaşlığı, bir “çeşitlilik”tir. Çocukluk dostu, iş dostu, spor dostu, fikir dostu. Her dost, hayatın farklı bir alanını besler. Ve bu, zenginliktir.',
+          'Erkek arkadaşlığı, bir “büyüme”dir. Dost, seni daha iyi bir insan yapar. Eleştirir, destekler, ilham verir. Ve bu, karşılıklı bir gelişimdir.',
+          'Erkek arkadaşlığı, bir “kayıp” riski taşır. Taşınma, evlilik, iş, çocuk. Hayat değişir ve dostluklar zayıflar. Ancak gerçek dostluk, bu değişimlere dayanır. Ve bu, bir çabadır.',
+          'Erkek arkadaşlığı, bir “erkeklik” sınavı değildir. “Erkek erkeğe” klişesi, duygusal açıklığı engeller. Oysa gerçek erkeklik, dostuna açılabilmektir. Ve bu, en cesur adımdır.',
+          'Sonuçta erkek arkadaşlığı, sessiz dayanışmadır. Sadakat, açıklık ve zaman, dostluğun temelidir. Gerçek dost, krizde yanında olandır. Ve dostluk, hayatın en değerli hazinelerinden biridir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Erkek dostluğu',
+        columns: [
+          { key: 'boyut', label: 'Boyut' },
+          { key: 'guc', label: 'Güç' },
+          { key: 'zayiflik', label: 'Zayıflık' },
+        ],
+        rows: [
+          { boyut: 'Sadakat', guc: 'Yanında olmak', zayiflik: 'İhmal' },
+          { boyut: 'Faaliyet', guc: 'Kolay sohbet', zayiflik: 'Yüzeysellik' },
+          { boyut: 'Açıklık', guc: 'Gerçek paylaşım', zayiflik: '“İyiyim”' },
+          { boyut: 'Yardım', guc: 'Destek', zayiflik: 'İstememek' },
+          { boyut: 'Zaman', guc: 'Süreklilik', zayiflik: 'Kopuş' },
+        ],
+        note: 'Erkek dostluğu sadakatle kurulur; gerçek dostluk faaliyetin ve sessizliğin ötesine geçer.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'Gerçekten nasılsın?',
+        body: 'Dostunuza “gerçekten nasılsın?” diye sorun ve cevabı dinleyin. Bu küçük soru, dostluğu derinleştirir.',
+      },
+    ],
+  },
+
+  {
+    id: 'yalnizlik-salgini',
+    title: 'Erkek Yalnızlığı: Bağ Kurmanın Cesareti',
+    kicker: 'Yalnızlık · Bağ · Yardım',
+    intro:
+      'Erkekler, en çok yalnız kalan ve bunu en az söyleyen gruptur. Ve yalnızlık, sessizce öldürür.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Erkek yalnızlığı, modern dünyanın sessiz salgınıdır. Araştırmalar, erkeklerin sosyal ağlarının küçüldüğünü, duygusal desteklerinin azaldığını ve yalnızlık hissinin arttığını gösteriyor. Ancak erkekler, bunu nadiren dile getirir.',
+          'Yalnızlık, fiziksel izolasyon değildir. Kalabalıkta bile yalnız hissedilebilir. Duygusal yalnızlık, “beni anlayan yok” hissidir. Ve birçok erkek, bu hissi taşır ama söylemez.',
+          'Erkek yalnızlığının kökeni, duygusal kısıtlamadır. “Erkek adam duygularını anlatmaz.” Bu mesaj, erkeği içine kapatır. Ve içine kapanan erkek, yalnızlaşır.',
+          'Yalnızlık, sağlığı etkiler. Kalp hastalığı, depresyon, anksiyete ve erken ölüm riski. Yalnızlık, sigara kadar zararlı olabilir. Ancak erkekler, bu riski genellikle bilmez.',
+          'Yalnızlık, toksik davranışları besler. Alkol, kumar, pornografi, işkoliklik. Bu, kısa süreli rahatlama sağlar; ama yalnızlığı derinleştirir. Ve döngü, kısırlaşır.',
+          'Yalnızlığı kırmanın ilk adımı, kabuldür. “Yalnızım” demek, zayıflık değil, dürüstlüktür. Kabul eden erkek, değişim için ilk adımı atar.',
+          'İkinci adım, bağlantıdır. Bir arkadaşı aramak, bir gruba katılmak, bir kursa gitmek. Küçük adımlar, büyük bağlar kurar. Ve bu, bir süreçtir.',
+          'Üçüncü adım, derinliktir. Yüzeysel sohbetler, yalnızlığı kırmaz. Derin sohbetler, gerçek duyguların paylaşıldığı anlar. Ve bu, cesaret ister.',
+          'Dördüncü adım, vermektir. Yalnızlık, “almak” odaklıdır. Ancak bağ, vermekle kurulur. Yardım etmek, kulak vermek, katkı sunmak. Ve bu, karşılıklıdır.',
+          'Beşinci adım, sürdürmedir. Bağ, bir kerelik değildir. Düzenli görüşmek, aramak, yazmak. Ve bu, bir disiplindir.',
+          'Yalnızlık, bir “kader” değildir. Erkek, yalnızlığını değiştirebilir. Ancak bu, çaba ve cesaret ister. Ve en zor adım, ilk adımdır.',
+          'Yalnızlık, bir “güç” göstergesi değildir. “Ben kendi başımayım” demek, güç değil, korkudur. Gerçek güç, bağ kurabilmektir.',
+          'Yalnızlık, paylaşıldıkça azalır. Bir dost, bir aile, bir grup, bir terapist. Yalnız taşınan yalnızlık ağırlaşır; paylaşılan yalnızlık hafifler.',
+          'Sonuçta erkek yalnızlığı, sessiz bir salgındır. Duygusal kısıtlama, rekabet ve izolasyon, yalnızlığı besler. Kabul, bağlantı ve derinlik, yalnızlığı kırar. Ve bağ kuran erkek, gerçek gücünü keşfeder.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Yalnızlık döngüsü',
+        columns: [
+          { key: 'asama', label: 'Aşama' },
+          { key: 'etki', label: 'Etki' },
+          { key: 'cozum', label: 'Çözüm' },
+        ],
+        rows: [
+          { asama: 'İzolasyon', etki: 'Yalnızlık', cozum: 'Bağlantı' },
+          { asama: 'Kaçış', etki: 'Alkol, ekran', cozum: 'Farkındalık' },
+          { asama: 'Utanç', etki: 'Saklanma', cozum: 'Kabul' },
+          { asama: 'Bağ', etki: 'Anlaşılma', cozum: 'Derinlik' },
+          { asama: 'Sürdürme', etki: 'Aidiyet', cozum: 'Düzenli temas' },
+        ],
+        note: 'Erkek yalnızlığı sessiz bir salgındır; kabul, bağlantı ve derinlik onu kırar.',
+      },
+      {
+        type: 'callout',
+        tone: 'warning',
+        title: 'Yalnızlık sağlığa zararlı',
+        body: 'Kronik yalnızlık kalp hastalığı, depresyon ve erken ölüm riskini artırır. Sigara kadar ciddiye alınmalıdır.',
+      },
+    ],
+  },
+
+  {
+    id: 'mentorluk',
+    title: 'Mentorluk: Bilgiyi Aktarmak',
+    kicker: 'Mentor · Deneyim · Sorumluluk',
+    intro:
+      'Bir erkeğin en değerli mirası, bildiğini aktarmasıdır. Ve mentorluk, bir hayatı değiştirebilir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Mentorluk, deneyimli bir kişinin daha az deneyimli birine rehberlik etmesidir. Ancak mentorluk, bir “öğretmenlik” değildir. Mentorluk, bir ilişki, bir güven ve bir sorumluluktur. Ve bu, bir erkeğin en değerli katkılarından biridir.',
+          'Mentorun ilk görevi, dinlemektir. Genç erkek, sorularını, korkularını ve hayallerini anlatır. Mentor, yargılamadan dinler. Ve bu, güveni inşa eder.',
+          'Mentorun ikinci görevi, deneyim paylaşmaktır. “Ben de bunu yaşadım”, “ben şöyle çözdüm”. Bu paylaşım, genç erkeğe perspektif kazandırır. Ve bu, bir rehberliktir.',
+          'Mentorun üçüncü görevi, sınır koymaktır. Genç erkek, hata yapabilir. Mentor, bu hataları görür ve uyarır. Ancak bu uyarı, ceza değil, rehberlik olmalıdır. Ve bu, bir sorumluluktur.',
+          'Mentorun dördüncü görevi, örnek olmaktır. Mentor, söylediğini yaşamalıdır. Dürüstlük, çalışkanlık, saygı. Genç erkek, mentoru izleyerek öğrenir. Ve bu, en güçlü öğretidir.',
+          'Mentorun beşinci görevi, alan açmaktır. Genç erkeğe fırsatlar sunmak, bağlantılar kurmak, destek olmak. Ve bu, bir yatırımdır.',
+          'Mentorluk, bir “üstünlük” değildir. Mentor, “ben daha iyiyim” demez. Aksine, “ben de öğreniyorum” der. Ve bu, alçakgönüllülüktür.',
+          'Mentorluk, bir “kontrol” değildir. Mentor, genç erkeğin hayatını yönetmez. Sadece rehberlik eder. Ve bu, özerkliğe saygıdır.',
+          'Mentorluk, bir “zaman” ister. Düzenli görüşmek, aramak, yazmak. Ve bu, bir taahhüttür.',
+          'Mentorluk, bir “karşılıklılık”tır. Mentor, gençten de öğrenir. Yeni bakış açıları, yeni teknolojiler, yeni sorular. Ve bu, bir gelişimdir.',
+          'Mentorluk, bir “miras”tır. Mentor, bildiğini aktarır; genç, bunu geliştirir ve başkasına aktarır. Ve bu, bir zincirdir.',
+          'Mentorluk, bir “erkeklik” görevidir. Erkek, bildiğini saklamaz; paylaşır. Ve bu, cömertliktir.',
+          'Mentorluk, bir “umut”tur. Genç erkek, bir mentor sayesinde kendine inanır. Ve bu, bir hayatı değiştirebilir.',
+          'Sonuçta mentorluk, bilgiyi aktarmaktır. Dinleme, deneyim, sınır ve örnek olma, temel görevlerdir. Ve mentorluk, bir erkeğin en değerli mirasıdır.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Mentor görevleri',
+        columns: [
+          { key: 'gorev', label: 'Görev' },
+          { key: 'uygulama', label: 'Uygulama' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { gorev: 'Dinleme', uygulama: 'Yargısız', etki: 'Güven' },
+          { gorev: 'Deneyim', uygulama: 'Paylaşım', etki: 'Perspektif' },
+          { gorev: 'Sınır', uygulama: 'Uyarı', etki: 'Koruma' },
+          { gorev: 'Örnek', uygulama: 'Tutarlılık', etki: 'Öğreti' },
+          { gorev: 'Alan', uygulama: 'Fırsat', etki: 'Gelişim' },
+        ],
+        note: 'Mentorluk bir üstünlük değil ilişkidir; dinleme, deneyim ve örnek olma genç erkeği güçlendirir.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Mentor da öğrenir',
+        body: 'Mentorluk karşılıklıdır; mentor gençten de öğrenir. Bu, bir üstünlük değil, bir ortak gelişimdir.',
+      },
+    ],
+  },
+
+  {
+    id: 'erkek-gruplari',
+    title: 'Erkek Grupları: Aidiyet ve Ayna',
+    kicker: 'Grup · Aidiyet · Dönüşüm',
+    intro:
+      'Bir erkek grubu, hem bir aidiyet hem bir ayna olabilir. Ve doğru grup, erkeği dönüştürür.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Erkek grupları, erkeklerin bir araya geldiği topluluklardır. Spor kulüpleri, iş ağları, destek grupları, erkek çevreleri. Bu gruplar, hem aidiyet hem ayna işlevi görür. Ve doğru grup, erkeği dönüştürür.',
+          'Erkek grubunun ilk işlevi, aidiyettir. Erkek, “ben buraya aidim” hisseder. Bu, yalnızlığı azaltır. Ve bu, temel bir ihtiyaçtır.',
+          'İkinci işlev, aynadır. Grup, erkeğin davranışlarını yansıtır. Eleştiri, geri bildirim, örnekler. Erkek, kendini bu aynada görür. Ve bu, farkındalık yaratır.',
+          'Üçüncü işlev, hesap verebilirliktir. Grup, erkeğin taahhütlerini takip eder. “Bu hafta ne yaptın?” sorusu, sorumluluğu artırır. Ve bu, bir disiplindir.',
+          'Dördüncü işlev, öğrenmedir. Grup, bilgi ve deneyim paylaşır. İş, ilişki, sağlık, babalık. Ve bu, bir okuldur.',
+          'Beşinci işlev, kriz desteğidir. Hastalık, kayıp, boşanma. Grup, krizde yanında olur. Ve bu, bir güvencedir.',
+          'Ancak erkek grupları, toksik de olabilir. Rekabet, küçümseme, homofobi, kadın düşmanlığı. Bu gruplar, erkeği dönüştürmez; çarpıtır. Ve bu, bir tehlikedir.',
+          'Sağlıklı grup, saygıya dayanır. Farklı fikirlere, farklı hayatlara ve farklı sınırlara saygı. Ve bu, bir kültürdür.',
+          'Sağlıklı grup, gizliliğe dayanır. Paylaşılanlar, grup dışına taşınmaz. Ve bu, güveni inşa eder.',
+          'Sağlıklı grup, sorumluluğa dayanır. Her üye, kendi davranışından sorumludur. Ve grup, bu sorumluluğu destekler.',
+          'Sağlıklı grup, büyümeye dayanır. Statüko değil, gelişim. Ve bu, bir vizyondur.',
+          'Erkek grubu, bir “sığınak” değildir. Dünyadan kaçış değil, dünyaya hazırlık. Ve bu, bir denge meselesidir.',
+          'Erkek grubu, bir “kabile” değildir. Dışlayıcı, kapalı ve dogmatik değil. Aksine, açık, kapsayıcı ve sorgulayıcı. Ve bu, olgun bir gruptur.',
+          'Sonuçta erkek grupları, aidiyet ve ayna işlevi görür. Aidiyet, hesap verebilirlik ve öğrenme, temel işlevlerdir. Ancak toksik grup, erkeği çarpıtır. Ve doğru grup, erkeği dönüştürür.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Grup işlevleri',
+        columns: [
+          { key: 'islev', label: 'İşlev' },
+          { key: 'saglikli', label: 'Sağlıklı' },
+          { key: 'toksik', label: 'Toksik' },
+        ],
+        rows: [
+          { islev: 'Aidiyet', saglikli: 'Kapsayıcı', toksik: 'Dışlayıcı' },
+          { islev: 'Ayna', saglikli: 'Geri bildirim', toksik: 'Küçümseme' },
+          { islev: 'Hesap', saglikli: 'Destek', toksik: 'Baskı' },
+          { islev: 'Öğrenme', saglikli: 'Paylaşım', toksik: 'Dogma' },
+          { islev: 'Kriz', saglikli: 'Yanında olmak', toksik: 'Alay' },
+        ],
+        note: 'Erkek grubu aidiyet ve ayna olabilir; saygı, gizlilik ve büyüme sağlıklı grubun temelidir.',
+      },
+      {
+        type: 'callout',
+        tone: 'warning',
+        title: 'Toksik grup çarpıtır',
+        body: 'Rekabet, küçümseme ve ayrımcılık üzerine kurulu gruplar erkeği dönüştürmez, çarpıtır. Grubunuzu seçerken dikkatli olun.',
+      },
+    ],
+  },
+
+  {
+    id: 'agabeylik',
+    title: 'Ağabeylik: Sorumluluk ve Koruma',
+    kicker: 'Ağabey · Model · Sorumluluk',
+    intro:
+      'Ağabeylik, kan bağından çok, bir sorumluluk alma biçimidir. Ve her erkek, birine ağabeylik edebilir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Ağabeylik, bir erkeğin daha genç birine rehberlik etmesi, koruması ve örnek olmasıdır. Ancak ağabeylik, kan bağıyla sınırlı değildir. Her erkek, bir kardeşe, bir yeğene, bir öğrenciye veya bir genç arkadaşa ağabeylik edebilir.',
+          'Ağabeyliğin ilk unsuru, sorumluluktur. Ağabey, genç kardeşin güvenliğinden, eğitiminden ve gelişiminden sorumludur. Bu, bir yük değil, bir ayrıcalıktır. Ve bu, bir bağdır.',
+          'İkinci unsur, model olmaktır. Ağabey, genç kardeş için bir örnektir. Nasıl davranır, nasıl konuşur, nasıl sorumluluk alır. Ve bu, en güçlü öğretidir.',
+          'Üçüncü unsur, korumadır. Ağabey, genç kardeşi tehlikelerden korur. Ancak koruma, aşırı kontrole dönüşmemelidir. Genç, korunurken öğrenmeli ve büyümelidir. Ve bu, denge meselesidir.',
+          'Dördüncü unsur, rehberliktir. Ağabey, genç kardeşe yol gösterir. Okul, iş, ilişki, hayat. Ancak rehberlik, emir değildir. Genç, kendi kararlarını vermelidir. Ve bu, özerkliğe saygıdır.',
+          'Beşinci unsur, destektir. Ağabey, genç kardeşi destekler. Maddi, manevi, duygusal. Ancak destek, bağımlılık yaratmamalıdır. Genç, kendi ayakları üzerinde durmalıdır. Ve bu, bir denge meselesidir.',
+          'Ağabeylik, bir “üstünlük” değildir. Ağabey, “ben daha iyiyim” demez. Aksine, “ben de öğreniyorum” der. Ve bu, alçakgönüllülüktür.',
+          'Ağabeylik, bir “kıskançlık” taşımamalıdır. Genç kardeşin başarısı, ağabeyin başarısıdır. Ve bu, cömertliktir.',
+          'Ağabeylik, bir “sabır” ister. Genç, hata yapar, isyan eder, dinlemez. Ağabey, sabırlı olmalı ve yol göstermelidir. Ve bu, olgunluktur.',
+          'Ağabeylik, bir “zaman” ister. Birlikte vakit geçirmek, konuşmak, oyun oynamak. Ve bu, bir yatırımdır.',
+          'Ağabeylik, bir “miras”tır. Ağabey, bildiğini aktarır; genç, bunu geliştirir. Ve bu, bir zincirdir.',
+          'Ağabeylik, bir “erkeklik” görevidir. Erkek, genç birine rehberlik etmekle, hem onu hem kendini büyütür. Ve bu, bir sorumluluktur.',
+          'Ağabeylik, bir “umut”tur. Genç, bir ağabey sayesinde kendine inanır. Ve bu, bir hayatı değiştirebilir.',
+          'Sonuçta ağabeylik, sorumluluk ve korumadır. Model, rehberlik ve destek, temel unsurlardır. Ve her erkek, birine ağabeylik edebilir. Bu, bir ayrıcalıktır.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Ağabeylik unsurları',
+        columns: [
+          { key: 'unsur', label: 'Unsur' },
+          { key: 'uygulama', label: 'Uygulama' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { unsur: 'Sorumluluk', uygulama: 'Güvenlik', etki: 'Bağ' },
+          { unsur: 'Model', uygulama: 'Tutarlılık', etki: 'Öğreti' },
+          { unsur: 'Koruma', uygulama: 'Sınır', etki: 'Güven' },
+          { unsur: 'Rehberlik', uygulama: 'Yol gösterme', etki: 'Gelişim' },
+          { unsur: 'Destek', uygulama: 'Yanında olmak', etki: 'Güç' },
+        ],
+        note: 'Ağabeylik kan bağından çok sorumluluktur; model olma, koruma ve rehberlik genci büyütür.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Ağabeylik herkese açık',
+        body: 'Ağabeylik kan bağıyla sınırlı değildir. Her erkek bir genç arkadaşa, yeğene veya öğrenciye ağabeylik edebilir.',
+      },
+    ],
+  },
+
+  {
+    id: 'topluluk-ve-sorumluluk',
+    title: 'Topluluk: Erkek ve Mahalle',
+    kicker: 'Topluluk · Katkı · Aidiyet',
+    intro:
+      'Bir erkek, sadece kendisi için yaşamaz. Topluluk, hayatın anlamını ve aidiyetini genişletir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Topluluk, bir erkeğin kendisinden büyük bir şeye ait olmasıdır. Mahalle, köy, şehir, ülke. Ancak topluluk, sadece bir coğrafya değildir. Ortak değerler, ortak sorumluluklar ve ortak bir amaçtır.',
+          'Topluluk, aidiyet sağlar. Erkek, “ben buraya aidim” hisseder. Bu, yalnızlığı azaltır. Ve bu, temel bir ihtiyaçtır.',
+          'Topluluk, anlam sağlar. Erkek, kendisinden büyük bir şeye katkı sunar. Bu, hayatı anlamlı kılar. Ve bu, bir motivasyondur.',
+          'Topluluk, sorumluluk ister. Erkek, topluluğa katkı sunmalıdır. Vergi, gönüllülük, komşuluk. Ve bu, bir yurttaşlık görevidir.',
+          'Topluluk, bir “kontrol” değildir. Topluluk, erkeği kontrol etmez; destekler. Ancak topluluk, baskı da yapabilir. Ve bu, bir denge meselesidir.',
+          'Topluluk, bir “dışlama” riski taşır. Farklı olanı dışlayan bir topluluk, sağlıklı değildir. Aksine, kapsayıcı bir topluluk, güçlüdür. Ve bu, bir değerdir.',
+          'Topluluk, bir “dayanışma”dır. Krizde yanında olmak, kaynakları paylaşmak, birlikte çözmek. Ve bu, bir güçtür.',
+          'Topluluk, bir “gelenek”tir. Değerler, ritüeller, hikâyeler. Bu, bir kimliktir. Ancak gelenek, dogmaya dönüşmemelidir. Ve bu, bir denge meselesidir.',
+          'Topluluk, bir “değişim”dir. Toplum değişir; erkek de değişir. Ve topluluk, bu değişime uyum sağlamalıdır. Ve bu, bir esnekliktir.',
+          'Topluluk, bir “katkı”dır. Erkek, bildiğini, becerisini ve zamanını paylaşır. Ve bu, bir cömertliktir.',
+          'Topluluk, bir “sorumluluk”tur. Erkek, sadece kendi hayatından değil, çevresinden de sorumludur. Ve bu, bir olgunluktur.',
+          'Topluluk, bir “kimlik”tir. Erkek, bir topluluğa ait olarak kendini tanımlar. Ancak bu, bireyselliği yok saymamalıdır. Ve bu, bir denge meselesidir.',
+          'Topluluk, bir “umut”tur. Birlikte, daha iyi bir dünya mümkündür. Ve bu, bir vizyondur.',
+          'Sonuçta topluluk, aidiyet ve anlam sağlar. Katkı, sorumluluk ve dayanışma, temel unsurlardır. Ve erkek, topluluğun bir parçası olarak hem alır hem verir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Topluluk boyutları',
+        columns: [
+          { key: 'boyut', label: 'Boyut' },
+          { key: 'katki', label: 'Katkı' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { boyut: 'Aidiyet', katki: 'Katılım', etki: 'Yalnızlık azalır' },
+          { boyut: 'Anlam', katki: 'Hizmet', etki: 'Motivasyon' },
+          { boyut: 'Sorumluluk', katki: 'Görev', etki: 'Olgunluk' },
+          { boyut: 'Dayanışma', katki: 'Destek', etki: 'Güç' },
+          { boyut: 'Değişim', katki: 'Uyum', etki: 'Süreklilik' },
+        ],
+        note: 'Topluluk aidiyet ve anlam sağlar; katkı, sorumluluk ve dayanışma erkeği büyütür.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Topluluk kapsayıcı olmalı',
+        body: 'Farklı olanı dışlayan topluluk sağlıklı değildir. Kapsayıcı topluluk, hem bireyi hem bütünü güçlendirir.',
+      },
+    ],
+  },
+]

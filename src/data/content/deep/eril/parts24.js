@@ -1,0 +1,313 @@
+export const erilParts24 = [
+  {
+    id: 'dinleme-sanati',
+    title: 'Dinleme: Duymaktan Anlamaya',
+    kicker: 'Dinleme · Empati · Sabır',
+    intro:
+      'Dinlemek, susmak değildir. Dinlemek, karşı tarafı anlamak için kendini geri çekmektir. Ve erkekler, çoğu zaman bunu öğrenmez.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Dinleme, bir erkeğin en az geliştirdiği ama en çok ihtiyaç duyulan becerilerinden biridir. Çünkü erkekler, çoğu zaman konuşmaya, çözmeye ve ikna etmeye odaklanır. Oysa dinlemek, susmaktan fazlasıdır; karşı tarafı anlamak için kendi gündemini geçici olarak geri çekmektir.',
+          'Dinlemenin ilk katmanı, fiziksel dinlemedir. Telefonu bırakmak, göz teması kurmak, bedeni karşı tarafa dönmek. Bu, “seni dinliyorum” mesajını verir. Ancak fiziksel dinleme, tek başına yeterli değildir. Zihin de orada olmalıdır.',
+          'İkinci katman, zihinsel dinlemedir. Karşı tarafın söylediklerine odaklanmak, cevap hazırlamayı bırakmak. Çoğu insan, konuşurken kendi cevabını düşünür. Bu, gerçek dinleme değildir. Gerçek dinleme, söyleneni duymak ve anlamaya çalışmaktır.',
+          'Üçüncü katman, duygusal dinlemedir. Sadece kelimeleri değil, altındaki duyguyu duymak. “İyiyim” diyen birinin sesindeki gerginliği fark etmek. Ve “gerçekten iyi misin?” diye sormak. Bu, empatik dinlemedir.',
+          'Dinlemenin önündeki en büyük engel, savunmadır. Erkek, karşı tarafın sözlerini bir eleştiri olarak algılar ve savunmaya geçer. Ancak savunma, dinlemeyi bitirir. Oysa dinlemek, eleştiriye katlanmak değil, önce anlamaya çalışmaktır.',
+          'İkinci engel, çözüm odaklılıktır. Erkek, bir sorun duyduğunda hemen çözüm üretmeye çalışır. Ancak çoğu zaman karşı taraf çözüm değil, anlaşılma ister. “Ne yapmalıyım?” diye sormadan önce, “anladım” demek gerekir.',
+          'Üçüncü engel, yargıdır. Erkek, karşı tarafı yargılar ve tavsiye verir. Ancak yargı, açılmayı engeller. Dinlemek, yargılamadan kabul etmektir. Bu, onaylamak değil, anlamaktır.',
+          'Dinlemenin bir tekniği, yansıtmadır. “Yani sen şunu mu söylüyorsun?” diye sormak. Bu, anlamayı doğrular ve karşı tarafın kendini duyumsamasını sağlar. Ve bu, yanlış anlamaları önler.',
+          'Bir diğer teknik, açık uçlu sorulardır. “Ne oldu?”, “nasıl hissettin?”, “ne düşünüyorsun?” Bu sorular, konuşmayı derinleştirir. Kapalı sorular ise, sohbeti kapatır.',
+          'Dinleme, sabır ister. Karşı taraf, konuyu dağıtabilir, tekrar edebilir, duygusal olabilir. Dinleyen erkek, sabırlı olmalı ve sözünü kesmemelidir. Ve bu, bir olgunluktur.',
+          'Dinleme, sessizliğe alan açar. Bazen en iyi cevap, sessizliktir. Karşı taraf, düşünmek ve hissetmek için zamana ihtiyaç duyar. Sessizlik, bu alanı sağlar. Ve bu, bir saygıdır.',
+          'Dinleme, ilişkiyi güçlendirir. Kendini dinlenmiş hisseden kişi, daha açık olur, daha çok güvenir ve daha az savunmaya geçer. Ve bu, bir bağdır.',
+          'Dinleme, bir “erkeklik” meselesi değildir. “Erkek konuşur, kadın dinler” klişesi, yanlıştır. Dinlemek, herkes için geçerlidir. Ve bu, bir eşitliktir.',
+          'Sonuçta dinleme, duymaktan anlamaya geçmektir. Fiziksel, zihinsel ve duygusal dinleme, temel katmanlardır. Ve dinlemeyi öğrenen erkek, hem kendini hem çevresini dönüştürür.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Dinleme katmanları',
+        columns: [
+          { key: 'katman', label: 'Katman' },
+          { key: 'pratik', label: 'Pratik' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { katman: 'Fiziksel', pratik: 'Telefonu bırak', etki: 'Mesaj' },
+          { katman: 'Zihinsel', pratik: 'Cevap hazırlama', etki: 'Odak' },
+          { katman: 'Duygusal', pratik: 'Altındaki duygu', etki: 'Empati' },
+          { katman: 'Yansıtma', pratik: '“Doğru mu?”', etki: 'Doğrulama' },
+          { katman: 'Sessizlik', pratik: 'Alan aç', etki: 'Saygı' },
+        ],
+        note: 'Dinlemek susmak değil anlamaktır; fiziksel, zihinsel ve duygusal katmanlar birlikte çalışır.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'Önce anla',
+        body: 'Çözüm üretmeden önce anlamaya çalışın. “Anladım” demek, çoğu zaman en iyi çözümdür.',
+      },
+    ],
+  },
+
+  {
+    id: 'beden-dili',
+    title: 'Beden Dili: Sözsüz Mesaj',
+    kicker: 'Duruş · Göz · Mesafe',
+    intro:
+      'Beden dili, sözcüklerden önce konuşur. Ve erkek, bedeniyle ne söylediğini bilmelidir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Beden dili, duygu ve düşüncelerin sözsüz ifadesidir. Duruş, jest, mimik, göz teması, mesafe ve ses tonu. İletişimin büyük bir kısmı sözsüzdür. Ve erkek, bedeniyle ne söylediğini bilmelidir.',
+          'Duruş, ilk mesajdır. Dik ve rahat bir duruş, güven verir. Kambur bir duruş, güvensizlik veya yorgunluk gösterebilir. Ancak duruş, bir “performans” değildir. Doğal ve rahat olmalıdır. Zorlama bir duruş, yapay görünür.',
+          'Göz teması, güvenin göstergesidir. Ancak göz teması, bir “bakış yarışı” değildir. Sürekli ve delici bir bakış, rahatsızlık yaratır. Doğal ve aralıklı göz teması, bağ kurar. Ve bu, bir denge meselesidir.',
+          'Mesafe, saygının göstergesidir. Çok yaklaşmak, kişisel alanı ihlal eder. Çok uzak durmak, soğukluk yaratır. Her kültürün ve her ilişkinin farklı bir mesafe normu vardır. Ve erkek, bu normu okumalıdır.',
+          'Jestler, duyguyu güçlendirir. Açık avuçlar, samimiyet; kolları kavuşturmak, savunma. Ancak jestler, abartılı olduğunda dikkat dağıtır. Ve bu, bir denge meselesidir.',
+          'Yüz ifadesi, duygunun aynasıdır. Gülümseme, sıcaklık; çatık kaş, gerginlik. Ancak yüz ifadesi, duruma uygun olmalıdır. Sürekli gülümsemek, yapay; sürekli ciddi olmak, soğuk görünebilir.',
+          'Ses tonu, mesajın anlamını değiştirir. Aynı cümle, farklı tonlarla farklı anlamlar taşır. Sakin ve alçak bir ses, güven verir. Yüksek ve gergin bir ses, kaygı veya öfke gösterir. Ve bu, bir farkındalıktır.',
+          'Dokunma, en güçlü ama en hassas iletişim aracıdır. El sıkışma, omuz dokunma, sarılma. Ancak dokunma, rıza ve bağlama bağlıdır. Yanlış dokunma, rahatsızlık veya ihlal olarak algılanır. Ve bu, bir sınır meselesidir.',
+          'Beden dili, kültürden kültüre değişir. Bazı kültürlerde doğrudan göz teması saygı, bazılarında saygısızlık olabilir. Ve erkek, bu farkı bilmelidir.',
+          'Beden dili, çelişebilir. Sözler “evet” derken, beden “hayır” diyebilir. Ve bu çelişki, güvensizlik yaratır. Tutarlılık, güvenin temelidir.',
+          'Beden dili, bir “kontrol” aracı değildir. Beden dilini kullanarak karşı tarafı manipüle etmek, etik değildir. Aksine, beden dili, samimiyetin ifadesidir.',
+          'Beden dili, öğrenilebilir. Farkındalık, gözlem ve pratikle gelişir. Ve bu, bir beceridir.',
+          'Beden dili, bir “erkeklik” göstergesi değildir. “Güçlü duruş” klişesi, yapaylık yaratabilir. Gerçek güç, doğallıktır.',
+          'Sonuçta beden dili, sözsüz mesajdır. Duruş, göz teması ve mesafe, temel unsurlardır. Ve bedenini fark eden erkek, daha etkili iletişim kurar.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Beden dili',
+        columns: [
+          { key: 'alan', label: 'Alan' },
+          { key: 'mesaj', label: 'Mesaj' },
+          { key: 'dikkat', label: 'Dikkat' },
+        ],
+        rows: [
+          { alan: 'Duruş', mesaj: 'Güven', dikkat: 'Doğallık' },
+          { alan: 'Göz', mesaj: 'Bağ', dikkat: 'Rahatsız etme' },
+          { alan: 'Mesafe', mesaj: 'Saygı', dikkat: 'Kültür' },
+          { alan: 'Ses', mesaj: 'Duygu', dikkat: 'Tutarlılık' },
+          { alan: 'Dokunma', mesaj: 'Yakınlık', dikkat: 'Rıza' },
+        ],
+        note: 'Beden dili sözcüklerden önce konuşur; doğallık ve rıza temel ilkelerdir.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Tutarlılık',
+        body: 'Sözleriniz ve beden diliniz tutarlı olsun. Çelişki, güvensizlik yaratır; tutarlılık, güven inşa eder.',
+      },
+    ],
+  },
+
+  {
+    id: 'catisma-iletisimi',
+    title: 'Çatışma İletişimi: Kazanmak Değil, Çözmek',
+    kicker: 'Çatışma · Empati · Çözüm',
+    intro:
+      'Çatışmada amaç, haklı çıkmak değil, sorunu çözmektir. Ve bu, bir bakış açısıdır.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Çatışma, iki tarafın ihtiyaç, değer veya beklenti farklılıklarından doğan gerilimdir. Ancak çatışmada amaç, haklı çıkmak değil, sorunu çözmektir. Ve bu, bir bakış açısıdır. Bu bakış açısı, çatışmayı bir savaştan bir iş birliğine dönüştürür.',
+          'Çatışmanın ilk adımı, sakinleşmektir. Öfke yükseldiğinde, konuşmak verimli olmaz. Kısa bir mola, nefes ve sakinleşme. Ve bu, bir ön koşuldur. Sakin olmayan zihin, mantıklı düşünemez.',
+          'İkinci adım, dinlemektir. Karşı tarafın ne söylediğini anlamak. Savunmaya geçmeden, cevap hazırlamadan. Ve bu, bir empatidir. Dinlenen kişi, savunmayı bırakır.',
+          'Üçüncü adım, ben dilidir. “Sen şöyle yaptın” yerine, “ben şöyle hissettim”. Ve bu, bir suçlamayı azaltır. Ben dili, karşı tarafı savunmaya itmez.',
+          'Dördüncü adım, ihtiyaçtır. “Ne istiyorum?” ve “sen ne istiyorsun?”. Ve bu, bir netliktir. Çatışma, çoğu zaman karşılanmayan ihtiyaçlardan doğar.',
+          'Beşinci adım, ortak zemindir. İki tarafın da kabul edebileceği bir çözüm. Ve bu, bir müzakeredir. Kazan-kazan, mümkündür.',
+          'Altıncı adım, onarımdır. Çatışma sonrası, özür, sarılma veya konuşma. Ve bu, bir bağdır. Onarım, ilişkiyi güçlendirir.',
+          'Çatışma, bir “güç savaşı” değildir. Kimin daha güçlü olduğu değil, sorunun nasıl çözüleceği önemlidir. Ve bu, bir olgunluktur.',
+          'Çatışma, bir “kişilik” saldırısı değildir. Konuya odaklanmak, kişiye saldırmamak. Ve bu, bir saygıdır.',
+          'Çatışma, bir “geçmiş” değildir. Geçmişi ısıtmak, çatışmayı büyütür. Şimdiye odaklanmak, çözümü kolaylaştırır. Ve bu, bir farkındalıktır.',
+          'Çatışma, bir “kaçış” değildir. Çatışmadan kaçmak, sorunu büyütür. Yüzleşmek, çözümü getirir. Ve bu, bir cesarettir.',
+          'Çatışma, bir “şiddet” değildir. Hakaret, tehdit ve fiziksel şiddet, çatışma değil istismardır. Ve bu, kabul edilemez.',
+          'Çatışma, bir “fırsat”tır. İlişkiyi derinleştirmek, ihtiyaçları anlamak. Ve bu, bir dönüşümdür.',
+          'Sonuçta çatışma iletişimi, kazanmak değil çözmektir. Sakinleşme, dinleme ve ortak zemin, temel adımlardır. Ve doğru yönetilen çatışma, ilişkiyi güçlendirir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Çatışma adımları',
+        columns: [
+          { key: 'adim', label: 'Adım' },
+          { key: 'eylem', label: 'Eylem' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { adim: 'Sakinleş', eylem: 'Mola, nefes', etki: 'Netlik' },
+          { adim: 'Dinle', eylem: 'Anlamaya çalış', etki: 'Empati' },
+          { adim: 'Ben dili', eylem: '“Ben hissettim”', etki: 'Savunma azalır' },
+          { adim: 'İhtiyaç', eylem: 'Ne istiyorum?', etki: 'Netlik' },
+          { adim: 'Onarım', eylem: 'Özür, bağ', etki: 'Güven' },
+        ],
+        note: 'Çatışmada amaç haklı çıkmak değil çözmektir; sakinleşme, dinleme ve onarım ilişkiyi güçlendirir.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'Kazan-kazan',
+        body: 'Çatışmayı bir savaş değil, ortak bir sorun olarak görün. Kazan-kazan çözümler mümkündür.',
+      },
+    ],
+  },
+
+  {
+    id: 'ozur-dileme',
+    title: 'Özür Dilemek: Gücün İfadesi',
+    kicker: 'Özür · Sorumluluk · Onarım',
+    intro:
+      'Özür dilemek, zayıflık değil, güçtür. Çünkü özür, sorumluluk almayı gerektirir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Özür dilemek, bir hatayı kabul etmek ve onarmak için adım atmaktır. Ancak birçok erkek için özür dilemek, zayıflık gibi görünür. Oysa özür dilemek, güçtür. Çünkü özür, sorumluluk almayı, kırılganlığı ve karşı tarafı önemsemeyi gerektirir.',
+          'Özrün ilk unsuru, kabuldür. “Hata yaptım” demek. Mazeret üretmeden, suçu başkasına atmadan. Ve bu, bir dürüstlüktür. Mazeretli bir özür, özür değildir.',
+          'İkinci unsur, sorumluluktur. “Bu benim sorumluluğum” demek. Ve bu, bir olgunluktur. Sorumluluk almayan özür, yüzeyseldir.',
+          'Üçüncü unsur, etkidir. “Bu seni nasıl etkiledi?” diye sormak. Ve bu, bir empatidir. Karşı tarafın acısını anlamak, özrün derinliğini gösterir.',
+          'Dördüncü unsur, onarımdır. “Ne yapabilirim?” diye sormak. Ve bu, bir eylemdir. Özür, sözde kalmaz; eyleme dönüşür.',
+          'Beşinci unsur, değişimdir. Aynı hatayı tekrarlamamak. Ve bu, bir taahhüttür. Tekrarlanan hata, özrün değerini düşürür.',
+          'Özür, bir “zayıflık” değildir. Özür dilemek, cesaret ister. Ve bu, bir güçtür.',
+          'Özür, bir “kayıp” değildir. Özür, ilişkiyi kurtarır. Ve bu, bir kazançtır.',
+          'Özür, bir “utanç” değildir. Herkes hata yapar. Ve bu, bir insanlıktır.',
+          'Özür, bir “gurur” meselesidir. Gurur, özrü engeller. Ancak gurur, ilişkiden daha mı değerli? Ve bu, bir sorudur.',
+          'Özür, bir “zaman” meselesidir. Erken özür, ilişkiyi onarır. Geç özür, hasarı büyütür. Ve bu, bir farktır.',
+          'Özür, bir “dil” meselesidir. Basit ve net bir özür, en etkilisidir. “Özür dilerim, hatalıydım, seni incittim.” Ve bu, bir cümledir.',
+          'Özür, bir “erkeklik” meselesi değildir. Özür dilemek, erkekliği azaltmaz; aksine, olgunluğu gösterir. Ve bu, bir gerçektir.',
+          'Sonuçta özür dilemek, gücün ifadesidir. Kabul, sorumluluk ve onarım, temel unsurlardır. Ve özür, ilişkiyi güçlendirir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Özür unsurları',
+        columns: [
+          { key: 'unsur', label: 'Unsur' },
+          { key: 'ornek', label: 'Örnek' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { unsur: 'Kabul', ornek: '“Hata yaptım”', etki: 'Dürüstlük' },
+          { unsur: 'Sorumluluk', ornek: '“Benim hatam”', etki: 'Olgunluk' },
+          { unsur: 'Etki', ornek: '“Seni incittim”', etki: 'Empati' },
+          { unsur: 'Onarım', ornek: '“Ne yapabilirim?”', etki: 'Eylem' },
+          { unsur: 'Değişim', ornek: 'Tekrarlamamak', etki: 'Güven' },
+        ],
+        note: 'Özür zayıflık değil güçtür; kabul, sorumluluk ve onarım ilişkiyi onarır.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'Mazeretsiz özür',
+        body: '“Ama sen de şöyle yaptın” demek, özrü geçersiz kılar. Mazeretsiz, net bir özür en etkilisidir.',
+      },
+    ],
+  },
+
+  {
+    id: 'zor-konusma',
+    title: 'Zor Konuşma: Kaçmadan Söylemek',
+    kicker: 'Konuşma · Hazırlık · Cesaret',
+    intro:
+      'Bazı konuşmalar kaçınılmazdır. Ve kaçmak, sorunu büyütür. Doğru hazırlık ise, kapıyı açar.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Zor konuşma, iki kişi arasında gerginlik yaratacak bir konuyu ele almaktır. İlişki sorunu, iş performansı, aile meselesi, sağlık. Ancak birçok erkek, zor konuşmadan kaçar. Oysa kaçmak, sorunu büyütür. Doğru hazırlık ise, kapıyı açar.',
+          'Zor konuşmanın ilk adımı, amacı netleştirmektir. “Bu konuşmadan ne elde etmek istiyorum?” Ve bu, bir yöndür. Amaç, suçlamak değil, çözmek olmalıdır.',
+          'İkinci adım, zaman ve yerdir. Sakin bir an, özel bir yer. Ve bu, bir çerçevedir. Yorgun veya öfkeli bir anda konuşmak, verimli olmaz.',
+          'Üçüncü adım, hazırlıktır. Ne söyleyeceğinizi düşünmek. Ancak ezberlemek değil. Ve bu, bir esnekliktir. Doğaçlama, hazırlıkla mümkündür.',
+          'Dördüncü adım, ben dilidir. “Sen” yerine “ben”. Ve bu, bir suçlamayı azaltır. “Endişeleniyorum”, “üzülüyorum”, “ihtiyacım var” demek.',
+          'Beşinci adım, dinlemektir. Karşı tarafın tepkisini anlamak. Ve bu, bir empatidir. Konuşma, tek taraflı değildir.',
+          'Altıncı adım, çözümdür. Birlikte bir çözüm aramak. Ve bu, bir iş birliğidir. Çözüm, iki tarafın da ihtiyacını karşılamalıdır.',
+          'Zor konuşma, bir “savaş” değildir. Kazanmak değil, anlaşmak. Ve bu, bir olgunluktur.',
+          'Zor konuşma, bir “suçlama” değildir. Sorunu ele almak, kişiyi suçlamak değildir. Ve bu, bir ayrımdır.',
+          'Zor konuşma, bir “tek seferlik” değildir. Bazen birkaç konuşma gerekir. Ve bu, bir süreçtir.',
+          'Zor konuşma, bir “cesaret”tir. Kaçmamak, yüzleşmek. Ve bu, bir güçtür.',
+          'Zor konuşma, bir “duygu”dur. Gerginlik, korku, öfke. Ancak bu duygular, konuşmayı engellememelidir. Ve bu, bir farkındalıktır.',
+          'Zor konuşma, bir “ilişki” yatırımıdır. Açık konuşma, güveni artırır. Ve bu, bir kazançtır.',
+          'Sonuçta zor konuşma, kaçmadan söylemektir. Amaç, zaman ve ben dili, temel adımlardır. Ve zor konuşma, ilişkiyi güçlendirebilir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Zor konuşma',
+        columns: [
+          { key: 'adim', label: 'Adım' },
+          { key: 'eylem', label: 'Eylem' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { adim: 'Amaç', eylem: 'Netleştir', etki: 'Yön' },
+          { adim: 'Zaman', eylem: 'Sakin an', etki: 'Verim' },
+          { adim: 'Dil', eylem: 'Ben dili', etki: 'Savunma azalır' },
+          { adim: 'Dinleme', eylem: 'Tepkiyi anla', etki: 'Empati' },
+          { adim: 'Çözüm', eylem: 'Birlikte', etki: 'İş birliği' },
+        ],
+        note: 'Zor konuşmada amaç suçlamak değil çözmektir; hazırlık ve ben dili kapıyı açar.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Kaçmak büyütür',
+        body: 'Zor konuşmadan kaçmak sorunu büyütür. Doğru hazırlık ve açık iletişim, sorunu küçültür.',
+      },
+    ],
+  },
+
+  {
+    id: 'hayir-deme-iletisim',
+    title: 'Hayır Demek: Sınırın Dili',
+    kicker: 'Hayır · Sınır · Saygı',
+    intro:
+      'Her “evet”, bir “hayır”dır aslında. Çünkü bir şeye evet derken, başka bir şeye hayır dersiniz.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Hayır demek, bir sınır koyma becerisidir. Ancak birçok erkek, “hayır” demekte zorlanır. Suçluluk, gurur veya çatışma korkusu. Oysa her “evet”, aslında bir “hayır”dır. Çünkü bir şeye evet derken, başka bir şeye hayır dersiniz.',
+          'Hayır demenin ilk adımı, netliktir. “Hayır, yapamayacağım.” Kısa ve net. Ve bu, bir sınırdır. Uzun açıklamalar, tartışmaya kapı açar.',
+          'İkinci adım, saygıdır. “Hayır” derken, karşı tarafı küçümsememek. “Hayır, ama teşekkür ederim” gibi. Ve bu, bir nezakettir.',
+          'Üçüncü adım, alternatiftir. “Hayır, ama şunu yapabilirim.” Ve bu, bir esnekliktir. Her zaman mümkün değildir; ama yardımcı olur.',
+          'Dördüncü adım, tutarlılıktır. Bir gün “hayır”, ertesi gün “evet” dememek. Ve bu, bir güvendir. Tutarlılık, sınırı güçlendirir.',
+          'Beşinci adım, suçluluktur. “Hayır” dedikten sonra suçluluk duymak. Ancak suçluluk, sınırı zayıflatır. Ve bu, bir farkındalıktır. Suçluluk, sizin değil, karşı tarafın hayal kırıklığıdır.',
+          'Hayır, bir “bencillik” değildir. Kendine ve önceliklerine saygı duymak. Ve bu, bir sorumluluktur.',
+          'Hayır, bir “reddetme” değildir. Kişiyi değil, talebi reddetmek. Ve bu, bir ayrımdır.',
+          'Hayır, bir “çatışma” değildir. Sınır koymak, çatışma yaratmaz; aksine, sağlıklı ilişki kurar. Ve bu, bir gerçektir.',
+          'Hayır, bir “erkeklik” meselesi değildir. “Erkek her şeye evet der” klişesi, tükenmişliğe yol açar. Ve bu, bir yanılsamadır.',
+          'Hayır, bir “cesaret”tir. Hayır demek, cesaret ister. Ve bu, bir güçtür.',
+          'Hayır, bir “zaman” kazandırır. Hayır dediğiniz şeyler, size zaman kazandırır. Ve bu, bir özgürlüktür.',
+          'Hayır, bir “ilişki” yatırımıdır. Sağlıklı sınırlar, ilişkiyi korur. Ve bu, bir bağdır.',
+          'Sonuçta hayır demek, sınırın dilidir. Netlik, saygı ve tutarlılık, temel unsurlardır. Ve hayır demeyi öğrenen erkek, hem kendini hem ilişkilerini korur.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Hayır deme',
+        columns: [
+          { key: 'adim', label: 'Adım' },
+          { key: 'ornek', label: 'Örnek' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { adim: 'Netlik', ornek: '“Yapamayacağım”', etki: 'Sınır' },
+          { adim: 'Saygı', ornek: '“Teşekkürler”', etki: 'Nezaket' },
+          { adim: 'Alternatif', ornek: '“Şunu yapabilirim”', etki: 'Esneklik' },
+          { adim: 'Tutarlılık', ornek: 'Aynı cevap', etki: 'Güven' },
+          { adim: 'Suçluluk', ornek: 'Kabul', etki: 'Sınır korunur' },
+        ],
+        note: 'Hayır demek sınırın dilidir; netlik, saygı ve tutarlılık ilişkiyi korur.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'Her evet bir hayırdır',
+        body: 'Bir şeye evet derken, başka bir şeye hayır dersiniz. Önceliklerinizi hatırlayın.',
+      },
+    ],
+  },
+]

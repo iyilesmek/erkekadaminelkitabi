@@ -1,0 +1,313 @@
+export const erilParts16 = [
+  {
+    id: 'kariyer-yonu',
+    title: 'Kariyer: Yön ve Anlam',
+    kicker: 'Amaç · Beceri · Katkı',
+    intro:
+      'Kariyer, sadece para kazanmak değil, bir yön ve anlam inşa etmektir. Ve yönsüz kariyer, tükenmişlikle biter.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Kariyer, bir erkeğin hayatının büyük bir bölümünü kaplar. Ancak kariyer, sadece para kazanmak veya statü elde etmek değildir. Kariyer, bir yön, bir anlam ve bir katkı inşa etmektir. Ve yönsüz kariyer, eninde sonunda tükenmişlikle biter.',
+          'Kariyerin ilk sorusu, “ne yapmak istiyorum?”dur. Bu soru, ilgi, yetenek ve değerlerle ilgilidir. Erkek, neyi sevdiğini, neyi iyi yaptığını ve neyi önemsediğini bilmelidir. Bu üçünün kesişimi, kariyer yönünü gösterir.',
+          'İkinci soru, “neden yapıyorum?”dur. Para, statü, güvenlik veya anlam. Her motivasyon geçerlidir; ama anlam, sürdürülebilirliği belirler. Sadece para için yapılan iş, zamanla tükenir. Anlam için yapılan iş, zorluklara dayanır.',
+          'Üçüncü soru, “nasıl yapıyorum?”dur. Beceri, disiplin ve sürekli öğrenme. Kariyer, bir maratondur; kısa vadeli bir sprint değil. Ve başarı, istikrarlı çabadan gelir.',
+          'Dördüncü soru, “kime katkı sunuyorum?”dur. Kariyer, sadece bireysel değil, toplumsal bir katkıdır. Bir ürün, bir hizmet, bir eser. Ve katkı, işe anlam katar.',
+          'Kariyer, bir “merdiven” değildir. Herkes aynı merdiveni tırmanmak zorunda değildir. Bazıları yönetici olur, bazıları uzman, bazıları girişimci, bazıları zanaatkâr. Ve her yol, değerlidir.',
+          'Kariyer, bir “kimlik” değildir. Erkek, işiyle özdeşleşmemelidir. İş kaybı, kimlik kaybı değildir. Erkek, işinin ötesinde bir insandır. Ve bu, sağlıklı bir mesafedir.',
+          'Kariyer, bir “rekabet” değildir. Başkalarıyla rekabet, motivasyon olabilir; ama takıntı olmamalıdır. Asıl rekabet, kendi potansiyelinizle olmalıdır. “Dünkü ben”den daha iyi olmak. Ve bu, sağlıklı bir rekabettir.',
+          'Kariyer, bir “fedakârlık” ister. Zaman, enerji, konfor. Ancak fedakârlık, hayatın diğer alanlarını yok saymamalıdır. Aile, sağlık, dostluk. Denge, sürdürülebilir kariyerin temelidir.',
+          'Kariyer, bir “başarısızlık” riski taşır. Projeler çöker, işler kaybedilir, hedefler tutmaz. Ancak başarısızlık, kariyerin sonu değildir. Ders almak, toparlanmak ve devam etmek. Ve bu, dayanıklılıktır.',
+          'Kariyer, bir “değişim” gerektirir. Teknoloji, piyasa ve ihtiyaçlar değişir. Erkek, esnek olmalı ve yeni beceriler öğrenmelidir. Katı bir kariyer planı, değişimle kırılır. Esnek bir yaklaşım, değişimle büyür.',
+          'Kariyer, bir “denge”dir. İş ve hayat arasında. Ancak denge, eşit zaman değildir. Denge, doğru zamanda doğru yere öncelik vermektir. Ve bu, kişisel bir karardır.',
+          'Kariyer, bir “son” değildir. Emeklilik, bir bitiş değil, yeni bir başlangıçtır. Deneyim, bilgelik ve katkı, emeklilikte de devam eder. Ve bu, hayat boyu bir yolculuktur.',
+          'Sonuçta kariyer, yön ve anlam inşa etmektir. Ne, neden, nasıl ve kime soruları, yönü belirler. Katkı, denge ve esneklik, sürdürülebilirliği sağlar. Ve anlamlı kariyer, anlamlı bir hayatın parçasıdır.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Kariyer soruları',
+        columns: [
+          { key: 'soru', label: 'Soru' },
+          { key: 'odak', label: 'Odak' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { soru: 'Ne?', odak: 'İlgi, yetenek', etki: 'Yön' },
+          { soru: 'Neden?', odak: 'Anlam', etki: 'Sürdürme' },
+          { soru: 'Nasıl?', odak: 'Beceri, disiplin', etki: 'Başarı' },
+          { soru: 'Kime?', odak: 'Katkı', etki: 'Anlam' },
+          { soru: 'Denge?', odak: 'İş, hayat', etki: 'Sürdürülebilirlik' },
+        ],
+        note: 'Kariyer yön ve anlam inşa etmektir; ne, neden, nasıl ve kime soruları yönü belirler.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'İş kimlik değil',
+        body: 'Erkek, işiyle özdeşleşmemelidir. İş kaybı kimlik kaybı değildir; erkek, işinin ötesinde bir insandır.',
+      },
+    ],
+  },
+
+  {
+    id: 'hirs-ve-denge',
+    title: 'Hırs: Yakıt mı, Yangın mı?',
+    kicker: 'Hırs · Denge · Tükenmişlik',
+    intro:
+      'Hırs, bir motor olabilir; ama kontrolsüz hırs, motoru yakar. Ve erkeği de.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Hırs, bir hedefe ulaşma arzusudur. Ancak hırs, iki yüzlüdür. Sağlıklı hırs, bir yakıttır; erkeği ileri taşır. Kontrolsüz hırs, bir yangındır; erkeği ve çevresini yakar. Aradaki fark, denge ve değerlerdir.',
+          'Sağlıklı hırs, bir “gelişim” arzusudur. Daha iyi olmak, daha çok öğrenmek, daha çok katkı sunmak. Bu hırs, erkeği besler. Ve başarı, bir yan ürün olarak gelir.',
+          'Kontrolsüz hırs, bir “eksiklik” arzusudur. Daha fazla para, daha fazla statü, daha fazla onay. Ancak bu arzu, hiç doymaz. Ne kadar kazanırsa kazansın, erkek kendini yetersiz hisseder. Ve bu, bir kısır döngüdür.',
+          'Hırs, bir “karşılaştırma” ile beslenir. Başkalarının başarıları, kendi başarısını gölgeler. Ancak karşılaştırma, mutsuzluğun kaynağıdır. Herkesin yolu farklıdır. Ve kendi yoluna odaklanmak, hırsı sağlıklı kılar.',
+          'Hırs, bir “bedel” ister. Zaman, sağlık, ilişkiler. Ancak bu bedel, fark edilmeden ödenir. Erkek, bir gün uyanır ve sağlığını, ailesini veya dostlarını kaybetmiştir. Ve bu, en pahalı bedeldir.',
+          'Hırs, bir “tükenmişlik” riski taşır. Sürekli çalışmak, dinlenmemek, sınır koymamak. Tükenmişlik, bir anda gelmez; yavaş yavaş birikir. Ve bir gün, erkek çöker. Bu, bir başarısızlık değil, bir uyarıdır.',
+          'Sağlıklı hırs, bir “denge” gerektirir. Çalışma ve dinlenme, hırs ve kabul, hedef ve süreç. Denge, hırsı sürdürülebilir kılar. Ve bu, uzun vadeli başarının temelidir.',
+          'Sağlıklı hırs, bir “değer” gerektirir. Hırs, neye hizmet ediyor? Aile, toplum, anlam. Değerler, hırsı yönlendirir. Ve değersiz hırs, yıkıcı olur.',
+          'Sağlıklı hırs, bir “kabul” gerektirir. Her hedefe ulaşılamaz. Bazı şeyler, kontrol dışıdır. Kabul, hırsı esnek kılar. Ve bu, hayal kırıklığını azaltır.',
+          'Hırs, bir “erkeklik” göstergesi değildir. “Hırslı erkek” klişesi, erkeği sürekli bir yarışa sokar. Oysa gerçek güç, hırsı yönetebilmektir. Ve bu, olgunluktur.',
+          'Hırs, bir “mutluluk” vaadi değildir. “Başarılı olursam mutlu olurum” inancı, bir yanılsamadır. Mutluluk, bir varış noktası değil, bir süreçtir. Ve hırs, bu sürecin bir parçası olabilir; ama tamamı değil.',
+          'Hırs, bir “paylaşım” gerektirir. Başarı, paylaşıldıkça anlam kazanır. Aile, dostlar, topluluk. Ve bu, hırsı anlamlı kılar.',
+          'Hırs, bir “son” değildir. Her hedef, yeni bir başlangıçtır. Ancak erkek, her hedefte kendini yeniden tanımlamamalıdır. Hırs, bir araçtır; amaç değil. Ve bu, sağlıklı bir bakıştır.',
+          'Sonuçta hırs, yakıt mı yangın mı sorusuyla başlar. Sağlıklı hırs gelişim, kontrolsüz hırs eksikliktir. Denge, değerler ve kabul, hırsı yönetir. Ve hırsını yöneten erkek, hem başarılı hem mutlu olabilir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Hırs türleri',
+        columns: [
+          { key: 'tur', label: 'Tür' },
+          { key: 'kaynak', label: 'Kaynak' },
+          { key: 'sonuc', label: 'Sonuç' },
+        ],
+        rows: [
+          { tur: 'Sağlıklı', kaynak: 'Gelişim', sonuc: 'Besleyici' },
+          { tur: 'Kontrolsüz', kaynak: 'Eksiklik', sonuc: 'Doyumsuz' },
+          { tur: 'Karşılaştırma', kaynak: 'Başkaları', sonuc: 'Mutsuzluk' },
+          { tur: 'Tükenmişlik', kaynak: 'Dengesizlik', sonuc: 'Çöküş' },
+          { tur: 'Denge', kaynak: 'Değerler', sonuc: 'Sürdürme' },
+        ],
+        note: 'Hırs yakıt da olabilir yangın da; denge, değerler ve kabul onu sürdürülebilir kılar.',
+      },
+      {
+        type: 'callout',
+        tone: 'warning',
+        title: 'Tükenmişlik uyarıdır',
+        body: 'Sürekli çalışmak ve dinlenmemek tükenmişliğe yol açar. Bu bir başarısızlık değil, bir uyarıdır; dinlenmeyi ciddiye alın.',
+      },
+    ],
+  },
+
+  {
+    id: 'para-iliskisi',
+    title: 'Para: Araç mı, Amaç mı?',
+    kicker: 'Para · Değer · Güvenlik',
+    intro:
+      'Para, bir araçtır; ama çoğu erkek için bir kimlik, bir güvenlik ve bir öz-değer hâline gelir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Para, bir değişim aracıdır. Ancak erkekler için para, çoğu zaman bir kimlik, bir güvenlik ve bir öz-değer hâline gelir. “Ne kadar kazanıyorsun?” sorusu, “ne kadar değerlisin?” sorusuna dönüşür. Ve bu, sağlıksız bir ilişkidir.',
+          'Para, bir “güvenlik” ihtiyacıdır. Kira, yemek, sağlık, eğitim. Para, temel ihtiyaçları karşılar. Ancak güvenlik ihtiyacı, sınırsız bir birikime dönüşebilir. Ve bu, kaygıyı besler.',
+          'Para, bir “statü” aracıdır. Araba, ev, marka, seyahat. Para, sosyal statüyü gösterir. Ancak statü, geçicidir. Ve statüye dayalı öz-değer, kırılgandır.',
+          'Para, bir “güç” aracıdır. Kontrol, etki, bağımsızlık. Para, güç verir. Ancak güç, sorumlulukla kullanılmazsa, tahakküme dönüşür. Ve bu, ilişkileri zedeler.',
+          'Para, bir “korku” kaynağıdır. Yetersizlik korkusu, kaybetme korkusu, gelecek korkusu. Bu korkular, parayla ilgili davranışları yönetir. Ve bu, sağlıksız kararlara yol açar.',
+          'Sağlıklı para ilişkisi, bir “denge”dir. Kazanmak, harcamak, biriktirmek ve paylaşmak. Her biri, bir işlev görür. Ancak biri aşırılaşırsa, denge bozulur. Cimrilik, savurganlık veya istifleme.',
+          'Sağlıklı para ilişkisi, bir “değer”dir. Para, neye hizmet ediyor? Aile, sağlık, eğitim, deneyim, katkı. Değerler, harcamayı yönlendirir. Ve bu, parayı anlamlı kılar.',
+          'Sağlıklı para ilişkisi, bir “şeffaflık”tır. Özellikle ilişkide, para konuşulmalıdır. Gizli borçlar, gizli harcamalar, gizli hesaplar. Bu, güveni yıkar. Ve bu, ilişkiyi zedeler.',
+          'Sağlıklı para ilişkisi, bir “plan”dır. Bütçe, birikim, yatırım, acil durum fonu. Plan, kaygıyı azaltır ve güven verir. Ve bu, finansal sağlığın temelidir.',
+          'Sağlıklı para ilişkisi, bir “cömertlik”tir. Paylaşmak, vermek, katkı sunmak. Cömertlik, parayı anlamlı kılar. Ancak cömertlik, savurganlık değildir. Denge, önemlidir.',
+          'Para, bir “erkeklik” ölçüsü değildir. “Ne kadar kazanırsan o kadar erkeksin” inancı, toksik bir mittir. Erkeklik, para miktarıyla değil, karakterle ölçülür. Ve bu, özgürleştirici bir gerçektir.',
+          'Para, bir “mutluluk” garantisi değildir. Belirli bir düzeyin ötesinde, para mutluluğu artırmaz. İlişkiler, sağlık, anlam ve deneyim, mutluluğun asıl kaynaklarıdır. Ve bu, bilimsel bir gerçektir.',
+          'Para, bir “araç”tır. Amaç değil. Para, hayatı kolaylaştırır; ama hayatın anlamını vermez. Ve bu ayrım, sağlıklı bir para ilişkisinin temelidir.',
+          'Sonuçta para, araç mı amaç mı sorusuyla başlar. Güvenlik, statü ve güç, paranın yüzleridir. Denge, değerler ve şeffaflık, sağlıklı ilişkiyi kurar. Ve para, hayatın aracıdır; amacı değil.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Para ilişkisi',
+        columns: [
+          { key: 'boyut', label: 'Boyut' },
+          { key: 'saglikli', label: 'Sağlıklı' },
+          { key: 'sagliksiz', label: 'Sağlıksız' },
+        ],
+        rows: [
+          { boyut: 'Güvenlik', saglikli: 'Temel ihtiyaç', sagliksiz: 'İstifleme' },
+          { boyut: 'Statü', saglikli: 'Ölçülü', sagliksiz: 'Kimlik' },
+          { boyut: 'Güç', saglikli: 'Sorumluluk', sagliksiz: 'Tahakküm' },
+          { boyut: 'Harcama', saglikli: 'Değere göre', sagliksiz: 'Savurganlık' },
+          { boyut: 'Paylaşım', saglikli: 'Cömertlik', sagliksiz: 'Cimrilik' },
+        ],
+        note: 'Para bir araçtır; güvenlik, statü ve güç dengelenmeli, değerler ve şeffaflık yön vermelidir.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Para erkeklik ölçüsü değil',
+        body: '“Ne kadar kazanırsan o kadar erkeksin” toksik bir mittir. Erkeklik para miktarıyla değil, karakterle ölçülür.',
+      },
+    ],
+  },
+
+  {
+    id: 'rekabet-saglikli',
+    title: 'Sağlıklı Rekabet: Kendinle Yarış',
+    kicker: 'Rekabet · Gelişim · Saygı',
+    intro:
+      'Rekabet, bir düşmanlık değil, bir gelişim aracıdır. Ancak doğru yönlendirilmelidir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Rekabet, iki veya daha fazla kişinin bir hedefe ulaşmak için yarışmasıdır. Ancak rekabet, çoğu zaman düşmanlıkla karıştırılır. Oysa sağlıklı rekabet, bir gelişim aracıdır. Ve doğru yönlendirildiğinde, hem bireyi hem toplumu ileri taşır.',
+          'Sağlıklı rekabetin ilk kuralı, saygıdır. Rakip, bir düşman değil, bir “birlikte gelişen” kişidir. Rakibin başarısını takdir etmek, onun eksikliğini aramaktan daha olgundur. Ve bu, karakterin göstergesidir.',
+          'İkinci kural, odaktır. Rekabet, kendi gelişimine odaklanmalıdır. “Rakibimi geçmek” yerine, “kendimi aşmak”. Bu, rekabeti sağlıklı kılar. Ve bu, sürdürülebilir bir motivasyondur.',
+          'Üçüncü kural, etiktir. Rekabet, kurallar içinde olmalıdır. Hile, manipülasyon, sabotage. Bunlar, rekabet değil, ahlaksızlıktır. Ve bu, hem bireyi hem toplumu zedeler.',
+          'Dördüncü kural, dengedit. Rekabet, hayatın tamamı olmamalıdır. Her ilişki, her ortam, her an bir yarış değildir. Bazı anlar, iş birliği, dinlenme ve keyif içindir. Ve bu, denge meselesidir.',
+          'Beşinci kural, kaybetmeyi öğrenmektir. Her yarış kazanılmaz. Kaybetmek, bir “başarısızlık” değil, bir “ders”tir. Kaybetmeyi olgunlukla karşılayan erkek, gerçek rekabetçidir. Ve bu, dayanıklılıktır.',
+          'Sağlıklı rekabet, bir “iş birliği”yle de uyumludur. Takım sporları, iş projeleri, ortak hedefler. Rekabet ve iş birliği, bir arada var olabilir. Ve bu, olgun bir yaklaşımdır.',
+          'Toksik rekabet, bir “kıyaslama”dır. Sürekli başkalarıyla kıyaslamak, mutsuzluk yaratır. Herkesin yolu, hızı ve hedefi farklıdır. Ve bu, kişisel bir gerçektir.',
+          'Toksik rekabet, bir “düşmanlık”tır. Rakibi düşman görmek, ilişkileri zehirler. İş yerinde, ailede, arkadaşlıkta. Ve bu, yalnızlığa yol açar.',
+          'Toksik rekabet, bir “tükenmişlik”tir. Sürekli yarış, sürekli tetikte olmak. Bu, bedeni ve zihni yorar. Ve bir gün, erkek çöker.',
+          'Sağlıklı rekabet, bir “motivasyon”dur. Bir hedef, bir ilham, bir model. Rakip, bir öğretmen olabilir. Ve bu, gelişimi hızlandırır.',
+          'Sağlıklı rekabet, bir “topluluk”tur. Birlikte gelişen, birbirini destekleyen bir grup. Rekabet, bu topluluğu güçlendirir. Ve bu, kolektif bir gelişimdir.',
+          'Rekabet, bir “erkeklik” göstergesi değildir. “Herkesi yenmek” erkeklik değil, güvensizliktir. Gerçek güç, rekabeti sağlıklı yönetmektir. Ve bu, olgunluktur.',
+          'Sonuçta sağlıklı rekabet, kendinle yarışmaktır. Saygı, odak, etik ve denge, temel kurallardır. Kaybetmeyi öğrenmek, iş birliğiyle uyum, olgunluğun göstergesidir. Ve sağlıklı rekabet, gelişimin motorudur.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Rekabet türleri',
+        columns: [
+          { key: 'tur', label: 'Tür' },
+          { key: 'odak', label: 'Odak' },
+          { key: 'sonuc', label: 'Sonuç' },
+        ],
+        rows: [
+          { tur: 'Sağlıklı', odak: 'Kendini aşmak', sonuc: 'Gelişim' },
+          { tur: 'Toksik', odak: 'Rakibi yenmek', sonuc: 'Düşmanlık' },
+          { tur: 'Kıyaslama', odak: 'Başkaları', sonuc: 'Mutsuzluk' },
+          { tur: 'İş birliği', odak: 'Ortak hedef', sonuc: 'Topluluk' },
+          { tur: 'Kaybetme', odak: 'Ders', sonuc: 'Dayanıklılık' },
+        ],
+        note: 'Sağlıklı rekabet kendini aşmaktır; saygı, etik ve denge onu gelişim aracına dönüştürür.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Herkesi yenmek erkeklik değil',
+        body: '“Herkesi yenmek” erkeklik değil, güvensizliktir. Gerçek güç, rekabeti sağlıklı yönetmektir.',
+      },
+    ],
+  },
+
+  {
+    id: 'basari-baskisi',
+    title: 'Başarı Baskısı: Görünmez Kefen',
+    kicker: 'Baskı · Beklenti · Öz-değer',
+    intro:
+      'Erkekler, “başarılı olmazsan değersizsin” mesajıyla büyür. Ve bu baskı, bir kefene dönüşebilir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Başarı baskısı, bir erkeğin “yeterince başarılı olma” zorunluluğudur. Para, kariyer, statü, ev, araba. Bu baskı, çocuklukta başlar ve hayat boyu devam eder. Ve bu, bir kefene dönüşebilir.',
+          'Başarı baskısının kökeni, toplumsal beklentilerdir. “Erkek adam evini geçindirir”, “erkek adam güçlü olur”, “erkek adam kazanır”. Bu mesajlar, erkeğin değerini başarıya bağlar. Ve bu, sağlıksız bir denklemdir.',
+          'Başarı baskısı, bir “kaygı” yaratır. Sürekli yetersizlik hissi, sürekli kanıtlama çabası. Erkek, ne kadar başarılı olursa olsun, kendini yeterli hissetmez. Ve bu, bir tükenmişlik döngüsüdür.',
+          'Başarı baskısı, bir “kimlik” sorunudur. Erkek, başarısıyla özdeşleşir. Başarısız olduğunda, kimliği çöker. Oysa erkek, başarısının ötesinde bir insandır. Ve bu, sağlıklı bir mesafedir.',
+          'Başarı baskısı, bir “ilişki” sorunudur. Erkek, sürekli çalışır, ailesine ve dostlarına zaman ayıramaz. Ve ilişkiler, ihmal edilir. Bir gün, başarı gelir; ama ilişkiler gitmiştir.',
+          'Başarı baskısı, bir “sağlık” sorunudur. Stres, uykusuzluk, alkol, sigara. Erkek, başarı uğruna sağlığını harcar. Ve bu, en pahalı bedeldir.',
+          'Başarı baskısı, bir “erkeklik” mitidir. “Başarılı erkek” klişesi, gerçek erkekliği gizler. Erkeklik, başarıdan çok, karakter, sorumluluk ve ilişkiyle ilgilidir. Ve bu, özgürleştirici bir gerçektir.',
+          'Başarı baskısıyla baş etmenin ilk adımı, farkındalıktır. “Bu baskı nereden geliyor?” sorusu. Aile, toplum, medya. Kaynağı görmek, baskıyı azaltır. Ve bu, ilk adımdır.',
+          'İkinci adım, yeniden tanımlamadır. “Başarı benim için ne?” Para mı, anlam mı, katkı mı, denge mi? Kendi tanımınızı yapmak, toplumsal tanımı sorgular. Ve bu, özgürleştirir.',
+          'Üçüncü adım, küçük hedeflerdir. Büyük başarı beklentisi, felç eder. Küçük, ulaşılabilir hedefler, ilerleme sağlar. Ve bu, motivasyonu artırır.',
+          'Dördüncü adım, kabuldür. Herkes her şeyi başaramaz. Bazı şeyler, kontrol dışıdır. Kabul, baskıyı azaltır. Ve bu, olgunluktur.',
+          'Beşinci adım, destektir. Bir dost, bir terapist, bir grup. Baskıyı paylaşmak, yükü hafifletir. Ve bu, yalnız olmadığınızı gösterir.',
+          'Başarı, bir “varış” değildir. Bir süreç, bir yolculuk. Ve bu yolculukta, denge ve anlam, başarının kendisinden daha değerlidir. Ve bu, sağlıklı bir bakıştır.',
+          'Sonuçta başarı baskısı, görünmez bir kefendir. Toplumsal beklentiler, kaygı ve kimlik sorunu, bu baskıyı besler. Farkındalık, yeniden tanımlama ve destek, baskıyı azaltır. Ve başarı, hayatın tamamı değildir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Başarı baskısı',
+        columns: [
+          { key: 'alan', label: 'Alan' },
+          { key: 'etki', label: 'Etki' },
+          { key: 'cozum', label: 'Çözüm' },
+        ],
+        rows: [
+          { alan: 'Kaygı', etki: 'Yetersizlik', cozum: 'Farkındalık' },
+          { alan: 'Kimlik', etki: 'Özdeşleşme', cozum: 'Mesafe' },
+          { alan: 'İlişki', etki: 'İhmal', cozum: 'Denge' },
+          { alan: 'Sağlık', etki: 'Tükenme', cozum: 'Bakım' },
+          { alan: 'Tanım', etki: 'Toplumsal', cozum: 'Kendi tanımı' },
+        ],
+        note: 'Başarı baskısı görünmez bir kefendir; farkındalık, yeniden tanımlama ve destek onu azaltır.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Başarı hayatın tamamı değil',
+        body: 'Başarı, hayatın bir parçasıdır; tamamı değil. İlişkiler, sağlık ve anlam, başarıdan daha değerlidir.',
+      },
+    ],
+  },
+
+  {
+    id: 'is-yasam-dengesi',
+    title: 'İş-Yaşam Dengesi: Var Olmayan Mükemmellik',
+    kicker: 'Denge · Öncelik · Sınır',
+    intro:
+      'İş-yaşam dengesi, eşit zaman değildir. Doğru zamanda doğru yere öncelik vermektir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'İş-yaşam dengesi, çoğu zaman “her şeye eşit zaman ayırmak” olarak anlaşılır. Oysa bu, bir yanılsamadır. Denge, eşit zaman değil, doğru zamanda doğru yere öncelik vermektir. Ve bu, kişisel bir karardır.',
+          'Denge, bir “mevsim” meselesidir. Bazı dönemlerde iş, bazı dönemlerde aile veya sağlık öne çıkar. Yeni bir proje, yeni bir bebek, bir hastalık. Denge, bu mevsimlere uyum sağlamaktır. Ve bu, esneklik gerektirir.',
+          'Denge, bir “sınır” meselesidir. İş, hayatın her alanına yayılmamalıdır. Akşam yemeğinde telefon, tatilde e-posta, hafta sonu toplantı. Sınır koymak, işi bırakmak değil, hayatı korumaktır. Ve bu, bir disiplindir.',
+          'Denge, bir “öncelik” meselesidir. Her şey aynı anda önemli değildir. Erkek, neyin gerçekten önemli olduğunu belirlemelidir. Aile, sağlık, dostluk, anlam. Ve bu öncelikler, takvimi yönlendirmelidir.',
+          'Denge, bir “suçluluk” meselesidir. Erkek, işteyken aileyi, aileyken işi düşünür ve suçluluk duyar. Bu suçluluk, dengeyi zorlaştırır. Oysa suçluluk, bir seçim yapmanın doğal sonucudur. Ve her seçim, bir vazgeçiştir.',
+          'Denge, bir “verimlilik” meselesidir. Daha az saatte daha çok iş yapmak, dengeyi kolaylaştırır. Odaklanma, önceliklendirme ve mola. Ve bu, iş kalitesini de artırır.',
+          'Denge, bir “destek” meselesidir. Ev işleri, çocuk bakımı, sorumluluklar. Bu yük, tek kişiye ait değildir. Partner, aile ve topluluk, bu yükü paylaşmalıdır. Ve bu, ortak bir sorumluluktur.',
+          'Denge, bir “teknoloji” meselesidir. Sürekli bağlantıda olmak, işi hayatın her alanına taşır. Bildirimleri kapatmak, belirli saatlerde çevrimdışı olmak. Ve bu, modern bir gerekliliktir.',
+          'Denge, bir “kendine bakım” meselesidir. Uyku, egzersiz, dinlenme, hobi. Erkek, kendine zaman ayırmazsa, tükenir. Ve tükenmiş erkek, ne işe ne aileye faydalı olur.',
+          'Denge, bir “ilişki” meselesidir. Partnerle kaliteli zaman, çocuklarla oyun, dostlarla sohbet. Bu anlar, işten çok daha değerlidir. Ve bu anlar, geri getirilemez.',
+          'Denge, bir “değer” meselesidir. Erkek, neyi önemsediğini bilirse, dengeyi de kurar. Para mı, anlam mı, ilişki mi, sağlık mı? Değerler, dengeyi yönlendirir. Ve bu, kişisel bir pusuladır.',
+          'Denge, bir “mükemmellik” değildir. Bazı günler iş, bazı günler aile ağır basar. Bazı dönemler denge bozulur. Önemli olan, fark etmek ve yeniden ayarlamaktır. Ve bu, sürekli bir ayar işidir.',
+          'Denge, bir “kabul” meselesidir. Her şeyi yapamazsınız. Bazı fırsatlar kaçar, bazı görevler ertelenir. Kabul, dengeyi kolaylaştırır. Ve bu, olgunluktur.',
+          'Sonuçta iş-yaşam dengesi, var olmayan bir mükemmellik değil, bir öncelik ve sınır meselesidir. Mevsimler, değerler ve kendine bakım, dengeyi yönlendirir. Ve denge, bir varış değil, bir sürekli ayardır.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Denge unsurları',
+        columns: [
+          { key: 'unsur', label: 'Unsur' },
+          { key: 'uygulama', label: 'Uygulama' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { unsur: 'Öncelik', uygulama: 'Değerler', etki: 'Yön' },
+          { unsur: 'Sınır', uygulama: 'Telefon kapalı', etki: 'Koruma' },
+          { unsur: 'Destek', uygulama: 'Yük paylaşımı', etki: 'Rahatlama' },
+          { unsur: 'Bakım', uygulama: 'Uyku, hobi', etki: 'Enerji' },
+          { unsur: 'Esneklik', uygulama: 'Mevsim', etki: 'Uyum' },
+        ],
+        note: 'İş-yaşam dengesi eşit zaman değil, doğru zamanda doğru yere öncelik vermektir.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'Küçük sınırlar',
+        body: 'Büyük bir tatil yerine küçük sınırlar koyun: akşam yemeğinde telefon kapalı, hafta sonu bir toplantı iptali. Küçük sınırlar, büyük fark yaratır.',
+      },
+    ],
+  },
+]

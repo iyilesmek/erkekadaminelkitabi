@@ -1,0 +1,313 @@
+export const erilParts8 = [
+  {
+    id: 'toksik-belirtiler',
+    title: 'Toksik Maskülanitenin 12 İşareti',
+    kicker: 'Kalıp · Baskı · Farkındalık',
+    intro:
+      'Toksik maskülanite erkeklik değil, erkekliğe giydirilmiş dar ve kırılgan bir kalıptır.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Toksik maskülanite, erkekliğin kendisi değil, erkekliğe dar bir kalıp giydiren kurallar bütünüdür. “Ağlama, korkma, her zaman güçlü görün” gibi mesajlar, erkeği bir role hapseder. Bu rol, gerçek bir erkeklik değil; kırılgan bir maskedir. Ve bu maske, taşıyanı da çevresini de yorar. Toksik olan erkeklik değil, onu tek kalıba sıkıştıran zihniyettir.',
+          'İlk işaret, duyguların yasaklanmasıdır. Erkek, üzüntüsünü, korkusunu ve utanç duygusunu göstermeyi zayıflık sayar. Bunları bastırdıkça, içinde bir basınç birikir. Sonunda bu basınç ya öfke olarak patlar ya da bedende hastalık olarak dışa vurur. Sessizlik, her zaman güç değildir; bazen sadece birikmiş bir çığlıktır. Bu çığlık, duyulmadıkça büyür.',
+          'İkinci işaret, saldırganlığın güç kanıtı sayılmasıdır. Sesini yükselten, tehdit eden, kavgaya hazır duran erkek “sert” kabul edilir. Oysa bu, güç değil; kontrol edilemeyen bir korkudur. Gerçek güç, kendini tutabilmek ve doğru zamanda konuşabilmektir. Zorbalık, güçsüzlüğün en gürültülü biçimidir ve her zaman bir boşluğu örter. Sertlik, boşluğun üstünü örten ince bir battaniyedir.',
+          'Üçüncü işaret, “kadın gibi” olma korkusudur. Erkek, duygusal olduğunda, nazik davrandığında veya estetiğe önem verdiğinde alay edilir. Bu korku, erkeği sürekli bir performans içinde tutar. Kendi insanlığını gizlemek zorunda kalan erkek, zamanla kendine yabancılaşır. Maskülanite, kadınlıktan değil, insanlıktan korkmamalıdır; çünkü korku, kalıbı besler. Kalıp büyüdükçe, insan küçülür.',
+          'Dördüncü işaret, cinsel başarının puan tablosuna dönüşmesidir. Kadınlar, fethedilecek hedefler gibi görülür; sayı arttıkça erkek “daha erkek” sayılır. Bu bakış, hem kadını nesneleştirir hem erkeği yalnızlaştırır. Çünkü yakınlık, sayıyla değil, güvenle kurulur. Puan tablosu, sonunda herkesi kaybettirir; geriye sadece boş bir gurur kalır. O gurur, kimseyi ısıtmaz.',
+          'Beşinci işaret, değerin yalnızca para ve statüyle ölçülmesidir. Erkek, ne kadar kazanıyorsa o kadar değerli sanılır; işini kaybettiğinde kimliği de çöker. Bu denklem, erkeği sürekli bir yarışa sokar. Oysa değer, cüzdanın kalınlığıyla ölçülmez. Para araçtır; kimlik değildir. Parayı kimlik yapan erkek, her ekonomik dalgalanmada kendini yok olmuş hisseder.',
+          'Altıncı işaret, özür dilemenin yasaklanmasıdır. “Erkek özür dilemez” cümlesi, egoyu korur ama ilişkiyi yıkar. Hata yaptığında bunu kabul edemeyen erkek, ya inkâr eder ya suçu karşı tarafa atar. Bu, güç değil; kırılgan bir onur anlayışıdır. Özür, küçülmek değil, olgunlaşmaktır. Özür dileyebilen erkek, ilişkide güvenin kapısını açık tutar.',
+          'Yedinci işaret, ilişkide kontrolün sevgiyle karıştırılmasıdır. Kıskançlık “seviyor” diye, hesap sorma “ilgileniyor” diye açıklanır. Oysa kontrol, sevginin değil, güvensizliğin çocuğudur. Kontrol edilen kişi zamanla küçülür, kontrol eden ise asla tatmin olmaz. Sevgi, alan açar; korku, alan daraltır. Kontrolü sevgi sanan erkek, sevdiğini sandığı kişiyi yavaşça kaybeder.',
+          'Sekizinci işaret, yardım istemenin yenilgi sayılmasıdır. Erkek, yolunu kaybettiğinde bile “ben hallederim” der; terapi, danışmanlık veya dost desteği uzak durur. Oysa yardım istemek, zayıflık değil; problemi ciddiye almaktır. Tek başına her şeyi çözmeye çalışan erkek, çoğu zaman hiçbir şeyi çözemez. Yardım istemek, gücün bittiği yer değil; bilgeliğin başladığı yerdir.',
+          'Dokuzuncu işaret, riskin kimlik hâline gelmesidir. Hızlı araba kullanmak, aşırı içmek, kavgaya girmek “cesaret” diye anlatılır. Oysa bu davranışlar, çoğu zaman ölüm korkusunu bastırma çabasıdır. Gerçek cesaret, hayatı korumak ve sorumluluk almaktır. Tehlikeyi aramak değil, gerektiğinde göğüslemektir. Ölümle flört eden erkek, çoğu zaman yaşamaktan korkan erkektir.',
+          'Onuncu işaret, herkesin rakip görülmesidir. Arkadaş, kardeş, meslektaş; herkes bir yarışın parçası sanılır. Bu bakış, iş birliğini öldürür ve erkeği yalnız bırakır. Hayat bir sıfır toplamlı oyun değildir. Başkasının kazanması, sizin kaybetmeniz anlamına gelmez. Rakip görmek, güveni imkânsız kılar; güven olmadan da gerçek dostluk kurulamaz.',
+          'On birinci işaret, babalığın yalnızca “geçindirme” görevine indirgenmesidir. Baba, evin maddi yükünü taşır ama duygusal olarak uzak kalır. Çocuk, babasını bir figür olarak hatırlar; bir insan olarak tanımaz. Oysa babalık, para kadar varlık ister. Çocuğun ihtiyacı, cüzdan değil; omuzdur. Uzak baba, çocuğuna hem sevgiyi hem de sağlıklı erkekliği öğretmekte zorlanır.',
+          'On ikinci işaret, yakın dostluğun olmamasıdır. Erkek, arkadaşlarıyla yüzeysel sohbet eder ama kimseye gerçek derdini açmaz. Bu yalnızlık, zamanla sessiz bir depresyona dönüşür. İnsan, başka insanlarla bağ kurmak zorunda olan bir varlıktır. Yalnız kurt imgesi, çoğu zaman yalnız kalmış bir erkeğin hikâyesidir. Güçlü görünmek uğruna dostsuz kalmak, en pahalı takastır.',
+          'Bu işaretlerin hiçbiri doğuştan gelmez; öğrenilir ve değiştirilebilir. Farkındalık ilk adımdır: hangi kalıbı taşıdığınızı görmek. Sonra küçük denemeler gelir: duyguyu söylemek, özür dilemek, yardım istemek. Erkeklik, bu kalıplardan kurtuldukça daha geniş, daha insani ve daha güçlü hâle gelir. Değişim, maskeyi çıkarmakla değil, altındaki yüzü tanımakla başlar.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'İşaretler ve altındaki korku',
+        columns: [
+          { key: 'a', label: 'İşaret' },
+          { key: 'b', label: 'Görünür davranış' },
+          { key: 'c', label: 'Altındaki korku' },
+        ],
+        rows: [
+          { a: 'Duygu yasağı', b: 'Ağlamaz, susar.', c: 'Zayıf görünmek' },
+          { a: 'Saldırganlık', b: 'Ses yükseltir, tehdit eder.', c: 'Kontrolü kaybetmek' },
+          { a: 'Kontrol', b: 'Hesap sorar, kısıtlar.', c: 'Terk edilmek' },
+          { a: 'Statü takıntısı', b: 'Para ve unvanla övünür.', c: 'Değersizlik' },
+          { a: 'Yalnızlık', b: 'Derin dostluk kurmaz.', c: 'Kırılganlık' },
+        ],
+        note: 'Her toksik davranışın altında, kabul edilmemiş bir korku yatar.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Kalıbı fark et',
+        body: 'Bu işaretlerden birini kendinizde gördüğünüzde savunmaya geçmeyin. Merakla sorun: Bu davranış beni neyden koruyor? Cevap, değişimin başlangıcıdır.',
+      },
+    ],
+  },
+
+  {
+    id: 'zorbalik',
+    title: 'Zorbalık: Güçsüzlüğün Maskesi',
+    kicker: 'Güç · Korku · Sorumluluk',
+    intro:
+      'Zorbalık güçlü olanın değil, gücünü kaybetmekten korkanın başvurduğu bir maskedir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Zorbalık, güç farkını kullanarak birini korkutma, küçük düşürme veya dışlama davranışıdır. Yumruk kadar sessiz biçimleri de vardır: alay, dedikodu, görmezden gelme, dijital linç. Zorbalık, güçlü olanın değil, gücünü kaybetmekten korkanın aracıdır. Ve çoğu zaman bir erkeğin kendi kırılganlığını örtme biçimidir. Görünen sertlik, içerideki çaresizliğin perdesidir.',
+          'Zorbanın içinde genellikle derin bir değersizlik duygusu vardır. Başkasını küçülterek kendini büyütmeye çalışır; çünkü kendi değerini içeriden üretemez. Her aşağılama, geçici bir rahatlama sağlar; ama boşluk geri döner. Bu yüzden zorbalık tekrarlanır ve dozaj artar. Zorba, aslında kendi yarasını başkasına kesmektedir. Kesik, kendi yarasını iyileştirmez; sadece yeni yaralar açar.',
+          'Zorbalık çoğu zaman evde öğrenilir. Şiddet gören, sürekli eleştirilen veya sevgisi koşula bağlanan çocuk, güç kullanmayı normalleştirir. Okulda zorbalık yapan çocuk, genellikle evde zorbalığa maruz kalan çocuktur. Bu bir mazeret değil, bir nedendir. Nedenleri görmek, döngüyü kırmak için gereklidir. Ama neden, sorumluluğu ortadan kaldırmaz; sadece yol haritası sunar.',
+          'İş yerinde zorbalık daha ince görünür: sürekli eleştiri, bilgi saklama, toplantıda küçümseme, iş yükünü artırma. Çoğu zaman “yönetim tarzı” diye paketlenir. Oysa sonuç aynıdır: hedef alınan kişi tükenir, ekip güvenini kaybeder. Zorba yönetici, kısa vadede sonuç alır; uzun vadede yetenek kaybeder. Korkuyla yönetilen ekip, düşünmeyi bırakır ve sadece itaat eder.',
+          'Dijital zorbalık, ekranın arkasından yapıldığı için daha kolay ve daha acımasız olabilir. Yorumlar, capsler, gruplar; hepsi kalıcı iz bırakır. Mağdur, evine gittiğinde bile kurtulamaz; çünkü saldırı cebinde taşınır. Ekran, cesareti artırır ama sorumluluğu azaltır. Bu yüzden dijital zorbalık, yetişkinler arasında da yaygındır. Klavye başındaki erkek, yüz yüze söyleyemeyeceği şeyi yazar.',
+          'Zorbalığın en büyük destekçisi, sessiz seyircidir. Gülmeyen ama müdahale etmeyen, “bana ne” diyen kalabalık. Zorba, bu sessizliği onay olarak okur. Oysa tek bir itiraz, dengeyi değiştirebilir. “Bu komik değil” demek, mağdur için büyük bir kalkan olabilir. Sessizlik, taraf tutmaktır. Ve taraf tutmak, çoğu zaman zorbanın lehine sonuçlanır.',
+          'Zorba, göründüğü kadar sağlam değildir. Kendisine yönelen en küçük eleştiride çöker, en küçük reddedilmede saldırır. Çünkü kimliği, başkaları üzerinde kurduğu tahakkümle ayakta durur. Bu yüzden zorbayla baş etmenin yolu, onunla güç yarışına girmek değildir. Sınır koymak ve destek almak, daha etkili bir yoldur. Zorbanın oyununa girmeyen kişi, oyunu bozar.',
+          'Zorbalığa maruz kalan kişide izler yıllarca kalır. Özgüven düşer, kaygı artar, bedensel belirtiler görülür. Mağdur, kendini suçlamaya başlar: “Ben mi yanlış yaptım?” Oysa zorbalık, mağdurun değil, zorbanın sorumluluğudur. Bu gerçeği hatırlamak, iyileşmenin ilk adımıdır. Destek almak, mağdurun gücünü geri kazanmasının en sağlam yoludur. Yalnız iyileşmek zorunda değildir.',
+          'Erkekler arasında zorbalık, çoğu zaman hiyerarşi kurma aracıdır. “En sert, en baskın, en alaycı” olan lider kabul edilir. Bu kültür, genç erkeklere gücün saldırganlıkla kazanıldığını öğretir. Oysa gerçek saygı, korkudan değil, güvenilirlikten doğar. Korkuyla kurulan hiyerarşi, en ufak sarsıntıda çöker. Saygıyla kurulan hiyerarşi ise zor zamanlarda ayakta kalır.',
+          'Zorbalığa tanık olan erkekler çoğu zaman susar; çünkü kendilerinin de hedef olmasından korkar. Bu korku anlaşılabilir, ama bedeli ağırdır. Sessiz kalan her tanık, zorbanın alanını genişletir. Müdahale her zaman kahramanlık gerektirmez; bazen bir mesaj, bir bildirim, bir destek yeterlidir. Küçük bir cesaret, büyük bir fark yaratır. Ve o cesaret, başka birinin de cesaretini uyandırır.',
+          'Döngüyü kırmak, zorbayı cezalandırmaktan çok, davranışın bedelini görünür kılmaktan geçer. Okulda net kurallar, iş yerinde şikâyet mekanizmaları, ailede tutarlı sınırlar. Ama en önemlisi, erkeklere gücün başka bir tanımını öğretmektir. Güç, kırmak değil; korumaktır. Bu tanım yerleştiğinde zorbalık, cazibesini yitirir ve yerini saygıya bırakır. Kültür, küçük kararlarla değişir.',
+          'Zorbalığa müdahale ederken güvenlik önce gelir. Doğrudan yüzleşmek her zaman doğru değildir; özellikle fiziksel risk varsa. Mağduru yalnız bırakmamak, yetkiliye bildirmek, kanıt toplamak daha etkili olabilir. Müdahale, zorbayı yenmek değil; mağduru korumaktır. Bu ayrım, doğru stratejiyi belirler. Yanlış müdahale, mağduru daha da riske atabilir. Planlı ve sakin bir müdahale, en güvenlisidir.',
+          'Liderlik, zorbalığın en güçlü panzehiridir. Zorbayı ödüllendirmeyen, sessizliği onaylamayan ve mağduru destekleyen bir lider, kültürü değiştirir. Bir ekipte zorbalık varsa, sorun çoğu zaman liderin tavrındadır. Kültür, konuşulanlardan değil, hoş görülenlerden oluşur. Lider, sertliği değil; adaleti ödüllendirdiğinde zorba alanını kaybeder ve ekip nefes alır. Adalet, en verimli yönetim biçimidir.',
+          'Zorbalık, güçsüzlüğün maskesidir. Maskeyi düşürmenin yolu, zorbayı daha da güçlendirmek değil; ona sağlıklı bir güç tanımı göstermektir. Erkek, gücünü başkasını ezmek için değil, korumak için kullanmayı öğrendiğinde zorbalığa ihtiyaç duymaz. Gerçek erkeklik, kimseyi küçültmeden ayakta durabilmektir. Ve bu, en zor ama en kalıcı güç biçimidir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Zorbalığın biçimleri',
+        columns: [
+          { key: 'a', label: 'Tür' },
+          { key: 'b', label: 'Örnek' },
+          { key: 'c', label: 'Etki' },
+        ],
+        rows: [
+          { a: 'Fiziksel', b: 'İtme, tehdit, vurma.', c: 'Bedensel korku' },
+          { a: 'Sözlü', b: 'Alay, aşağılama, lakap.', c: 'Özgüven erimesi' },
+          { a: 'Sosyal', b: 'Dışlama, dedikodu.', c: 'Yalnızlaşma' },
+          { a: 'Dijital', b: 'Linç, utanç görselleri.', c: 'Kalıcı iz' },
+          { a: 'İş yeri', b: 'Bilgi saklama, aşırı yük.', c: 'Tükenmişlik' },
+        ],
+        note: 'Zorbalık, güç göstergesi değil; gücün yokluğunun göstergesidir.',
+      },
+      {
+        type: 'callout',
+        tone: 'warning',
+        title: 'Sessizlik onaydır',
+        body: 'Zorbalığa tanık olduğunuzda susmak, güvenliği korumaz; zorbanın alanını büyütür. Küçük bir itiraz veya bildirim, mağdur için hayati olabilir.',
+      },
+    ],
+  },
+
+  {
+    id: 'tahakkum',
+    title: 'Tahakküm: İlişkide Kontrol',
+    kicker: 'Güven · Sınır · Özgürlük',
+    intro:
+      'Kontrol, ilgi kılığında başlar; güvenin yerini aldığında ilişkiyi esarete çevirir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'İlişkide kontrol, çoğu zaman “ilgi” kılığında başlar. “Neredesin, kiminle konuşuyorsun, neden geç kaldın?” soruları ilk anda sevgi gibi görünebilir. Oysa sevgi, bilgi ister; kontrol, hesap ister. Aradaki fark, cevabın nasıl kullanıldığında saklıdır. Sevgi cevabı anlamak için, kontrol cevabı yargılamak için ister. Aynı soru, iki farklı niyetle sorulabilir.',
+          'Tahakkümün ilk işaretleri küçük görünür: telefon kontrolü, sosyal medya şifresi isteme, arkadaşlarla görüşmeyi kısıtlama. Zamanla bu küçük adımlar bir ağa dönüşür. Kişi, kendini sürekli açıklamak zorunda hisseder. Özgürlük, fark edilmeden daralır. Kontrol, tek seferde değil; yavaş yavaş kurulur. Ve her küçük taviz, bir sonraki talebi daha makul gösterir.',
+          'Ekonomik kontrol, en sessiz tahakküm biçimidir. Paranın kimde olduğu, kimin harcama yapabileceği, kimin çalışmasına izin verildiği; bunlar güç ilişkisini belirler. “Ben kazanıyorum, ben karar veririm” cümlesi, ortaklığı bitirir. Ekonomik bağımlılık, kişiyi çıkmaza sokar. Sağlıklı ilişkide para, silah değil; araçtır. Ortak karar, parayı da ilişkiyi de güçlendirir.',
+          'Kıskançlık, sahiplik duygusuyla karıştırıldığında tehlikeli hâle gelir. “Sen benimsin” cümlesi romantik görünür; oysa bir insanın sahip olunamayacağını inkâr eder. Kıskançlık, sevginin kanıtı değil; güvensizliğin göstergesidir. Sağlıklı ilişkide kıskançlık konuşulur, kontrol aracına dönüşmez. Duyguyu paylaşmak ile davranışı kısıtlamak arasındaki çizgi kritik önemdedir. Bu çizgiyi konuşmak, ilişkiyi korur.',
+          'Tahakküm, çoğu zaman “seni koruyorum” söylemiyle meşrulaştırılır. “Ben olmadan yapamazsın, dışarısı tehlikeli” gibi cümleler, kişiyi küçültür. Koruma, kişinin gücünü artırır; kontrol, gücünü elinden alır. Gerçek koruma, kişiyi kendi ayakları üzerinde durmaya teşvik eder. Sahte koruma ise bağımlılık üretir. Bağımlılık, sevgi gibi görünse de aslında bir esarettir.',
+          'Kontrol, zamanla tırmanır. İlk başta sorular, sonra yasaklar, sonra tehditler gelir. Her geri adım, bir sonraki adımı kolaylaştırır. Mağdur, “idare ederim” dedikçe sınır daha da daralır. Şiddet, çoğu zaman bu tırmanışın son halkasıdır. Erken fark edilen kontrol, şiddetin önlenmesidir. Küçük işaretleri görmezden gelmek, büyük zararların kapısını aralar.',
+          'Kontrol eden erkek, çoğu zaman terk edilme korkusu taşır. Belirsizliğe dayanamadığı için her şeyi bilmek, her şeyi yönetmek ister. Oysa kontrol, korkuyu geçici olarak bastırır; asla çözmez. Ne kadar kontrol ederse, o kadar güvensizleşir. Kısır döngü budur: kontrol arttıkça kaygı artar, kaygı arttıkça kontrol artar. Korkuyla beslenen kontrol, hiçbir zaman doymaz.',
+          'Kontrol edilen kişi, zamanla kendini kaybeder. Ne giyeceğine, kiminle görüşeceğine, ne hissedebileceğine başkası karar verir. Özgüven erir, karar verme yeteneği zayıflar. Kişi, “ben zaten yapamam” demeye başlar. Bu, kontrolün en acı sonucudur: insanı kendine yabancılaştırması. Kendi hayatının yönetmeni olamayan kişi, zamanla sadece bir figüran olur.',
+          'Kontrol asla doyuma ulaşmaz. Bugün telefon, yarın sosyal medya, öbür gün iş arkadaşları. Kontrol edilecek yeni bir alan her zaman bulunur. Çünkü sorun dışarıda değil, içeridedir. Güven gelmediği sürece hiçbir kanıt yeterli olmaz. Kontrol, güvenin yerine geçen sahte bir ilaçtır. Etkisi kısa sürer ve dozu sürekli artırmak gerekir.',
+          'Sağlıklı alternatif, kontrol değil; güven ve sınırdır. Güven, kanıt istemez; tutarlılık ister. Sınır ise “ben bunu kabul etmem” demektir, “sen bunu yapamazsın” değil. İlişkide iki yetişkin, birbirinin özgürlüğüne saygı duyarak bağ kurar. Bağ, zincirle değil, seçimle güçlenir. Her gün yeniden seçilen bağ, zorla tutulan bağdan çok daha sağlamdır.',
+          'Kendinizde kontrol eğilimi olup olmadığını anlamak için şu soruyu sorun: “Hayır dediğinde ne hissediyorum?” Öfke, panik veya cezalandırma isteği geliyorsa, kontrol devrededir. Sağlıklı tepki, hayal kırıklığı olsa bile saygıyı korumaktır. Farkındalık, değişimin kapısıdır. Bu soruyu düzenli sormak, kontrolün otomatikleşen sesini görünür kılar. Ses görünür olunca, seçim senin olur.',
+          'Kontrol davranışı, tek başına çözülmesi zor bir örüntüdür. Terapi, öfke yönetimi ve güven çalışmaları yardımcı olabilir. Önemli olan, davranışı savunmak yerine sahiplenmektir. “Ben kontrol ediyorum” demek zor ama gerekli bir adımdır. Değişim, inkâr bittiğinde başlar. Profesyonel destek, bu yolu daha kısa ve daha güvenli hâle getirir.',
+          'Kontrol altında olduğunu fark eden kişi, önce güvenli bir destek ağı kurmalıdır. Aile, arkadaş, danışman veya sığınma hattı. Yalnız kalmak, kontrol edenin en büyük avantajıdır. Kayıt tutmak, önemli belgeleri güvende tutmak ve bir çıkış planı yapmak hayat kurtarabilir. Yardım istemek, zayıflık değil; hayatta kalmaktır. Güvenli bir plan, cesaretin ön koşuludur.',
+          'Tahakküm, güvenin yerine geçen korkudur. Korkuyla yönetilen ilişki, sevgi değil; esarettir. Gerçek erkeklik, partnerinin özgürlüğünü kıskanmadan sevebilmektir. Kontrol etmek yerine güvenmeyi, yönetmek yerine birlikte karar vermeyi öğrenen erkek, hem daha güçlü hem daha sevilen olur. Sevgi, özgürlükte nefes alır; kontrol altında ise yavaşça ölür. Nefes alan sevgi, kalıcı olan sevgidir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Kontrol davranışı ve alternatifi',
+        columns: [
+          { key: 'a', label: 'Davranış' },
+          { key: 'b', label: 'Kontrol işareti' },
+          { key: 'c', label: 'Sağlıklı alternatif' },
+        ],
+        rows: [
+          { a: 'Telefon', b: 'Şifre ister, karıştırır.', c: 'Güven ve şeffaflık' },
+          { a: 'Giyim', b: 'Ne giyeceğine karışır.', c: 'Saygı ve özgürlük' },
+          { a: 'Arkadaş', b: 'Görüşmeyi yasaklar.', c: 'Alan tanıma' },
+          { a: 'Para', b: 'Harcamayı denetler.', c: 'Ortak karar' },
+          { a: 'Sosyal medya', b: 'Hesap ister.', c: 'Sınır ve dürüstlük' },
+        ],
+        note: 'Kontrol, yakınlık üretmez; sadece korkuyu geçici olarak bastırır.',
+      },
+      {
+        type: 'callout',
+        tone: 'warning',
+        title: 'İlgi değil, hesap',
+        body: 'Bir soru sizi küçültüyorsa, cevap verme zorunluluğu hissediyorsanız ve özgürlüğünüz daralıyorsa, ortada ilgi değil kontrol vardır. Bunu erken konuşun.',
+      },
+    ],
+  },
+
+  {
+    id: 'homofobi',
+    title: 'Homofobi: Erkekliğin Kırılgan Sınırı',
+    kicker: 'Korku · Ayna · Özgürlük',
+    intro:
+      'Homofobi, farklı olandan çok, erkeğin kendi içindeki kabul edilmemiş kırılganlığından korkmasıdır.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Homofobi, eşcinsellikten duyulan korku kadar, erkeğin kendi erkekliğine duyduğu güvensizliğin de adıdır. “Gay gibi görünmek” korkusu, birçok erkeği sürekli bir performans içinde tutar. Bu korku, kadınlığa ve duygusallığa dair her şeyi tehdit olarak görür. Oysa tehdit, dışarıda değil; içerideki kırılganlıktadır. Ne kadar sert bir sınır çizilirse, o sınırın ardındaki korku o kadar büyüktür.',
+          'Homofobinin mantığı şudur: “Kadın gibi olma, yoksa erkekliğini kaybedersin.” Bu mantık, erkeği kadınlıktan uzak durmaya zorlar. Duygularını gizler, nazik davranmaktan kaçınır, sevgi gösterisini abartılı bir sertlikle dengeler. Sonunda kendi insanlığının yarısını reddeder. Erkeklik, kadınlığın zıddı değildir; insanlığın bir parçasıdır. Zıtlık üzerine kurulan kimlik, sürekli savunma gerektirir.',
+          'Bu korku, erkekler arasındaki dostluğu da zehirler. Sarılmak, iltifat etmek, duygusal yakınlık kurmak “yumuşaklık” sayılır. Oysa yakın dostluk, cinsellikle ilgili değildir; insan olmakla ilgilidir. Homofobi, erkekleri birbirinden uzaklaştırır ve yalnızlık üretir. Sağlıklı erkeklik, başka erkeklerle derin bağ kurabilmektir. Bu bağ, güç kaybı değil; güç kaynağıdır.',
+          'Homofobik şakalar, masum görünse de bir iklim yaratır. Her şaka, “farklı olan burada güvende değil” mesajı verir. Genç bir erkek, bu mesajı duyduğunda kendini gizlemeye başlar. Gizlenen kimlik, zamanla kaygıya ve depresyona dönüşür. Şaka, çoğu zaman zorbalığın kapısını aralar. Gülerek söylenen sözler, bir süre sonra gülmeden uygulanan davranışlara zemin hazırlar.',
+          'Eşcinsel erkekler, heteroseksüel erkeğe kendi bastırılmış yanını hatırlatır. Bu yüzden homofobi, çoğu zaman bir ayna işlevi görür. Kişi, kendinde kabul etmediği bir şeyi başkasında cezalandırır. Bu, bilinçli bir nefret değil; çoğu zaman fark edilmemiş bir korkudur. Farkındalık, bu korkunun üstesinden gelmenin ilk adımıdır. Aynaya bakmak, düşmanı değil, kendini görmektir.',
+          'Baba-oğul ilişkisinde homofobi, özellikle yıkıcı olabilir. Baba, oğlunun “yeterince erkek” olmadığını düşündüğünde onu düzeltmeye çalışır. Bu baskı, çocuğun kendini olduğu gibi kabul etmesini engeller. Oysa babanın görevi, çocuğu kalıba sokmak değil; onu tanımaktır. Sevgi, koşulsuz olduğunda gerçek sevgidir. Koşullu sevgi, çocuğa “olduğun gibi yetersizsin” mesajı verir.',
+          'Homofobi, yalnızca eşcinsel erkekleri değil, tüm erkekleri kısıtlar. Duygusal olmak, sanatla ilgilenmek, çiçek sevmek, ağlamak; bunlar “erkek işi değil” diye kodlanır. Sonuç, tek tip bir erkekliktir: sert, sessiz ve yalnız. Oysa erkeklik, tek bir kalıba sığmaz. Her erkek, kendi insanlığını yaşama hakkına sahiptir. Kalıp ne kadar darsa, içindeki insan o kadar çok acı çeker.',
+          'İçselleştirilmiş homofobi, en zor fark edilen biçimdir. Kişi, kendi içindeki duyguları “yanlış” bulur ve bastırır. Bu bastırma, öfke, kaygı ve bedensel gerginlik olarak dışa vurur. Kendiyle barışık olmayan erkek, başkasıyla da barışık olamaz. İçsel kabul, dışsal saygının temelidir. Kendi insanlığını kabul eden erkek, başkasının insanlığını da kolayca tanır.',
+          'Homofobik şiddet, dünyanın birçok yerinde hâlâ gerçek bir tehdittir. Sözlü tacizden fiziksel saldırıya kadar uzanan bir yelpaze vardır. Bu şiddet, çoğu zaman “namus” veya “erkeklik” adına işlenir. Oysa şiddet, hiçbir değeri korumaz; sadece korkuyu büyütür. Bir insanın kimliği, saldırı sebebi olamaz. Şiddetle korunan onur, zaten onur değildir.',
+          'Müttefik olmak, homofobiyle mücadelenin önemli bir parçasıdır. Heteroseksüel erkek, homofobik bir şakaya gülmediğinde, ayrımcı bir söyleme itiraz ettiğinde fark yaratır. Müttefiklik, kendini tanıtmak değil; güvenli alan açmaktır. Sessiz kalmamak, mağdur için hayati olabilir. Küçük bir destek, bir gencin kendini değersiz hissetmesini engelleyebilir. Bir müttefik, bir hayatı değiştirebilir.',
+          'Erkekliği yeniden tanımlamak gerekiyor. Güç, başkasını ezmek değil; korumak. Cesaret, nefret etmek değil; farklı olana saygı duymak. Duygusallık, zayıflık değil; insanlık. Bu tanım, hem erkeği özgürleştirir hem çevresini güvende hissettirir. Dar kalıplar, herkesi hapseder. Genişleyen tanım ise herkese nefes alanı açar ve gerçek bağlara yer bırakır.',
+          'Çocuklara homofobi öğretilmez; çoğu zaman farkında olmadan aktarılır. “Erkek gibi ağla”, “kız gibi yapma” gibi cümleler, küçük yaşta yerleşir. Ebeveynler, bu dili fark ettiklerinde değiştirebilir. Çocuğa “herkesi olduğu gibi kabul et” demek, önce kendini kabul etmeyi öğretmektir. Örnek olmak, söylemden güçlüdür. Çocuk, duyduğunu değil, gördüğünü hayata geçirir.',
+          'Empati, homofobinin panzehiridir. Kendinizi bir an için azınlıkta düşünün: sürekli açıklama yapmak, gizlenmek, reddedilme korkusuyla yaşamak. Bu yükü taşımak zorunda olmadığınızı fark etmek, minnettarlık değil; adalet duygusu üretir. Empati, acıma değil; eşitliktir. Kendini başkasının yerine koyan erkek, gücünü korumak için değil, adaleti sağlamak için kullanır.',
+          'Sonuçta homofobi, erkekliğin kırılgan sınırıdır. Ne kadar sert çizilirse, o kadar çok insanı dışarıda bırakır. Gerçek erkeklik, sınırları genişleten; kapsayan ve koruyan bir tavırdır. Erkek, farklı olanı tehdit olarak görmediğinde özgürleşir. Ve özgür erkek, başkasının özgürlüğünden korkmaz. Korkusuz erkeklik, hem kendine hem başkasına alan açar.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Homofobik refleks ve sağlıklı karşılık',
+        columns: [
+          { key: 'a', label: 'Durum' },
+          { key: 'b', label: 'Homofobik tepki' },
+          { key: 'c', label: 'Sağlıklı tepki' },
+        ],
+        rows: [
+          { a: 'Yakın dostluk', b: 'Mesafe koyar, alay eder.', c: 'Bağ kurar.' },
+          { a: 'Duygusal ifade', b: '“Kadın işi” der.', c: 'İnsanlık olarak görür.' },
+          { a: 'Farklı kimlik', b: 'Tehdit sayar.', c: 'Saygı duyar.' },
+          { a: 'Şaka', b: 'Güler, sürdürür.', c: 'İtiraz eder.' },
+          { a: 'Baba-oğul', b: 'Kalıba zorlar.', c: 'Tanır, kabul eder.' },
+        ],
+        note: 'Homofobi, farklı olandan değil, kendi içindeki kabul edilmemiş parçadan korkar.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Aynaya bak',
+        body: 'Bir davranışı başkasında en çok yargıladığınız nokta, çoğu zaman kendinizde kabul etmediğiniz bir parçadır. Merakla inceleyin, kendinizi suçlamadan.',
+      },
+    ],
+  },
+
+  {
+    id: 'kadin-dusmanligi',
+    title: 'Kadın Düşmanlığı: Klişeden Şiddete',
+    kicker: 'Dil · Eşitlik · Sorumluluk',
+    intro:
+      'Kadın düşmanlığı bir yelpazedir; bir uçta klişe, diğer uçta şiddet vardır ve aradaki basamaklar birbirini besler.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Kadın düşmanlığı, tek bir davranış değil; bir yelpazedir. Bir uçta “kadınlar şöyle” diyen klişeler, diğer uçta fiziksel şiddet ve cinayet vardır. Aradaki basamaklar: alay, küçümseme, taciz, ekonomik baskı. Küçük görünen sözler, büyük şiddetin zeminini hazırlar. Bu yüzden dil, masum değildir. Her aşağılayıcı cümle, bir sonraki basamağa davetiye çıkarır.',
+          'Klişeler, kadını tek bir kalıba indirger: “kadınlar para sever, kadınlar mantıksız, kadınlar zayıf.” Bu genellemeler, gerçek insanları görünmez kılar. Her klişe, karşı tarafı anlamayı kolaylaştırmaz; aksine zorlaştırır. İnsan, kategori değildir. Klişeyle konuşan erkek, karşısındaki kişiyi değil, kendi kafasındaki resmi konuşur. Ve o resim, gerçek insanla karşılaştığında sürekli kırılır.',
+          '“Kız gibi”, “kadın işi”, “erkek adam” gibi ifadeler, kadınlığı aşağılayarak erkekliği yüceltir. Bu dil, çocuklukta öğrenilir ve fark edilmeden kullanılır. Oysa dil, düşünceyi şekillendirir. Kadınlığı zayıflıkla eşleştiren bir dil, zamanla kadına yönelik saygısızlığı normalleştirir. Dil değişmeden zihniyet değişmez. Gündelik cümleler, zihnin en derin alışkanlıklarını taşır.',
+          'Ekonomik eşitsizlik, kadın düşmanlığının yapısal biçimidir. Aynı işe daha az ücret, ücretsiz ev emeği, kariyer kesintileri. Bunlar bireysel kötülük değil; sistemin görünmez kurallarıdır. Erkek, bu eşitsizlikten farkında olmadan fayda sağlar. Farkındalık, avantajı görmek ve sorgulamaktır. Adalet, herkes için adalet olmalıdır. Aksi hâlde “eşitlik” sadece güçlünün rahatını koruyan bir sözcük olur.',
+          '“Arkadaş bölgesi” anlatısı, çoğu zaman gizli bir hak iddiasıdır: “İyi davrandım, karşılığında sevgi borçlusun.” Oysa sevgi, alışveriş değildir. İyi davranmak, birinin bedenini veya duygularını satın almaz. Bu beklenti, kadını bir ödül gibi görür. Sağlıklı yaklaşım, reddedilmeyi saygıyla karşılamaktır. Reddedilmek acıtabilir; ama acı, hak iddiasına dönüşmemelidir.',
+          'Dijital dünyada kadın düşmanlığı hızla yayılır. “Incel” toplulukları, kadınları düşman olarak kodlayan anlatılar üretir. Bu anlatılar, yalnızlık ve öfke üzerinden beslenir. Genç erkek, reddedilmenin acısını nefrete çevirmeyi öğrenir. Oysa sorun kadınlar değil; sağlıklı ilişki becerilerinin eksikliğidir. Nefret, yalnızlığı çözmez; sadece daha derin bir hapishane inşa eder.',
+          'Rıza, kadın düşmanlığının en net sınavıdır. “Hayır” demek, müzakere değil; sınırdır. “Israrcı olmak” romantik değil; tacizdir. Erkek, rızayı yalnızca “hayır” kelimesinde aramamalı; tereddüt, sessizlik ve baskıyı da okumalıdır. Gerçek yakınlık, ancak iki tarafın da özgürce evet demesiyle kurulur. Baskıyla elde edilen evet, evet değildir; sadece teslimiyettir.',
+          '“Namus” adına işlenen suçlar, kadını ailenin malı gibi gören bir zihniyetin ürünüdür. Bu zihniyette kadının bedeni, ailenin itibarını taşır; kendi hayatı değil. Oysa hiçbir gelenek, bir insanın yaşam hakkını elinden alamaz. Namus, kadını korumak değil; erkeklerin kendi onurunu kadının bedenine yazmasıdır. Gerçek onur, kimseyi kontrol etmeden ayakta durabilmektir.',
+          'Kadın düşmanlığı, şiddetin en güçlü öngörücülerinden biridir. Kadını aşağılayan bir dil, zamanla fiziksel saldırıyı meşrulaştırır. “Hak etti” söylemi, bu meşrulaştırmanın en tehlikeli hâlidir. Şiddet, ani bir öfke değil; bir inanç sisteminin sonucudur. İnancı değiştirmeden davranışı değiştirmek zordur. Bu yüzden eğitim, cezadan önce gelir; ama ceza da gereklidir.',
+          'Gündelik hayatta kadın düşmanlığı küçük anlarda görünür. Yorum yapmak, bakışlarla rahatsız etmek, fikri görmezden gelmek, sözünü kesmek. Bunlar tek tek “küçük” görünür; birikince bir duvar olur. Erkek, bu anları fark ettiğinde sorumluluk alabilir. Farkındalık, ilk ve en önemli adımdır. Ama farkındalık, müdahale etmedikçe sadece rahatsız bir vicdan üretir.',
+          'Kendi tutumunuzu sorgulamak için şu soruları sorun: Kadınların konuşmalarını gerçekten dinliyor muyum? Reddedilmeyi nasıl karşılıyorum? Şakalarım kimi hedef alıyor? Bu sorular rahatsız edici olabilir; ama rahatsızlık, öğrenmenin başlangıcıdır. Savunmaya geçmek yerine merak etmek, değişimi mümkün kılar. Dürüst cevaplar, yeni bir erkeklik tanımının kapısını aralar. Bu kapıdan girmek, cesaret ister.',
+          'Erkek çocuklara kadınlara saygıyı öğretmek, “kız kardeşin gibi” demekten fazlasını gerektirir. Evde iş bölümü, annenin emeğinin görülmesi, kadınların sözünün dinlenmesi gerekir. Çocuk, söyleneni değil, yaşananı öğrenir. Saygı, ders olarak değil; atmosfer olarak aktarılır. Ve atmosfer, erkeklerin sorumluluğundadır. Evde eşitlik yoksa, dışarıda saygı da kalıcı olmaz.',
+          'Kadınları dinlemek, kadın düşmanlığını azaltmanın en doğrudan yoludur. Ama dinlemek, cevap hazırlamak değildir. Anlamak, savunmaya geçmeden duymaktır. Kadınların deneyimleri, erkeklerin görmediği bir gerçekliği gösterir. Bu gerçekliği inkâr etmek yerine öğrenmek, hem ilişkiyi hem toplumu güçlendirir. Dinlemek, güç kaybı değil; görüş alanını genişletmektir. Geniş görüş, daha adil bir dünya kurar.',
+          'Kadın düşmanlığı, klişeden şiddete uzanan bir çizgidir. Bu çizginin her noktasında erkeklerin sorumluluğu vardır. Değişim, “ben yapmam” demekle değil; “buna izin vermem” demekle başlar. Kadınların güvende, eşit ve özgür olduğu bir dünya, erkekler için de daha iyi bir dünyadır. Adalet, herkesi özgürleştirir. Ve özgürleşen erkek, artık kimseyi küçültmek zorunda kalmaz.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Klişeden şiddete uzanan basamaklar',
+        columns: [
+          { key: 'a', label: 'Basamak' },
+          { key: 'b', label: 'Örnek' },
+          { key: 'c', label: 'Sonuç' },
+        ],
+        rows: [
+          { a: 'Klişe', b: '“Kadınlar şöyle yapar.”', c: 'Önyargı' },
+          { a: 'Dil', b: '“Kız gibi”, “kadın işi”.', c: 'Aşağılama' },
+          { a: 'Taciz', b: 'Israrlı ilgi, yorum.', c: 'Korku' },
+          { a: 'Kontrol', b: 'Kıyafet, para, çevre.', c: 'Bağımlılık' },
+          { a: 'Şiddet', b: 'Fiziksel veya psikolojik.', c: 'Travma' },
+        ],
+        note: 'Her basamak, bir sonrakini mümkün kılar; erken itiraz, zinciri kırar.',
+      },
+      {
+        type: 'callout',
+        tone: 'warning',
+        title: 'Şaka değil, zemin',
+        body: 'Kadınları hedef alan “şakalar”, masum değildir; ayrımcılığın zeminini hazırlar. Gülmemek ve itiraz etmek, küçük ama etkili bir adımdır.',
+      },
+    ],
+  },
+
+  {
+    id: 'siddet',
+    title: 'Şiddet: Kabul Edilemez Sonuç',
+    kicker: 'Sorumluluk · Sınır · Güvenlik',
+    intro:
+      'Şiddetin bahanesi olmaz; öfke bir duygudur, şiddet ise bir seçimdir ve sonuçları kabul edilemez.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Şiddet yalnızca fiziksel değildir. Sözlü hakaret, tehdit, aşağılama, ekonomik baskı, sosyal izolasyon ve cinsel zorlama da şiddettir. Bir davranışın şiddet olup olmadığını belirleyen şey, niyet değil; etkidir. Karşı taraf korkuyorsa, küçülüyorsa veya kendini güvende hissetmiyorsa, ortada bir sorun vardır. Şiddetin bahanesi olmaz. “Kötü niyetim yoktu” demek, verilen zararı ortadan kaldırmaz.',
+          '“Öfkeyle oldu, ben aslında böyle biri değilim” cümlesi, en yaygın mazerettir. Oysa öfke, şiddetin nedeni değil; tetikleyicisidir. Şiddet, bir seçimdir; kontrol kurma veya cezalandırma aracıdır. Kişi, öfkelendiği herkese saldırmaz; sadece güçsüz gördüğüne saldırır. Bu da şiddetin duygu değil, iktidar meselesi olduğunu gösterir. Öfke herkes yaşar; şiddeti sadece bazıları seçer.',
+          'Şiddet döngüseldir: gerilim birikir, patlama olur, ardından pişmanlık ve “balayı” gelir. Bu döngü, mağduru umutlandırır ve ilişkide tutar. “Bir daha olmayacak” sözü, bir sonraki patlamaya kadar geçerlidir. Döngüyü kırmak, vaatle değil; somut destek ve davranış değişikliğiyle mümkündür. Pişmanlık, tek başına yeterli değildir. Değişim, tekrarlanan davranışla kanıtlanır.',
+          'Şiddete tanık olan çocuk, şiddeti normalleştirebilir. Baba şiddet uyguluyorsa, oğul bunu erkeklik modeli olarak öğrenir. Bu, kader değildir; ama fark edilmezse tekrar eder. Çocuklukta öğrenilen kalıplar, yetişkinlikte bilinçli çabayla değiştirilebilir. Döngüyü kırmak, önce hikâyeyi kabul etmekle başlar. Kendi yarasını gören erkek, başkasına aynı yarayı açmamayı seçebilir.',
+          'Alkol, şiddetin nedeni değil; bahanesi olarak kullanılır. “Sarhoştum, hatırlamıyorum” demek, sorumluluğu alkole devretmektir. Oysa birçok insan sarhoşken bile ne yaptığını bilir. Alkol, frenleri zayıflatır; ama yönü belirleyen kişinin kendisidir. Şiddeti alkole yıkmak, gerçek sorunu görünmez kılar. Alkolü bırakmak, tek başına şiddeti bitirmez; asıl mesele kontrol ve öfke örüntüsüdür.',
+          'Şiddetin kökünde çoğu zaman kontrol ihtiyacı vardır. Partnerin nasıl giyineceği, kiminle görüşeceği, ne zaman eve geleceği. Bu kontrol, kıskançlık veya sevgi kılığında sunulur. Ama özünde bir inanç yatar: “Benim dediğim olmalı.” Şiddet, bu inancın zorla uygulanmasıdır. Kontrolü bırakmadan şiddeti bitirmek mümkün değildir. Özgürlük tanımayan sevgi, sevgi değildir.',
+          'Şiddetin etkisi, yara izleriyle sınırlı değildir. Kaygı, depresyon, travma sonrası stres, uyku bozuklukları ve kronik korku yıllarca sürer. Çocuklar da bu ortamdan doğrudan etkilenir; güven duyguları sarsılır. Aile içi şiddet, bir aile meselesi değil; toplumsal bir yaradır. Sessizlik, yarayı büyütür. Destek almak, hem mağdurun hem çocukların geleceğini korur.',
+          'Şiddet, özel bir mesele değil; suçtur. Türkiye’de koruma emri, uzaklaştırma ve ceza hukuku kapsamında ciddi yaptırımlar vardır. Birçok erkek, sonuçların farkında olmadığı için şiddeti hafife alır. Oysa bir anlık öfke, yıllarca süren hukuki ve insani sonuçlar doğurabilir. Bilgi, caydırıcılığın ilk adımıdır. Hukuku bilmek, sadece korkutmak için değil; sorumluluk bilinci için de gereklidir.',
+          'Şiddet uygulayan erkek için yardım almak, ilk ve en zor adımdır. Öfke yönetimi, travma terapisi ve davranış değişikliği programları vardır. Ama yardım, yalnızca “kontrolü kaybetmemek” için değil; gerçekten değişmek için alınmalıdır. Değişim, başkalarını değil, kendini dönüştürmektir. Ve bu, cesaret ister. Yardım istemek, yenilgi değil; sorumluluğun en somut hâlidir.',
+          'Öfkenin yükseldiği anda ortamdan ayrılmak, zayıflık değil; stratejidir. Derin nefes, kısa bir yürüyüş, birkaç dakika sessizlik. Amaç, tartışmayı kazanmak değil; zarar vermeden durabilmektir. Şiddetin eşiğinde verilen bir mola, bir insanın hayatını değiştirebilir. Durmak, en güçlü tepkidir. Ve durmayı öğrenen erkek, öfkesinin değil, değerlerinin peşinden gider.',
+          'Şiddetin sorumluluğu, şiddet uygulayan kişidedir. “Beni kışkırttı” demek, sorumluluğu paylaşmak değil; kaçmaktır. Hiçbir söz, hiçbir davranış, fiziksel veya duygusal şiddeti haklı çıkarmaz. Sorumluluk almak, “hata yaptım” demekle başlar; ama bununla bitmez. Davranışın değişmesi, sözün kanıtıdır. Özür, ancak yeni bir şiddet olmadığında anlam kazanır. Söz değil, tekrarlanan davranış belirleyicidir.',
+          'Şiddete maruz kalan kişiye destek olmak, ona “neden ayrılmıyorsun” diye sormamakla başlar. Ayrılmak, ekonomik, sosyal ve duygusal nedenlerle kolay olmayabilir. Onu yargılamadan dinlemek, güvenli bir alan açmak ve profesyonel yardıma yönlendirmek gerekir. Destek, karar vermek değil; seçenek sunmaktır. Doğru destek, mağdurun kendi kararını güvenle verebilmesini sağlar.',
+          'Şiddeti önlemek, erkek çocuklara duygusal düzenleme öğretmekle başlar. Öfkeyi tanımak, sözcüklere dökmek, yardım istemek. Aynı zamanda rıza, sınır ve eşitlik eğitimi gerekir. Şiddet, doğuştan gelmez; öğrenilir. Öğrenilen bir şey, yeniden öğrenilebilir. Bu yüzden eğitim, en güçlü önleyici tedbirdir. Okulda ve evde verilen mesaj, bir ömür boyu taşınır.',
+          'Şiddet, kabul edilemez bir sonuçtur. Hiçbir kültür, gelenek veya öfke onu meşrulaştıramaz. Erkeklik, güç kullanma hakkı değil; gücü sorumlulukla taşıma becerisidir. Şiddetten vazgeçmek, güçten vazgeçmek değildir; aksine gerçek güce geçmektir. Ve gerçek güç, kimseye zarar vermeden ayakta durabilmektir. Bu, en zor ama en insani erkeklik tanımıdır.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Şiddet türleri ve gerçekleri',
+        columns: [
+          { key: 'a', label: 'Tür' },
+          { key: 'b', label: 'Örnek' },
+          { key: 'c', label: 'Gerçek' },
+        ],
+        rows: [
+          { a: 'Fiziksel', b: 'Vurma, itme, kilit altına alma.', c: 'Suçtur.' },
+          { a: 'Sözlü', b: 'Hakaret, tehdit, aşağılama.', c: 'İz bırakır.' },
+          { a: 'Psikolojik', b: 'Kontrol, gaslighting, tecrit.', c: 'Görünmez şiddet.' },
+          { a: 'Ekonomik', b: 'Parayı kısıtlama.', c: 'Bağımlılık.' },
+          { a: 'Cinsel', b: 'Baskı, rıza dışı davranış.', c: 'Asla kabul edilemez.' },
+        ],
+        note: 'Şiddetin hiçbir türü mazeret kabul etmez; sorumluluk uygulayan kişidedir.',
+      },
+      {
+        type: 'callout',
+        tone: 'warning',
+        title: 'Dur ve yardım al',
+        body: 'Öfkenin şiddete dönüşeceğini hissediyorsanız ortamdan ayrılın ve profesyonel destek alın. Bir anlık duruş, kalıcı bir pişmanlığı önleyebilir.',
+      },
+    ],
+  },
+];

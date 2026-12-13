@@ -1,0 +1,313 @@
+export const erilParts18 = [
+  {
+    id: 'namus-kulturu',
+    title: 'Namus Kültürü: Erkekliğin Ağır Mirası',
+    kicker: 'Namus · Baskı · Özgürlük',
+    intro:
+      'Namus, bir erkeğe “koruma” görevi verir; ama çoğu zaman kadının bedeni üzerinde bir kontrol hakkı da verir. Ve bu, ağır bir mirastır.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Namus kültürü, özellikle Akdeniz ve Orta Doğu toplumlarında, erkekliğin merkezinde yer alır. Erkek, ailesinin namusundan sorumlu sayılır. Bu, bir “koruma” görevi gibi görünür; ama çoğu zaman kadının bedeni üzerinde bir kontrol hakkına dönüşür. Ve bu, ağır bir mirastır.',
+          'Namus kültüründe erkek, “namus bekçisi”dir. Kız kardeşinin, kızının veya eşinin davranışlarından sorumlu tutulur. Bu sorumluluk, erkeğe bir otorite verir; ama aynı zamanda sürekli bir tetikte olma hâli yükler. Ve bu, bir kaygı kaynağıdır.',
+          'Namus, bir “kontrol”e dönüştüğünde, kadının özgürlüğünü kısıtlar. Kiminle görüşeceği, nereye gideceği, ne giyeceği. Bu, bir koruma değil, bir hapistir. Ve bu, kadının temel haklarını ihlal eder.',
+          'Namus, bir “şiddet”e dönüştüğünde, hayatları yakar. “Namus cinayetleri”, kadınların ve kız çocuklarının öldürülmesidir. Bu, bir “onur” değil, bir cinayettir. Ve bu, hiçbir kültürde meşrulaştırılamaz.',
+          'Namus kültürü, erkeği de mahkûm eder. Erkek, kendi arzularını, duygularını ve hayatını namus kurallarına göre yaşamak zorunda kalır. Ve bu, bir özgürlük kaybıdır.',
+          'Namus kültürü, bir “güvensizlik”tir. Erkek, kadına güvenmediği için onu kontrol eder. Ancak kontrol, güveni inşa etmez; aksine, yıkar. Ve bu, kısır bir döngüdür.',
+          'Namus kültürü, bir “erkeklik” yanılsamasıdır. Erkek, kadını kontrol ederek “erkek” olduğunu sanır. Oysa gerçek erkeklik, güven, saygı ve sorumluluktur. Ve bu, bir yanılsamadır.',
+          'Namus kültürü, bir “toplumsal baskı”dır. Mahalle, akraba ve toplum, erkeği namus kurallarına uymaya zorlar. Ve bu, bir sosyal kontroldür.',
+          'Namus kültürü, bir “değişim” geçiriyor. Eğitim, kentleşme ve kadın hareketi, bu kültürü dönüştürüyor. Ancak değişim, her bölgede aynı hızda değil. Ve bu, bir gerilim yaratıyor.',
+          'Namus kültürüyle baş etmenin ilk adımı, farkındalıktır. “Namus” adı altında yapılan kontrol ve şiddetin, namus değil, ihlal olduğunu görmek. Ve bu, bir bilinçtir.',
+          'İkinci adım, sınırdır. Erkek, ailesini korumak isteyebilir; ama bu, kontrol ve şiddet anlamına gelmez. Koruma, rıza ve saygıyla olur. Ve bu, bir sınırdır.',
+          'Üçüncü adım, eğitimdir. Erkek, namus kültürünün zararlarını öğrenmeli ve kendi tutumunu sorgulamalıdır. Ve bu, bir dönüşümdür.',
+          'Dördüncü adım, destektir. Değişim, yalnız değildir. Aile, toplum ve kurumlar, bu dönüşümü desteklemelidir. Ve bu, kolektif bir çabadır.',
+          'Sonuçta namus kültürü, erkekliğin ağır bir mirasıdır. Koruma adı altında kontrol ve şiddet üretir. Farkındalık, sınır ve eğitim, bu mirası dönüştürür. Ve gerçek namus, saygıdır.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Namus ve koruma',
+        columns: [
+          { key: 'boyut', label: 'Boyut' },
+          { key: 'koruma', label: 'Koruma' },
+          { key: 'kontrol', label: 'Kontrol' },
+        ],
+        rows: [
+          { boyut: 'Amaç', koruma: 'Güvenlik', kontrol: 'İtaat' },
+          { boyut: 'Yöntem', koruma: 'Destek', kontrol: 'Yasak' },
+          { boyut: 'Sınır', koruma: 'Saygı', kontrol: 'İhlal' },
+          { boyut: 'Sonuç', koruma: 'Güven', kontrol: 'Korku' },
+          { boyut: 'Özgürlük', koruma: 'Korur', kontrol: 'Kısıtlar' },
+        ],
+        note: 'Namus adı altında kontrol ve şiddet, koruma değil ihlaldir; gerçek namus saygıdır.',
+      },
+      {
+        type: 'callout',
+        tone: 'warning',
+        title: 'Namus cinayeti cinayettir',
+        body: '“Namus” adı altında işlenen cinayetler, hiçbir kültürde meşrulaştırılamaz. Bu bir onur değil, bir suçtur.',
+      },
+    ],
+  },
+
+  {
+    id: 'aile-baskisi',
+    title: 'Aile Baskısı: Görünmez Zincir',
+    kicker: 'Beklenti · Suçluluk · Özerklik',
+    intro:
+      'Aile, bir erkeğin en güçlü desteği olabilir; ama aynı zamanda en görünmez zinciri.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Aile, bir erkeğin hayatındaki en güçlü bağdır. Ancak bu bağ, bazen bir zincire dönüşür. Beklentiler, suçluluk, onay arayışı ve kontrol. Ve bu zincir, erkeğin özerkliğini kısıtlar.',
+          'Aile baskısı, çoğu zaman “iyilik” adına yapılır. “Senin için”, “biz daha iyi biliriz”, “ailen olarak”. Ancak bu, erkeğin kendi kararlarını vermesini engeller. Ve bu, bir özerklik ihlalidir.',
+          'Aile baskısı, bir “kariyer” baskısıdır. “Doktor ol”, “mühendis ol”, “memur ol”. Erkek, ailesinin hayalini yaşamak zorunda kalır. Ve kendi hayalini erteler. Bu, bir tükenmişlik kaynağıdır.',
+          'Aile baskısı, bir “evlilik” baskısıdır. “Artık evlen”, “torun istiyoruz”. Erkek, kendi zamanını ve tercihini yaşayamaz. Ve bu, bir baskıdır.',
+          'Aile baskısı, bir “para” baskısıdır. “Aileyi geçindir”, “kardeşine bak”. Erkek, kendi hayatını finanse edemez. Ve bu, bir yük olur.',
+          'Aile baskısı, bir “onay” arayışıdır. Erkek, ailesinin onayını kazanmak için yaşar. Ancak onay hiç gelmezse, erkek kendini yetersiz hisseder. Ve bu, bir kısır döngüdür.',
+          'Aile baskısı, bir “suçluluk”tur. Erkek, ailesine “hayır” dediğinde suçluluk duyar. Ancak bu suçluluk, sağlıklı bir sınır koymayı engeller. Ve bu, bir tuzaktır.',
+          'Aile baskısı, bir “kültür” meselesidir. Bazı kültürlerde aile, bireyden önce gelir. Bu, bir değer olabilir; ama bireyin özerkliğini yok saymamalıdır. Ve bu, bir denge meselesidir.',
+          'Aile baskısıyla baş etmenin ilk adımı, farkındalıktır. “Bu beklenti kimin?” sorusu. Aile mi, toplum mu, yoksa kendi seçiminiz mi? Ve bu, bir ayrımdır.',
+          'İkinci adım, sınırdır. Erkek, ailesine saygı gösterebilir; ama kendi kararlarını da verebilir. “Sizi seviyorum, ama bu benim kararım” demek, bir sınırdır. Ve bu, bir olgunluktur.',
+          'Üçüncü adım, iletişimdir. Aileyle açık konuşmak, beklentileri ve sınırları paylaşmak. Bu, kolay değildir; ama gereklidir. Ve bu, bir süreçtir.',
+          'Dördüncü adım, kabuldür. Aile, her zaman anlamayabilir. Erkek, bu kabulle yaşamayı öğrenir. Ve bu, bir olgunluktur.',
+          'Beşinci adım, destektir. Terapi, destek grupları veya güvenilir bir dost. Bu, süreci kolaylaştırır. Ve bu, yalnız olmadığınızı gösterir.',
+          'Sonuçta aile baskısı, görünmez bir zincirdir. Beklenti, suçluluk ve onay arayışı, bu zinciri besler. Farkındalık, sınır ve iletişim, zinciri gevşetir. Ve erkek, kendi hayatını yaşayabilir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Aile baskısı',
+        columns: [
+          { key: 'alan', label: 'Alan' },
+          { key: 'baski', label: 'Baskı' },
+          { key: 'cozum', label: 'Çözüm' },
+        ],
+        rows: [
+          { alan: 'Kariyer', baski: '“Doktor ol”', cozum: 'Kendi seçimi' },
+          { alan: 'Evlilik', baski: '“Evlen”', cozum: 'Kendi zamanı' },
+          { alan: 'Para', baski: '“Geçindir”', cozum: 'Sınır' },
+          { alan: 'Onay', baski: '“Bizi memnun et”', cozum: 'Öz-değer' },
+          { alan: 'Suçluluk', baski: '“Vefasız”', cozum: 'Kabul' },
+        ],
+        note: 'Aile baskısı iyi niyetle gelebilir ama özerkliği kısıtlar; sınır ve iletişim zinciri gevşetir.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Sınır vefasızlık değil',
+        body: 'Ailenize “hayır” demek vefasızlık değildir. Sınır koymak, hem kendinize hem ailenize saygıdır.',
+      },
+    ],
+  },
+
+  {
+    id: 'askerlik',
+    title: 'Askerlik: Erkekliğin Sınavı mı?',
+    kicker: 'Disiplin · Kardeşlik · Travma',
+    intro:
+      'Askerlik, birçok erkek için bir “erkeklik sınavı”dır. Ama aynı deneyim, travma da bırakabilir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Askerlik, Türkiye’de erkekliğin kurucu deneyimlerinden biridir. Birçok erkek için “askerlik yapmak”, “erkek olmak”la eşdeğerdir. Ancak bu deneyim, hem olumlu hem olumsuz izler bırakır.',
+          'Askerlik, bir “disiplin” okuludur. Erken kalkmak, düzen, itaat, sorumluluk. Bu, birçok erkeğe hayat boyu kullanacağı beceriler kazandırır. Ve bu, olumlu bir mirastır.',
+          'Askerlik, bir “kardeşlik”tir. Birlikte zorluk çeken erkekler, derin bağlar kurar. Bu, bir aidiyet ve güven duygusudur. Ve bu, bir hazinedir.',
+          'Askerlik, bir “dayanıklılık” sınavıdır. Fiziksel ve zihinsel zorluklar, erkeğin sınırlarını test eder. Ve bu, bir öz-güven kaynağıdır.',
+          'Ancak askerlik, bir “travma” da olabilir. Şiddet, ölüm, korku, belirsizlik. Bu deneyimler, erkeğin ruh sağlığını etkiler. Ve bu, tedavi edilmesi gereken bir yaradır.',
+          'Askerlik, bir “itaat” kültürüdür. Sorgusuz itaat, sivil hayatta da devam edebilir. Erkek, otoriteye boyun eğmeyi öğrenir; ama kendi kararlarını vermeyi de öğrenmelidir. Ve bu, bir denge meselesidir.',
+          'Askerlik, bir “şiddet” kültürü aktarabilir. Kavga, baskı, zorbalık. Bu, sivil hayatta da devam edebilir. Ve bu, bir risk faktörüdür.',
+          'Askerlik, bir “erkeklik” yanılsaması yaratabilir. “Askerlik yapmayan erkek değildir” gibi bir inanç. Oysa erkeklik, askerlikle ölçülmez. Ve bu, bir mittir.',
+          'Askerlik sonrası, bir “geçiş” dönemi gerekir. Sivil hayata uyum, iş bulma, ilişki kurma. Bu, destek gerektirir. Ve bu, bir süreçtir.',
+          'Askerlik, bir “anı”dır. Bazı erkekler için gurur, bazıları için acı. Her iki deneyim de geçerlidir. Ve bu, bir gerçektir.',
+          'Askerlik, bir “kardeşlik ağı”dır. Asker arkadaşları, hayat boyu dost kalabilir. Bu, bir destek ağıdır. Ve bu, bir güçtür.',
+          'Askerlik, bir “erkeklik” sınavı değildir. Erkeklik, askerlikten bağımsızdır. Ve bu, özgürleştirici bir gerçektir.',
+          'Askerlik, bir “deneyim”dir. Ne yüceltilmeli ne de inkâr edilmeli. Anlaşılmalı ve dönüştürülmeli. Ve bu, bir olgunluktur.',
+          'Sonuçta askerlik, disiplin ve kardeşlik kadar travma da getirebilir. Deneyim, destek ve kabul, bu mirası dönüştürür. Ve erkeklik, askerlikten ibaret değildir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Askerlik mirası',
+        columns: [
+          { key: 'boyut', label: 'Boyut' },
+          { key: 'olumlu', label: 'Olumlu' },
+          { key: 'olumsuz', label: 'Olumsuz' },
+        ],
+        rows: [
+          { boyut: 'Disiplin', olumlu: 'Düzen', olumsuz: 'Katılık' },
+          { boyut: 'Kardeşlik', olumlu: 'Aidiyet', olumsuz: 'Kapalı grup' },
+          { boyut: 'Dayanıklılık', olumlu: 'Öz-güven', olumsuz: 'Bastırma' },
+          { boyut: 'İtaat', olumlu: 'Görev', olumsuz: 'Sorgusuzluk' },
+          { boyut: 'Travma', olumlu: 'Destek', olumsuz: 'Tedavisiz' },
+        ],
+        note: 'Askerlik disiplin ve kardeşlik kadar travma da getirebilir; deneyim destekle dönüştürülmelidir.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Askerlik erkeklik ölçüsü değil',
+        body: '“Askerlik yapmayan erkek değildir” bir mittir. Erkeklik askerlikten bağımsızdır; her deneyim değerlidir.',
+      },
+    ],
+  },
+
+  {
+    id: 'ekonomik-baski',
+    title: 'Ekonomik Baskı: Geçim Yükü',
+    kicker: 'Geçim · Borç · Değer',
+    intro:
+      '“Erkek evini geçindirir” beklentisi, birçok erkeği sessizce ezer. Ve bu yük, konuşulmaz.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Ekonomik baskı, bir erkeğin “geçim” sorumluluğudur. “Erkek adam evini geçindirir” beklentisi, birçok erkeği sessizce ezer. Ve bu yük, çoğu zaman konuşulmaz.',
+          'Ekonomik baskı, bir “kimlik” meselesidir. Erkek, kazandığı parayla kendini değerli hisseder. İşsizlik veya düşük gelir, bir “başarısızlık” olarak görülür. Ve bu, öz-değeri zedeler.',
+          'Ekonomik baskı, bir “kaygı”dır. Kira, faturalar, borçlar, çocukların ihtiyaçları. Bu kaygı, sürekli bir tetikte olma hâli yaratır. Ve bu, tükenmişliğe yol açar.',
+          'Ekonomik baskı, bir “ilişki” sorunudur. Para, çiftler arasında en sık çatışma konusudur. Gizli harcamalar, farklı öncelikler, borçlar. Ve bu, güveni zedeler.',
+          'Ekonomik baskı, bir “sağlık” sorunudur. Stres, uykusuzluk, alkol, sigara. Erkek, ekonomik yükü taşımak için sağlığını harcar. Ve bu, en pahalı bedeldir.',
+          'Ekonomik baskı, bir “toplumsal” meseledir. İşsizlik, enflasyon, gelir eşitsizliği. Bu, bireysel değil, yapısal bir sorundur. Ve bu, bir politika meselesidir.',
+          'Ekonomik baskıyla baş etmenin ilk adımı, paylaşmaktır. Eş, aile ve dostlarla yükü paylaşmak. “Ben hallederim” demek, yükü büyütür. Ve bu, bir cesarettir.',
+          'İkinci adım, gerçekçi bütçedir. Gelir, gider, borç ve tasarruf. Plan, kaygıyı azaltır. Ve bu, bir kontrol duygusudur.',
+          'Üçüncü adım, beceridir. Yeni beceriler, yeni iş fırsatları. Eğitim ve gelişim, ekonomik dayanıklılığı artırır. Ve bu, bir yatırımdır.',
+          'Dördüncü adım, destektir. Danışmanlık, sosyal yardım, aile desteği. Yardım istemek, zayıflık değildir. Ve bu, bir sorumluluktur.',
+          'Beşinci adım, yeniden tanımlamadır. Erkeklik, sadece para kazanmak değildir. Sorumluluk, sevgi, emek ve katkı. Ve bu, bir değerdir.',
+          'Ekonomik baskı, bir “kader” değildir. Koşullar değişebilir. Ancak bu, zaman ve çaba ister. Ve bu, bir süreçtir.',
+          'Ekonomik baskı, bir “sır” değildir. Paylaşıldıkça hafifler. Ve bu, bir bağdır.',
+          'Sonuçta ekonomik baskı, geçim yüküdür. Kimlik, kaygı ve ilişki sorunları, bu yükü büyütür. Paylaşım, bütçe ve destek, yükü hafifletir. Ve erkeklik, para miktarıyla ölçülmez.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Ekonomik yük',
+        columns: [
+          { key: 'alan', label: 'Alan' },
+          { key: 'etki', label: 'Etki' },
+          { key: 'cozum', label: 'Çözüm' },
+        ],
+        rows: [
+          { alan: 'Kimlik', etki: 'Öz-değer', cozum: 'Yeniden tanım' },
+          { alan: 'Kaygı', etki: 'Tükenme', cozum: 'Bütçe' },
+          { alan: 'İlişki', etki: 'Çatışma', cozum: 'Şeffaflık' },
+          { alan: 'Sağlık', etki: 'Stres', cozum: 'Bakım' },
+          { alan: 'Yardım', etki: 'Yalnızlık', cozum: 'Paylaşım' },
+        ],
+        note: 'Ekonomik baskı sessizce ezer; paylaşım, bütçe ve destek yükü hafifletir, erkeklik para miktarı değildir.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: '“Ben hallederim” yükü büyütür',
+        body: 'Ekonomik yükü tek başına taşımak tükenmişliğe yol açar. Paylaşmak zayıflık değil, sorumluluktur.',
+      },
+    ],
+  },
+
+  {
+    id: 'mahalle-kulturu',
+    title: 'Mahalle Kültürü: Baskı ve Dayanışma',
+    kicker: 'Mahalle · Gözetim · Destek',
+    intro:
+      'Mahalle, bir yandan dayanışma, diğer yandan gözetim demektir. Ve erkek, bu ikisinin arasında büyür.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Mahalle kültürü, Türkiye’de erkekliğin şekillendiği önemli bir ortamdır. Mahalle, bir yandan dayanışma ve aidiyet sunar; diğer yandan gözetim ve baskı. Ve erkek, bu ikisinin arasında büyür.',
+          'Mahalle, bir “aidiyet”tir. Komşuluk, arkadaşlık, dayanışma. Bir cenazede yanında olmak, bir düğünde omuz omuza durmak. Bu, bir bağdır. Ve bu, bir güçtür.',
+          'Mahalle, bir “gözetim”dir. Herkes herkesi tanır ve izler. “Elalem ne der?” baskısı, erkeğin davranışlarını şekillendirir. Ve bu, bir kontroldür.',
+          'Mahalle, bir “erkeklik” okuludur. Erkek çocuk, mahallede erkekliği öğrenir. Kavga, rekabet, hiyerarşi. Ve bu, hem olumlu hem olumsuz bir öğrenmedir.',
+          'Mahalle, bir “şiddet” ortamı olabilir. Kavga, zorbalık, grup baskısı. Erkek, hayatta kalmak için sertleşir. Ve bu, bir travma olabilir.',
+          'Mahalle, bir “dayanışma” ağıdır. İş bulma, yardım, destek. Erkek, mahalle sayesinde ayakta kalır. Ve bu, bir güvencedir.',
+          'Mahalle, bir “kontrol”dür. Kız kardeşinin, eşinin veya kızının davranışları, mahalle tarafından izlenir. Ve bu, bir namus baskısıdır.',
+          'Mahalle, bir “değişim” geçiriyor. Kentleşme, göç ve dijitalleşme, mahalle kültürünü dönüştürüyor. Ancak bazı değerler devam ediyor. Ve bu, bir gerilimdir.',
+          'Mahalle kültürüyle baş etmenin ilk adımı, farkındalıktır. “Elalem ne der?” baskısının, kendi kararlarınızı ne kadar etkilediğini görmek. Ve bu, bir bilinçtir.',
+          'İkinci adım, sınırdır. Mahalleye saygı gösterebilirsiniz; ama kendi hayatınızı da yaşayabilirsiniz. Ve bu, bir denge meselesidir.',
+          'Üçüncü adım, seçimdir. Hangi mahalle değerlerini koruyacağınız, hangilerini bırakacağınız. Ve bu, bir olgunluktur.',
+          'Dördüncü adım, destektir. Yeni bir çevre, yeni bir topluluk. Ve bu, bir fırsattır.',
+          'Mahalle, bir “kader” değildir. Erkek, mahallenin ötesinde bir hayat kurabilir. Ve bu, bir özgürlüktür.',
+          'Sonuçta mahalle kültürü, baskı ve dayanışmayı bir arada taşır. Aidiyet ve gözetim, bu kültürün iki yüzüdür. Farkındalık ve sınır, dengeyi kurar. Ve erkek, mahallenin hem çocuğu hem ötesidir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Mahalle kültürü',
+        columns: [
+          { key: 'boyut', label: 'Boyut' },
+          { key: 'olumlu', label: 'Olumlu' },
+          { key: 'olumsuz', label: 'Olumsuz' },
+        ],
+        rows: [
+          { boyut: 'Aidiyet', olumlu: 'Dayanışma', olumsuz: 'Dışlama' },
+          { boyut: 'Gözetim', olumlu: 'Güvenlik', olumsuz: 'Baskı' },
+          { boyut: 'Erkeklik', olumlu: 'Dayanıklılık', olumsuz: 'Şiddet' },
+          { boyut: 'Namus', olumlu: 'Koruma', olumsuz: 'Kontrol' },
+          { boyut: 'Değişim', olumlu: 'Uyum', olumsuz: 'Gerilim' },
+        ],
+        note: 'Mahalle dayanışma ve gözetimi bir arada taşır; farkındalık ve sınır dengeyi kurar.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: '“Elalem ne der?”',
+        body: '“Elalem ne der?” baskısı, kendi kararlarınızı gölgeleyebilir. Mahalleye saygı gösterin ama kendi hayatınızı da yaşayın.',
+      },
+    ],
+  },
+
+  {
+    id: 'degisim-turkiye',
+    title: 'Değişen Erkeklik: Türkiye’de Yeni Nesil',
+    kicker: 'Değişim · Gerilim · Umut',
+    intro:
+      'Türkiye’de yeni nesil erkekler, iki dünya arasında sıkışmış durumda. Ve bu sıkışma, hem risk hem umut taşıyor.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Türkiye’de erkeklik, hızlı bir değişim geçiriyor. Bir yanda geleneksel, otoriter ve namus merkezli erkeklik; diğer yanda modern, eşitlikçi ve duyarlı erkeklik. Yeni nesil, bu iki dünya arasında sıkışmış durumda.',
+          'Değişimin ilk itici gücü, eğitimdir. Daha fazla erkek, üniversiteye gidiyor ve yeni fikirlerle tanışıyor. Bu, geleneksel kalıpları sorgulamayı kolaylaştırıyor. Ve bu, bir farkındalık yaratıyor.',
+          'İkinci itici güç, kadın hareketidir. Kadınların eğitim, iş ve kamusal hayattaki artan varlığı, erkeğin rollerini sorgulamasına yol açıyor. Ve bu, bir dönüşümü tetikliyor.',
+          'Üçüncü itici güç, dijitalleşmedir. İnternet ve sosyal medya, farklı erkeklik modellerini görünür kılıyor. Ancak bu, hem olumlu hem olumsuz etkiler taşıyor. Ve bu, bir çift taraflı kılıçtır.',
+          'Dördüncü itici güç, ekonomik değişimdir. Kadınların iş gücüne katılımı, erkeğin tek başına “geçindirici” rolünü sarstı. Ve bu, yeni bir denge gerektiriyor.',
+          'Ancak değişim, dirençle karşılaşıyor. Geleneksel çevreler, “erkeklik kayboluyor” endişesiyle eski kalıplara sarılıyor. Ve bu, bir gerilim yaratıyor.',
+          'Bu gerilim, genç erkeklerde özellikle belirgin. Bir yanda aile ve mahalle, diğer yanda okul ve sosyal medya farklı mesajlar veriyor. Genç, bu mesajlar arasında denge kurmak zorunda. Ve bu, bir kimlik krizidir.',
+          'Değişimin olumlu yanı, yeni bir erkeklik modelinin doğmasıdır. Duygusal olarak açık, eşitlikçi, katılımcı baba, şiddet karşıtı. Ve bu, umut verici bir gelişmedir.',
+          'Değişimin olumsuz yanı, toksik erkeklik modellerinin de yaygınlaşmasıdır. “Red pill”, “alpha male” ve benzeri akımlar, genç erkekleri etkiliyor. Ve bu, bir risk faktörüdür.',
+          'Değişim, bir “kriz” değil, bir “dönüşüm”dür. Erkeklik kaybolmuyor; yeniden tanımlanıyor. Ve bu, bir fırsattır.',
+          'Dönüşüm, bir “diyalog” gerektiriyor. Erkekler, kadınlar, aileler ve kurumlar birlikte konuşmalı. Ve bu, bir kolektif çabadır.',
+          'Dönüşüm, bir “eğitim” gerektiriyor. Duygusal okuryazarlık, onam, şiddet karşıtlığı ve eşitlik. Ve bu, okulda ve ailede başlamalıdır.',
+          'Dönüşüm, bir “umut”tur. Yeni nesil, daha sağlıklı bir erkeklik inşa edebilir. Ve bu, mümkündür.',
+          'Sonuçta Türkiye’de erkeklik değişiyor. Eğitim, kadın hareketi ve dijitalleşme, bu değişimi hızlandırıyor. Gerilim ve umut bir arada. Ve yeni nesil, bu dönüşümün mimarıdır.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Değişim dinamikleri',
+        columns: [
+          { key: 'etken', label: 'Etken' },
+          { key: 'etki', label: 'Etki' },
+          { key: 'sonuc', label: 'Sonuç' },
+        ],
+        rows: [
+          { etken: 'Eğitim', etki: 'Sorgulama', sonuc: 'Farkındalık' },
+          { etken: 'Kadın hareketi', etki: 'Rol sarsıntısı', sonuc: 'Dönüşüm' },
+          { etken: 'Dijital', etki: 'Yeni modeller', sonuc: 'Çift taraflı' },
+          { etken: 'Ekonomi', etki: 'Denge arayışı', sonuc: 'Yeni roller' },
+          { etken: 'Direnç', etki: 'Gerilim', sonuc: 'Kimlik krizi' },
+        ],
+        note: 'Türkiye’de erkeklik kriz değil dönüşüm geçiriyor; eğitim ve diyalog bu dönüşümün anahtarıdır.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Kriz değil dönüşüm',
+        body: 'Erkeklik kaybolmuyor, yeniden tanımlanıyor. Bu bir kriz değil, bir dönüşüm ve fırsattır.',
+      },
+    ],
+  },
+]

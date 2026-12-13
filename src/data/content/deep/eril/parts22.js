@@ -1,0 +1,313 @@
+export const erilParts22 = [
+  {
+    id: 'otuz-gun-program',
+    title: '30 Günlük Eril Enerji Programı',
+    kicker: 'Plan · Alışkanlık · Dönüşüm',
+    intro:
+      'Otuz gün, bir erkeğin hayatını değiştirmez; ama yeni bir yönün ilk adımını atar. Ve ilk adım, en zorudur.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Otuz günlük program, bir erkeğin eril enerjisini sağlıklı biçimde inşa etmesi için tasarlanmış bir çerçevedir. Ancak bu program, bir “mucize” vaat etmez. Otuz gün, bir hayatı değiştirmez; ama yeni bir yönün ilk adımını atar. Ve ilk adım, en zorudur.',
+          'Programın ilk ilkesi, küçük başlamaktır. Büyük hedefler, felç eder. Küçük, ulaşılabilir ve sürdürülebilir adımlar, ilerleme sağlar. Ve bu, motivasyonu artırır. Her gün, bir tuğla eklemek gibidir.',
+          'İkinci ilke, tutarlılıktır. Mükemmellik değil, süreklilik. Bir gün kaçırmak, programı bitirmez. Ertesi gün devam etmek, programı sürdürür. Ve bu, esnekliktir. Hayat, planları bozar; önemli olan, yeniden başlamaktır.',
+          'Üçüncü ilke, ölçülebilirliktir. Her gün, küçük bir not veya işaret. Ne yaptım, ne hissettim, ne öğrendim? Bu kayıt, ilerlemeyi görünür kılar. Ve görünür ilerleme, motivasyonu besler.',
+          'Dördüncü ilke, dengedir. Program, sadece “sertlik” veya “disiplin” üzerine kurulu değildir. Uyku, dinlenme, ilişki ve keyif de programın parçasıdır. Denge, sürdürülebilirliğin temelidir. Ve bu, sağlıklı bir yaklaşımdır.',
+          'Beşinci ilke, kişiselleştirmedir. Her erkek farklıdır. Program, bir çerçevedir; kişiye göre uyarlanmalıdır. Bazıları için spor, bazıları için okuma, bazıları için ilişki öne çıkar. Ve bu, bir özgürlüktür.',
+          'Programın ilk haftası, “temel” haftasıdır. Uyku düzeni, beslenme, hareket ve ekran sınırı. Bu dört alan, eril enerjinin temelidir. Ve bu, bir başlangıçtır.',
+          'İkinci hafta, “zihin” haftasıdır. Duygu farkındalığı, günlük yazma, nefes ve sınır koyma. Bu alanlar, içsel dengeyi güçlendirir. Ve bu, bir derinleşmedir.',
+          'Üçüncü hafta, “ilişki” haftasıdır. Aile, dost, partner ve topluluk. Bağ kurmak, yalnızlığı kırar ve anlam verir. Ve bu, bir genişlemedir.',
+          'Dördüncü hafta, “anlam” haftasıdır. Değerler, hedefler, katkı ve gelecek. Eril enerji, bir yön ister. Ve bu, bir bütünleşmedir.',
+          'Program, bir “sınav” değildir. Kendinizi test etmek veya “başarısız” olmak için değildir. Aksine, kendinizi tanımak ve geliştirmek içindir. Ve bu, bir yolculuktur.',
+          'Program, bir “kural” değildir. Katı kurallar, sürdürülemez. Esnek bir çerçeve, kalıcıdır. Ve bu, bir olgunluktur.',
+          'Program, bir “başlangıç”tır. Otuz gün sonunda, yeni alışkanlıklar ve yeni bir bakış açısı kalır. Ve bu, bir kazanımdır.',
+          'Sonuçta 30 günlük program, bir çerçevedir. Küçük adımlar, tutarlılık ve denge, temel ilkelerdir. Otuz gün, bir hayatı değiştirmez; ama yönünü değiştirebilir. Ve bu, yeterlidir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Program haftaları',
+        columns: [
+          { key: 'hafta', label: 'Hafta' },
+          { key: 'odak', label: 'Odak' },
+          { key: 'pratik', label: 'Pratik' },
+        ],
+        rows: [
+          { hafta: '1', odak: 'Temel', pratik: 'Uyku, hareket' },
+          { hafta: '2', odak: 'Zihin', pratik: 'Duygu, nefes' },
+          { hafta: '3', odak: 'İlişki', pratik: 'Bağ, sınır' },
+          { hafta: '4', odak: 'Anlam', pratik: 'Değer, hedef' },
+          { hafta: 'Sonrası', odak: 'Sürdürme', pratik: 'Rutin' },
+        ],
+        note: '30 günlük program küçük adımlar ve tutarlılıkla yeni bir yön açar; mükemmellik değil süreklilik hedeftir.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'Bir gün kaçırmak',
+        body: 'Bir gün kaçırmak programı bitirmez. Ertesi gün devam etmek, programı sürdürür. Mükemmellik değil, süreklilik önemlidir.',
+      },
+    ],
+  },
+
+  {
+    id: 'sabah-rutini',
+    title: 'Sabah Rutini: Günün İlk Saati',
+    kicker: 'Uyanış · Hareket · Niyet',
+    intro:
+      'Günün ilk saati, geri kalanını belirler. Ve sabah rutini, erkeğin kendine verdiği ilk sözdür.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Sabah rutini, bir erkeğin güne nasıl başladığını belirler. Ancak sabah rutini, bir “mükemmel plan” değildir. Küçük, tutarlı ve sürdürülebilir adımlardır. Ve bu adımlar, günün geri kalanını şekillendirir. Günün ilk saati, bir tür “ayar”dır.',
+          'Sabah rutininin ilk adımı, uyanma saatidir. Her gün aynı saatte uyanmak, biyolojik saati düzenler. Hafta sonu bile aynı saat, bu düzeni korur. Ve bu, uyku kalitesini artırır. Düzensiz uyanma, gün boyu yorgunluk yaratır.',
+          'İkinci adım, su içmektir. Gece boyunca vücut su kaybeder. Sabah bir bardak su, metabolizmayı harekete geçirir ve zihni açar. Kahveden önce su, daha sağlıklı bir başlangıçtır. Ve bu, basit ama etkili bir alışkanlıktır.',
+          'Üçüncü adım, harekettir. Kısa bir yürüyüş, esneme veya birkaç dakikalık egzersiz. Hareket, kan dolaşımını artırır ve endorfin salgılar. Ve bu, güne enerji katar. Uzun bir antrenman şart değildir; on dakika bile yeterlidir.',
+          'Dördüncü adım, ekran sınırıdır. Uyanır uyanmaz telefonu açmak, zihni dış uyaranlarla doldurur. İlk yarım saat ekransız kalmak, zihne alan açar. Ve bu, odaklanmayı kolaylaştırır. Sabah sessizliği, bir lükstür.',
+          'Beşinci adım, niyet veya günlüktür. “Bugün neyi önemsiyorum?”, “bugün neyi yapmak istiyorum?” Bu sorular, güne yön verir. Kısa bir not, bir cümle bile yeterlidir. Ve bu, bir çapadır.',
+          'Altıncı adım, beslenmedir. Kahvaltı, herkes için aynı değildir. Ancak protein ve lif içeren bir başlangıç, kan şekerini dengeler. Ve bu, gün boyu dürtüselliği azaltır. Şekerli bir başlangıç, dalgalanma yaratır.',
+          'Yedinci adım, hazırlıktır. Günün planını gözden geçirmek, öncelikleri belirlemek. Ne yapılacak, ne ertelenecek? Ve bu, bir netliktir. Plan, günü yönetmeyi kolaylaştırır.',
+          'Sekizinci adım, sakinliktir. Aceleyle başlayan gün, gergin geçer. Birkaç dakikalık sessizlik, nefes veya dua/meditasyon, sinir sistemini dengeler. Ve bu, bir sakinliktir. Sakin başlangıç, sakin gün demektir.',
+          'Sabah rutini, bir “performans” değildir. Sosyal medyada gördüğünüz “5’te kalk, buz banyosu, 10 km koş” rutinleri, çoğu insan için sürdürülemez. Kendi hayatınıza uygun, küçük bir rutin daha değerlidir. Ve bu, bir gerçekçiliktir.',
+          'Sabah rutini, bir “disiplin”dir. Ancak disiplin, ceza değildir. Kendine iyi bakmaktır. Ve bu, bir öz-şefkattir.',
+          'Sabah rutini, bir “zaman” ister. On beş dakika bile yeterlidir. Önemli olan, tutarlılıktır. Ve bu, bir alışkanlıktır.',
+          'Sabah rutini, bir “başlangıç”tır. Gün, nasıl başlarsa öyle devam eder. Ve bu, bir gerçektir.',
+          'Sonuçta sabah rutini, günün ilk saatidir. Uyanma, su, hareket ve niyet, temel adımlardır. Küçük ve tutarlı bir rutin, günü şekillendirir. Ve bu, erkeğin kendine verdiği ilk sözdür.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Sabah adımları',
+        columns: [
+          { key: 'adim', label: 'Adım' },
+          { key: 'uygulama', label: 'Uygulama' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { adim: 'Uyanma', uygulama: 'Aynı saat', etki: 'Ritim' },
+          { adim: 'Su', uygulama: 'Bir bardak', etki: 'Metabolizma' },
+          { adim: 'Hareket', uygulama: 'On dakika', etki: 'Enerji' },
+          { adim: 'Ekran', uygulama: 'Yarım saat yok', etki: 'Odak' },
+          { adim: 'Niyet', uygulama: 'Bir cümle', etki: 'Yön' },
+        ],
+        note: 'Sabah rutini günün ilk saatini belirler; küçük ve tutarlı adımlar günü şekillendirir.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'Küçük başla',
+        body: 'Sabah rutinine büyük planlarla başlamayın. Bir bardak su ve on dakika yürüyüş, iyi bir başlangıçtır.',
+      },
+    ],
+  },
+
+  {
+    id: 'aksam-rutini',
+    title: 'Akşam Rutini: Günü Kapatmak',
+    kicker: 'Kapanış · Uyku · Muhasebe',
+    intro:
+      'Günü kapatmayı bilmeyen erkek, ertesi güne yorgun başlar. Ve akşam rutini, bu kapanışın anahtarıdır.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Akşam rutini, bir erkeğin günü kapatma biçimidir. Ancak akşam rutini, sadece uykuya hazırlık değildir. Günü değerlendirmek, yarını planlamak ve zihni boşaltmaktır. Ve bu, bir kapanıştır.',
+          'Akşam rutininin ilk adımı, işi bitirmektir. İş, akşam yemeğine kadar sürer; sonra biter. E-posta, mesaj ve toplantı, akşamı işgal etmemelidir. Ve bu, bir sınırdır. İşi bitirmeyen erkek, hiç dinlenemez.',
+          'İkinci adım, geçiş ritüelidir. İşten eve gelince kıyafet değiştirmek, duş almak veya kısa bir yürüyüş. Bu küçük ritüel, “iş bitti” mesajını verir. Ve bu, zihni ayırır. Geçiş olmadan, iş zihinde devam eder.',
+          'Üçüncü adım, akşam yemeğidir. Yemek, sadece beslenme değil, bağ kurma anıdır. Aile veya dostlarla birlikte yemek, günü paylaşmayı sağlar. Ve bu, bir bağdır. Yalnız yemek de olabilir; ama ekransız yemek, daha iyidir.',
+          'Dördüncü adım, muhasebedir. “Bugün ne iyi gitti?”, “nerede zorlandım?”, “yarın neyi farklı yapacağım?” Bu üç soru, günü değerlendirir. Ve bu, bir farkındalıktır. Kısa bir not, yeterlidir.',
+          'Beşinci adım, yarının planıdır. Yarın yapılacak üç önemli şeyi belirlemek. Ve bu, bir netliktir. Plan, sabahı kolaylaştırır. Ve sabah, akşamdan başlar.',
+          'Altıncı adım, ekran sınırıdır. Yatmadan bir saat önce ekranı azaltmak, uyku kalitesini artırır. Mavi ışık, melatonini baskılar. Ve bu, bir uyku hijyenidir. Kitap, sohbet veya hafif müzik, daha iyidir.',
+          'Yedinci adım, rahatlamadır. Esneme, nefes egzersizi, ılık duş. Bu, sinir sistemini sakinleştirir. Ve bu, uykuya hazırlıktır. Gergin bir zihin, kolay uyumaz.',
+          'Sekizinci adım, uyku saatidir. Her gün aynı saatte yatmak, biyolojik saati düzenler. Ve bu, bir ritimdir. Düzensiz uyku, yorgunluk yaratır.',
+          'Dokuzuncu adım, şükrandır. Günün iyi yanlarını hatırlamak. Küçük bir şükran pratiği, ruh hâlini iyileştirir. Ve bu, bir pozitifliktir. Ancak bu, gerçek dışı bir iyimserlik değildir.',
+          'Akşam rutini, bir “mükemmellik” değildir. Her akşam aynı olmak zorunda değildir. Önemli olan, birkaç tutarlı adımdır. Ve bu, bir esnekliktir.',
+          'Akşam rutini, bir “disiplin”dir. Ancak disiplin, keyifle birleşebilir. Sevdiğiniz bir kitap, bir müzik, bir sohbet. Ve bu, bir dengedir.',
+          'Akşam rutini, bir “kapanış”tır. Günü kapatmak, yarını açmak demektir. Ve bu, bir döngüdür.',
+          'Sonuçta akşam rutini, günü kapatmaktır. İşi bitirme, muhasebe ve uyku hijyeni, temel adımlardır. Ve iyi bir kapanış, iyi bir başlangıçtır.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Akşam adımları',
+        columns: [
+          { key: 'adim', label: 'Adım' },
+          { key: 'uygulama', label: 'Uygulama' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { adim: 'Bitiş', uygulama: 'İş sınırı', etki: 'Ayrışma' },
+          { adim: 'Muhasebe', uygulama: 'Üç soru', etki: 'Farkındalık' },
+          { adim: 'Plan', uygulama: 'Yarın üç şey', etki: 'Netlik' },
+          { adim: 'Ekran', uygulama: 'Bir saat yok', etki: 'Uyku' },
+          { adim: 'Ritüel', uygulama: 'Duş, nefes', etki: 'Sakinlik' },
+        ],
+        note: 'Akşam rutini günü kapatır; iş sınırı, muhasebe ve uyku hijyeni iyi bir kapanış sağlar.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'Yarın akşamdan başlar',
+        body: 'Yarının planını bu akşam yapın. Sabah karar yorgunluğu azalır ve gün daha verimli geçer.',
+      },
+    ],
+  },
+
+  {
+    id: 'haftalik-plan',
+    title: 'Haftalık Plan: Yedi Günün Haritası',
+    kicker: 'Plan · Öncelik · Esneklik',
+    intro:
+      'Hafta, bir erkeğin hayatının en küçük döngüsüdür. Ve planlanmamış hafta, başkasının planına göre geçer.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Haftalık plan, bir erkeğin yedi gününü bilinçli biçimde düzenlemesidir. Ancak haftalık plan, her saati doldurmak değildir. Öncelikleri belirlemek, boşluk bırakmak ve esnek olmaktır. Ve bu, bir haritadır.',
+          'Haftalık planın ilk adımı, önceliklerdir. Haftanın en önemli üç hedefi. İş, aile, sağlık, ilişki. Ve bu, bir odaktır. Her şey önemliyse, hiçbir şey önemli değildir.',
+          'İkinci adım, takvimdir. Toplantılar, randevular, taahhütler. Ve bu, bir çerçevedir. Takvim, boşlukları gösterir ve çakışmaları önler.',
+          'Üçüncü adım, bloklardır. Benzer işleri bir araya toplamak. Derin iş, e-posta, toplantı, dinlenme. Ve bu, bir verimliliktir. Sürekli bölünme, odaklanmayı zorlaştırır.',
+          'Dördüncü adım, dinlenmedir. Haftada en az bir gün veya yarım gün, işten uzak. Ve bu, bir toparlanmadır. Dinlenmeyen erkek, tükenir.',
+          'Beşinci adım, ilişkidir. Aile, dost, partner için zaman. Ve bu, bir bağdır. İlişki, kendiliğinden sürmez; zaman ister.',
+          'Altıncı adım, harekettir. Haftada üç-dört egzersiz, yürüyüş veya spor. Ve bu, bir sağlıktır. Beden, hareket ister.',
+          'Yedinci adım, öğrenmedir. Haftada birkaç saat okuma, kurs veya beceri. Ve bu, bir gelişimdir. Öğrenmeyen erkek, geriler.',
+          'Sekizinci adım, gözden geçirmedir. Hafta sonunda, haftayı değerlendirmek. Ne iyi gitti, ne zorlandı? Ve bu, bir farkındalıktır. Değerlendirme, gelecek haftayı güçlendirir.',
+          'Dokuzuncu adım, esnekliktir. Plan, hayat tarafından bozulur. Hastalık, acil iş, kriz. Ve bu, bir gerçektir. Esnek plan, krizlere dayanır.',
+          'Haftalık plan, bir “kontrol” değildir. Hayatı tamamen kontrol etmek mümkün değildir. Plan, bir yön sunar; ama hayat, kendi akışını izler. Ve bu, bir kabulleniştir.',
+          'Haftalık plan, bir “baskı” değildir. Her saat dolu olmak zorunda değildir. Boşluk, yaratıcılık ve dinlenme için gereklidir. Ve bu, bir denge meselesidir.',
+          'Haftalık plan, bir “alışkanlık”tır. Her hafta aynı gün, kısa bir planlama oturumu. Ve bu, bir rutindir. Rutin, planı sürdürülebilir kılar.',
+          'Sonuçta haftalık plan, yedi günün haritasıdır. Öncelik, takvim ve dinlenme, temel unsurlardır. Ve planlanmış hafta, bilinçli bir hayatın başlangıcıdır.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Haftalık plan',
+        columns: [
+          { key: 'alan', label: 'Alan' },
+          { key: 'pratik', label: 'Pratik' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { alan: 'Öncelik', pratik: 'Üç hedef', etki: 'Odak' },
+          { alan: 'Takvim', pratik: 'Randevu', etki: 'Çerçeve' },
+          { alan: 'Dinlenme', pratik: 'Bir gün', etki: 'Toparlanma' },
+          { alan: 'İlişki', pratik: 'Zaman', etki: 'Bağ' },
+          { alan: 'Gözden geçirme', pratik: 'Değerlendirme', etki: 'Farkındalık' },
+        ],
+        note: 'Haftalık plan her saati doldurmak değil, öncelikleri ve boşlukları bilinçli düzenlemektir.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'Boşluk bırak',
+        body: 'Planınızda boşluk bırakın. Boşluk, dinlenme, yaratıcılık ve beklenmeyen durumlar için gereklidir.',
+      },
+    ],
+  },
+
+  {
+    id: 'olcum-ve-ilerleme',
+    title: 'Ölçüm: İlerlemeyi Görmek',
+    kicker: 'Ölçüm · Kayıt · Motivasyon',
+    intro:
+      'Ölçülmeyen şey gelişmez. Ve görülmeyen ilerleme, motivasyonu öldürür.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Ölçüm, bir erkeğin ilerlemesini görünür kılma biçimidir. Ancak ölçüm, bir “not verme” veya “yargılama” değildir. Farkındalık ve motivasyon aracıdır. Ve bu, bir pusuladır.',
+          'Ölçümün ilk alanı, bedendir. Uyku süresi, egzersiz sıklığı, beslenme, kilo. Ve bu, bir sağlıktır. Bedensel veriler, yaşam tarzını gösterir.',
+          'İkinci alan, zihindir. Ruh hâli, stres düzeyi, odaklanma. Ve bu, bir denge dir. Basit bir 1-10 ölçeği, farkındalık sağlar.',
+          'Üçüncü alan, ilişkilerdir. Aile, dost, partner ile geçirilen zaman. Ve bu, bir bağdır. İlişki, ölçülmediğinde ihmal edilir.',
+          'Dördüncü alan, iştir. Tamamlanan görevler, ertelenen işler, öğrenilen beceriler. Ve bu, bir üretkenliktir. İlerleme, küçük adımlarla görünür.',
+          'Beşinci alan, anlamdır. Değerlerle uyumlu eylemler, katkı, öğrenme. Ve bu, bir yöndür. Anlam, sayılarla ölçülmez; ama fark edilir.',
+          'Ölçüm, bir “takıntı” olmamalıdır. Her şeyi saymak, hayatı bir tabloya dönüştürür. Ve bu, bir yüktür. Ölçüm, hafif ve sürdürülebilir olmalıdır.',
+          'Ölçüm, bir “karşılaştırma” olmamalıdır. Başkalarıyla değil, kendi geçmişinizle. Ve bu, bir gelişimdir. “Dünkü ben”den daha iyi olmak.',
+          'Ölçüm, bir “kayıt” ister. Not defteri, uygulama veya basit bir tablo. Ve bu, bir alışkanlıktır. Kayıt, ilerlemeyi görünür kılar.',
+          'Ölçüm, bir “gözden geçirme” ister. Haftalık veya aylık değerlendirme. Ne iyi gitti, ne zorlandı? Ve bu, bir farkındalıktır.',
+          'Ölçüm, bir “esneklik” ister. Bazı haftalar düşük, bazı haftalar yüksek. Ve bu, bir gerçektir. Düşüş, başarısızlık değil, veridir.',
+          'Ölçüm, bir “motivasyon”dur. Küçük ilerlemeleri görmek, devam etmeyi kolaylaştırır. Ve bu, bir ödüldür.',
+          'Ölçüm, bir “araç”tır. Amaç değil. Ve bu, bir denge meselesidir.',
+          'Sonuçta ölçüm, ilerlemeyi görmektir. Beden, zihin ve ilişki, temel alanlardır. Hafif, sürdürülebilir ve kendiyle kıyaslayan bir ölçüm, motivasyonu besler. Ve bu, gelişimin pusulasıdır.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Ölçüm alanları',
+        columns: [
+          { key: 'alan', label: 'Alan' },
+          { key: 'gosterge', label: 'Gösterge' },
+          { key: 'siklik', label: 'Sıklık' },
+        ],
+        rows: [
+          { alan: 'Beden', gosterge: 'Uyku, hareket', siklik: 'Günlük' },
+          { alan: 'Zihin', gosterge: 'Ruh hâli', siklik: 'Günlük' },
+          { alan: 'İlişki', gosterge: 'Zaman', siklik: 'Haftalık' },
+          { alan: 'İş', gosterge: 'Görev', siklik: 'Haftalık' },
+          { alan: 'Anlam', gosterge: 'Değer', siklik: 'Aylık' },
+        ],
+        note: 'Ölçüm yargılamak değil farkındalık yaratmaktır; hafif ve sürdürülebilir olmalıdır.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Kendinle yarış',
+        body: 'Ölçümde başkalarıyla değil, kendi geçmişinizle kıyaslayın. “Dünkü ben”den daha iyi olmak yeterlidir.',
+      },
+    ],
+  },
+
+  {
+    id: 'surdurme',
+    title: 'Sürdürme: Otuz Günden Sonra',
+    kicker: 'Alışkanlık · Esneklik · Kimlik',
+    intro:
+      'Otuz gün bir başlangıçtır. Asıl iş, ondan sonra başlar: sürdürmek.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Sürdürme, bir erkeğin yeni alışkanlıklarını uzun vadede koruma becerisidir. Ancak sürdürme, iradeyle değil, sistemle olur. Ve bu, bir tasarımdır.',
+          'Sürdürmenin ilk ilkesi, küçüklüktür. Alışkanlık ne kadar küçükse, o kadar sürdürülebilir. “Her gün bir sayfa okumak”, “her gün bir saat okumak”tan daha kalıcıdır. Ve bu, bir gerçektir.',
+          'İkinci ilke, kolaylıktır. Alışkanlığı hayatınıza yerleştirmek. Spor çantasını hazır tutmak, kitabı başucunda bırakmak. Ve bu, bir tasarımdır. Kolay olan, yapılır.',
+          'Üçüncü ilke, tetikleyicidir. Bir mevcut alışkanlığa yenisini bağlamak. “Kahveden sonra on dakika yürüyüş”. Ve bu, bir bağdır. Tetikleyici, hatırlatıcıdır.',
+          'Dördüncü ilke, ödüldür. Alışkanlığı bir ödülle ilişkilendirmek. Ancak ödül, sağlıklı olmalıdır. Ve bu, bir motivasyondur.',
+          'Beşinci ilke, kimliktir. “Spor yapıyorum” yerine, “ben spor yapan biriyim”. Ve bu, bir kimliktir. Kimlik, davranışı sürdürür.',
+          'Altıncı ilke, esnekliktir. Bir gün kaçırmak, alışkanlığı bitirmez. “Asla iki gün üst üste kaçırmamak” kuralı. Ve bu, bir güvencedir.',
+          'Yedinci ilke, çevredir. Sizi destekleyen insanlar ve ortamlar. Ve bu, bir sosyal destektir. Çevre, davranışı şekillendirir.',
+          'Sekizinci ilke, gözden geçirmedir. Ayda bir, alışkanlıkları değerlendirmek. Ne işe yarıyor, ne yaramıyor? Ve bu, bir farkındalıktır.',
+          'Dokuzuncu ilke, sabırdır. Değişim, zaman alır. Ve bu, bir gerçektir. Sabır, sürdürmenin temelidir.',
+          'Sürdürme, bir “mükemmellik” değildir. Bazı günler düşük, bazı günler yüksek. Ve bu, bir insanlıktır. Önemli olan, genel yön.',
+          'Sürdürme, bir “baskı” değildir. Alışkanlık, hayatı zorlaştırmamalıdır. Aksine, kolaylaştırmalıdır. Ve bu, bir denge meselesidir.',
+          'Sürdürme, bir “yolculuk”tur. Varış değil, süreç. Ve bu, bir yaşamdır.',
+          'Sonuçta sürdürme, otuz günden sonra başlar. Küçüklük, kolaylık ve kimlik, temel ilkelerdir. Ve sürdürülebilir alışkanlıklar, kalıcı bir dönüşüm yaratır.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Sürdürme ilkeleri',
+        columns: [
+          { key: 'ilke', label: 'İlke' },
+          { key: 'uygulama', label: 'Uygulama' },
+          { key: 'etki', label: 'Etki' },
+        ],
+        rows: [
+          { ilke: 'Küçüklük', uygulama: 'Küçük adım', etki: 'Süreklilik' },
+          { ilke: 'Kolaylık', uygulama: 'Hazır ortam', etki: 'Uygulama' },
+          { ilke: 'Tetikleyici', uygulama: 'Bağlama', etki: 'Hatırlatma' },
+          { ilke: 'Kimlik', uygulama: '“Ben sporcuyum”', etki: 'Kalıcılık' },
+          { ilke: 'Esneklik', uygulama: 'İki gün kuralı', etki: 'Toparlanma' },
+        ],
+        note: 'Sürdürme irade değil sistem işidir; küçük, kolay ve kimlikle bağlı alışkanlıklar kalıcı olur.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'İki gün kuralı',
+        body: 'Bir gün kaçırmak sorun değil; iki gün üst üste kaçırmamak kuraldır. Bu, alışkanlığı korur.',
+      },
+    ],
+  },
+]

@@ -262,6 +262,26 @@ export const modules = [
     ],
     tags: ['uyuşturucu', 'bağımlılık', 'esrar', 'bonzai', 'eroin', 'kokain', 'tedavi', 'AMATEM', 'yoksunluk'],
   },
+  {
+    id: 'eril-enerji-ve-maskulanite',
+    index: '14',
+    title: 'Eril Enerji ve Maskülanite',
+    subtitle: 'Sağlıklı ve Toksik Ayrımı',
+    tagline: 'Güç, sorumluluk ve toksisite arasındaki çizgi.',
+    image: '',
+    description:
+      'Eril enerji, maskülanite ve toksik erkeklik arasındaki ayrım; tarih, psikoloji, beden, ilişkiler, babalık, iş ve Türkiye gerçeği. Klişe değil, ayrım.',
+    icon: 'Crown',
+    accent: '#c0a15f',
+    category: 'zihin',
+    path: '/eril-enerji-ve-maskulanite',
+    stats: [
+      ['203', 'bölüm'],
+      ['84.000', 'kelime'],
+      ['4', 'arketip'],
+    ],
+    tags: ['eril enerji', 'maskülanite', 'toksik erkeklik', 'erkeklik', 'babalık', 'öfke', 'duygusal olgunluk'],
+  },
 ]
 
 export const moduleById = Object.fromEntries(modules.map((m) => [m.id, m]))

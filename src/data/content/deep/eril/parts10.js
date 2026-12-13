@@ -1,0 +1,312 @@
+export const erilParts10 = [
+  {
+    id: 'ayrim-guc-zorbalik',
+    title: 'Güç ve Zorbalık: Aynı Kelime Değil',
+    kicker: 'Kapasite · Etki · Sorumluluk',
+    intro:
+      'Güç inşa eder, zorbalık yıkar; ikisi aynı kelimeyle anılsa da aynı şey değildir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Güç ile zorbalık, günlük dilde sık sık birbirine karıştırılan iki kavramdır. Oysa ikisi arasında derin bir uçurum vardır. Güç, bir şeyi yapabilme kapasitesi ve başkaları üzerinde olumlu etki kurma yeteneğidir. Zorbalık ise bu kapasitenin korku, baskı ve tehdit yoluyla kötüye kullanılmasıdır. Aradaki fark, niyette ve yöntemde açıkça saklıdır.',
+          'Gerçek güç sessizdir. Bağırmaya, küçümsemeye veya korkutmaya ihtiyaç duymaz, çünkü kendi varlığından emindir. Güçlü erkek, etrafındakileri gölgesinde tutmaz; onların da büyümesine izin verir. Kapasitesini kanıtlamak için kimseyi ezmesi gerekmez. Zorba ise tam tersine, gücünü ancak birini bastırarak hisseder ve bu yüzden sürekli bir kurban arar.',
+          'Gücün temeli sorumluluktur. Bir erkeğin gücü, üstlendiği yükün ağırlığıyla ölçülür; taşıdığı sorumluluk ne kadar bilinçliyse, etkisi o kadar sağlam olur. Zorbalığın temeli ise sorumsuzluktur. Zorba, sonuçları düşünmeden hareket eder, zararı başkasına yükler ve kendi payını hiçbir zaman kabul etmez. Sorumluluk alan büyür, sorumluluktan kaçan küçülür.',
+          'Güç şeffaftır. Niyetini saklamaz, sözü ile davranışı arasında tutarlılık vardır. Ne istediğini açıkça söyler ve karşısındakine seçim hakkı tanır. Zorbalık ise gizlenir. Karanlıkta iş görür, söylediği ile yaptığı çelişir, karşısındakini şaşırtarak kontrol sağlar. Gizlenen her niyet, bir gün açığa çıktığında güveni geri dönülmez biçimde yaralar.',
+          'Güç rıza arar. Etkisi, karşısındakinin isteğiyle ve gönüllü katılımıyla kurulur. İnsan, güçlü erkeğin yanında kendini güvende hisseder, çünkü onun gücünün kendisine zarar vermeyeceğini bilir. Zorbalık ise zorlar. Rıza aramaz, boyun eğmeyi bekler. Rızayla kurulan bağ dayanıklıdır; zorla kurulan itaat ise ilk fırsatta kırılır.',
+          'Güç özgüvenlidir, zorbalık kırılgandır. Kendi değerinden emin olan erkek, eleştiriye açıktır ve fikrini değiştirmekten korkmaz. Zorba ise her itirazı bir saldırı olarak algılar, çünkü otoritesi içeriden değil dışarıdan beslenir. Ne kadar sert görünürse, içindeki güvensizlik o kadar büyüktür. Sertlik, çoğu zaman kırılganlığın zırhıdır.',
+          'Güç hesap verir. Verdiği kararın sonucunu üstlenir, yanlış yaptığında özür diler ve düzeltir. Hesap verebilirlik, gücü daha da sağlamlaştırır, çünkü güveni besler. Zorbalık ise hesaptan kaçar. Otoritesini korumak için her zaman haklı görünmek zorundadır; bu yüzden hatalarını örter ve başarısızlıkları gizler. Örtülen her hata, büyüyen bir çürümeye dönüşür.',
+          'Güç diğerini yükseltir, zorbalık küçültür. Güçlü erkek, yanındakinin başarısıyla gurur duyar, onu parlatmaktan çekinmez. Zorba ise başkasının ışığını söndürür, çünkü o ışıkta kendi gölgesinin küçüldüğünü sanır. Oysa gerçek güç, başkalarını güçlendirdikçe çoğalan bir kaynaktır. Zorbalık ise etrafını boşaltarak kendini besleyen bir bataklıktır.',
+          'Eril kültür, zorbalığı sık sık güçle karıştırır. Sertlik, kontrol, duygusuzluk ve baskı, güçlü erkek imajının parçaları olarak paketlenir. Genç erkek, bu paketi ne kadar erken sorgularsa, o kadar özgürleşir. Çünkü gerçek güç, başkalarını ezmeden var olabilme kapasitesidir. Zorbalığı güç sanan kültür, aslında zayıflığı ödüllendiren bir kültürdür.',
+          'Zorbalığın kökeni çoğu zaman yaradır. Zorba, bir zamanlar ezilmiş, küçümsenmiş veya görmezden gelinmiş bir çocuk olabilir. Kendi acısını bastırmak için başkasına aynı acıyı yaşatır ve bu döngüyü güç sanır. Bu yüzden zorbalıkla yüzleşmek, sadece davranışı değil, o davranışın altındaki yarayı da görmeyi gerektirir. Yarayı görmek, onu meşrulaştırmak değildir.',
+          'Ayrımı yapmak için birkaç soru yeterlidir. Karşımdaki kişi bana korkudan mı, saygıdan mı yaklaşıyor? Gücümü onu yükseltmek için mi, bastırmak için mi kullanıyorum? Bir itiraz duyduğumda merak mı, öfke mi hissediyorum? Bu sorular dürüstçe yanıtlandığında, güç ile zorbalık arasındaki çizgi belirginleşir ve kişi kendi tarafını görür.',
+          'Zorbalıktan çıkış, farkındalıkla başlar. Erkek, kontrol etme dürtüsünü fark ettiğinde onu bir ihtiyaç olarak görebilir; kontrol etmek istediği şey aslında kendi güvensizliğidir. Bu farkındalık, davranışı yavaşlatır. Sonra hesap verme gelir; zarar verdiği kişiden özür dilemek, savunmaya geçmeden dinlemek. Ve son olarak, gücünü yeniden tanımlamak gerekir; artık ezmek değil, inşa etmek.',
+          'Güçlü erkek, gücünü başkalarına dağıtır. Bir ailede, bir iş yerinde veya bir dostlukta, çevresindekilerin kendi güçlerini keşfetmesine alan açar. Bu, kontrolü kaybetmek değil, güveni çoğaltmaktır. Zorba yalnız kalır, çünkü kimse gerçekten onunla olmak istemez. Güçlü erkek ise etrafında gerçek insanlar toplar, çünkü onların özgürlüğünü tehdit etmez.',
+          'Sonuçta güç ve zorbalık aynı kelimeyle anılsa da aynı şey değildir. Biri kapasiteyi sorumlulukla birleştirir, diğeri kapasiteyi bastırmaya dönüştürür. Gerçek güç, sessiz, şeffaf, hesap veren ve yükselten güçtür. Erkek, gücünü ne için kullandığını her gün yeniden sormalıdır. Çünkü gücün değeri, ne kadar büyük olduğunda değil, neye hizmet ettiğinde yatar.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Güç ile zorbalığı ayıran işaretler',
+        columns: [
+          { key: 'boyut', label: 'Boyut' },
+          { key: 'guc', label: 'Güç' },
+          { key: 'zorbalik', label: 'Zorbalık' },
+        ],
+        rows: [
+          { boyut: 'Temel', guc: 'Sorumluluk', zorbalik: 'Sorumsuzluk' },
+          { boyut: 'Yöntem', guc: 'Rıza ve şeffaflık', zorbalik: 'Korku ve gizleme' },
+          { boyut: 'Hata', guc: 'Özür ve düzeltme', zorbalik: 'Örtme ve suçlama' },
+          { boyut: 'Etki', guc: 'Diğerini yükseltir', zorbalik: 'Diğerini küçültür' },
+          { boyut: 'Sonuç', guc: 'Güven ve bağ', zorbalik: 'Korku ve yalnızlık' },
+        ],
+        note: 'Güç kapasiteyi sorumlulukla kullanır; zorbalık aynı kapasiteyi korkuya çevirir.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'Korku mu, saygı mı?',
+        body: 'Çevrenizdeki insanların size neden yaklaştığını sorun. Cevap korkuysa elinizde güç değil, zorbalık vardır.',
+      },
+    ],
+  },
+
+  {
+    id: 'liderlik-tahakkum',
+    title: 'Liderlik ve Tahakküm: Yönetmek mi, Ezmek mi?',
+    kicker: 'Yön · Güven · Hesap',
+    intro:
+      'Liderlik yön gösterir, tahakküm yön dayatır; biri güvenle, diğeri korkuyla ayakta kalır.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Liderlik ile tahakküm, otorite görüntüsü altında sıkça karıştırılır. Liderlik, bir grubu ortak bir hedefe doğru gönüllü olarak yönlendirme sanatıdır. Tahakküm ise aynı grubu korku ve baskıyla itaat altında tutma çabasıdır. İkisi de yönetiyor gibi görünür, ama biri inşa ederken diğeri yıpratır. Aradaki fark, insanların neden takip ettiğinde ortaya çıkar.',
+          'Lider önce kendini yönetir. Sözü ile davranışı arasında tutarlılık vardır; verdiği sözü tutar, hatasını kabul eder, sorumluluğu paylaşır. Tahakkümcü erkek ise sorumluluğu dağıtır, suçu başkasına atar ve her zaman bir günah keçisi bulur. Liderin gücü güvenden, tahakkümcünün gücü korkudan gelir. Korkuyla kurulan düzen ise ilk sarsıntıda çöker.',
+          'Lider dinler. Çünkü dinlemek, kontrolü kaybetmek değil, bilgiyi toplamaktır. Farklı fikirlere açıktır, çünkü fikirleri kendi egosuna saldırı olarak görmez. Tahakkümcü ise her itirazı bir meydan okuma sayar; sessizlik ister, sorgulama istemez. Oysa sorgulanamayan bir düzen, gerçeği duymayan ve sonunda kendi yalanına inanan bir düzendir. Liderlik, gerçeği duymaya cesaret etmektir.',
+          'Lider ekibini yükseltir. Onların başarısıyla gurur duyar, gölgesinde kalmaktan korkmaz. Tahakkümcü ise herkesi kendi seviyesinde tutar ve parlayan ışığı söndürür, çünkü başkasının yükselişini kendi küçülmesi sanır. Gerçek liderlik başkalarını güçlendirmektir; tahakküm ise başkalarını zayıf tutmaktır. Güçlendirilen insan sayısı, liderin gerçek büyüklüğüdür.',
+          'Lider hesap verir. Kararlarının sonucunu üstlenir, şeffaftır, yanlış yaptığında özür diler ve düzeltir. Tahakkümcü hesap vermez, hesap sorar. Otoritesini korumak için her zaman haklı görünmek zorundadır; bu yüzden hatalarını örter ve başarısızlıkları gizler. Örtülen her hata, zamanla büyüyen ve en sonunda bütün yapıyı çökerten bir çürümeye dönüşür. Hesap verebilirlik, çürümeyi önleyen tek panzehirdir.',
+          'Liderin otoritesi rızaya dayanır. İnsanlar onu takip eder çünkü güvenir, örnek alır ve saygı duyar. Tahakkümcünün otoritesi ise zorunluluğa dayanır; insanlar onu takip eder çünkü korkar, mecbur kalır ve cezadan çekinir. Rızayla gelen bağlılık sağlam ve yaratıcıdır; zorla gelen itaat ise kırılgan ve verimsizdir. İnsan, korktuğu için çalışırken yalnızca asgariyi verir.',
+          'Tahakküm çoğu zaman gizli bir güvensizliğin maskesidir. Kontrol etmeye çalışan erkek, aslında kontrolü kaybetmekten korkar. Bağıran, aslında duyulmaktan korkar. Baskı yapan, aslında kendi değerinden emin değildir. Ne kadar sert görünürse, içindeki kırılganlık o kadar büyüktür. Bu yüzden tahakkümle karşılaşan kişi, saldırganlığın ardındaki korkuyu görmeyi öğrenmelidir; bu, savunma için de gereklidir.',
+          'Liderlik öğrenilir. Çocuklukta görülen örnekler belirleyicidir, ama yetişkin kendi modelini seçebilir. Baba tahakkümcüyse, erkek ya onu bilinçsizce tekrarlar ya da bilinçle tersine döner. Farkındalık, bu mirası fark etmenin ilk adımıdır. Fark edilmeyen miras ise sessizce tekrar eder ve kendini kader gibi gösterir. Oysa tekrar eden şey kader değil, öğrenilmiş bir alışkanlıktır.',
+          'Lider sınır koyar ama saygıyla. Hayır demekten korkmaz, ama hayırı bir silah olarak kullanmaz. Tahakkümcü ise sınırı cezalandırma aracı yapar; istediğini elde etmek için sevgiyi geri çeker, sessizlikle cezalandırır ve suçluluk yükler. Bu, yönetmek değil, manipüle etmektir. Sağlıklı sınır, ilişkiyi korur; manipülatif sınır ise ilişkiyi bir pazarlık ve tehdit alanına çevirir.',
+          'Lider krizde sakinleşir. Panik yaymaz, çözüm arar, ekibine güven verir. Tahakkümcü ise krizde sesini yükseltir, suçlu arar ve etrafındakileri ezerek kendi gücünü kanıtlamaya çalışır. Oysa gerçek otorite, fırtınada sakin kalan sesle kendini gösterir. Sakinlik zayıflık değil, olgunluktur; çünkü sakin kalan kişi, korkusunu yönetebildiği için başkalarına da alan açar.',
+          'Liderlik cinsiyetle değil, karakterle ilgilidir. Ama eril kültür, tahakkümü sık sık liderlik sanır. Sertlik, kontrol ve duygusuzluk güç gibi paketlenir; genç erkek bu paketi ne kadar erken çözerse o kadar özgürleşir. Çünkü gerçek güç, başkalarını ezmeden var olabilmektir. Lider olmak, daha yüksek sesle konuşmak değil, daha sağlam bir duruş sergilemektir.',
+          'Tahakkümden çıkmak, kendi motivasyonunu sorgulamaktan geçer. Bu kararı neden istiyorum; kontrol için mi, katkı için mi? İnsanlar bana korkudan mı, saygıdan mı yaklaşıyor? Bir itiraz duyduğumda savunmaya mı geçiyorum, merak mı duyuyorum? Bu sorular dürüstçe yanıtlandığında yol ayrımı görünür. Cevaplar rahatsız edici olabilir, ama rahatsızlık değişimin başlangıcıdır.',
+          'Liderlik pratikleşir. Küçük bir ekipte, bir ailede, bir dostlukta denenir. Söz ver ve tut, dinle, hesap ver, başkasını yükselt. Bu küçük eylemler karakteri şekillendirir. Tahakküm alışkanlığı da aynı küçük anlarda bırakılır; bir kez susmak yerine sormak, bir kez bağırmak yerine beklemek. Karakter, büyük kararlarda değil, tekrarlanan küçük seçimlerde inşa edilir.',
+          'Sonuçta liderlik yönetmek, tahakküm ezmektir. Biri güvenle, diğeri korkuyla ayakta kalır. Gerçek lider, insanların arkasından gittiği kişi değil, onların kendi yolunu bulmasına yardım eden kişidir. Ve bu, en zor ama en kalıcı güçtür. Çünkü insanlar sizi unutsa bile, size nasıl hissettiklerini unutmaz; liderlik, bıraktığınız bu izde yaşar.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Liderlik ve tahakküm karşılaştırması',
+        columns: [
+          { key: 'alan', label: 'Alan' },
+          { key: 'lider', label: 'Lider' },
+          { key: 'tahakkum', label: 'Tahakküm' },
+        ],
+        rows: [
+          { alan: 'Otorite kaynağı', lider: 'Güven ve rıza', tahakkum: 'Korku ve zorunluluk' },
+          { alan: 'İtiraz', lider: 'Merakla dinler', tahakkum: 'Tehdit olarak görür' },
+          { alan: 'Hata', lider: 'Üstlenir ve düzeltir', tahakkum: 'Örter ve suçlar' },
+          { alan: 'Ekip', lider: 'Yükseltir', tahakkum: 'Küçültür' },
+          { alan: 'Kriz', lider: 'Sakinleşir', tahakkum: 'Sesini yükseltir' },
+        ],
+        note: 'Liderlik insanları büyütür; tahakküm onları korkuyla küçük tutar.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Takip nedeni',
+        body: 'Bir grubu yönetirken kendinize sorun: Beni takip ediyorlar mı, yoksa benden kaçamıyorlar mı? Cevap, liderlikle tahakküm arasındaki farkı verir.',
+      },
+    ],
+  },
+
+  {
+    id: 'ozguven-kibir-ayrim',
+    title: 'Özgüven ve Kibir: İçsel Fark',
+    kicker: 'Değer · Denklik · Kırılganlık',
+    intro:
+      'Özgüven kendine inanmaktır, kibir başkasını küçümsemektir; biri içten, diğeri dışarıdan beslenir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Özgüven ile kibir, dışarıdan benzer görünebilir; ikisi de dik bir duruş ve net bir sesle kendini gösterir. Oysa içsel olarak birbirine taban tabana zıttırlar. Özgüven, kişinin kendi değerine duyduğu sakin güvendir. Kibir ise bu değerden emin olamamanın, başkasını küçümseyerek kapatılmaya çalışılmasıdır. Biri içten büyür, diğeri dışarıdan beslenir.',
+          'Özgüvenli erkek, kendini kanıtlamak için yarışa girmez. Değerini bilir ve bunu başkasına kabul ettirme telaşı taşımaz. Bir övgü aldığında rahatça teşekkür eder, bir eleştiri aldığında savunmaya geçmeden düşünür. Kibirli erkek ise sürekli bir onay arayışı içindedir; her sohbette kendini öne çıkarmak, her başarıyı dile getirmek zorunda hisseder. Çünkü içindeki boşluk, dışarıdan doldurulmayı bekler.',
+          'Özgüven denklik duygusuyla yaşar. “Ben değerliyim, sen de değerlisin” der. Bu yüzden başkasının başarısı onu tehdit etmez; aksine ilham verir. Kibir ise üstünlük kurma ihtiyacıyla yaşar. “Ben değerliyim, sen değersizsin” der ve bu denklemi korumak için sürekli bir aşağı görme çabası içine girer. Oysa gerçek değer, başkasını küçültmeden de var olabilir.',
+          'Özgüven kırılganlığa açıktır. “Bilmiyorum”, “hata yaptım”, “yardıma ihtiyacım var” demekten korkmaz. Çünkü bunlar onun değerini sarsmaz. Kibir ise kırılganlığı bir tehdit olarak görür; bilmediğini saklar, hatasını örter, yardım istemeyi zayıflık sayar. Oysa zayıflığını kabul edebilen kişi, en sağlam özgüvene sahiptir. Kırılganlık, güvenin test edildiği yerdir.',
+          'Özgüven sessizdir. Başarılarını sergilemek zorunda değildir, çünkü kendi içinde bir muhasebe tutar ve orada kendini bilir. Kibir ise gürültülüdür; her fırsatta kendini hatırlatır, her konuşmayı kendine çevirir. Ne kadar çok konuşursa, o kadar az duyulur aslında. Çünkü insanlar, kendini kanıtlamaya çalışan sesi değil, sakin ve tutarlı duruşu hatırlar.',
+          'Özgüven, gerçek bir temele dayanır. Kişi, emek verdiği, öğrendiği ve denediği şeylerden bir yeterlilik duygusu edinir. Kibir ise çoğu zaman boş bir kabuğun üzerine kuruludur; abartılı bir imaj, şişirilmiş bir öz anlatı. Bu kabuk, en küçük bir sarsıntıda çatlar. Çünkü gerçek deneyimle beslenmeyen özgüven, kibir adını alır ve kırılmaya mahkûmdur.',
+          'Kibirli erkeğin en belirgin işareti, sürekli karşılaştırma yapmasıdır. Kendini herkesle ölçer, her sohbette bir üstünlük alanı arar. Özgüvenli erkek ise kendini dünkü hâliyle karşılaştırır. Yarışı başkasıyla değil, kendi potansiyeliyle yapar. Bu yüzden özgüvenli kişi huzurludur; kibirli kişi ise sürekli tetiktedir, çünkü her an birinin onu geçmesinden korkar. Huzursuzluk, kibrin en sadık gölgesidir.',
+          'Kibir, çoğu zaman derin bir aşağılık duygusunun ters yüzüdür. Kendini yetersiz hisseden kişi, bunu bastırmak için abartılı bir üstünlük maskesi takar. Bu maske, çocuklukta öğrenilmiş bir savunma olabilir; değer görmek için “en iyi” olması gerektiğine inanmış bir çocuğun mirası. Bu yüzden kibirle karşılaşan kişi, saldırganlığın ardındaki incinmişliği görmeyi öğrenmelidir; bu, savunma için de gereklidir.',
+          'Özgüven inşa edilebilir, kibir ise bırakılabilir. Özgüven, küçük ve gerçek başarılarla, dürüst bir öz değerlendirmeyle ve kendine karşı şefkatle büyür. Kibir, ancak kişi maskesini indirmeye cesaret ettiğinde çözülür. Bu, savunmasız kalmak demektir; ama gerçek değer, ancak savunmasızlıkta keşfedilir. Maskeyi indiren erkek, ilk kez kendisiyle tanışır.',
+          'Çevrenin etkisi büyüktür. Bazı ortamlar kibri ödüllendirir; en çok konuşan, en çok övünen, en çok gösteren kişi takdir görür. Bu ortamda özgüven sessiz kaldığı için değersiz sanılabilir. Oysa gerçek değer, alkışa ihtiyaç duymadan var olabilen değerdir. Erkek, hangi ortamda olursa olsun, kendi iç ölçüsünü korumalıdır. Dışarıdan gelen alkış, içerideki boşluğu asla doldurmaz.',
+          'Özgüven, başkalarına alan açar. Çünkü kendini değerli hisseden kişi, başkasının da değerli olmasından rahatsız olmaz. Kibir ise alanı daraltır; herkesin kendi etrafında dönmesini ister. Özgüvenli erkeğin yanında insanlar rahat eder, çünkü küçümsenme korkusu yaşamaz. Kibirli erkeğin yanında ise insanlar tedirgin olur, çünkü her an bir aşağılama gelebilir. İlişkilerin kalitesi, bu küçük farkla belirlenir.',
+          'Ayrımı yapmak için basit bir soru yeterlidir: Bu davranışım beni yükseltmek için mi, yoksa başkasını alçaltmak için mi? Özgüven yükseltir, kibir alçaltır. Bir övgüyü duyduğumda rahat mıyım, yoksa daha fazlasını mı istiyorum? Bir eleştiri geldiğinde öğreniyor muyum, yoksa saldırıyor muyum? Bu sorular, içsel farkı görünür kılar ve kişiyi kendi merkezine yaklaştırır.',
+          'Erkeklik kültürü, kibri sık sık özgüvenle karıştırır. “Kendine güvenen erkek” imajı, çoğu zaman gürültülü, iddialı ve bastırıcı bir tavırla paketlenir. Genç erkek, bu imajı taklit ederek aslında kırılganlığını gizler. Oysa gerçek özgüven, gösteriye ihtiyaç duymaz. Sessiz, sakin, denk ve açık bir duruş, en güçlü özgüven göstergesidir. Gösteri ne kadar büyükse, içerideki boşluk da o kadar büyüktür.',
+          'Sonuçta özgüven kendine inanmak, kibir başkasını küçümsemektir. Biri içten beslenir, diğeri dışarıdan. Özgüvenli erkek, değerini bilir ama bunu başkasının üzerinden kurmaz. Kibirli erkek ise değerini ancak başkasını gölgede bırakarak hisseder. Gerçek olgunluk, kendine inanırken başkasına da alan açabilmektir. Ve bu denge, bir erkeğin karakterinin en sağlam göstergesidir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Özgüven ile kibrin içsel farkı',
+        columns: [
+          { key: 'isaret', label: 'İşaret' },
+          { key: 'ozguven', label: 'Özgüven' },
+          { key: 'kibir', label: 'Kibir' },
+        ],
+        rows: [
+          { isaret: 'Kaynak', ozguven: 'İçsel değer', kibir: 'Dışsal onay' },
+          { isaret: 'Denklem', ozguven: 'Ben ve sen değerliyiz', kibir: 'Ben değerliyim, sen değilsin' },
+          { isaret: 'Eleştiri', ozguven: 'Dinler ve öğrenir', kibir: 'Saldırı olarak görür' },
+          { isaret: 'Kırılganlık', ozguven: 'Açık ve rahat', kibir: 'Tehdit ve gizleme' },
+          { isaret: 'Karşılaştırma', ozguven: 'Kendi dünüyle', kibir: 'Herkesle' },
+        ],
+        note: 'Özgüven içten büyür; kibir dışarıdan beslenen bir maskeden ibarettir.',
+      },
+      {
+        type: 'callout',
+        tone: 'warning',
+        title: 'Sürekli kanıtlama',
+        body: 'Değerinizi her ortamda kanıtlama ihtiyacı duyuyorsanız, bu özgüven değil kibir olabilir. Gerçek özgüven, sessizce var olabilir.',
+      },
+    ],
+  },
+
+  {
+    id: 'koruma-sahiplik-ayrim',
+    title: 'Koruma ve Sahiplik: Rıza Farkı',
+    kicker: 'Sınır · Rıza · Saygı',
+    intro:
+      'Koruma özenle, sahiplik kontrolle davranır; aralarındaki çizgi rızadır.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Koruma ile sahiplik, eril kültürde sık sık aynı erdem gibi sunulur. Oysa ikisi arasında temel bir fark vardır. Koruma, karşısındakinin güvenliğini ve iyiliğini gözetmektir. Sahiplik ise onu bir mülk gibi görüp kontrol etmektir. Biri özenle, diğeri baskıyla davranır. Aradaki çizgi, rıza ve saygıdır; bu çizgi aşıldığında koruma sessizce sahipliğe dönüşür.',
+          'Koruma, karşısındakinin özerkliğine saygı duyar. “Senin için ne yapabilirim?” diye sorar, karar vermeden önce onu dinler. Sahiplik ise karşısındakinin adına karar verir; nereye gideceğini, kiminle görüşeceğini, ne giyeceğini belirlemeye çalışır. Koruma, kişinin kendi ayakları üzerinde durmasını ister. Sahiplik ise onu bağımlı tutar, çünkü bağımlılık kontrolü kolaylaştırır ve sahibine güvenlik hissi verir.',
+          'Koruma, rızayla başlar. Yardım teklif edilir, ama dayatılmaz; karşı taraf kabul etmiyorsa geri çekilmeyi bilir. Sahiplik ise rızayı beklemez, hatta rızayı bir engel olarak görür. “Ben senin iyiliğini düşünüyorum” cümlesi, sahipliğin en sık kullanılan kılıfıdır. Oysa iyilik, karşısındakinin kendi tanımına göre belirlenir; başkasının adına tanımlanan iyilik, çoğu zaman bir tür kontroldür.',
+          'Koruma, sınırları tanır. Karşısındakinin hayır deme hakkı olduğunu bilir ve bu hayrı bir reddedilme olarak algılamaz. Sahiplik ise sınırları ihlal eder; hayır duyduğunda ısrar eder, suçluluk yükler, sevgiyi geri çekmekle tehdit eder. Sağlıklı bir ilişkide sınır, yakınlığı engelleyen bir duvar değil, iki kişinin birbirine zarar vermeden yaklaşmasını sağlayan bir çerçevedir. Sınıra saygı, sevginin ön koşuludur.',
+          'Koruma, güven üzerine kuruludur. Karşısındakinin kendi kararlarını verebileceğine inanır, hata yapmasına bile alan tanır. Sahiplik ise güvensizlik üzerine kuruludur; sürekli bir şüphe, bir takip, bir kontrol ihtiyacı vardır. Telefonu karıştırmak, hesap sormak, nerede olduğunu sürekli bilmek istemek, güvensizliğin belirtileridir. Oysa güven, kontrolle değil, kontrolü bırakmakla inşa edilir.',
+          'Koruma, karşısındakini güçlendirir. Onun kendi potansiyelini keşfetmesine, kendi kararlarını vermesine, kendi hayatını yönetmesine destek olur. Sahiplik ise onu zayıflatır; sürekli müdahale ederek kendi ayakları üzerinde durmasını engeller. Bir erkeğin gerçek koruması, yanındaki kişiyi kendine muhtaç hâle getirmek değil, kendi gücünü keşfetmesine alan açmaktır. Güçlendirilen kişi, daha sağlıklı ilişki kurar.',
+          'Sahiplik, çoğu zaman kıskançlıkla beslenir. Kıskançlık, sevginin kanıtı gibi sunulur; oysa çoğu zaman kişinin kendi değersizlik duygusunun dışa vurumudur. “Seni kaybetmekten korkuyorum” cümlesi, bazen “seni kontrol etmek istiyorum” anlamına gelir. Bu korku anlaşılabilir, ama karşısındakini kısıtlayarak çözülmez. Kıskançlıkla baş etmek, kendi iç güvenliğini inşa etmekten geçer; karşısındakini hapsetmekten değil.',
+          'Koruma, karşılıklıdır. Koruyan kişi, aynı zamanda korunmaya da açıktır; kendi kırılganlığını paylaşabilir. Sahiplik ise tek yönlüdür; sahip olan güçlü, sahip olunan zayıf konumdadır. Oysa sağlıklı bir ilişkide roller esnektir; bazen biri korur, bazen diğeri. Bu esneklik, ilişkiyi bir hiyerarşi değil, bir ortaklık hâline getirir. Ortaklıkta kimse kimsenin mülkü değildir.',
+          'Eril kültür, sahipliği sık sık korumayla karıştırır. “Benim kadınım”, “benim ailem”, “benim sorumluluğum” gibi ifadeler, koruma ile sahiplik arasındaki bulanık çizgiyi gösterir. Bu ifadelerde ait olma duygusu vardır, ama aynı zamanda bir mülkiyet tonu da vardır. Erkek, bu dili ne kadar erken fark ederse, o kadar sağlıklı ilişkiler kurar. Dil, düşüncenin evidir; dili değiştirmek, düşünceyi de değiştirir.',
+          'Koruma, karşısındakinin iyiliğini kendi egosundan ayırabilir. “Benim için iyi olan, onun için de iyi olmalı” varsayımını sorgular. Sahiplik ise kendi ihtiyaçlarını karşısındakinin ihtiyacı sanır. Bir erkek, korurken kendine şunu sormalıdır: Bu davranış gerçekten onun için mi, yoksa kendi rahatsızlığımı gidermek için mi? Bu soru, niyeti berraklaştırır ve sahipliğin sızmasını engeller.',
+          'Rıza, her şeyin merkezindedir. Koruma, rızayla anlam kazanır; rıza olmadan yapılan her şey, iyi niyetle bile olsa, bir tür müdahaledir. Bir erkeğin olgunluğu, ne zaman yardım edeceğini ve ne zaman geri duracağını bilmesinde yatar. Her zaman müdahale etmek, her zaman kurtarmak, aslında karşısındakine güvenmediğini gösterir. Gerçek koruma, güveni ve özerkliği besler; onları yok saymaz.',
+          'Sahiplikten çıkmak, kendi korkularıyla yüzleşmeyi gerektirir. Kontrol etme ihtiyacının altında genellikle terk edilme korkusu, değersizlik duygusu veya geçmiş bir yara vardır. Bu yarayı görmek, davranışı yavaşlatır. Sonra karşısındakine alan açmak, onun kararlarına saygı duymak ve güveni bir kontrol aracı değil, bir hediye olarak sunmak gelir. Bu, kolay değildir; ama ilişkiyi özgürleştiren tek yoldur.',
+          'Koruma ve sahiplik arasındaki fark, küçük anlarda belirginleşir. Bir soru sormak mı, bir emir vermek mi? Dinlemek mi, ikna etmek mi? Alan açmak mı, daraltmak mı? Bu küçük seçimler, ilişkinin karakterini belirler. Erkek, her seçimde kendine şunu sorabilir: Bu davranış onu özgürleştiriyor mu, yoksa bana bağımlı mı kılıyor? Cevap, korumanın sahipliğe dönüşüp dönüşmediğini gösterir.',
+          'Sonuçta koruma özenle, sahiplik kontrolle davranır. Biri rızaya, diğeri zora dayanır. Gerçek koruma, karşısındakini kendine muhtaç kılmaz; onun kendi gücünü keşfetmesine yardım eder. Sahiplik ise sevgi kılığına girmiş bir kontroldür. Erkek, korumak ile sahip olmak arasındaki çizgiyi her gün yeniden çizmelidir. Çünkü sevgi, özgür bırakıldığında büyür; hapsedildiğinde ise solar.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Koruma ile sahipliği ayıran farklar',
+        columns: [
+          { key: 'konu', label: 'Konu' },
+          { key: 'koruma', label: 'Koruma' },
+          { key: 'sahiplik', label: 'Sahiplik' },
+        ],
+        rows: [
+          { konu: 'Karar', koruma: 'Sorar ve dinler', sahiplik: 'Adına karar verir' },
+          { konu: 'Rıza', koruma: 'Bekler ve saygı duyar', sahiplik: 'Dayatır ve ısrar eder' },
+          { konu: 'Sınır', koruma: 'Hayırı kabul eder', sahiplik: 'Hayırı cezalandırır' },
+          { konu: 'Güven', koruma: 'Kontrolü bırakır', sahiplik: 'Sürekli denetler' },
+          { konu: 'Etki', koruma: 'Güçlendirir', sahiplik: 'Bağımlı kılar' },
+        ],
+        note: 'Koruma rızayla anlam kazanır; rıza olmadan yapılan her müdahale sahipliktir.',
+      },
+      {
+        type: 'callout',
+        tone: 'warning',
+        title: 'İyi niyet yeterli değil',
+        body: 'Bir davranışı iyi niyetle yapmak, onu doğru kılmaz. Karşınızdakinin rızası ve özerkliği yoksa, koruma adı altında sahiplik işliyor olabilir.',
+      },
+    ],
+  },
+
+  {
+    id: 'cesaret-pervasizlik',
+    title: 'Cesaret ve Pervasızlık: Hesap Farkı',
+    kicker: 'Risk · Hesap · Sorumluluk',
+    intro:
+      'Cesaret riski hesaplar, pervasızlık sonucu görmez; biri bilinçli, diğeri dürtüseldir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Cesaret ile pervasızlık, dışarıdan benzer görünür; ikisi de tehlikeye göğüs germek, korkuyu aşmak ve harekete geçmekle ilgilidir. Oysa aralarında temel bir fark vardır. Cesaret, riski bilinçli olarak değerlendirip sorumluluk alarak ilerlemektir. Pervasızlık ise sonucu düşünmeden, dürtüyle atılmaktır. Biri hesap yapar, diğeri hesabı hiç yapmaz. Aradaki fark, korkunun yokluğu değil, onunla kurulan ilişkidir.',
+          'Cesaret, korkuyla birlikte var olur. Cesur erkek korkmaz değildir; korkusuna rağmen doğru olanı yapar. Kalbi hızlanır, elleri titrer, ama yine de adım atar. Pervasız erkek ise korkuyu bastırır veya inkâr eder; kendini yenilmez sanır. Oysa bastırılan korku yok olmaz, bilinçsiz bir dürtüye dönüşür ve kişiyi düşünmeden risk almaya iter. Gerçek cesaret, korkuyu dinleyerek ilerlemektir.',
+          'Cesaret hesap yapar. “Bu riskin bedeli ne, kazancı ne, alternatifler ne?” diye sorar. Sonuçları düşünür, ama kararsızlığa saplanmaz. Pervasızlık ise hesabı reddeder; anlık heyecanı, arkadaş baskısını veya bir “erkeklik” gösterisini ön plana alır. Oysa hesap yapmak korkaklık değildir; sorumluluk almaktır. Hesabını bilen kişi, hem kendini hem de çevresindekileri korur. Pervasız kişi ise sadece kendi anlık hazzını düşünür.',
+          'Cesaret sorumluluk taşır. Attığı adımın sonuçlarını üstlenir, zarar verirse telafi eder, başarısız olursa öğrenir. Pervasızlık ise sorumluluktan kaçar; sonuçları başkasına yükler, hatayı kadere veya şansa bağlar. Bir erkek, cesaret gösterisi yaparken kendine şunu sormalıdır: Bu davranışın bedelini ödemeye hazır mıyım? Bu sorunun cevabı, cesaret ile pervasızlığı ayıran çizgidir. Bedeli göze alamayan kişi, cesur değil, sadece pervasızdır.',
+          'Cesaret, başkalarını da düşünür. Bir risk alırken sevdiklerinin güvenliğini, sorumluluklarını ve geleceğini hesaba katar. Pervasızlık ise sadece kendini düşünür; “ben yaparım, bana bir şey olmaz” der. Oysa bir erkeğin hayatı yalnızca kendisine ait değildir; arkasında bir aile, bir dostluk, bir topluluk vardır. Gerçek cesaret, bu bağları koruyarak risk almak; pervasızlık ise bu bağları hiçe sayarak atılmaktır.',
+          'Cesaret, sınırları bilir. Ne zaman duracağını, ne zaman geri çekileceğini ve ne zaman yardım isteyeceğini bilir. Pervasızlık ise sınır tanımaz; “sonuna kadar giderim” der, ama sonun nerede olduğunu görmez. Bir dağa tırmanmak cesaret olabilir; ama fırtınada, hazırlıksız ve ekipsiz tırmanmak pervasızlıktır. Fark, hedefte değil, hazırlıkta ve sınır bilgisinde yatar. Bilgelik, cesaretin en yakın dostudur.',
+          'Cesaret, sessiz olabilir. Bazen bir haksızlığa karşı durmak, bir gerçeği söylemek veya bir ilişkiyi bitirmek gibi zor kararları almak, en büyük cesarettir. Pervasızlık ise gürültülüdür; gösterişli, riskli ve çoğu zaman başkalarının izlediği anlarda ortaya çıkar. Gerçek cesaret, kimse bakmıyorken de doğru olanı yapmaktır. Alkış için yapılan cesaret gösterisi, genellikle pervasızlığın bir türüdür.',
+          'Pervasızlık, çoğu zaman bir iç boşluğun telafisidir. Kendini değersiz hisseden erkek, riskli davranışlarla bir varoluş kanıtı arar; “hâlâ hayattayım, hâlâ güçlüyüm” demek ister. Bu, çocuklukta öğrenilmiş bir örüntü olabilir; sevgiyi ancak gösteriyle alacağına inanmış bir çocuğun mirası. Bu yüzden pervasızlıkla karşılaşan kişi, gösterinin ardındaki boşluğu görmelidir. Ama bu, pervasızlığı meşrulaştırmaz; yalnızca anlamayı kolaylaştırır.',
+          'Eril kültür, pervasızlığı sık sık cesaretle karıştırır. Riskli araba kullanmak, kavga etmek, tehlikeli işlere girmek, “erkeklik” kanıtı gibi sunulur. Genç erkek, bu gösterileri taklit ederek aslında kendi korkularını ve değersizlik duygusunu örter. Oysa gerçek cesaret, gösteriye ihtiyaç duymaz. Sakin, hesaplı ve sorumlu bir duruş, en sağlam cesaret göstergesidir. Gösteri ne kadar büyükse, içerideki boşluk da o kadar büyüktür.',
+          'Cesaret öğrenilir. Küçük risklerle başlar; bir görüşü savunmak, bir sınır koymak, bir korkuyla yüzleşmek. Her deneyim, kişinin kendi kapasitesine duyduğu güveni artırır. Pervasızlık ise genellikle bir alışkanlıktır; dürtüyle hareket etmenin, sonucu düşünmemenin tekrarlanan bir örüntüsü. Bu alışkanlığı değiştirmek, dürtü ile eylem arasına bir duraklama koymaktan geçer. O duraklama, cesaretin filizlendiği yerdir.',
+          'Cesaret, korkunun yönünü değiştirir. Pervasız erkek, korkusuz görünmek için tehlikeye atılır; cesur erkek ise korkusunu tanır ve onu bir rehber olarak kullanır. Korku, bazen bize neyin önemli olduğunu söyler; kaybetmekten korktuğumuz şey, aslında değer verdiğimiz şeydir. Bu yüzden cesaret, korkuyu susturmak değil, onu dinleyip doğru yönü seçmektir. Korkuyla dost olan kişi, onun esiri olmaz.',
+          'Bir erkeğin olgunluğu, risk karşısındaki tutumunda görülür. Anlık dürtüyle mi hareket ediyor, yoksa sonuçları düşünüp sorumluluk mu alıyor? Başkalarını mı düşünüyor, yoksa sadece kendi gösterisini mi? Sınırlarını biliyor mu, yoksa her şeyi sonuna kadar mı zorluyor? Bu sorular, cesaret ile pervasızlık arasındaki farkı ortaya koyar. Ve bu fark, bir erkeğin hayatının kalitesini belirler.',
+          'Cesaret, çoğu zaman görünmezdir. Bir bağımlılıkla mücadele etmek, bir travmayla yüzleşmek, bir hatayı kabul etmek, en büyük cesaretlerdendir; ama bunlar alkışlanmaz. Pervasızlık ise sahnede yaşanır. Bu yüzden toplum, yanlış olanı ödüllendirebilir. Erkek, kendi cesaretini dışarıdan gelen alkışa göre değil, kendi vicdanına ve sorumluluğuna göre ölçmelidir. Gerçek cesaret, kendi içinde bir onay taşır.',
+          'Sonuçta cesaret riski hesaplar, pervasızlık sonucu görmez. Biri bilinçli ve sorumlu, diğeri dürtüsel ve sorumsuzdur. Cesur erkek, korkusuna rağmen doğru olanı yapar; pervasız erkek, korkusunu bastırmak için yanlış olanı yapar. Gerçek cesaret, hem kendini hem de çevresindekileri koruyan cesarettir. Ve bu cesaret, gösteriyle değil, her gün alınan küçük ve sorumlu kararlarla inşa edilir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'Cesaret ile pervasızlığın ayrımı',
+        columns: [
+          { key: 'olcut', label: 'Ölçüt' },
+          { key: 'cesaret', label: 'Cesaret' },
+          { key: 'pervasizlik', label: 'Pervasızlık' },
+        ],
+        rows: [
+          { olcut: 'Korku', cesaret: 'Tanır ve yönetir', pervasizlik: 'Bastırır ve inkâr eder' },
+          { olcut: 'Risk', cesaret: 'Hesaplar', pervasizlik: 'Dürtüyle atılır' },
+          { olcut: 'Sorumluluk', cesaret: 'Sonucu üstlenir', pervasizlik: 'Başkasına yükler' },
+          { olcut: 'Çevre', cesaret: 'Sevdiklerini düşünür', pervasizlik: 'Sadece kendini düşünür' },
+          { olcut: 'Sınır', cesaret: 'Ne zaman duracağını bilir', pervasizlik: 'Sınır tanımaz' },
+        ],
+        note: 'Cesaret korkuyla birlikte ilerler; pervasızlık korkuyu bastırıp sonucu görmezden gelir.',
+      },
+      {
+        type: 'callout',
+        tone: 'tip',
+        title: 'Bir adım bekle',
+        body: 'Riskli bir karar öncesinde kendinize on dakika verin. Dürtü geçtikten sonra hâlâ aynı kararı veriyorsanız, bu cesaret olabilir; değilse pervasızlıktır.',
+      },
+    ],
+  },
+
+  {
+    id: 'iddia-gercek',
+    title: 'İddia ve Gerçek: Erkeklik Performansı',
+    kicker: 'Performans · Kanıt · Samimiyet',
+    intro:
+      'Erkeklik iddia edilmez, yaşanır; gösteri ile gerçek arasındaki mesafe karakteri ele verir.',
+    blocks: [
+      {
+        type: 'prose',
+        paragraphs: [
+          'Erkeklik, çoğu zaman bir iddia olarak sunulur; ne kadar güçlü, ne kadar başarılı, ne kadar sert olduğunu kanıtlama yarışı. Oysa gerçek erkeklik, iddia edilen değil, yaşanan bir şeydir. İddia ile gerçek arasındaki mesafe, bir erkeğin karakterini ele verir. Çünkü gerçek, gösteriye ihtiyaç duymaz; gösteri ise gerçeğin eksikliğini örter. Ne kadar büyük bir iddia varsa, ardında o kadar büyük bir boşluk olabilir.',
+          'Erkeklik performansı, çocuklukta öğrenilir. “Ağlama, erkekler ağlamaz”, “güçlü ol”, “kendini kanıtla” gibi mesajlar, bir çocuğun omuzlarına yüklenir. Bu mesajlar, zamanla bir maskeye dönüşür; çocuk, sevilmek ve kabul görmek için bu maskeyi takar. Yetişkin olduğunda ise maske yüze yapışır ve kişi artık kendi yüzünü unutur. Performans, doğallığın yerini alır; iddia, varlığın önüne geçer.',
+          'İddia, dışarıdan beslenir. Beğeni, alkış, onay ve hayranlık ister. Bir erkeğin değeri, ne kadar gösterdiğiyle ölçülür hâle gelir. Oysa gerçek, içeriden beslenir. Kişi, kendi değerini bilir ve bunu başkasına kanıtlamak zorunda hissetmez. İddia, sürekli bir açlık hâlidir; ne kadar yesen de doymaz. Gerçek ise bir tokluk hâlidir; sessiz, sakin ve kendinden emin. Bu yüzden gerçek erkeklik, gösteri değil, bir iç huzurudur.',
+          'İddia, abartıyla beslenir. Başarılar büyütülür, zayıflıklar gizlenir, hikâyeler süslenir. Oysa gerçek, ölçülüdür. Kişi, olduğu gibi görünmekten korkmaz; ne fazla ne eksik. Abartı, bir tür güvensizliktir; gerçek olduğundan büyük görünmek isteyen kişi, aslında olduğundan küçük hisseder. Gerçek erkeklik, kendini olduğu gibi sunabilme cesaretidir. Ve bu cesaret, en zor kazanılan cesarettir.',
+          'İddia, karşılaştırmayla yaşar. “Ondan daha güçlüyüm”, “ondan daha başarılıyım”, “ondan daha erkeğim”. Oysa gerçek, karşılaştırmaya ihtiyaç duymaz. Kendi yolunda, kendi hızında ilerler; başkasının başarısı onu tehdit etmez. Karşılaştırma, bir yarışın göstergesidir; yarış ise çoğu zaman bir değersizlik duygusunun telafisidir. Gerçek erkeklik, başkasıyla değil, kendi potansiyeliyle yarışır. Ve bu yarış, dışarıdan görünmez.',
+          'İddia, kırılganlığı gizler. “Benim sorunum yok, ben güçlüyüm” der. Oysa gerçek, kırılganlığı kabul eder. “Zorlanıyorum, yardıma ihtiyacım var, incindim” diyebilmek, en büyük cesarettir. Kırılganlığını gizleyen erkek, onu bastırır; bastırılan duygu ise gölgeden yönetir. Öfke patlamaları, sessiz çöküşler, ani kaçışlar, çoğu zaman gizlenen kırılganlığın işaretleridir. Gerçek erkeklik, kırılganlığını taşıyabilme kapasitesidir.',
+          'İddia, kontrol ihtiyacıyla beslenir. Her şeyi yönetmek, her duruma hâkim olmak, her konuşmayı yönlendirmek ister. Oysa gerçek, kontrolü bırakabilir. Belirsizliğe tahammül eder, bilmediğini kabul eder, başkasına alan açar. Kontrol ihtiyacı, çoğu zaman korkunun bir tezahürüdür; kaybetmekten, yetersiz görünmekten, değersizleşmekten korkan kişi, her şeyi kontrol etmeye çalışır. Gerçek erkeklik, korkuyla değil, güvenle hareket eder.',
+          'Erkeklik performansı, çoğu zaman kadınlarla ilişkide ortaya çıkar. Fethetme, tavlama, gösterme, kanıtlama. Oysa gerçek yakınlık, performans değil, samimiyettir. Bir erkek, karşısındakini etkilemek için değil, onunla gerçekten bağ kurmak için oradaysa, ilişki dönüşür. Performans, bir sahne; samimiyet ise bir buluşmadır. Sahne biter, alkış solar; buluşma ise iz bırakır. Gerçek erkeklik, sahnede değil, samimiyette yaşar.',
+          'İddia, başarıya odaklanır; gerçek, sürece. İddia için önemli olan, ne kadar yükseğe çıktığıdır. Gerçek için önemli olan, nasıl çıktığı ve yol boyunca kimseye zarar verip vermediğidir. Bir erkeğin karakteri, zirvede değil, tırmanışta belli olur. Başarı, geçici olabilir; ama süreç, karakteri şekillendirir. Gerçek erkeklik, başarıyla değil, başarıya giden yoldaki dürüstlükle ölçülür.',
+          'Toplum, erkeği sürekli bir performans baskısı altında tutar. Kazanmak, güçlü görünmek, duygularını saklamak, her zaman bir adım önde olmak. Bu baskı, erkeği kendinden uzaklaştırır. Oysa gerçek özgürlük, bu baskıyı fark edip reddetmektir. “Ben erkeğim, o yüzden şöyle olmalıyım” yerine, “ben insanım, kendim olabilirim” demek. Bu, bir isyan değil, bir dönüş; kendine dönüştür. Ve bu dönüş, gerçek erkekliğin başlangıcıdır.',
+          'İddia, başkalarının gözünde yaşar; gerçek, kendi gözünde. Bir erkek, aynaya baktığında kimi görüyor? Maskeyi mi, yoksa kendini mi? Bu soru, bütün farkı ortaya koyar. Başkalarının onayıyla ayakta duran bir kimlik, ilk eleştiride sarsılır. Kendi içinden gelen bir kimlik ise fırtınada bile ayakta kalır. Gerçek erkeklik, aynada gördüğü kişiyle barışık olmaktır. Ve bu barış, dışarıdan değil, içeriden gelir.',
+          'İddiadan gerçeğe geçiş, bir kayıp gibi görünebilir. Maskeyi indirmek, savunmasız kalmak, alkışı kaybetmek. Ama aslında bu, bir kazançtır; kendini bulmanın, gerçek ilişkiler kurmanın, iç huzura kavuşmanın yolu. Erkek, maskeyi indirdiğinde, ilk kez gerçekten görülür. Ve gerçekten görülmek, her türlü alkıştan daha derin bir tatmindir. Bu yüzden bu geçiş, korkutucu olsa da, en değerli yolculuktur.',
+          'Sonuçta iddia ve gerçek arasındaki fark, gösteri ile samimiyet arasındaki farktır. İddia, dışarıdan beslenir; gerçek, içeriden. İddia, abartır; gerçek, ölçülüdür. İddia, kırılganlığı gizler; gerçek, onu taşır. Gerçek erkeklik, kanıtlanacak bir şey değil, yaşanacak bir şeydir. Ve bir erkek, ne kadar az kanıtlamaya ihtiyaç duyarsa, o kadar gerçek olur. Çünkü gerçek, kendini kanıtlamak zorunda değildir.',
+        ],
+      },
+      {
+        type: 'table',
+        title: 'İddia ile gerçeğin karşılaştırması',
+        columns: [
+          { key: 'boyut', label: 'Boyut' },
+          { key: 'iddia', label: 'İddia' },
+          { key: 'gercek', label: 'Gerçek' },
+        ],
+        rows: [
+          { boyut: 'Kaynak', iddia: 'Dışarıdan onay', gercek: 'İçsel değer' },
+          { boyut: 'Ölçü', iddia: 'Abartı ve gösteri', gercek: 'Ölçü ve sadelik' },
+          { boyut: 'Kırılganlık', iddia: 'Gizlenir', gercek: 'Taşınır' },
+          { boyut: 'Kıyas', iddia: 'Başkasıyla yarış', gercek: 'Kendi potansiyeliyle' },
+          { boyut: 'Yakınlık', iddia: 'Performans', gercek: 'Samimiyet' },
+        ],
+        note: 'İddia kanıtlamaya muhtaçtır; gerçek erkeklik ise kanıt olmadan da vardır.',
+      },
+      {
+        type: 'callout',
+        tone: 'info',
+        title: 'Ayna sorusu',
+        body: 'Yalnız kaldığınızda maskeniz olmadan kim olduğunuzu düşünün. Cevap sizi rahatsız ediyorsa, iddia ile gerçek arasındaki mesafe büyük olabilir.',
+      },
+    ],
+  },
+];
