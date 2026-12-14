@@ -12,3 +12,10 @@ dist/
 /legacy/
 *.mp4
 
+# Yerel kaynak belgeler (büyük dosyalar; depoya ve GitHub'a gönderilmez)
+/KAYNAK DOSYALARI/
+/KAYNAK_DOSYALARI/
+*.docx
+*.pdf
+*.epub
+
