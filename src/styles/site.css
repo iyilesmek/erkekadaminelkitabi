@@ -266,7 +266,8 @@
   align-items: start;
 }
 
-.st-footer h3 {
+.st-footer h3,
+.st-footer-title {
   font-family: 'Fraunces Variable', Georgia, serif;
   font-size: 22px;
   margin: 0 0 8px;

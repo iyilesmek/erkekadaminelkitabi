@@ -70,6 +70,29 @@
   max-height: calc(100vh - var(--ea-topbar) - 48px);
   overflow-y: auto;
   padding-right: 6px;
+  overscroll-behavior: contain;
+}
+
+/* Mobilde bölüm rayı katlanır: 200+ bağlantı içeriği aşağı itmesin. */
+.ea-dossier-rail-toggle {
+  display: none;
+}
+
+.ea-dossier-more {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 30px 20px 10px;
+  border-top: 1px dashed var(--ea-border);
+  text-align: center;
+}
+
+.ea-dossier-more p {
+  max-width: 460px;
+  font-size: 12.5px;
+  line-height: 1.7;
+  color: var(--ea-muted-2);
 }
 
 .ea-dossier-rail-label {
@@ -223,17 +246,72 @@
   .ea-dossier-rail {
     position: static;
     max-height: none;
-    padding: 14px;
+    padding: 0;
     border: 1px solid var(--ea-border);
     border-radius: 12px;
     background: var(--ea-fill-1);
+    overflow: hidden;
   }
 
+  .ea-dossier-rail-toggle {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 13px 16px;
+    border: 0;
+    background: transparent;
+    color: var(--ea-cream);
+    font: inherit;
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    cursor: pointer;
+  }
+
+  .ea-dossier-rail-toggle > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .ea-dossier-rail-toggle em {
+    font-style: normal;
+    font-size: 10.5px;
+    font-weight: 600;
+    color: var(--ea-brass);
+  }
+
+  .ea-dossier-rail-toggle svg {
+    transition: transform 0.18s ease;
+  }
+
+  .ea-dossier-rail.is-open .ea-dossier-rail-toggle svg {
+    transform: rotate(180deg);
+  }
+
+  /* Kapalıyken liste gizlenir; açıldığında kendi içinde kayar. */
+  .ea-dossier-rail-label,
   .ea-dossier-rail ol {
+    display: none;
+  }
+
+  .ea-dossier-rail.is-open .ea-dossier-rail-label {
+    display: block;
+    margin: 0;
+    padding: 10px 16px 4px;
+  }
+
+  .ea-dossier-rail.is-open ol {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 4px;
+    padding: 0 12px 12px;
+    max-height: 46vh;
+    overflow-y: auto;
     border-left: 0;
+    overscroll-behavior: contain;
   }
 
   .ea-dossier-rail a {
@@ -257,7 +335,7 @@
     font-size: 16px;
   }
 
-  .ea-dossier-rail ol {
+  .ea-dossier-rail.is-open ol {
     grid-template-columns: 1fr;
   }
 }

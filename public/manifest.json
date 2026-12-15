@@ -1,0 +1,28 @@
+{
+  "id": "/",
+  "name": "Erkek Adamın El Kitabı",
+  "short_name": "El Kitabı",
+  "description": "15 bağımsız sayfa: futbol, arabalar, dövüş sporları, tamir, ilişkiler, savunma sanayii, doğa, finans, stil, mutfak, kondisyon, mentalite, uyuşturucu, eril enerji ve sohbet.",
+  "lang": "tr",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#0a0a0c",
+  "theme_color": "#0a0a0c",
+  "categories": ["education", "reference", "lifestyle"],
+  "icons": [
+    { "src": "/brand/icon-32.png", "sizes": "32x32", "type": "image/png" },
+    { "src": "/brand/icon-64.png", "sizes": "64x64", "type": "image/png" },
+    { "src": "/brand/icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/brand/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/brand/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/brand/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Futbol", "url": "/futbol/" },
+    { "name": "Sohbet Sanatı", "url": "/sohbet-ve-iletisim/" }
+  ]
+}

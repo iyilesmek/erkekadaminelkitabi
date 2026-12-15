@@ -2287,3 +2287,39 @@
     display: none;
   }
 }
+
+
+/* ---------------- Video yok / yüklenemedi durumu ---------------- */
+
+.ea-video-missing {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 100%;
+  min-height: 240px;
+  padding: 28px 24px;
+  text-align: center;
+  background: var(--ea-surface-1);
+  color: var(--ea-muted);
+}
+
+.ea-video-missing strong {
+  font-size: 14.5px;
+  color: var(--ea-cream);
+}
+
+.ea-video-missing p {
+  max-width: 46ch;
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.7;
+}
+
+.ea-video-missing-desc {
+  margin-top: 6px !important;
+  padding-top: 12px;
+  border-top: 1px dashed var(--ea-border);
+  color: var(--ea-muted-2) !important;
+}

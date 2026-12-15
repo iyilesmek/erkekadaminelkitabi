@@ -3,7 +3,11 @@ import ReactDOM from 'react-dom/client'
 import './boot.js'
 import SiteShell from './components/site/SiteShell'
 import SiteArticle from './components/site/SiteArticle'
+import ErrorBoundary from './components/ErrorBoundary'
 import { useVisited } from './lib/hooks'
+import { initInstallPrompt } from './lib/pwa'
+
+initInstallPrompt()
 
 function Site({ module, content }) {
   const { markVisited } = useVisited()
@@ -27,7 +31,10 @@ export function mountModule({ module, content }) {
   const root = document.getElementById('root')
 
   if (!module || !root) {
-    if (root) root.innerHTML = '<p style="padding:2rem;font-family:system-ui">Sayfa bulunamadı.</p>'
+    if (root) {
+      root.innerHTML =
+        '<p style="padding:2rem;font-family:system-ui">Sayfa bulunamadı. <a href="/">Dizine dön</a></p>'
+    }
     return
   }
 
@@ -36,7 +43,9 @@ export function mountModule({ module, content }) {
 
   ReactDOM.createRoot(root).render(
     <React.StrictMode>
-      <Site module={module} content={content} />
+      <ErrorBoundary title={`${module.title} yüklenemedi`}>
+        <Site module={module} content={content} />
+      </ErrorBoundary>
     </React.StrictMode>,
   )
 }

@@ -3,10 +3,26 @@ import path from 'node:path'
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// Legacy "Arabalar" videoları C:\arabalar altında durur. Ana origin üzerinden
-// sunulur; böylece gömülü uygulama dev ve önizlemede çalışır.
-const ARABALAR_ROOT = 'C:\\arabalar'
+/**
+ * Yerel geliştirmede "Arabalar" videolarını ana origin üzerinden sunar.
+ *
+ * Video dosyaları depoya girmez (yüzlerce MB). Klasör yeri ortam değişkeniyle
+ * belirlenir:
+ *   ARABALAR_MEDIA_ROOT=C:\arabalar      (varsayılan)
+ *
+ * Klasör yoksa ara katman sessizce devre dışı kalır; istek 404 döner ve
+ * arayüz "Video bu sürümde yer almıyor" durumunu gösterir. Böylece proje,
+ * videolar olmadan da sorunsuz derlenir ve çalışır.
+ */
 const MEDIA_PREFIX = '/media/'
+const ARABALAR_ROOT = path.resolve(process.env.ARABALAR_MEDIA_ROOT || 'C:\\arabalar')
+
+function mimeOf(filePath) {
+  const ext = path.extname(filePath).toLowerCase()
+  if (ext === '.mp4') return 'video/mp4'
+  if (ext === '.webm') return 'video/webm'
+  return 'application/octet-stream'
+}
 
 function legacyMedia() {
   const handler = (req, res, next) => {
@@ -20,16 +36,27 @@ function legacyMedia() {
     }
     if (!pathname.startsWith(MEDIA_PREFIX)) return next()
 
+    // Klasör yoksa boşuna dosya sistemi taraması yapma.
+    if (!fs.existsSync(ARABALAR_ROOT)) {
+      res.statusCode = 404
+      return res.end('Medya klasörü tanımlı değil')
+    }
+
     const relative = pathname.slice(MEDIA_PREFIX.length)
     const filePath = path.resolve(ARABALAR_ROOT, relative)
-    if (!filePath.startsWith(ARABALAR_ROOT + path.sep) || !fs.existsSync(filePath) || !fs.statSync(filePath).isFile()) {
+
+    // Yol kaçışı (../..) ve var olmayan dosya koruması.
+    if (
+      !filePath.startsWith(ARABALAR_ROOT + path.sep) ||
+      !fs.existsSync(filePath) ||
+      !fs.statSync(filePath).isFile()
+    ) {
       res.statusCode = 404
       return res.end('Medya bulunamadı')
     }
 
     const stat = fs.statSync(filePath)
-    const ext = path.extname(filePath).toLowerCase()
-    const type = ext === '.mp4' ? 'video/mp4' : ext === '.webm' ? 'video/webm' : 'application/octet-stream'
+    const type = mimeOf(filePath)
     const range = req.headers.range
 
     if (range) {
@@ -73,11 +100,17 @@ function legacyMedia() {
 /**
  * Kök derleme YALNIZCA dizin sayfasını üretir.
  * Modül sayfaları scripts/build-modules.mjs ile ayrı ayrı derlenir.
+ *
+ * Yayın adresi: Cloudflare Pages (kök). GitHub Actions yalnızca doğrulama
+ * yapar, yayına almaz; bu nedenle derleme tabanı her zaman '/'.
+ * Farklı bir alt dizinde yayınlanacaksa: VITE_BASE=/alt-dizin/
  */
+const BASE = process.env.VITE_BASE || '/'
+
 export default defineConfig({
-  base: process.env.GITHUB_ACTIONS ? '/erkekadaminelkitabi/' : '/',
+  base: BASE,
   define: {
-    __EA_ASSET_BASE__: JSON.stringify(process.env.GITHUB_ACTIONS ? '/erkekadaminelkitabi/' : '/'),
+    __EA_ASSET_BASE__: JSON.stringify(BASE),
   },
   plugins: [react(), legacyMedia()],
   server: { port: 5173, open: false },

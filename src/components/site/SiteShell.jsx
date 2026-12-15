@@ -5,6 +5,8 @@ import { useTheme } from '../../lib/theme'
 import { useVisited } from '../../lib/hooks'
 import { buildModuleIndex, searchIn, slugify } from '../../lib/search-core'
 import { homeHref } from '../../lib/asset'
+import { useDialog } from '../../lib/useDialog'
+import { pwaEnabled, subscribe, promptInstall } from '../../lib/pwa'
 
 function countWords(value) {
   if (!value) return 0
@@ -14,21 +16,35 @@ function countWords(value) {
   return 0
 }
 
+/** Kelime sayımı ağır olduğundan içerik başına bir kez hesaplanır. */
+const statsCache = new WeakMap()
+
+function contentStats(content, fallbackChapters) {
+  if (!content) return { chapters: fallbackChapters, words: 0, minutes: 1 }
+  if (statsCache.has(content)) return statsCache.get(content)
+
+  const words = content.parts
+    ? content.parts.reduce((sum, part) => sum + countWords(part.blocks), 0)
+    : countWords(content.blocks)
+
+  const stats = {
+    chapters: content.parts ? content.parts.length : fallbackChapters,
+    words,
+    minutes: Math.max(1, Math.round(words / 200)),
+  }
+  statsCache.set(content, stats)
+  return stats
+}
+
 /** Sayfa içi arama: yalnızca bu sitenin içeriğinde. */
 function SiteSearch({ open, onClose, module, index }) {
   const [query, setQuery] = useState('')
   const results = useMemo(() => (query ? searchIn(index, query, 16) : []), [query, index])
+  const dialogRef = useDialog({ open, onClose, initialFocusSelector: 'input' })
 
   useEffect(() => {
     if (!open) setQuery('')
   }, [open])
-
-  useEffect(() => {
-    if (!open) return
-    const onKey = (e) => { if (e.key === 'Escape') onClose() }
-    window.addEventListener('keydown', onKey)
-    return () => window.removeEventListener('keydown', onKey)
-  }, [open, onClose])
 
   if (!open) return null
 
@@ -40,6 +56,7 @@ function SiteSearch({ open, onClose, module, index }) {
   return (
     <div className="ea-modal-backdrop" onClick={onClose} role="presentation">
       <div
+        ref={dialogRef}
         className="ea-search-modal"
         role="dialog"
         aria-modal="true"
@@ -58,7 +75,7 @@ function SiteSearch({ open, onClose, module, index }) {
           <kbd>ESC</kbd>
         </div>
 
-        <div className="ea-search-results">
+        <div className="ea-search-results" aria-live="polite">
           {!query && (
             <div className="ea-search-hint">
               <p>Hızlı erişim</p>
@@ -98,6 +115,29 @@ function SiteSearch({ open, onClose, module, index }) {
   )
 }
 
+function InstallButton() {
+  const [state, setState] = useState({ canInstall: false, installed: false })
+
+  useEffect(() => {
+    if (!pwaEnabled()) return
+    setState({ canInstall: false, installed: false })
+    return subscribe(setState)
+  }, [])
+
+  if (!state.canInstall) return null
+
+  return (
+    <button
+      type="button"
+      className="ea-install-btn"
+      onClick={() => promptInstall()}
+      title="Uygulamayı ana ekrana ekle"
+    >
+      <Icon name="Plus" size={14} /> Uygulamayı kur
+    </button>
+  )
+}
+
 export default function SiteShell({ module, content, children }) {
   const [searchOpen, setSearchOpen] = useState(false)
   const { theme, setTheme, bluelight, toggleBluelight } = useTheme()
@@ -112,25 +152,17 @@ export default function SiteShell({ module, content, children }) {
       .map((b) => ({ id: slugify(b.title), title: b.title }))
   }, [content])
 
-  const stats = useMemo(() => {
-    const words = content?.parts
-      ? content.parts.reduce((sum, p) => sum + countWords(p.blocks), 0)
-      : countWords(content?.blocks)
-    return {
-      chapters: content?.parts ? content.parts.length : chapters.length,
-      words,
-      minutes: Math.max(1, Math.round(words / 200)),
-    }
-  }, [content, chapters.length])
+  const stats = useMemo(() => contentStats(content, chapters.length), [content, chapters.length])
 
   useEffect(() => {
-    window.scrollTo({ top: 0, behavior: 'instant' })
+    window.scrollTo({ top: 0, behavior: 'auto' })
   }, [])
 
   useEffect(() => {
     const onKey = (e) => {
       const t = e.target
-      const typing = t instanceof HTMLElement && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)
+      const typing =
+        t instanceof HTMLElement && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
         e.preventDefault()
         setSearchOpen((v) => !v)
@@ -147,6 +179,7 @@ export default function SiteShell({ module, content, children }) {
 
   return (
     <div className="st-site" id="top" style={{ '--st-accent': accent }}>
+      <a className="ea-skip-link" href="#icerik">İçeriğe geç</a>
       <div className="st-accent-bar" />
 
       <header className="st-masthead">
@@ -159,13 +192,18 @@ export default function SiteShell({ module, content, children }) {
             <span>{module.subtitle}</span>
           </div>
           <div className="st-masthead-actions">
+            <InstallButton />
             <ThemeMenu
               theme={theme}
               setTheme={setTheme}
               bluelight={bluelight}
               toggleBluelight={toggleBluelight}
             />
-            <button className="ea-search-trigger" onClick={() => setSearchOpen(true)}>
+            <button
+              className="ea-search-trigger"
+              onClick={() => setSearchOpen(true)}
+              aria-label={`${module.title} içinde ara`}
+            >
               <Icon name="Search" size={16} />
               <span>Ara</span>
               <kbd>Ctrl K</kbd>
@@ -214,12 +252,12 @@ export default function SiteShell({ module, content, children }) {
         </aside>
       </section>
 
-      <main className="st-main">{children}</main>
+      <main className="st-main" id="icerik">{children}</main>
 
       <footer className="st-footer">
         <div className="st-footer-inner">
           <div>
-            <h3>{module.title}</h3>
+            <h2 className="st-footer-title">{module.title}</h2>
             <p>{module.description}</p>
           </div>
           <div className="st-footer-meta">

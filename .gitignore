@@ -1,21 +1,63 @@
+# ---------------------------------------------------------------------------
+# Erkek Adamın El Kitabı — .gitignore
+# Hiçbir sır, yerel kaynak belgesi veya mağaza/imzalama dosyası depoya girmez.
+# ---------------------------------------------------------------------------
+
+# Bağımlılıklar ve derleme çıktıları
 node_modules/
 dist/
 .legacy-build/
+.wrangler/
+.vite/
 *.local
 *.log
 .DS_Store
-.vite/
+Thumbs.db
 
-# Derleme kaynakları (yalnızca girdi; çıktı public/pages altında)
-/pages-src/futbol/
-/pages-src/arabalar/
-/legacy/
-*.mp4
+# Ortam dosyaları (sırlar yalnızca yerelde kalır)
+.env
+.env.*
+!.env.example
 
-# Yerel kaynak belgeler (büyük dosyalar; depoya ve GitHub'a gönderilmez)
+# Yerel kaynak belgeler (2 GB'a yakın; depoya ve GitHub'a gönderilmez)
 /KAYNAK DOSYALARI/
 /KAYNAK_DOSYALARI/
 *.docx
 *.pdf
 *.epub
 
+# Veri envanteri (yerel makineye özgü yollar içerebilir)
+/Veri Tabanı.txt
+
+# Mobil mağaza paketleri ve imzalama dosyaları
+/Google Play Store/
+/Apple App Store/
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+google-services.json
+GoogleService-Info.plist
+*.aab
+*.apk
+*.ipa
+
+# Firebase kuralları (Firebase Console'a elle kopyalanır)
+firebase-rules.rules
+storage.rules
+.firebaserc
+
+# Ağır medya (video arşivi, sunucuda/R2'de barındırılır)
+*.mp4
+*.webm
+*.mov
+/public/media/
+
+# Eski uygulama kaynaklarının ağır klasörleri (kod takip edilir, varlıklar edilmez)
+/pages-src/futbol/node_modules/
+/pages-src/futbol/dist/
+/pages-src/arabalar/node_modules/
+/pages-src/arabalar/dist/
+/pages-src/arabalar/public/
+
+/legacy/

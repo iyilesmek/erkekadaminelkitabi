@@ -1,21 +1,42 @@
 <!doctype html>
-<html lang="tr">
+<html lang="tr" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
     <meta name="theme-color" content="#0a0a0c" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta
       name="description"
-      content="Erkek Adamın El Kitabı — 12 bağımsız sayfa. Futbol, arabalar, dövüş sporları, tamir, ilişkiler, savunma sanayii, doğa, finans, stil, mutfak, kondisyon ve mentalite."
+      content="Erkek Adamın El Kitabı — 15 bağımsız sayfa. Futbol, arabalar, dövüş sporları, tamir, ilişkiler, savunma sanayii, doğa, finans, stil, mutfak, kondisyon, mentalite, uyuşturucu, eril enerji ve sohbet."
     />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Erkek Adamın El Kitabı" />
+    <meta property="og:title" content="Erkek Adamın El Kitabı — Sayfa Dizini" />
+    <meta
+      property="og:description"
+      content="15 bağımsız sayfa, tek çatı: futbol, arabalar, dövüş sporları, tamir, ilişkiler, savunma sanayii, doğa, finans, stil, mutfak, kondisyon, mentalite, uyuşturucu, eril enerji ve sohbet."
+    />
+    <meta property="og:image" content="/brand/logo-square.png" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="alternate icon" type="image/png" sizes="32x32" href="/brand/icon-32.png" />
     <link rel="alternate icon" type="image/png" sizes="64x64" href="/brand/icon-64.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/brand/icon-180.png" />
-    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="El Kitabı" />
+    <link rel="manifest" href="/manifest.json" />
     <title>Erkek Adamın El Kitabı — Sayfa Dizini</title>
+    <script src="/theme-boot.js"></script>
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <p style="padding: 2rem; font-family: system-ui">
+        Bu siteyi görüntülemek için JavaScript gerekir. Lütfen tarayıcınızda
+        JavaScript'i etkinleştirin.
+      </p>
+    </noscript>
     <script type="module" src="/src/entry-index.jsx"></script>
   </body>
 </html>

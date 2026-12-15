@@ -1,8 +1,13 @@
 /**
- * Değişiklikleri GitHub'a gönderir. GitHub Actions push'ta otomatik
- * olarak yeniden derleyip GitHub Pages'e yayınlar.
+ * Değişiklikleri GitHub'a gönderir.
+ *
+ * Push, Cloudflare Pages'in otomatik derlemesini tetikler (~2 dk) ve site
+ * https://erkekadaminelkitabi.pages.dev adresinde güncellenir.
  *
  *   npm run deploy -- "commit mesajı"
+ *
+ * Not: Bu betik derleme yapmaz. Push öncesi doğrulama için
+ * `npm run check` (lint + içerik + derleme) çalıştırın.
  */
 import { execSync } from 'node:child_process'
 
@@ -20,8 +25,9 @@ try {
     console.log('\nDeğişiklik yok ya da commit atlandı; yine de push deneniyor.')
   }
   run('git push origin main')
-  console.log('\n✓ GitHub\'a gönderildi. Yayın: https://iyilesmek.github.io/erkekadaminelkitabi/')
-  console.log('  (GitHub Actions ~1-2 dakikada siteyi günceller.)')
+  console.log('\n✓ GitHub\'a gönderildi.')
+  console.log('  Cloudflare Pages ~2 dakika içinde yayına alır:')
+  console.log('  https://erkekadaminelkitabi.pages.dev')
 } catch (err) {
   console.error('\n✗ Gönderim başarısız:', err.message)
   process.exit(1)

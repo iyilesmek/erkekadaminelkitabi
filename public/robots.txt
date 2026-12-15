@@ -1,2 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /pages/
+
+# Eski /pages/ adresleri kalıcı yönlendirilir; dizine eklenmesin.
+Sitemap: https://erkekadaminelkitabi.pages.dev/sitemap.xml

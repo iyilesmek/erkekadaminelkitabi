@@ -1,30 +1,18 @@
-import { useEffect } from 'react'
 import Icon from './Icon'
 import { getInventory, formatNumber } from '../lib/stats'
 import { pageHref } from '../lib/asset'
+import { useDialog } from '../lib/useDialog'
 
 export default function ContentStats({ open, onClose }) {
   const { rows, totals } = getInventory()
-
-  useEffect(() => {
-    if (!open) return
-    const onKey = (e) => {
-      if (e.key === 'Escape') onClose()
-    }
-    const previous = document.body.style.overflow
-    document.body.style.overflow = 'hidden'
-    window.addEventListener('keydown', onKey)
-    return () => {
-      document.body.style.overflow = previous
-      window.removeEventListener('keydown', onKey)
-    }
-  }, [open, onClose])
+  const dialogRef = useDialog({ open, onClose, initialFocusSelector: '.ea-stats-close' })
 
   if (!open) return null
 
   return (
     <div className="ea-modal-backdrop" onClick={onClose} role="presentation">
       <div
+        ref={dialogRef}
         className="ea-stats-modal"
         role="dialog"
         aria-modal="true"
@@ -34,7 +22,7 @@ export default function ContentStats({ open, onClose }) {
         <header className="ea-stats-head">
           <div>
             <span className="ea-kicker">İçerik envanteri</span>
-            <h2 id="ea-stats-title">12 dikey · tek çatı</h2>
+            <h2 id="ea-stats-title">{totals.modules} dikey · tek çatı</h2>
             <p>Tüm modüllerin güncel bölüm ve kelime sayıları, tek yerde.</p>
           </div>
           <button className="ea-stats-close" onClick={onClose} aria-label="Paneli kapat">

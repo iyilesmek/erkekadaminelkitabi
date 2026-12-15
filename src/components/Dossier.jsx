@@ -1,7 +1,9 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import Icon from './Icon'
 import { Blocks } from './Blocks'
 import { slugify } from '../lib/search-core'
+
+const BATCH = 8
 
 function countWords(value) {
   if (!value) return 0
@@ -11,52 +13,115 @@ function countWords(value) {
   return 0
 }
 
+/**
+ * Bölüm başına kelime sayısı pahalıdır (yüz binlerce karakter).
+ * İçerik referansına bağlı bir zayıf önbellek ile her bölüm bir kez sayılır.
+ */
+const wordCache = new WeakMap()
+
 export function partWordCount(part) {
-  return countWords(part.blocks)
+  if (!part || !part.blocks) return 0
+  if (wordCache.has(part)) return wordCache.get(part)
+  const total = countWords(part.blocks)
+  wordCache.set(part, total)
+  return total
 }
 
 export default function Dossier({ parts }) {
+  // Kademeli render: 200+ bölümü tek seferde DOM'a basmak mobilde ağır.
+  const [visible, setVisible] = useState(() => Math.min(BATCH, parts.length))
   const [active, setActive] = useState(parts[0]?.id)
   const [progress, setProgress] = useState(0)
+  const [railOpen, setRailOpen] = useState(false)
+  const sentinelRef = useRef(null)
+  const frameRef = useRef(0)
 
   const totals = useMemo(() => {
     const words = parts.reduce((sum, part) => sum + partWordCount(part), 0)
     return { words, chapters: parts.length, minutes: Math.max(1, Math.round(words / 200)) }
   }, [parts])
 
+  const showMore = useCallback(() => {
+    setVisible((count) => (count >= parts.length ? count : Math.min(parts.length, count + BATCH)))
+  }, [parts.length])
+
+  /** #bolum-<id> hedefi henüz render edilmemişse önce görünür alanı genişlet. */
+  const revealUpTo = useCallback(
+    (id) => {
+      const index = parts.findIndex((part) => `bolum-${part.id}` === id)
+      if (index < 0) return false
+      setVisible((count) => (count > index ? count : Math.min(parts.length, index + 1)))
+      return true
+    },
+    [parts],
+  )
+
+  // Sahne arkasında bir sonraki grubu hazırla.
+  useEffect(() => {
+    const node = sentinelRef.current
+    if (!node || visible >= parts.length) return
+
+    if (typeof IntersectionObserver === 'undefined') {
+      showMore()
+      return
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) showMore()
+      },
+      { rootMargin: '900px 0px' },
+    )
+    observer.observe(node)
+    return () => observer.disconnect()
+  }, [visible, parts.length, showMore])
+
+  // Kaydırma ilerlemesi + aktif bölüm vurgusu (rAF ile sınırlanır).
   useEffect(() => {
     const onScroll = () => {
-      const h = document.documentElement
-      const max = h.scrollHeight - h.clientHeight
-      setProgress(max > 0 ? Math.min(100, (h.scrollTop / max) * 100) : 0)
+      if (frameRef.current) return
+      frameRef.current = window.requestAnimationFrame(() => {
+        frameRef.current = 0
+        const doc = document.documentElement
+        const max = doc.scrollHeight - doc.clientHeight
+        setProgress(max > 0 ? Math.min(100, (doc.scrollTop / max) * 100) : 0)
 
-      // Highlight the chapter currently in view.
-      let current = parts[0]?.id
-      for (const part of parts) {
-        const el = document.getElementById(`bolum-${part.id}`)
-        if (el && el.getBoundingClientRect().top <= 160) current = part.id
-      }
-      setActive(current)
+        let current = parts[0]?.id
+        for (const part of parts) {
+          const el = document.getElementById(`bolum-${part.id}`)
+          if (!el) continue
+          if (el.getBoundingClientRect().top <= 160) current = part.id
+          else break
+        }
+        setActive(current)
+      })
     }
+
     onScroll()
     window.addEventListener('scroll', onScroll, { passive: true })
-    return () => window.removeEventListener('scroll', onScroll)
+    return () => {
+      window.removeEventListener('scroll', onScroll)
+      if (frameRef.current) window.cancelAnimationFrame(frameRef.current)
+    }
   }, [parts])
 
-  // Direct links / search results use #bolum-<id>; the target only exists after
-  // render, so the browser's native scroll misses it. Scroll manually.
+  // Doğrudan bağlantılar ve arama sonuçları #bolum-<id> kullanır.
   useEffect(() => {
     const scrollToHash = () => {
       const hash = decodeURIComponent(window.location.hash.replace('#', ''))
       if (!hash.startsWith('bolum-')) return
+      if (!revealUpTo(hash)) return
       window.setTimeout(() => {
         document.getElementById(hash)?.scrollIntoView({ behavior: 'auto', block: 'start' })
-      }, 80)
+      }, 90)
     }
     scrollToHash()
     window.addEventListener('hashchange', scrollToHash)
     return () => window.removeEventListener('hashchange', scrollToHash)
-  }, [parts])
+  }, [parts, revealUpTo])
+
+  const rendered = parts.slice(0, visible)
+  const remaining = parts.length - visible
 
   return (
     <div className="ea-dossier">
@@ -79,14 +144,34 @@ export default function Dossier({ parts }) {
       </div>
 
       <div className="ea-dossier-layout">
-        <aside className="ea-dossier-rail" aria-label="Bölümler">
+        <aside className={`ea-dossier-rail ${railOpen ? 'is-open' : ''}`} aria-label="Bölümler">
+          <button
+            type="button"
+            className="ea-dossier-rail-toggle"
+            onClick={() => setRailOpen((open) => !open)}
+            aria-expanded={railOpen}
+            aria-controls="ea-dossier-rail-list"
+          >
+            <span>
+              <Icon name="ListChecks" size={14} /> Bölümler
+              <em>
+                {parts.findIndex((part) => part.id === active) + 1}/{parts.length}
+              </em>
+            </span>
+            <Icon name="ChevronDown" size={16} />
+          </button>
+
           <p className="ea-dossier-rail-label">Derin dosya</p>
-          <ol>
+          <ol id="ea-dossier-rail-list">
             {parts.map((part, i) => (
               <li key={part.id}>
                 <a
                   href={`#bolum-${part.id}`}
                   className={active === part.id ? 'is-active' : ''}
+                  onClick={() => {
+                    revealUpTo(`bolum-${part.id}`)
+                    setRailOpen(false)
+                  }}
                 >
                   <span className="ea-dossier-num">{String(i + 1).padStart(2, '0')}</span>
                   <span>
@@ -100,7 +185,7 @@ export default function Dossier({ parts }) {
         </aside>
 
         <div className="ea-dossier-body">
-          {parts.map((part, i) => (
+          {rendered.map((part, i) => (
             <article className="ea-dossier-part" id={`bolum-${part.id}`} key={part.id}>
               <header className="ea-dossier-part-head">
                 <span className="ea-dossier-part-index">
@@ -109,8 +194,15 @@ export default function Dossier({ parts }) {
                 <h2>{part.title}</h2>
                 {part.intro && <p>{part.intro}</p>}
                 <div className="ea-dossier-part-tags">
-                  <span><Icon name="Clock" size={12} /> ~{Math.max(1, Math.round(partWordCount(part) / 200))} dk</span>
-                  {part.kicker && <span><Icon name="Bookmark" size={12} /> {part.kicker}</span>}
+                  <span>
+                    <Icon name="Clock" size={12} /> ~
+                    {Math.max(1, Math.round(partWordCount(part) / 200))} dk
+                  </span>
+                  {part.kicker && (
+                    <span>
+                      <Icon name="Bookmark" size={12} /> {part.kicker}
+                    </span>
+                  )}
                 </div>
               </header>
               <div className="ea-dossier-part-body">
@@ -118,6 +210,18 @@ export default function Dossier({ parts }) {
               </div>
             </article>
           ))}
+
+          {remaining > 0 && (
+            <div className="ea-dossier-more" ref={sentinelRef}>
+              <p>
+                {remaining} bölüm daha var. Kaydırdıkça otomatik yüklenir;
+                isterseniz hepsini birden açabilirsiniz.
+              </p>
+              <button type="button" className="ea-btn ea-btn-ghost" onClick={showMore}>
+                Sonraki {Math.min(BATCH, remaining)} bölümü göster
+              </button>
+            </div>
+          )}
         </div>
       </div>
     </div>

@@ -1,0 +1,25 @@
+# ---------------------------------------------------------------------------
+# Cloudflare Pages yönlendirmeleri
+# Sıra önemlidir: özel kurallar önce, SPA yakalayıcısı en sonda.
+# Statik dosyalar (her modülün kendi klasörü) her zaman önce sunulur.
+# ---------------------------------------------------------------------------
+
+# Eski /pages/<slug>/ adresleri kalıcı olarak kök adrese taşınır
+/pages/futbol/*                /futbol/:splat           301
+/pages/arabalar/*              /arabalar/:splat         301
+/pages/dovus-sporlari/*        /dovus-sporlari/:splat   301
+/pages/tamir-tadilat/*         /tamir-tadilat/:splat    301
+/pages/cinsel-ve-duygusal-hayat/*  /cinsel-ve-duygusal-hayat/:splat  301
+/pages/savunma-sanayii/*       /savunma-sanayii/:splat  301
+/pages/doga-ve-hayatta-kalma/* /doga-ve-hayatta-kalma/:splat  301
+/pages/finans-ve-kariyer/*     /finans-ve-kariyer/:splat  301
+/pages/stil-ve-saat/*          /stil-ve-saat/:splat     301
+/pages/ates-ve-mutfak/*        /ates-ve-mutfak/:splat   301
+/pages/kondisyon-ve-ilk-yardim/*   /kondisyon-ve-ilk-yardim/:splat  301
+/pages/mentalite-ve-liderlik/* /mentalite-ve-liderlik/:splat  301
+/pages/uyusturucu-ve-bagimlilik/*  /uyusturucu-ve-bagimlilik/:splat  301
+/pages/eril-enerji-ve-maskulanite/*  /eril-enerji-ve-maskulanite/:splat  301
+/pages/sohbet-ve-iletisim/*    /sohbet-ve-iletisim/:splat  301
+
+# SPA kabuğu: eşleşmeyen her yol dizin sayfasını 200 ile döndürür
+/*    /index.html    200

@@ -1,0 +1,261 @@
+/* ============================================================
+   Futbol Ansiklopedisi — derin dosya görünümü
+   Mevcut site değişkenleriyle uyumlu (--bg, --text, --muted, --border)
+   ============================================================ */
+
+.enc-layout {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 40px;
+  margin-top: 36px;
+  align-items: start;
+}
+
+/* ---------- Sol ray ---------- */
+.enc-rail {
+  position: sticky;
+  top: 88px;
+  max-height: calc(100vh - 120px);
+  overflow-y: auto;
+  padding-right: 8px;
+  border-right: 1px solid var(--border-soft);
+  scrollbar-width: thin;
+}
+
+.enc-rail-label {
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+  margin: 0 0 12px;
+}
+
+.enc-group {
+  margin-bottom: 6px;
+}
+
+.enc-group-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 10px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.enc-group-btn:hover {
+  background: rgba(163, 230, 53, 0.07);
+  color: var(--lime, #a3e635);
+}
+
+.enc-group-btn.is-open {
+  color: var(--lime, #a3e635);
+}
+
+.enc-list {
+  list-style: none;
+  margin: 2px 0 10px;
+  padding: 0 0 0 4px;
+  display: grid;
+  gap: 1px;
+}
+
+.enc-list a {
+  display: block;
+  padding: 7px 10px 7px 14px;
+  border-left: 1px solid var(--border-soft);
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.enc-list a:hover,
+.enc-list a.is-active {
+  color: var(--lime, #a3e635);
+  border-left-color: var(--lime, #a3e635);
+}
+
+/* ---------- Gövde ---------- */
+.enc-body {
+  display: grid;
+  gap: 56px;
+  min-width: 0;
+}
+
+.enc-chapter {
+  scroll-margin-top: 90px;
+}
+
+.enc-chapter-head {
+  border-bottom: 1px solid var(--border-soft);
+  padding-bottom: 18px;
+  margin-bottom: 22px;
+}
+
+.enc-chapter-num {
+  display: inline-block;
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--lime, #a3e635);
+  margin-bottom: 10px;
+}
+
+.enc-chapter-head h2 {
+  font-size: clamp(22px, 3vw, 30px);
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  margin: 0 0 8px;
+  color: var(--text);
+}
+
+.enc-chapter-kicker {
+  display: block;
+  font-size: 11.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+  margin-bottom: 14px;
+}
+
+.enc-chapter-intro {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--muted);
+  margin: 0 0 12px;
+  max-width: 70ch;
+}
+
+.enc-chapter-meta {
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--muted-2);
+}
+
+.enc-prose {
+  display: grid;
+  gap: 16px;
+  max-width: 74ch;
+}
+
+.enc-prose p {
+  font-size: 15.5px;
+  line-height: 1.85;
+  color: rgba(238, 247, 239, 0.86);
+  margin: 0;
+}
+
+.enc-prose-extra {
+  margin-top: 22px;
+}
+
+.enc-note {
+  margin-top: 26px;
+  padding: 14px 18px;
+  border-left: 2px solid var(--lime, #a3e635);
+  background: rgba(163, 230, 53, 0.05);
+  border-radius: 0 8px 8px 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+/* ---------- Tablo ---------- */
+.enc-table-wrap {
+  margin: 26px 0 4px;
+  overflow-x: auto;
+  border: 1px solid var(--border-soft);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.015);
+}
+
+.enc-table-title {
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+  margin: 0;
+  padding: 14px 18px 0;
+}
+
+.enc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+  min-width: 460px;
+}
+
+.enc-table th {
+  text-align: left;
+  font-weight: 600;
+  font-size: 10.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--border-soft);
+  white-space: nowrap;
+}
+
+.enc-table td {
+  padding: 12px 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.045);
+  color: rgba(238, 247, 239, 0.82);
+  line-height: 1.5;
+}
+
+.enc-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.enc-table tbody tr:hover {
+  background: rgba(163, 230, 53, 0.04);
+}
+
+/* ---------- Duyarlı ---------- */
+@media (max-width: 1000px) {
+  .enc-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .enc-rail {
+    position: static;
+    max-height: none;
+    border-right: 0;
+    border-bottom: 1px solid var(--border-soft);
+    padding: 0 0 16px;
+  }
+
+  .enc-list {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .enc-body {
+    gap: 40px;
+  }
+
+  .enc-prose p {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .enc-table th,
+  .enc-table td {
+    padding: 10px 12px;
+  }
+}

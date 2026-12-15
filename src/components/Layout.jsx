@@ -3,6 +3,9 @@ import { useTheme } from '../lib/theme'
 import Icon from './Icon'
 import ThemeMenu from './ThemeMenu'
 import { homeHref, pageHref, asset } from '../lib/asset'
+import { useDialog } from '../lib/useDialog'
+import { modules } from '../data/modules'
+import { pwaEnabled, subscribe, promptInstall } from '../lib/pwa'
 
 function Brand() {
   return (
@@ -20,6 +23,7 @@ function Brand() {
 
 export function SearchModal({ open, onClose }) {
   const [query, setQuery] = useState('')
+  const dialogRef = useDialog({ open, onClose, initialFocusSelector: 'input' })
 
   const results = useMemo(() => {
     const q = query.trim().toLocaleLowerCase('tr-TR')
@@ -37,20 +41,12 @@ export function SearchModal({ open, onClose }) {
     if (!open) setQuery('')
   }, [open])
 
-  useEffect(() => {
-    if (!open) return
-    const onKey = (e) => {
-      if (e.key === 'Escape') onClose()
-    }
-    window.addEventListener('keydown', onKey)
-    return () => window.removeEventListener('keydown', onKey)
-  }, [open, onClose])
-
   if (!open) return null
 
   return (
     <div className="ea-modal-backdrop" onClick={onClose} role="presentation">
       <div
+        ref={dialogRef}
         className="ea-search-modal"
         role="dialog"
         aria-modal="true"
@@ -69,20 +65,20 @@ export function SearchModal({ open, onClose }) {
           <kbd>ESC</kbd>
         </div>
 
-        <div className="ea-search-results">
+        <div className="ea-search-results" aria-live="polite">
           {!query && (
             <div className="ea-search-hint">
               <p>Sayfalar</p>
               <div className="ea-search-chips">
-                {modules.slice(0, 8).map((m) => (
+                {modules.slice(0, 10).map((m) => (
                   <a key={m.id} href={pageHref(m.id)}>
                     <Icon name={m.icon} size={14} /> {m.title}
                   </a>
                 ))}
               </div>
               <p className="ea-search-note">
-                Her sayfanın içinde ayrıca kendi araması var: sayfayı aç, sol üstteki
-                “Bu sayfada ara” düğmesini kullan.
+                Her sayfanın içinde ayrıca kendi araması var: sayfayı aç, üstteki
+                “Ara” düğmesini kullan.
               </p>
             </div>
           )}
@@ -97,7 +93,7 @@ export function SearchModal({ open, onClose }) {
             <a key={m.id} className="ea-search-result" href={pageHref(m.id)} onClick={onClose}>
               <span>
                 <strong>{m.title}</strong>
-                <small>{m.subtitle} · {m.description.slice(0, 60)}…</small>
+                <small>{m.subtitle} — {m.description.slice(0, 60)}…</small>
               </span>
               <Icon name="ArrowUpRight" size={15} />
             </a>
@@ -108,18 +104,42 @@ export function SearchModal({ open, onClose }) {
   )
 }
 
+function InstallButton() {
+  const [state, setState] = useState({ canInstall: false, installed: false })
+
+  useEffect(() => {
+    if (!pwaEnabled()) return
+    setState({ canInstall: false, installed: false })
+    return subscribe(setState)
+  }, [])
+
+  if (!state.canInstall) return null
+
+  return (
+    <button
+      type="button"
+      className="ea-install-btn"
+      onClick={() => promptInstall()}
+      title="Uygulamayı ana ekrana ekle"
+    >
+      <Icon name="Plus" size={14} /> Uygulamayı kur
+    </button>
+  )
+}
+
 export default function Layout({ children, module = null, isIndex = false }) {
   const [searchOpen, setSearchOpen] = useState(false)
   const { theme, setTheme, bluelight, toggleBluelight } = useTheme()
 
   useEffect(() => {
-    window.scrollTo({ top: 0, behavior: 'instant' })
+    window.scrollTo({ top: 0, behavior: 'auto' })
   }, [])
 
   useEffect(() => {
     const onKey = (e) => {
       const t = e.target
-      const typing = t instanceof HTMLElement && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)
+      const typing =
+        t instanceof HTMLElement && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
         e.preventDefault()
         setSearchOpen((v) => !v)
@@ -134,6 +154,7 @@ export default function Layout({ children, module = null, isIndex = false }) {
 
   return (
     <div className="ea-shell is-standalone">
+      <a className="ea-skip-link" href="#ana-icerik">İçeriğe geç</a>
       <div className="ea-main">
         <header className="ea-topbar">
           <div className="ea-topbar-left">
@@ -147,24 +168,29 @@ export default function Layout({ children, module = null, isIndex = false }) {
             )}
           </div>
           <div className="ea-topbar-actions">
+            <InstallButton />
             <ThemeMenu
               theme={theme}
               setTheme={setTheme}
               bluelight={bluelight}
               toggleBluelight={toggleBluelight}
             />
-            <button className="ea-search-trigger" onClick={() => setSearchOpen(true)}>
+            <button
+              className="ea-search-trigger"
+              onClick={() => setSearchOpen(true)}
+              aria-label="Sayfalarda ara"
+            >
               <Icon name="Search" size={16} />
               <span>Ara</span>
               <kbd>Ctrl K</kbd>
             </button>
-            <a href={homeHref()} className="ea-topbar-home" title="Sayfa dizini">
+            <a href={homeHref()} className="ea-topbar-home" title="Sayfa dizini" aria-label="Sayfa dizini">
               <Icon name="LayoutGrid" size={17} />
             </a>
           </div>
         </header>
 
-        <main className="ea-page">{children}</main>
+        <main className="ea-page" id="ana-icerik">{children}</main>
       </div>
 
       <SearchModal open={searchOpen} onClose={() => setSearchOpen(false)} />

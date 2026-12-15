@@ -2,8 +2,11 @@
  * Arama çekirdeği.
  *
  * Bu dosya BİLİNÇLİ olarak hiçbir modül içeriğini import etmez.
- * Böylece bağımsız modül derlemeleri yalnızca kendi içeriğini paketler;
- * tüm modüllerin içeriği tek sayfaya yüklenmez.
+ * Böylece bağımsız modül derlemeleri yalnızca kendi içeriğini paketler.
+ *
+ * Performans notu: kayıtlar bir kez küçük harfe çevrilip `_haystack` alanında
+ * saklanır. Böylece her tuş vuruşunda yüz binlerce karakter yeniden
+ * küçültülmez (200+ bölümlü sitelerde ölçülebilir kazanç).
  */
 
 const blockText = (block) => {
@@ -45,39 +48,50 @@ export function slugify(text) {
     .replace(/^-+|-+$/g, '')
 }
 
+const normalize = (value) => String(value || '').toLocaleLowerCase('tr-TR')
+
 /** Tek bir modülün içeriğinden arama kaydı üretir. */
 export function buildModuleIndex(module, content) {
-  const entries = [
-    {
-      type: 'module',
-      moduleId: module.id,
-      title: module.title,
-      subtitle: module.subtitle,
-      text: [module.tagline, module.description, ...(module.tags || [])].join(' '),
-      path: module.path,
-    },
-  ]
+  const push = (entry) => {
+    // Arama sırasında tekrar tekrar küçültmemek için bir kez hazırla.
+    entries.push({
+      ...entry,
+      _title: normalize(entry.title),
+      _haystack: normalize(`${entry.title} ${entry.subtitle} ${entry.text}`),
+    })
+  }
+
+  const entries = []
+
+  push({
+    type: 'module',
+    moduleId: module.id,
+    title: module.title,
+    subtitle: module.subtitle,
+    text: [module.tagline, module.description, ...(module.tags || [])].join(' '),
+    path: module.path,
+  })
 
   const walk = (blocks, contextTitle, prefix = '') => {
     for (const block of blocks) {
       const anchor = block.title ? slugify(`${prefix} ${block.title}`) : (prefix ? slugify(prefix) : '')
       if (block.title) {
-        entries.push({
+        push({
           type: 'başlık',
           moduleId: module.id,
           title: block.title,
-          subtitle: contextTitle && contextTitle !== block.title ? `${module.title} · ${contextTitle}` : module.title,
+          subtitle: contextTitle && contextTitle !== block.title ? `${module.title} — ${contextTitle}` : module.title,
           text: blockText(block),
           path: `${module.path}#${anchor}`,
         })
       }
       if (block.type === 'videos' && block.items) {
         for (const item of block.items) {
-          entries.push({
+          push({
             type: 'video',
             moduleId: module.id,
             title: item.title,
-            subtitle: `${module.title} · video`,
+            subtitle: `${module.title} — video`,
             text: [item.channel, item.description].filter(Boolean).join(' '),
             path: `${module.path}#${anchor || slugify('videolar')}`,
           })
@@ -95,7 +109,7 @@ export function buildModuleIndex(module, content) {
 
   if (content.parts) {
     for (const part of content.parts) {
-      entries.push({
+      push({
         type: 'bölüm',
         moduleId: module.id,
         title: part.title,
@@ -114,22 +128,34 @@ export function buildModuleIndex(module, content) {
 
 /** Kayıt listesi üzerinde puanlı arama. */
 export function searchIn(index, query, limit = 14) {
-  const q = query.trim().toLocaleLowerCase('tr-TR')
+  const q = normalize(query).trim()
   if (!q) return []
+
   const terms = q.split(/\s+/).filter(Boolean)
-  return index
-    .map((entry) => {
-      const haystack = `${entry.title} ${entry.subtitle} ${entry.text}`.toLocaleLowerCase('tr-TR')
-      let score = 0
-      for (const term of terms) {
-        if (!haystack.includes(term)) return null
-        if (entry.title.toLocaleLowerCase('tr-TR').includes(term)) score += 6
-        else score += 1
+  const results = []
+
+  for (const entry of index) {
+    let score = 0
+    let matched = true
+
+    for (const term of terms) {
+      if (!entry._haystack.includes(term)) {
+        matched = false
+        break
       }
-      if (entry.type === 'module') score += 4
-      return { ...entry, score }
-    })
-    .filter(Boolean)
-    .sort((a, b) => b.score - a.score)
-    .slice(0, limit)
+      score += entry._title.includes(term) ? 6 : 1
+    }
+
+    if (!matched) continue
+    if (entry.type === 'module') score += 4
+    results.push({ entry, score })
+  }
+
+  results.sort((a, b) => b.score - a.score)
+
+  return results.slice(0, limit).map(({ entry }) => {
+    // Arama alanları dışarı sızmasın.
+    const { _title, _haystack, ...rest } = entry
+    return rest
+  })
 }

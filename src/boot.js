@@ -11,3 +11,8 @@ import './styles/theme.css'
 import './styles/stats.css'
 import './styles/index.css'
 import './styles/site.css'
+import './styles/states.css'
+
+import { registerServiceWorker } from './lib/register-sw.js'
+
+registerServiceWorker()

@@ -412,8 +412,22 @@ function VideosBlock({ block, prefix }) {
   const [activeId, setActiveId] = useState(block.items[0]?.id)
   const [start, setStart] = useState(0)
   const [playing, setPlaying] = useState(false)
+  const [failed, setFailed] = useState(false)
   const videoRef = useRef(null)
   const active = block.items.find((v) => v.id === activeId) || block.items[0]
+
+  // Medya tabanı: yerelde /media/, üretimde VITE_MEDIA_BASE ile tanımlanır.
+  const mediaBase = import.meta.env.VITE_MEDIA_BASE || '/media/'
+  const srcOf = (item) => {
+    if (!item?.file) return ''
+    if (item.src) return item.src
+    const base = mediaBase.endsWith('/') ? mediaBase : `${mediaBase}/`
+    return `${base}${encodeURIComponent(item.file)}`
+  }
+
+  useEffect(() => {
+    setFailed(false)
+  }, [activeId])
 
   const seek = (stamp) => {
     const sec = toSeconds(stamp)
@@ -436,8 +450,27 @@ function VideosBlock({ block, prefix }) {
       <div className="ea-video-layout">
         <div className="ea-video-stage">
           <div className="ea-video-frame">
-            {active?.src ? (
-              <video ref={videoRef} controls playsInline preload="metadata" src={active.src} poster={active.poster} />
+            {failed && active?.file ? (
+              <div className="ea-video-missing" role="status">
+                <Icon name="Video" size={26} />
+                <strong>Video bu sürümde yer almıyor</strong>
+                <p>
+                  Arşiv videoları uygulama paketine dahil değil. Aşağıdaki
+                  açıklamayı okuyabilir, konuyu ilgili ders bölümünden takip
+                  edebilirsin.
+                </p>
+                {active.description && <p className="ea-video-missing-desc">{active.description}</p>}
+              </div>
+            ) : active?.file ? (
+              <video
+                ref={videoRef}
+                controls
+                playsInline
+                preload="metadata"
+                src={srcOf(active)}
+                poster={active.poster}
+                onError={() => setFailed(true)}
+              />
             ) : playing && active?.youtubeId ? (
               <iframe
                 key={`${active.id}-${start}`}
@@ -451,7 +484,7 @@ function VideosBlock({ block, prefix }) {
                 <span className="ea-video-play"><Icon name="Play" size={24} /></span>
                 <span className="ea-video-poster-meta">
                   <strong>{active?.title}</strong>
-                  <small>{active?.channel}{active?.duration ? ` Â· ${active.duration}` : ''}</small>
+                  <small>{active?.channel}{active?.duration ? ` · ${active.duration}` : ''}</small>
                 </span>
               </button>
             )}
@@ -482,7 +515,7 @@ function VideosBlock({ block, prefix }) {
         </div>
 
         <aside className="ea-video-playlist">
-          <p className="ea-playlist-label">Teknik galeri Â· {block.items.length}</p>
+          <p className="ea-playlist-label">Teknik galeri · {block.items.length}</p>
           {block.items.map((v) => (
             <button
               key={v.id}
@@ -494,7 +527,7 @@ function VideosBlock({ block, prefix }) {
               </span>
               <span>
                 <strong>{v.title}</strong>
-                <small>{v.channel} {v.duration ? `Â· ${v.duration}` : ''}</small>
+                <small>{v.channel} {v.duration ? `· ${v.duration}` : ''}</small>
               </span>
             </button>
           ))}
@@ -634,7 +667,7 @@ export function CompoundCalculator() {
       </div>
 
       <div className="ea-calc-output">
-        <div className="ea-calc-hero">
+        <div className="ea-calc-hero" aria-live="polite">
           <span>Vade sonu tahmini</span>
           <strong>{formatTL(final)}</strong>
           <small>Reel değil nominal; enflasyon ayrıca düşülmelidir.</small>
@@ -688,7 +721,7 @@ export function BudgetCalculator() {
         ))}
       </div>
       <div className="ea-budget-result">
-        <div className={`ea-budget-left ${left < 0 ? 'is-negative' : ''}`}>
+        <div className={`ea-budget-left ${left < 0 ? 'is-negative' : ''}`} aria-live="polite">
           <span>Kalan</span>
           <strong>{formatTL(left)}</strong>
           <small>{status} · gider oranı %{ratio}</small>

@@ -1,0 +1,44 @@
+# ---------------------------------------------------------------------------
+# Cloudflare Pages güvenlik başlıkları
+# Bu dosya dist/ köküne kopyalanır ve tüm yollar için geçerlidir.
+# ---------------------------------------------------------------------------
+
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; worker-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com; media-src 'self' https: blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), microphone=(), camera=(), payment=(), usb=(), interest-cohort=()
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Resource-Policy: same-origin
+  X-XSS-Protection: 0
+
+# Uzun ömürlü, içerik hash'li varlıklar
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Her sitenin kendi paketi de hash'li
+/*/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Görseller bir hafta önbelleklenir
+/images/*
+  Cache-Control: public, max-age=604800
+
+# HTML her zaman tazelenir
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+# Manifest ve servis çalışanı tazelenir
+/manifest.json
+  Cache-Control: public, max-age=0, must-revalidate
+  Content-Type: application/manifest+json
+
+# Servis çalışanı asla bayat sürümde kalmamalı
+/sw.js
+  Cache-Control: public, max-age=0, must-revalidate
+  Service-Worker-Allowed: /
+
+# Tema ön yükleme betiği küçük ve sürüm duyarlı
+/theme-boot.js
+  Cache-Control: public, max-age=0, must-revalidate

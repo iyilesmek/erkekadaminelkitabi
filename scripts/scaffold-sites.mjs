@@ -71,8 +71,16 @@ const indexHtml = (mod) => `<!doctype html>
     <meta property="og:site_name" content="${escapeAttr(mod.title)}" />
     <meta property="og:title" content="${escapeAttr(mod.title)} — ${escapeAttr(mod.subtitle)}" />
     <meta property="og:description" content="${escapeAttr(mod.description)}" />
+    <meta property="og:image" content="/brand/logo-square.png" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="${favicon(mod)}" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/brand/icon-180.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="${escapeAttr(mod.title)}" />
+    <link rel="manifest" href="/manifest.json" />
     <title>${escapeAttr(mod.title)} — ${escapeAttr(mod.subtitle)}</title>
+    <script src="/theme-boot.js"></script>
   </head>
   <body>
     <div id="root"></div>

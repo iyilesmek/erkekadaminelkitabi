@@ -21,13 +21,13 @@ const routes = [
   'cinsel-ve-duygusal-hayat', 'savunma-sanayii', 'doga-ve-hayatta-kalma',
   'finans-ve-kariyer', 'stil-ve-saat', 'ates-ve-mutfak',
   'kondisyon-ve-ilk-yardim', 'mentalite-ve-liderlik',
+  'uyusturucu-ve-bagimlilik', 'eril-enerji-ve-maskulanite', 'sohbet-ve-iletisim',
 ]
 
 const redirectPage = (target) => `<!doctype html><html lang="tr"><head><meta charset="utf-8">
 <title>Yönlendiriliyor…</title>
 <link rel="canonical" href="${target}">
 <meta http-equiv="refresh" content="0; url=${target}">
-<script>location.replace('${target}' + location.hash)</script>
 </head><body><p><a href="${target}">${target}</a> adresine taşındı.</p></body></html>`
 
 // 1) Eski /pages/<slug>/ adresleri → /<slug>/

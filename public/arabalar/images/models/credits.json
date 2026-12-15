@@ -1,0 +1,327 @@
+[
+  {
+    "id": "honda-civic",
+    "image": "/images/models/honda-civic.jpg",
+    "source": "https://en.wikipedia.org/wiki/Honda_Civic"
+  },
+  {
+    "id": "renault-megane-sedan",
+    "image": "/images/models/renault-megane-sedan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Renault_M%C3%A9gane_sedan_(Romania)_front_view.jpg"
+  },
+  {
+    "id": "fiat-egea-sedan",
+    "image": "/images/models/fiat-egea-sedan.jpg",
+    "source": "https://en.wikipedia.org/wiki/Fiat_Tipo_(2015)"
+  },
+  {
+    "id": "toyota-corolla-sedan",
+    "image": "/images/models/toyota-corolla-sedan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Hybrid_Sedan%2C_GIMS_2019%2C_Le_Grand-Saconnex_(GIMS1338).jpg"
+  },
+  {
+    "id": "volkswagen-passat",
+    "image": "/images/models/volkswagen-passat.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Passat_2.0TSI_R-Line_(B8)_front.jpg"
+  },
+  {
+    "id": "ford-focus-sedan",
+    "image": "/images/models/ford-focus-sedan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Focus_IV_sedan_001.jpg"
+  },
+  {
+    "id": "skoda-superb",
+    "image": "/images/models/skoda-superb.jpg",
+    "source": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb"
+  },
+  {
+    "id": "hyundai-elantra",
+    "image": "/images/models/hyundai-elantra.png",
+    "source": "https://en.wikipedia.org/wiki/Hyundai_Elantra"
+  },
+  {
+    "id": "peugeot-508",
+    "image": "/images/models/peugeot-508.jpg",
+    "source": "https://en.wikipedia.org/wiki/Peugeot_508"
+  },
+  {
+    "id": "opel-astra-sedan",
+    "image": "/images/models/opel-astra-sedan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Opel_Astra_1.6T_Enjoy_Sedan_2015_(16319403589).jpg"
+  },
+  {
+    "id": "audi-a4",
+    "image": "/images/models/audi-a4.jpg",
+    "source": "https://en.wikipedia.org/wiki/Audi_A4"
+  },
+  {
+    "id": "bmw-3-serisi",
+    "image": "/images/models/bmw-3-serisi.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:BMW_3_SERIES_SEDAN_(G20)_China.jpg"
+  },
+  {
+    "id": "renault-clio",
+    "image": "/images/models/renault-clio.jpg",
+    "source": "https://en.wikipedia.org/wiki/Renault_Clio"
+  },
+  {
+    "id": "volkswagen-golf",
+    "image": "/images/models/volkswagen-golf.jpg",
+    "source": "https://en.wikipedia.org/wiki/Volkswagen_Golf"
+  },
+  {
+    "id": "hyundai-i20",
+    "image": "/images/models/hyundai-i20.jpg",
+    "source": "https://en.wikipedia.org/wiki/Hyundai_i20"
+  },
+  {
+    "id": "volkswagen-polo",
+    "image": "/images/models/volkswagen-polo.jpg",
+    "source": "https://en.wikipedia.org/wiki/Volkswagen_Polo"
+  },
+  {
+    "id": "peugeot-208",
+    "image": "/images/models/peugeot-208.jpg",
+    "source": "https://en.wikipedia.org/wiki/Peugeot_208"
+  },
+  {
+    "id": "seat-leon",
+    "image": "/images/models/seat-leon.jpg",
+    "source": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n"
+  },
+  {
+    "id": "opel-corsa",
+    "image": "/images/models/opel-corsa.jpg",
+    "source": "https://en.wikipedia.org/wiki/Opel_Corsa"
+  },
+  {
+    "id": "toyota-yaris",
+    "image": "/images/models/toyota-yaris.jpg",
+    "source": "https://en.wikipedia.org/wiki/Toyota_Yaris"
+  },
+  {
+    "id": "ford-fiesta",
+    "image": "/images/models/ford-fiesta.jpg",
+    "source": "https://en.wikipedia.org/wiki/Ford_Fiesta"
+  },
+  {
+    "id": "dacia-sandero",
+    "image": "/images/models/dacia-sandero.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dacia_Sandero_III_(France)_front_view.jpg"
+  },
+  {
+    "id": "nissan-qashqai",
+    "image": "/images/models/nissan-qashqai.jpg",
+    "source": "https://en.wikipedia.org/wiki/Nissan_Qashqai"
+  },
+  {
+    "id": "peugeot-3008",
+    "image": "/images/models/peugeot-3008.jpg",
+    "source": "https://en.wikipedia.org/wiki/Peugeot_3008"
+  },
+  {
+    "id": "dacia-duster",
+    "image": "/images/models/dacia-duster.jpg",
+    "source": "https://en.wikipedia.org/wiki/Dacia_Duster"
+  },
+  {
+    "id": "hyundai-tucson",
+    "image": "/images/models/hyundai-tucson.jpg",
+    "source": "https://en.wikipedia.org/wiki/Hyundai_Tucson"
+  },
+  {
+    "id": "togg-t10x",
+    "image": "/images/models/togg-t10x.jpg",
+    "source": "https://en.wikipedia.org/wiki/Togg_T10X"
+  },
+  {
+    "id": "volkswagen-tiguan",
+    "image": "/images/models/volkswagen-tiguan.jpg",
+    "source": "https://en.wikipedia.org/wiki/Volkswagen_Tiguan"
+  },
+  {
+    "id": "kia-sportage",
+    "image": "/images/models/kia-sportage.jpg",
+    "source": "https://en.wikipedia.org/wiki/Kia_Sportage"
+  },
+  {
+    "id": "chery-tiggo-7-pro",
+    "image": "/images/models/chery-tiggo-7-pro.jpg",
+    "source": "https://en.wikipedia.org/wiki/Chery_Tiggo_7"
+  },
+  {
+    "id": "fiat-egea-cross",
+    "image": "/images/models/fiat-egea-cross.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fiat_Tipo_Cross_1X7A0340.jpg"
+  },
+  {
+    "id": "ford-kuga",
+    "image": "/images/models/ford-kuga.jpg",
+    "source": "https://en.wikipedia.org/wiki/Ford_Kuga"
+  },
+  {
+    "id": "fiat-doblo",
+    "image": "/images/models/fiat-doblo.jpg",
+    "source": "https://en.wikipedia.org/wiki/Fiat_Dobl%C3%B2"
+  },
+  {
+    "id": "ford-tourneo-courier",
+    "image": "/images/models/ford-tourneo-courier.jpg",
+    "source": "https://en.wikipedia.org/wiki/Ford_Transit_Courier"
+  },
+  {
+    "id": "volkswagen-caddy",
+    "image": "/images/models/volkswagen-caddy.jpg",
+    "source": "https://en.wikipedia.org/wiki/Volkswagen_Caddy"
+  },
+  {
+    "id": "peugeot-rifter",
+    "image": "/images/models/peugeot-rifter.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Peugeot_Rifter_IMG_9556.jpg"
+  },
+  {
+    "id": "renault-kangoo",
+    "image": "/images/models/renault-kangoo.jpg",
+    "source": "https://en.wikipedia.org/wiki/Renault_Kangoo"
+  },
+  {
+    "id": "citro-n-berlingo",
+    "image": "/images/models/citro-n-berlingo.jpg",
+    "source": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo"
+  },
+  {
+    "id": "ford-tourneo-connect",
+    "image": "/images/models/ford-tourneo-connect.jpg",
+    "source": "https://en.wikipedia.org/wiki/Ford_Transit_Connect"
+  },
+  {
+    "id": "dacia-dokker",
+    "image": "/images/models/dacia-dokker.jpg",
+    "source": "https://en.wikipedia.org/wiki/Dacia_Dokker"
+  },
+  {
+    "id": "opel-combo",
+    "image": "/images/models/opel-combo.jpg",
+    "source": "https://en.wikipedia.org/wiki/Opel_Combo"
+  },
+  {
+    "id": "toyota-proace-city",
+    "image": "/images/models/toyota-proace-city.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Toyota_ProAce_City_Automesse_Ludwigsburg_2022_1X7A5902.jpg"
+  },
+  {
+    "id": "skoda-octavia-combi",
+    "image": "/images/models/skoda-octavia-combi.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Skoda_Octavia_IV_Combi_1X7A0209.jpg"
+  },
+  {
+    "id": "volkswagen-passat-variant",
+    "image": "/images/models/volkswagen-passat-variant.jpg",
+    "source": "https://en.wikipedia.org/wiki/Volkswagen_Passat"
+  },
+  {
+    "id": "audi-a4-avant",
+    "image": "/images/models/audi-a4-avant.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Audi_A4_Avant_B9_(FL)_1X7A6421.jpg"
+  },
+  {
+    "id": "volvo-v60-cross-country",
+    "image": "/images/models/volvo-v60-cross-country.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Volvo_V60_Cross_Country_(ZB)_(front_three-quarter_view)_in_Kyoto%2C_Japan.jpg"
+  },
+  {
+    "id": "fiat-egea-station-wagon",
+    "image": "/images/models/fiat-egea-station-wagon.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fiat_Tipo_356_Station_Wagon.jpg"
+  },
+  {
+    "id": "seat-leon-sportstourer",
+    "image": "/images/models/seat-leon-sportstourer.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:SEAT_Leon_Mk4_ST_IMG_3454.jpg"
+  },
+  {
+    "id": "ford-focus-sw",
+    "image": "/images/models/ford-focus-sw.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Focus_Turnier_Mk_IV_Facelift_1X7A0307.jpg"
+  },
+  {
+    "id": "mercedes-benz-c-serisi-estate",
+    "image": "/images/models/mercedes-benz-c-serisi-estate.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_S206_1X7A6423.jpg"
+  },
+  {
+    "id": "peugeot-308-sw",
+    "image": "/images/models/peugeot-308-sw.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Peugeot_308_C_SW_Leonberg_2022_1X7A0460.jpg"
+  },
+  {
+    "id": "subaru-outback",
+    "image": "/images/models/subaru-outback.jpg",
+    "source": "https://en.wikipedia.org/wiki/Subaru_Outback"
+  },
+  {
+    "id": "ford-mustang",
+    "image": "/images/models/ford-mustang.jpg",
+    "source": "https://en.wikipedia.org/wiki/Ford_Mustang"
+  },
+  {
+    "id": "toyota-hilux",
+    "image": "/images/models/toyota-hilux.jpg",
+    "source": "https://en.wikipedia.org/wiki/Toyota_Hilux"
+  },
+  {
+    "id": "mazda-mx-5",
+    "image": "/images/models/mazda-mx-5.jpg",
+    "source": "https://en.wikipedia.org/wiki/Mazda_MX-5"
+  },
+  {
+    "id": "mercedes-benz-vito",
+    "image": "/images/models/mercedes-benz-vito.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes_Vito_Foto_2020_Free_image_(49675678266).jpg"
+  },
+  {
+    "id": "audi-a7",
+    "image": "/images/models/audi-a7.jpg",
+    "source": "https://en.wikipedia.org/wiki/Audi_A7"
+  },
+  {
+    "id": "toyota-c-hr",
+    "image": "/images/models/toyota-c-hr.jpg",
+    "source": "https://en.wikipedia.org/wiki/Toyota_C-HR"
+  },
+  {
+    "id": "tesla-model-y",
+    "image": "/images/models/tesla-model-y.jpg",
+    "source": "https://en.wikipedia.org/wiki/Tesla_Model_Y"
+  },
+  {
+    "id": "byd-seal-u",
+    "image": "/images/models/byd-seal-u.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:BYD_Seal_U_IAA_2023_1X7A0045.jpg"
+  },
+  {
+    "id": "dacia-sandero-stepway",
+    "image": "/images/models/dacia-sandero-stepway.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Dacia_Sandero_Stepway_III_1X7A6193.jpg"
+  },
+  {
+    "id": "volkswagen-taigo",
+    "image": "/images/models/volkswagen-taigo.jpg",
+    "source": "https://en.wikipedia.org/wiki/Volkswagen_Taigo"
+  },
+  {
+    "id": "togg-t10f",
+    "image": "/images/models/togg-t10f.jpg",
+    "source": "https://en.wikipedia.org/wiki/Togg_T10F"
+  },
+  {
+    "id": "renault-boreal",
+    "image": "/images/models/renault-boreal.png",
+    "source": "https://en.wikipedia.org/wiki/Renault_Boreal"
+  },
+  {
+    "id": "mercedes-benz-c-serisi",
+    "image": "/images/models/mercedes-benz-c-serisi.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Mercedes-Benz_W206_C180_Avantgarde_in_Mojave_Silver,_front_right,_07-10-2024.jpg"
+  }
+]

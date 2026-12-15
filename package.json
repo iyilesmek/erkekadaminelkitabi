@@ -2,19 +2,22 @@
   "name": "erkek-adamin-el-kitabi",
   "private": true,
   "version": "1.0.0",
-  "description": "Erkek Adamın El Kitabı — 12 modüllü interaktif erkek akademisi",
+  "description": "Erkek Adamın El Kitabı — 15 bağımsız interaktif sayfa",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/gen-stats.mjs && node scripts/scaffold-sites.mjs && node scripts/app-backlink.mjs && node scripts/build-modules.mjs && vite build && node scripts/legacy-redirects.mjs && node scripts/spa-fallback.mjs",
+    "build": "node scripts/verify-content.mjs && node scripts/gen-stats.mjs && node scripts/scaffold-sites.mjs && node scripts/app-backlink.mjs && node scripts/build-modules.mjs && vite build && node scripts/legacy-redirects.mjs && node scripts/spa-fallback.mjs",
+    "build:fast": "node scripts/gen-stats.mjs && node scripts/scaffold-sites.mjs && node scripts/app-backlink.mjs && node scripts/build-modules.mjs && vite build && node scripts/legacy-redirects.mjs && node scripts/spa-fallback.mjs",
     "preview": "vite preview",
-    "build:legacy": "node scripts/build-legacy.mjs",
-    "deploy": "npm run build && node scripts/deploy-cf.mjs",
-    "publish": "npm run build && node scripts/deploy.mjs",
     "serve": "node scripts/serve.mjs 4173",
+    "lint": "eslint src scripts --max-warnings=0",
+    "verify": "node scripts/verify-content.mjs",
+    "check": "npm run lint && npm run verify && npm run build",
+    "build:legacy": "node scripts/build-legacy.mjs",
     "build:modules": "node scripts/build-modules.mjs",
-    "deploy:cf": "npm run build && node scripts/deploy-cf.mjs",
-    "build:sites": "node scripts/scaffold-sites.mjs && node scripts/build-modules.mjs"
+    "build:sites": "node scripts/scaffold-sites.mjs && node scripts/build-modules.mjs",
+    "deploy": "npm run build && node scripts/deploy-cf.mjs",
+    "deploy:cf": "npm run build && node scripts/deploy-cf.mjs"
   },
   "dependencies": {
     "@fontsource-variable/fraunces": "^5.2.8",
@@ -27,6 +30,10 @@
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^5.0.0",
+    "eslint": "^9.39.5",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "globals": "^15.15.0",
     "vite": "^7.1.0"
   }
 }
