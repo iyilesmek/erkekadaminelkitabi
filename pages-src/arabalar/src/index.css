@@ -1,0 +1,9 @@
+@import './styles/base.css';
+@import './styles/shell.css';
+@import './styles/home.css';
+@import './styles/content.css';
+@import './styles/lessons.css';
+@import './styles/pages.css';
+@import './styles/library.css';
+@import './styles/pazar.css';
+@import './styles/quiz.css';

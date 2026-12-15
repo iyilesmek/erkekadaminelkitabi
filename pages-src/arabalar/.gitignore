@@ -1,0 +1,11 @@
+node_modules
+dist
+dist-ssr
+*.local
+.vite
+.DS_Store
+Thumbs.db
+
+# Yerel video kaynakları (GitHub dosya boyutu sınırı nedeniyle)
+*.mp4
+dev.log

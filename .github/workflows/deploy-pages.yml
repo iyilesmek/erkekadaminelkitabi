@@ -10,8 +10,6 @@ name: Cloudflare Pages (elle yayın)
 # Sır yoksa iş başarısız olur ve hiçbir şey yayınlanmaz (güvenli varsayılan).
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
     inputs:
       branch:

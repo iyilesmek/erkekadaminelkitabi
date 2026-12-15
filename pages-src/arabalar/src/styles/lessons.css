@@ -1,0 +1,298 @@
+/* ---------- ders görselleri ---------- */
+
+.page-header.has-photo {
+  padding-right: clamp(26px, 3.2vw, 38px);
+}
+
+.page-header.has-photo .page-header-main {
+  max-width: 720px;
+}
+
+.page-header-photo-wrap {
+  flex: 0 0 clamp(190px, 24vw, 300px);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: flex-end;
+}
+
+.page-header-photo {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 11;
+  overflow: hidden;
+  border-radius: 18px;
+  border: 1px solid color-mix(in srgb, var(--page-accent, #ff8a3d) 28%, var(--border));
+  background: #080b11;
+  box-shadow: 0 24px 44px -28px rgba(0, 0, 0, 0.85);
+}
+
+.page-header-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.page-header-photo::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--page-accent, #ff8a3d) 10%, transparent) 0%,
+    transparent 38%,
+    rgba(7, 9, 13, 0.55) 100%
+  );
+}
+
+.lesson-photo-credit {
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--muted-2);
+  text-align: right;
+}
+
+.lesson-photo-credit:hover {
+  color: var(--text);
+  text-decoration: underline;
+}
+
+.lesson-photo-fallback {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  min-height: 120px;
+  color: var(--muted-2);
+  background: linear-gradient(150deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.01));
+}
+
+.lesson-figure {
+  margin: 0;
+  overflow: hidden;
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.022);
+}
+
+.lesson-figure-media {
+  position: relative;
+  aspect-ratio: 21 / 9;
+  overflow: hidden;
+  background: #080b11;
+  border-bottom: 1px solid var(--border);
+}
+
+.lesson-figure-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.lesson-figure.is-compact .lesson-figure-media {
+  aspect-ratio: 16 / 10;
+}
+
+.lesson-figure figcaption {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 14px 16px 15px;
+}
+
+.lesson-figure figcaption > div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.lesson-figure-kicker {
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--figure-accent, var(--accent));
+}
+
+.lesson-figure figcaption strong {
+  font-family: var(--font-heading);
+  font-size: 14px;
+  color: var(--text);
+}
+
+.lesson-figure figcaption p {
+  margin: 2px 0 0;
+  font-size: 12.5px;
+  line-height: 1.62;
+  color: var(--muted);
+}
+
+.lesson-figure-credit {
+  flex-shrink: 0;
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--muted-2);
+  white-space: nowrap;
+}
+
+.lesson-figure-credit:hover {
+  color: var(--text);
+  text-decoration: underline;
+}
+
+.lesson-gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+/* ---------- motor sayfası ---------- */
+
+.engine-photo {
+  position: relative;
+  margin: 0 0 22px;
+  overflow: hidden;
+  border-radius: 16px;
+  border: 1px solid color-mix(in srgb, var(--engine-accent) 24%, var(--border));
+  background: #080b11;
+}
+
+.engine-photo > img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 21 / 8;
+  object-fit: cover;
+}
+
+.engine-photo::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, transparent 45%, rgba(7, 9, 13, 0.72) 100%);
+}
+
+.engine-photo figcaption {
+  position: absolute;
+  z-index: 1;
+  left: 16px;
+  right: 16px;
+  bottom: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.engine-photo figcaption a {
+  flex-shrink: 0;
+  font-size: 8.5px;
+  font-weight: 700;
+  color: var(--muted-2);
+  white-space: nowrap;
+}
+
+.engine-photo figcaption a:hover {
+  color: var(--text);
+  text-decoration: underline;
+}
+
+/* ---------- segment sayfası ---------- */
+
+.segment-photo {
+  position: relative;
+  margin: 0 0 14px;
+  overflow: hidden;
+  border-radius: 14px;
+  border: 1px solid color-mix(in srgb, var(--segment-accent) 26%, var(--border));
+  background: #080b11;
+}
+
+.segment-photo > img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.segment-photo::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, transparent 58%, rgba(7, 9, 13, 0.66) 100%);
+}
+
+.segment-photo figcaption {
+  position: absolute;
+  z-index: 1;
+  left: 11px;
+  bottom: 9px;
+}
+
+.segment-photo figcaption a {
+  font-size: 8px;
+  font-weight: 700;
+  color: var(--muted-2);
+}
+
+.segment-photo figcaption a:hover {
+  color: var(--text);
+  text-decoration: underline;
+}
+
+@media (max-width: 980px) {
+  .page-header.has-photo .page-header-content {
+    flex-wrap: wrap;
+  }
+
+  .page-header-photo-wrap {
+    flex: 0 0 100%;
+    order: 2;
+    align-items: stretch;
+  }
+
+  .page-header-photo {
+    flex: 0 0 100%;
+    aspect-ratio: 16 / 8;
+  }
+
+  .lesson-photo-credit {
+    text-align: left;
+  }
+}
+
+@media (max-width: 720px) {
+  .lesson-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .lesson-figure figcaption {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .lesson-figure-media {
+    aspect-ratio: 16 / 10;
+  }
+
+  .engine-photo > img {
+    aspect-ratio: 16 / 10;
+  }
+
+  .engine-photo figcaption {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+}
