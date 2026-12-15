@@ -202,7 +202,7 @@ export default function SiteShell({ module, content, children }) {
             <button
               className="ea-search-trigger"
               onClick={() => setSearchOpen(true)}
-              aria-label={`${module.title} içinde ara`}
+              aria-label={`Ara (Ctrl K) — ${module.title} içinde`}
             >
               <Icon name="Search" size={16} />
               <span>Ara</span>

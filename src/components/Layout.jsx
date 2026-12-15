@@ -178,7 +178,7 @@ export default function Layout({ children, module = null, isIndex = false }) {
             <button
               className="ea-search-trigger"
               onClick={() => setSearchOpen(true)}
-              aria-label="Sayfalarda ara"
+              aria-label="Ara (Ctrl K) — sayfalarda ara"
             >
               <Icon name="Search" size={16} />
               <span>Ara</span>
