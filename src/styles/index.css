@@ -147,12 +147,6 @@
   color: var(--ea-cream);
 }
 
-.ea-index-title em {
-  font-style: normal;
-  font-size: 8.5px;
-  padding: 2px 7px;
-}
-
 .ea-index-sub {
   font-size: 9.5px;
   font-weight: 700;

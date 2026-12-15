@@ -84,12 +84,6 @@
   white-space: nowrap;
 }
 
-.ea-chip-gold {
-  border-color: var(--ea-accent-line);
-  background: var(--ea-accent-dim);
-  color: var(--ea-brass-soft);
-}
-
 .ea-badge {
   display: inline-flex;
   align-items: center;
