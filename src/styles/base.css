@@ -162,3 +162,31 @@ kbd {
   0%, 100% { transform: translate3d(0, 0, 0); }
   50% { transform: translate3d(0, -9px, 0); }
 }
+
+/* ---------------------------------------------------------------------------
+   Çentik / durum çubuğu güvenli alanları (viewport-fit=cover)
+   Capacitor WebView ve çentikli telefonlarda içeriğin kesilmesini önler.
+   --------------------------------------------------------------------------- */
+body {
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+}
+
+.ea-topbar {
+  height: calc(var(--ea-topbar) + env(safe-area-inset-top, 0px));
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.st-masthead {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.st-home-bubble {
+  right: calc(18px + env(safe-area-inset-right, 0px));
+  bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+}
+
+.ea-modal-backdrop {
+  padding-top: calc(12vh + env(safe-area-inset-top, 0px));
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}

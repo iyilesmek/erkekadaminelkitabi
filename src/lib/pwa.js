@@ -54,7 +54,11 @@ export async function promptInstall() {
   const event = deferredPrompt
   deferredPrompt = null
   emit()
-  event.prompt()
-  const choice = await event.userChoice
-  return choice?.outcome === 'accepted' ? 'accepted' : 'dismissed'
+  try {
+    event.prompt()
+    const choice = await event.userChoice
+    return choice?.outcome === 'accepted' ? 'accepted' : 'dismissed'
+  } catch {
+    return 'dismissed'
+  }
 }

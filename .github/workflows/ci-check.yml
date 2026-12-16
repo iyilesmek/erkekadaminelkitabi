@@ -1,26 +1,25 @@
-name: CI (doğrulama)
+name: CI Check
 
-# Yalnızca doğrulama yapar; yayına ALMAZ.
-# Üretim dağıtımı Cloudflare Pages tarafından main dalına yapılan push ile yürür.
-# Bilerek `deploy` adımı yok: hatalı/yarım kodun otomatik canlıya çıkmasını engeller.
+# Yalnızca main dalına push / pull request geldiğinde çalışır.
+# Yayına ALMAZ; sadece bağımlılık kurulumu, lint ve derleme doğrulaması yapar.
+# Yayın: push sonrası Cloudflare Pages'in kendi entegrasyonu ile yürür.
 
 on:
   push:
     branches: [main]
   pull_request:
     branches: [main]
-  workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  group: ci-${{ github.ref }}
+  group: ci-check-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
-  verify:
-    name: Lint · içerik · derleme · denetim
+  check:
+    name: npm ci · lint · build
     runs-on: ubuntu-latest
     timeout-minutes: 20
 
@@ -28,32 +27,33 @@ jobs:
       - name: Depoyu al
         uses: actions/checkout@v4
 
-      - name: Node kur
+      - name: Node 22 kur
         uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
 
-      - name: Bağımlılıkları kur
+      - name: Bağımlılıkları kur (temiz kurulum)
         run: npm ci
 
-      - name: Lint
+      - name: Lint (0 uyarı toleransı)
         run: npm run lint
 
-      - name: İçerik doğrulaması (id, tablo, kelime, kiril)
+      - name: İçerik doğrulaması
         run: npm run verify
 
-      - name: Bağımlılık güvenlik denetimi
+      - name: Bağımlılık güvenlik denetimi (üretim)
         run: npm audit --omit=dev
 
       - name: Derleme
         run: npm run build:fast
 
-      - name: Derleme çıktısını denetle
+      - name: Zorunlu çıktı dosyalarını doğrula
         run: |
           test -f dist/index.html
           test -f dist/404.html
           test -f dist/_headers
           test -f dist/_redirects
           test -f dist/manifest.json
-          echo "✓ zorunlu çıktı dosyaları mevcut"
+          test -f dist/sw.js
+          echo "✓ derleme çıktısı tamam"

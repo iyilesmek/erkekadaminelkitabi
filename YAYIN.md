@@ -99,18 +99,14 @@ URI olarak gömüyor; CSP `font-src 'self'` bunları reddediyor.
 **Çözüm (uygulandı):** `aria-label="Ara (Ctrl K) — sayfalarda ara"` ve modül
 sayfalarında `Ara (Ctrl K) — <site> içinde`.
 
-### 3.4 Actions ile yayın (yedek yol)
+### 3.4 CI doğrulaması
 
-`.github/workflows/deploy-pages.yml` elle tetiklenir. Çalışması için depo
-sırları gerekir:
-
-| Sır | Açıklama |
-|---|---|
-| `CLOUDFLARE_API_TOKEN` | Pages:Edit yetkili token |
-| `CLOUDFLARE_ACCOUNT_ID` | `erkekadaminelkitabi` projesinin hesabı |
-
-Sırlar tanımlı değilse iş **hiçbir şey yayınlamadan** başarısız olur (güvenli
-varsayılan). Normal akışta push → Cloudflare otomatik derler.
+`.github/workflows/ci-check.yml` yalnızca `main` dalına push/PR geldiğinde
+`npm ci → lint → verify → audit → build:fast` çalıştırır; **yayına almaz**.
+Yayın, push sonrası Cloudflare Pages entegrasyonu ile yürür. Git entegrasyonu
+dışında doğrudan yükleme için `.env` içindeki `CLOUDFLARE_API_TOKEN` ve
+`CLOUDFLARE_ACCOUNT_ID` ile `npm run deploy:cf` kullanılabilir (bu değerler
+depoya girmez).
 
 ---
 
@@ -142,7 +138,7 @@ curl -s -o /dev/null -w '%{http_code} -> %{redirect_url}\n' $BASE/pages/futbol/ 
 ## 5. Google Play (TWA / Bubblewrap)
 
 ```bash
-cd "Google Play Store"
+cd "store-assets/google-play"
 npx @bubblewrap/cli doctor
 npx @bubblewrap/cli init --manifest ./twa-manifest.json   # android.keystore ÜRETİR — YEDEKLE
 keytool -list -v -keystore android.keystore -alias elkitabi | grep SHA256
@@ -155,7 +151,7 @@ Play Console → içerik derecelendirme (18+) → **Veri güvenliği: Veri topla
 
 ## 6. Apple App Store (Capacitor)
 
-macOS + Xcode 15+ zorunludur.
+macOS + Xcode 15+ zorunludur. Kök dizindeki `capacitor.config.json` kullanılır.
 
 ```bash
 npm i -D @capacitor/cli && npm i @capacitor/core @capacitor/ios
@@ -164,17 +160,17 @@ npx cap add ios
 npm run build && npx cap sync ios && npx cap open ios
 ```
 
-`Info.plist`, `PrivacyInfo.xcprivacy` ve `capacitor.config.json` dosyaları
-`Apple App Store/` klasöründen kopyalanır. App Privacy: **Data Not Collected**.
+`Info.plist`, `PrivacyInfo.xcprivacy` ve `ExportOptions.plist` dosyaları
+`store-assets/apple-app-store/` klasöründen kopyalanır. App Privacy: **Data Not Collected**.
 
 ---
 
 ## 7. Manuel aksiyonlar (kodla çözülemez)
 
-1. `Google Play Store/` ve `Apple App Store/` klasörlerini yedekle (git dışında).
+1. `store-assets/` klasörünü yedekle (git dışında: `.gitignore` içindedir).
 2. Video arşivi (9 dosya, ~488 MB) için barındırma adresi seç → `VITE_MEDIA_BASE`.
 3. Android keystore üret, SHA-256'yı `assetlinks.json` olarak yayınla.
 4. Play Console / App Store Connect hesapları ve mağaza görselleri.
-5. (İsteğe bağlı) Actions yayını için `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID`.
+5. (İsteğe bağlı) `npm run deploy:cf` için `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID`.
 6. (İsteğe bağlı) Özel alan adı: `VITE_SITE_URL`, `sitemap.xml`, `robots.txt`
    ve mağaza manifestlerindeki host birlikte güncellenmeli.

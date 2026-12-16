@@ -16,3 +16,14 @@ import './styles/states.css'
 import { registerServiceWorker } from './lib/register-sw.js'
 
 registerServiceWorker()
+
+// Yakalanmayan Promise redlerini sessizce yutmamak için tek merkezden ele al.
+// Üretimde kullanıcıya ayrıntı gösterilmez; yalnızca geliştirici konsoluna yazılır.
+if (typeof window !== 'undefined') {
+  window.addEventListener('unhandledrejection', (event) => {
+    if (import.meta.env.DEV) {
+      console.error('[EA] Yakalanmayan Promise hatası:', event.reason)
+    }
+    event.preventDefault()
+  })
+}

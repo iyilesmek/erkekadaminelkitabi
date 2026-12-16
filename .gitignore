@@ -16,8 +16,13 @@ Thumbs.db
 
 # Ortam dosyaları (sırlar yalnızca yerelde kalır)
 .env
+.env.local
 .env.*
+.env.*.local
 !.env.example
+
+# Geliştirici raporu (yerel dokümantasyon; depoya girmez)
+/UYGULAMA_GELISTIRICI.html
 
 # Yerel kaynak belgeler (2 GB'a yakın; depoya ve GitHub'a gönderilmez)
 /KAYNAK DOSYALARI/
@@ -27,11 +32,15 @@ Thumbs.db
 *.epub
 
 # Veri envanteri (yerel makineye özgü yollar içerebilir)
+/VERI_TABANI.txt
 /Veri Tabanı.txt
 
-# Mobil mağaza paketleri ve imzalama dosyaları
-/Google Play Store/
-/Apple App Store/
+# Mağaza varlıkları, paketler ve imzalama dosyaları
+/store-assets/
+/android/app/*.keystore
+/android/app/*.jks
+/ios/*.p12
+/ios/*.mobileprovision
 *.jks
 *.keystore
 *.p12
@@ -42,7 +51,7 @@ GoogleService-Info.plist
 *.apk
 *.ipa
 
-# Firebase kuralları (Firebase Console'a elle kopyalanır)
+# Firebase kuralları (Firebase projede kullanılmıyor; ileride eklenirse güvenli varsayılan)
 firebase-rules.rules
 storage.rules
 .firebaserc

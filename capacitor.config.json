@@ -1,0 +1,26 @@
+{
+  "appId": "com.erkekadaminelkitabi.app",
+  "appName": "El Kitabı",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "url": "https://erkekadaminelkitabi.pages.dev",
+    "cleartext": false,
+    "allowNavigation": ["erkekadaminelkitabi.pages.dev"]
+  },
+  "ios": {
+    "contentInset": "always",
+    "limitsNavigationsToAppBoundDomains": true,
+    "backgroundColor": "#0a0a0c"
+  },
+  "android": {
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "backgroundColor": "#0a0a0c",
+      "launchAutoHide": true,
+      "launchShowDuration": 400
+    }
+  }
+}
