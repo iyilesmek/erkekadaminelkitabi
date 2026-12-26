@@ -1,5 +1,5 @@
 {
-  "appId": "com.erkekadaminelkitabi.app",
+  "appId": "com.erkekadaminelkitabi",
   "appName": "El Kitabı",
   "webDir": "dist",
   "bundledWebRuntime": false,

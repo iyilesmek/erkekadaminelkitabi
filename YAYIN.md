@@ -155,7 +155,7 @@ macOS + Xcode 15+ zorunludur. Kök dizindeki `capacitor.config.json` kullanılı
 
 ```bash
 npm i -D @capacitor/cli && npm i @capacitor/core @capacitor/ios
-npx cap init "El Kitabı" com.erkekadaminelkitabi.app --web-dir=dist
+npx cap init "El Kitabı" com.erkekadaminelkitabi --web-dir=dist
 npx cap add ios
 npm run build && npx cap sync ios && npx cap open ios
 ```
