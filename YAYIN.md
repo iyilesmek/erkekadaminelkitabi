@@ -1,7 +1,9 @@
-# Yayın Rehberi (Cloudflare Pages · Play Store · App Store)
+# Yayın Rehberi — Web (Cloudflare Pages) + Bağımsız Mobil (Android / iOS)
 
-Bu dosya, canlıya çıkışta izlenecek adımları ve **sahada karşılaşılmış** sorunların
-çözümlerini içerir. Tüm komutlar bu deponun kökünde çalıştırılır.
+Tek kaynak: `src/` → `npm run build` → `dist/`.
+Bu `dist/` hem Cloudflare Pages'e hem de Capacitor aracılığıyla
+`android/app/src/main/assets/public` ve `ios/App/App/public` içine gömülür.
+Mobil uygulama canlı siteye **bağlanmaz** (`server.url` yoktur).
 
 ---
 
@@ -9,24 +11,18 @@ Bu dosya, canlıya çıkışta izlenecek adımları ve **sahada karşılaşılm�
 
 ```bash
 npm ci
-npm run lint      # ESLint: 0 hata / 0 uyarı
-npm run verify    # içerik: id, tablo, kelime, Kiril karakter
-npm run build     # 15 sayfa + 404 + _headers + _redirects + manifest + sitemap
-npm audit         # 0 zafiyet
+npm run lint          # ESLint: 0 hata / 0 uyarı
+npm run verify        # içerik: id, tablo, kelime, Kiril karakter
+npm run build         # 15 sayfa + 404 + _headers + _redirects + manifest + sw + sitemap
+npm run version:check # package.json ↔ Android ↔ iOS sürümleri + server.url yok + 15 site dist'te
+npm audit             # 0 zafiyet
 ```
 
-Beklenen çıktı:
-
-```
-✓ içerik envanteri: 707.274 kelime · 15 sayfa
-✓ built in ~2 s
-✓ 15 eski /pages/ adresi kök adreslere yönlendirildi
-✓ 404.html (dizin) yazıldı
-```
+Windows'ta: `baslat.bat` (geliştirme) · `mobil-build.bat` (web + cap sync).
 
 ---
 
-## 2. Cloudflare Pages ayarları
+## 2. Web — Cloudflare Pages
 
 | Alan | Değer |
 |---|---|
@@ -43,134 +39,130 @@ VITE_MEDIA_BASE=                 # video barındırma adresi (boşsa oynatıcı 
 VITE_ENABLE_PWA_INSTALL=1
 ```
 
-`_headers` ve `_redirects` yalnızca Cloudflare'de etkindir; `vite preview`
-bunları uygulamaz. Bu yüzden güvenlik başlıkları **canlıda** doğrulanır:
+- `_headers` ve `_redirects` yalnızca Cloudflare'de etkindir; `vite preview` uygulamaz.
+- CI (`.github/workflows/ci-check.yml`): `npm ci → lint → verify → audit → build → version:check → npx cap sync android → çıktı kontrolü`. Yayına almaz.
+- Push → Cloudflare otomatik derler (~2 dk).
+- Service worker adı `ea-v2`; `sw.js` yalnızca web'de kaydedilir.
 
-```bash
-curl -sI https://erkekadaminelkitabi.pages.dev/ | grep -iE 'content-security|x-frame|referrer|permissions'
-```
+### Yaşanmış sorunlar
 
----
-
-## 3. Yaşanmış sorunlar ve çözümleri
-
-### 3.1 Cloudflare derlemesi 0 saniyede "Build failed" veriyordu
-
-**Belirti:** Push sonrası GitHub kontrolü `Cloudflare Pages → failure`,
-başlangıç ve bitiş zaman damgası **aynı saniye**. Log'a erişim yok.
-
-**Kök neden:** `pages-src/arabalar/` klasörü kendi `.git` dizinini taşıdığı için
-`git add -A` onu **alt modül (gitlink, mode 160000)** olarak kaydetmişti; ancak
-`.gitmodules` dosyası yoktu. Cloudflare checkout aşamasında şu hatayla duruyordu:
-
-```
-fatal: No url found for submodule path 'pages-src/arabalar' in .gitmodules
-```
-
-**Çözüm (uygulandı):**
-
-```bash
-git rm --cached pages-src/arabalar       # yanlış gitlink kaydını sil
-# pages-src/arabalar/.git klasörünü depo dışına taşı (PowerShell):
-#   Move-Item pages-src\arabalar\.git C:\yedek\arabalar-git
-git add pages-src/arabalar               # dosyaları normal olarak ekle
-```
-
-**Doğrulama:** `git ls-files -s | grep '^160000'` → **boş** olmalı.
-
-> Kural: İç içe `.git` klasörü olan bir dizini asla doğrudan `git add` etmeyin.
-> Önce iç içe depoyu kaldırın veya `.gitmodules` ile gerçek bir alt modül tanımlayın.
-
-### 3.2 CSP gömülü yazı tipini engelliyordu
-
-**Belirti:** Konsolda `Loading the font 'data:font/woff2;base64,…' violates …
-"font-src 'self'"`.
-
-**Kök neden:** Vite, 4 KB altındaki font dosyalarını CSS içine base64 `data:`
-URI olarak gömüyor; CSP `font-src 'self'` bunları reddediyor.
-
-**Çözüm (uygulandı):** `public/_headers` → `font-src 'self' data:`
-
-### 3.3 Lighthouse "label-content-name-mismatch"
-
-**Belirti:** Görünen metni "Ara Ctrl K" olan düğmenin erişilebilir adı yalnızca
-"Sayfalarda ara" idi.
-
-**Çözüm (uygulandı):** `aria-label="Ara (Ctrl K) — sayfalarda ara"` ve modül
-sayfalarında `Ara (Ctrl K) — <site> içinde`.
-
-### 3.4 CI doğrulaması
-
-`.github/workflows/ci-check.yml` yalnızca `main` dalına push/PR geldiğinde
-`npm ci → lint → verify → audit → build:fast` çalıştırır; **yayına almaz**.
-Yayın, push sonrası Cloudflare Pages entegrasyonu ile yürür. Git entegrasyonu
-dışında doğrudan yükleme için `.env` içindeki `CLOUDFLARE_API_TOKEN` ve
-`CLOUDFLARE_ACCOUNT_ID` ile `npm run deploy:cf` kullanılabilir (bu değerler
-depoya girmez).
+- **Cloudflare "Build failed" 0 saniyede:** `pages-src/arabalar` iç içe `.git` taşıdığı için gitlink
+  olarak kaydedilmişti; `git ls-files -s | grep '^160000'` boş olmalı.
+- **CSP `data:` font:** `font-src 'self' data:` gerekli (Vite küçük fontları base64 gömer).
+- **CSP `script-src 'self'`:** inline script yok; tema ön yükleme `public/theme-boot.js` ayrı dosyadır.
 
 ---
 
-## 4. Yayın sonrası kontrol listesi
+## 3. Sürüm senkronizasyonu (Web + Android + iOS aynı anda)
+
+Tek kaynak: `package.json` → `version`.
 
 ```bash
-BASE=https://erkekadaminelkitabi.pages.dev
-for p in / /futbol/ /arabalar/ /dovus-sporlari/ /tamir-tadilat/ \
-         /cinsel-ve-duygusal-hayat/ /savunma-sanayii/ /doga-ve-hayatta-kalma/ \
-         /finans-ve-kariyer/ /stil-ve-saat/ /ates-ve-mutfak/ \
-         /kondisyon-ve-ilk-yardim/ /mentalite-ve-liderlik/ \
-         /uyusturucu-ve-bagimlilik/ /eril-enerji-ve-maskulanite/ \
-         /sohbet-ve-iletisim/ /manifest.json /sw.js /sitemap.xml /robots.txt; do
-  printf "%-34s %s\n" "$p" "$(curl -s -o /dev/null -w '%{http_code}' $BASE$p)"
-done
-curl -s -o /dev/null -w '%{http_code} -> %{redirect_url}\n' $BASE/pages/futbol/   # 301 -> /futbol/
+# örnek: 1.0.0 → 1.0.1
+npm version patch --no-git-tag-version   # package.json + lock
+npm run version:sync                     # Android + iOS + store referansları
 ```
 
-- [x] 16/16 sayfa `200`
-- [x] CSP + `X-Frame-Options: DENY` + `nosniff` + `Referrer-Policy` + `Permissions-Policy`
-- [x] `/pages/futbol/` → `301 /futbol/`
-- [x] `manifest.json` 6 ikon, `sw.js` `Service-Worker-Allowed: /`
-- [x] `sitemap.xml` 16 URL, `robots.txt` sitemap bildiriyor
-- [x] Lighthouse (mobil): Erişilebilirlik **100**, Best Practices **100**, SEO **100**
-- [x] 320–375 px: yatay taşma **0 px**
+| Alan | Değer (1.0.0 için) | Nereden |
+|---|---|---|
+| package.json `version` | `1.0.0` | kaynak |
+| Android `versionName` | `1.0.0` | `scripts/version-sync.mjs` |
+| Android `versionCode` | `10000` (major*10000+minor*100+patch) | aynı |
+| iOS `CFBundleShortVersionString` / `MARKETING_VERSION` | `1.0.0` | aynı (`ios/App/App/Info.plist` + `project.pbxproj`) |
+| iOS `CFBundleVersion` / `CURRENT_PROJECT_VERSION` | `10000` | aynı |
+
+`VERSION_CODE` ortam değişkeni verilerek versionCode elle de belirlenebilir.
+
+**Dağıtım gecikmesi notu:** Web push'tan ~2 dakika sonra güncellenir. Android
+uygulaması Play Store incelemesi (genelde 1–7 gün) ve kullanıcının "Güncelle"
+tıklamasına; iOS uygulaması App Store incelemesi (1–3 gün, bazen daha uzun),
+TestFlight ve App Store otomatik güncelleme kapalıysa kullanıcıya bağlıdır.
+Bu nedenle web sürümü mobil sürümden önde olabilir; içerik şeması aynı kaldığı
+sürece sorun oluşmaz. Acil içerik düzeltmesi gerekiyorsa web'e hemen çıkar,
+mobil binary'yi bir sonraki sürümde güncelle.
 
 ---
 
-## 5. Google Play (TWA / Bubblewrap)
+## 4. Android — Capacitor (bağımsız `.aab`)
 
-```bash
-cd "store-assets/google-play"
-npx @bubblewrap/cli doctor
-npx @bubblewrap/cli init --manifest ./twa-manifest.json   # android.keystore ÜRETİR — YEDEKLE
-keytool -list -v -keystore android.keystore -alias elkitabi | grep SHA256
-# SHA-256'yı assetlinks.template.json içine yaz → public/.well-known/assetlinks.json
-npx @bubblewrap/cli build                                  # app-release-signed.aab
+```bat
+mobil-build.bat
+cd android
+set JAVA_HOME=C:\dev\AndroidBuild\jdk\jdk-21.0.13.1+2
+set ANDROID_HOME=C:\dev\PageScanner\android-sdk
+gradlew.bat bundleRelease --no-daemon
 ```
 
-Play Console → içerik derecelendirme (18+) → **Veri güvenliği: Veri toplanmıyor**
-→ Internal testing → Production %10.
+Çıktı: `android/app/build/outputs/bundle/release/app-release.aab`
+Kopyası: `store-assets/google-play/app-release-bundle.aab`
 
-## 6. Apple App Store (Capacitor)
+- İmza: `store-assets/google-play/keystore.properties` → `android/app/build.gradle`
+  `signingConfigs.release` (keystore: `store-assets/google-play/android.keystore`,
+  alias `elkitabi`, SHA-256 `71:61:F0:...:CD:89`).
+- Paket: `com.erkekadaminelkitabi`, minSdk 23, targetSdk 35, Hermes yok (WebView).
+- İçerik: `android/app/src/main/assets/public/` (tüm `dist/` gömülü) — uçak modunda çalışır.
+- Native eklentiler: `@capacitor/status-bar`, `@capacitor/splash-screen`,
+  `@capacitor/app` (geri tuşu), `@capacitor/keyboard`, `@capacitor/network`
+  (çevrimdışı şerit), `@capacitor/preferences` (`ea:*` tercih aynası).
+- İmza doğrulama:
+  `"%JAVA_HOME%\bin\jarsigner.exe" -verify store-assets\google-play\app-release-bundle.aab`
+- Play Console: Data safety **No data collected**, Ads **No ads**, içerik
+  derecelendirmesi 18+ → Internal testing → Production.
 
-macOS + Xcode 15+ zorunludur. Kök dizindeki `capacitor.config.json` kullanılır.
+**Google Play Store ile Google Play Kitaplar farkı:** Bu proje etkileşimli bir
+**uygulamadır** → Play Store (`.aab`). EPUB/PDF e-kitap dağıtımı ayrı bir kanaldır
+(Play Books Partner Center, ISBN önerilir) ve `.aab` paketini etkilemez. Ayrıntı:
+`store-assets/google-play/README.md`.
+
+---
+
+## 5. iOS — Capacitor (macOS + Xcode 15+ zorunlu)
+
+> Windows'ta `.ipa` **derlenemez**; `pod install` ve `xcodebuild` macOS ister.
+> Windows'ta yalnızca `npx cap sync ios` ile `dist` kopyası güncellenir.
 
 ```bash
-npm i -D @capacitor/cli && npm i @capacitor/core @capacitor/ios
-npx cap init "El Kitabı" com.erkekadaminelkitabi --web-dir=dist
-npx cap add ios
-npm run build && npx cap sync ios && npx cap open ios
+npm ci
+npm run build
+npm run version:sync
+npx cap sync ios        # pod install + dist kopyası
+npx cap open ios        # Xcode → Signing Team → Product → Archive → Upload
 ```
 
-`Info.plist`, `PrivacyInfo.xcprivacy` ve `ExportOptions.plist` dosyaları
-`store-assets/apple-app-store/` klasöründen kopyalanır. App Privacy: **Data Not Collected**.
+- Bundle ID: `com.erkekadaminelkitabi` · Sürüm: 1.0.0 / Build 10000
+- `ios/App/App/Info.plist`: portrait (iPhone), `ITSAppUsesNonExemptEncryption=false`,
+  ATS sıkı, kamera/konum izni yok.
+- `ios/App/App/PrivacyInfo.xcprivacy`: tracking yok, toplanan veri yok,
+  UserDefaults + FileTimestamp (CA92.1/C617.1).
+- `store-assets/apple-app-store/ExportOptions.plist` (teamID doldur) ile
+  komut satırından export.
+- App Store Connect: **App Privacy: Data Not Collected**, 17+, inceleme notunda
+  çevrimdışı çalıştığı ve 4.2'ye uygun native deneyim vurgulanır.
+
+---
+
+## 6. Mobil paket özellikleri (red önleme)
+
+| Özellik | Uygulama |
+|---|---|
+| Çevrimdışı çalışma | Tüm `dist/` pakette; ağ gerekmez |
+| Kalıcı yerel tercih | `@capacitor/preferences` + localStorage aynası |
+| Durum çubuğu | `StatusBar` koyu zemin / açık ikon (`#0a0a0c`) |
+| Splash | `SplashScreen` — ilk boyamadan sonra `hide()` |
+| Android geri tuşu | `App.backButton` — modal kapat → geçmiş → kökte çıkış |
+| Klavye | `Keyboard.setResizeMode({ mode: 'body' })` |
+| Ağ durumu | `Network` — çevrimdışıyken üstte şerit |
+| Güvenli alan | `viewport-fit=cover` + `env(safe-area-inset-*)` |
+| Güvenlik | `allowBackup=false`, `usesCleartextTraffic=false`, `webContentsDebuggingEnabled=false`, SW kapalı |
+| İzinler | Yalnızca `INTERNET`, `ACCESS_NETWORK_STATE` (istek üzerine YouTube) |
 
 ---
 
 ## 7. Manuel aksiyonlar (kodla çözülemez)
 
-1. `store-assets/` klasörünü yedekle (git dışında: `.gitignore` içindedir).
-2. Video arşivi (9 dosya, ~488 MB) için barındırma adresi seç → `VITE_MEDIA_BASE`.
-3. Android keystore üret, SHA-256'yı `assetlinks.json` olarak yayınla.
-4. Play Console / App Store Connect hesapları ve mağaza görselleri.
-5. (İsteğe bağlı) `npm run deploy:cf` için `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID`.
-6. (İsteğe bağlı) Özel alan adı: `VITE_SITE_URL`, `sitemap.xml`, `robots.txt`
-   ve mağaza manifestlerindeki host birlikte güncellenmeli.
+1. `store-assets/` klasörünü yedekle (`android.keystore`, `keystore.properties`, `IMZALAMA-BILGILERI.txt`).
+2. Play Console hesabı (~25 USD tek seferlik), mağaza metni, ekran görüntüleri.
+3. Apple Developer Program + macOS/Xcode ile arşivleme.
+4. (Opsiyonel) Video barındırma adresi seç → `VITE_MEDIA_BASE`.
+5. (Opsiyonel) Özel alan adı: `VITE_SITE_URL`, `sitemap.xml`, `robots.txt` birlikte güncellenmeli.
+6. Her yeni sürümde: `package.json` version → `npm run version:sync` → web push + mobil derleme.

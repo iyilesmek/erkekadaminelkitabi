@@ -5,6 +5,8 @@
  * yönetir. Kullanıcı reddederse düğme bir süre gizlenir; tekrar dayatmaz.
  */
 
+import { isNative } from './mobile.js'
+
 let deferredPrompt = null
 const listeners = new Set()
 
@@ -12,8 +14,9 @@ const isStandalone = () =>
   window.matchMedia?.('(display-mode: standalone)').matches ||
   window.navigator.standalone === true
 
+/** PWA kurulum istemi yalnızca web'de anlamlıdır; mobil pakette gizlenir. */
 export const pwaEnabled = () =>
-  String(import.meta.env.VITE_ENABLE_PWA_INSTALL ?? '1') !== '0'
+  !isNative() && String(import.meta.env.VITE_ENABLE_PWA_INSTALL ?? '1') !== '0'
 
 function emit() {
   for (const fn of listeners) fn(state())

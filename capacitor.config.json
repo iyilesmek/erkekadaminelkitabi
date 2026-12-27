@@ -3,24 +3,47 @@
   "appName": "El Kitabı",
   "webDir": "dist",
   "bundledWebRuntime": false,
+  "loggingBehavior": "none",
+  "backgroundColor": "#0a0a0c",
   "server": {
-    "url": "https://erkekadaminelkitabi.pages.dev",
+    "androidScheme": "https",
+    "iosScheme": "capacitor",
     "cleartext": false,
-    "allowNavigation": ["erkekadaminelkitabi.pages.dev"]
+    "allowNavigation": []
   },
   "ios": {
     "contentInset": "always",
-    "limitsNavigationsToAppBoundDomains": true,
-    "backgroundColor": "#0a0a0c"
+    "limitsNavigationsToAppBoundDomains": false,
+    "backgroundColor": "#0a0a0c",
+    "scrollEnabled": true
   },
   "android": {
-    "allowMixedContent": false
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false,
+    "backgroundColor": "#0a0a0c"
   },
   "plugins": {
     "SplashScreen": {
+      "launchShowDuration": 600,
+      "launchAutoHide": false,
+      "showSpinner": false,
       "backgroundColor": "#0a0a0c",
-      "launchAutoHide": true,
-      "launchShowDuration": 400
+      "androidSplashResourceName": "splash",
+      "androidScaleType": "CENTER_CROP",
+      "splashFullScreen": true,
+      "splashImmersive": false
+    },
+    "StatusBar": {
+      "overlaysWebView": false,
+      "style": "DARK",
+      "backgroundColor": "#0a0a0c"
+    },
+    "Keyboard": {
+      "resize": "body",
+      "resizeOnFullScreen": true
+    },
+    "Preferences": {
+      "group": "ElKitabiPrefs"
     }
   }
 }

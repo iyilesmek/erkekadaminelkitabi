@@ -6,8 +6,7 @@ import SiteArticle from './components/site/SiteArticle'
 import ErrorBoundary from './components/ErrorBoundary'
 import { useVisited } from './lib/hooks'
 import { initInstallPrompt } from './lib/pwa'
-
-initInstallPrompt()
+import { initNative } from './lib/mobile'
 
 function Site({ module, content }) {
   const { markVisited } = useVisited()
@@ -27,7 +26,10 @@ function Site({ module, content }) {
  * Bağımsız site girişi.
  * `module` yalnızca o sitenin meta verisidir; başka sayfaların verisi pakete girmez.
  */
-export function mountModule({ module, content }) {
+export async function mountModule({ module, content }) {
+  await initNative()
+  initInstallPrompt()
+
   const root = document.getElementById('root')
 
   if (!module || !root) {

@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
+import { readRaw, writeRaw } from './storage.js'
 
 export const THEMES = [
   { id: 'dark', label: 'Gece', hint: 'Koyu tema', icon: 'Moon' },
@@ -9,24 +10,8 @@ export const THEMES = [
 const THEME_KEY = 'ea:theme'
 const BLUE_KEY = 'ea:bluelight'
 
-function readStored(key) {
-  try {
-    return window.localStorage.getItem(key)
-  } catch {
-    return null
-  }
-}
-
-function writeStored(key, value) {
-  try {
-    window.localStorage.setItem(key, value)
-  } catch {
-    /* depolama kapalı */
-  }
-}
-
 function initialTheme() {
-  const saved = readStored(THEME_KEY)
+  const saved = readRaw(THEME_KEY)
   if (saved && THEMES.some((t) => t.id === saved)) return saved
   // Kayıt yoksa sistem tercihine uy.
   try {
@@ -52,16 +37,16 @@ function applyBluelight(on) {
 
 export function useTheme() {
   const [theme, setTheme] = useState(initialTheme)
-  const [bluelight, setBluelight] = useState(() => readStored(BLUE_KEY) === 'on')
+  const [bluelight, setBluelight] = useState(() => readRaw(BLUE_KEY) === 'on')
 
   useEffect(() => {
     applyTheme(theme)
-    writeStored(THEME_KEY, theme)
+    writeRaw(THEME_KEY, theme)
   }, [theme])
 
   useEffect(() => {
     applyBluelight(bluelight)
-    writeStored(BLUE_KEY, bluelight ? 'on' : 'off')
+    writeRaw(BLUE_KEY, bluelight ? 'on' : 'off')
   }, [bluelight])
 
   const cycleTheme = useCallback(() => {

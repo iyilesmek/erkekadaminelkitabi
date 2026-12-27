@@ -30,8 +30,8 @@ const SITES = [
   'sohbet-ve-iletisim',
 ]
 
-// GitHub Pages alt dizininde görsel/bağlantı yolları mutlak olmalı.
-const assetBase = process.env.GITHUB_ACTIONS ? '/erkekadaminelkitabi/' : '/'
+// Tüm yayın hedefleri (Cloudflare Pages + Capacitor) kök adres kullanır.
+const assetBase = process.env.VITE_BASE || '/'
 
 let built = 0
 

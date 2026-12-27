@@ -1,0 +1,1335 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uygulama Geliştirici Raporu — Erkek Adamın El Kitabı</title>
+<style>
+  :root {
+    --bg: #0b0d12;
+    --panel: #12151d;
+    --panel-2: #171b26;
+    --line: #262c3a;
+    --line-2: #333b4d;
+    --text: #e8ebf2;
+    --muted: #9aa3b5;
+    --muted-2: #6f7889;
+    --accent: #c8964f;
+    --accent-soft: rgba(200,150,79,.14);
+    --ok: #34d399;
+    --ok-soft: rgba(52,211,153,.12);
+    --warn: #fbbf24;
+    --warn-soft: rgba(251,191,36,.12);
+    --err: #f87171;
+    --err-soft: rgba(248,113,113,.12);
+    --info: #60a5fa;
+    --info-soft: rgba(96,165,250,.12);
+    --mono: 'Cascadia Code', Consolas, 'Courier New', monospace;
+    --sans: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.65 var(--sans); }
+  a { color: var(--info); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code { font-family: var(--mono); font-size: .92em; }
+  :not(pre) > code { background: var(--panel-2); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; color: #f0d9b5; }
+
+  .top {
+    position: sticky; top: 0; z-index: 50;
+    display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+    padding: 12px 22px;
+    background: rgba(11,13,18,.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: -.01em; }
+  .brand .dot { width: 12px; height: 12px; border-radius: 4px; background: linear-gradient(135deg, #e2b978, #c8964f); }
+  .brand small { font-weight: 500; color: var(--muted); margin-left: 4px; }
+  .search { margin-left: auto; position: relative; }
+  .search input {
+    width: 270px; max-width: 46vw;
+    padding: 8px 12px 8px 32px;
+    background: var(--panel); color: var(--text);
+    border: 1px solid var(--line); border-radius: 10px; font: inherit; font-size: 13px;
+    outline: none;
+  }
+  .search input:focus { border-color: var(--accent); }
+  .search svg { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); opacity: .55; }
+
+  .layout { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 0; min-height: calc(100vh - 58px); }
+  nav.side {
+    position: sticky; top: 58px; align-self: start;
+    height: calc(100vh - 58px); overflow-y: auto;
+    padding: 18px 12px; border-right: 1px solid var(--line);
+    background: #0d1017;
+  }
+  nav.side .lbl { font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted-2); padding: 6px 10px 8px; }
+  nav.side button {
+    display: flex; align-items: center; gap: 10px; width: 100%;
+    padding: 9px 11px; margin-bottom: 3px;
+    border: 1px solid transparent; border-radius: 10px;
+    background: transparent; color: var(--muted); font: inherit; font-size: 13px; font-weight: 600;
+    text-align: left; cursor: pointer;
+  }
+  nav.side button:hover { background: var(--panel); color: var(--text); }
+  nav.side button.active { background: var(--accent-soft); border-color: rgba(200,150,79,.35); color: #f3dfc0; }
+  nav.side button .num {
+    width: 22px; height: 22px; flex: none; display: grid; place-items: center;
+    border-radius: 7px; background: var(--panel-2); border: 1px solid var(--line);
+    font-size: 11px; color: var(--muted);
+  }
+  nav.side button.active .num { background: var(--accent); border-color: var(--accent); color: #17110a; }
+  nav.side .foot { margin-top: 16px; padding: 10px; font-size: 11.5px; color: var(--muted-2); line-height: 1.6; border-top: 1px dashed var(--line); }
+
+  main { padding: 26px 32px 90px; max-width: 1200px; }
+  section.tab { display: none; animation: fade .18s ease; }
+  section.tab.active { display: block; }
+  @keyframes fade { from { opacity: 0; transform: translateY(4px);} to { opacity: 1; transform: none; } }
+
+  h1 { font-size: 26px; letter-spacing: -.03em; margin: 0 0 6px; }
+  h2 { font-size: 19px; letter-spacing: -.02em; margin: 34px 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+  h3 { font-size: 15px; margin: 22px 0 8px; }
+  p { margin: 0 0 10px; color: #cfd5e2; }
+  .lead { color: var(--muted); margin-bottom: 18px; }
+
+  .grid { display: grid; gap: 14px; }
+  .grid.c2 { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .grid.c3 { grid-template-columns: repeat(3, minmax(0,1fr)); }
+  .grid.c4 { grid-template-columns: repeat(4, minmax(0,1fr)); }
+  @media (max-width: 1050px) { .grid.c3, .grid.c4 { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+  @media (max-width: 880px) {
+    .layout { grid-template-columns: 1fr; }
+    nav.side { position: static; height: auto; display: flex; gap: 6px; overflow-x: auto; border-right: 0; border-bottom: 1px solid var(--line); padding: 10px 12px; }
+    nav.side .lbl, nav.side .foot { display: none; }
+    nav.side button { width: auto; white-space: nowrap; margin: 0; }
+    main { padding: 20px 16px 80px; }
+    .grid.c2, .grid.c3, .grid.c4 { grid-template-columns: 1fr; }
+  }
+
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+  .stat { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
+  .stat .k { font-size: 11px; text-transform: uppercase; letter-spacing: .12em; color: var(--muted-2); }
+  .stat .v { font-size: 22px; font-weight: 750;letter-spacing: -.02em; margin-top: 4px; }
+  .stat .s { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .stat.ok .v { color: var(--ok); }
+  .stat.info .v { color: var(--info); }
+  .stat.warn .v { color: var(--warn); }
+
+  .badge { display: inline-flex; align-items: center; gap: 5px; padding: 2px 9px; border-radius: 999px; font-size: 10.5px; font-weight: 750; letter-spacing: .05em; text-transform: uppercase; border: 1px solid transparent; white-space: nowrap; }
+  .b-kritik { background: var(--err-soft); color: #fca5a5; border-color: rgba(248,113,113,.35); }
+  .b-orta { background: var(--warn-soft); color: #fcd34d; border-color: rgba(251,191,36,.3); }
+  .b-dusuk { background: var(--info-soft); color: #93c5fd; border-color: rgba(96,165,250,.3); }
+  .b-ok { background: var(--ok-soft); color: #6ee7b7; border-color: rgba(52,211,153,.3); }
+  .b-guvenlik { background: rgba(167,139,250,.12); color: #c4b5fd; border-color: rgba(167,139,250,.3); }
+  .b-gizlilik { background: rgba(244,114,182,.12); color: #f9a8d4; border-color: rgba(244,114,182,.3); }
+  .b-hata { background: var(--err-soft); color: #fca5a5; border-color: rgba(248,113,113,.3); }
+  .b-eksik { background: var(--info-soft); color: #93c5fd; border-color: rgba(96,165,250,.3); }
+  .b-performans { background: var(--ok-soft); color: #6ee7b7; border-color: rgba(52,211,153,.3); }
+  .b-a11y { background: rgba(45,212,191,.12); color: #5eead4; border-color: rgba(45,212,191,.3); }
+  .b-mobil { background: rgba(129,140,248,.14); color: #a5b4fc; border-color: rgba(129,140,248,.35); }
+
+  .finding { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; margin-bottom: 10px; }
+  .finding .head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 6px; }
+  .finding .title { font-weight: 700; font-size: 14.5px; }
+  .finding .meta { font-size: 12px; color: var(--muted); margin-bottom: 8px; }
+  .finding .meta code { color: #f0d9b5; }
+  .finding .row { font-size: 13px; color: #cbd2df; margin: 4px 0; display: flex; gap: 8px; }
+  .finding .row b { flex: none; width: 62px; color: var(--muted-2); font-weight: 600; font-size: 11.5px; text-transform: uppercase; letter-spacing: .06em; padding-top: 2px; }
+
+  table { width: 100%; border-collapse: collapse; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; font-size: 13px; }
+  .table-wrap { overflow-x: auto; border-radius: var(--radius); }
+  th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: var(--panel-2); font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 700; position: sticky; top: 0; }
+  tr:last-child td { border-bottom: 0; }
+  td:first-child { font-weight: 600; color: #eef1f7; }
+  td.yes { color: #6ee7b7; }
+  td.no { color: #fca5a5; }
+  td.part { color: #fcd34d; }
+
+  details.acc { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); margin-bottom: 10px; overflow: hidden; }
+  details.acc > summary { cursor: pointer; padding: 12px 16px; font-weight: 650; font-size: 13.5px; list-style: none; display: flex; align-items: center; gap: 10px; }
+  details.acc > summary::-webkit-details-marker { display: none; }
+  details.acc > summary::before { content: '▸'; color: var(--accent); transition: transform .15s ease; display: inline-block; }
+  details.acc[open] > summary::before { transform: rotate(90deg); }
+  details.acc > summary .path { margin-left: auto; font-family: var(--mono); font-size: 11.5px; color: var(--muted-2); font-weight: 500; }
+  details.acc .body { border-top: 1px solid var(--line); padding: 0; }
+
+  .codebar { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 12px; background: #0e1118; border-bottom: 1px solid var(--line); }
+  .codebar .name { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+  .copy { display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; border-radius: 8px; border: 1px solid var(--line-2); background: var(--panel-2); color: var(--text); font: inherit; font-size: 11.5px; font-weight: 600; cursor: pointer; }
+  .copy:hover { border-color: var(--accent); color: #f3dfc0; }
+  .copy.done { border-color: var(--ok); color: var(--ok); }
+  pre { margin: 0; padding: 14px 16px; overflow-x: auto; background: #0e1118; font-family: var(--mono); font-size: 12px; line-height: 1.6; color: #d7dce8; max-height: 540px; }
+  pre code { font-size: inherit; }
+
+  .chk { display: flex; gap: 12px; align-items: flex-start; padding: 11px 14px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; margin-bottom: 8px; cursor: pointer; }
+  .chk:hover { border-color: var(--line-2); }
+  .chk input { width: 18px; height: 18px; flex: none; margin-top: 2px; accent-color: var(--accent); cursor: pointer; }
+  .chk .t { font-weight: 650; font-size: 13.5px; }
+  .chk .d { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+  .chk.done .t { text-decoration: line-through; color: var(--muted); }
+  .chk.done { border-color: rgba(52,211,153,.35); background: rgba(52,211,153,.05); }
+  .progress { display: flex; align-items: center; gap: 12px; margin: 10px 0 16px; }
+  .progress .bar { flex: 1; height: 8px; border-radius: 99px; background: var(--panel-2); border: 1px solid var(--line); overflow: hidden; }
+  .progress .bar span { display: block; height: 100%; width: 0%; background: linear-gradient(90deg, #c8964f, #e2b978); transition: width .25s ease; }
+  .progress b { font-size: 12.5px; color: var(--muted); min-width: 70px; text-align: right; }
+
+  .note { border-left: 3px solid var(--accent); background: var(--accent-soft); padding: 10px 14px; border-radius: 0 10px 10px 0; font-size: 13px; color: #e9dcc8; margin: 12px 0; }
+  .note.err { border-color: var(--err); background: var(--err-soft); color: #fbd5d5; }
+  .note.ok { border-color: var(--ok); background: var(--ok-soft); color: #c9f5e5; }
+  .note.info { border-color: var(--info); background: var(--info-soft); color: #cfe2ff; }
+
+  ul.clean { margin: 6px 0 12px; padding-left: 0; list-style: none; }
+  ul.clean li { position: relative; padding-left: 18px; margin: 5px 0; font-size: 13.5px; color: #cfd5e2; }
+  ul.clean li::before { content: ''; position: absolute; left: 2px; top: 9px; width: 6px; height: 6px; border-radius: 99px; background: var(--accent); }
+
+  .pill-row { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 14px; }
+  .pill { font-size: 11.5px; padding: 3px 10px; border-radius: 99px; border: 1px solid var(--line); background: var(--panel); color: var(--muted); }
+
+  .hidden { display: none !important; }
+  footer.foot { margin-top: 50px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted-2); font-size: 12px; display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+  @media print {
+    body { background: #fff; color: #111; }
+    .top, nav.side, .copy { display: none !important; }
+    .layout { display: block; }
+    section.tab { display: block !important; page-break-before: always; }
+    .card, .finding, .stat, table, details.acc { border-color: #ccc; background: #fff; color: #111; }
+    pre { background: #f6f6f6; color: #111; max-height: none; }
+    p, .finding .row, ul.clean li { color: #222; }
+    details.acc .body { display: block; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="brand"><span class="dot"></span> Uygulama Geliştirici Raporu <small>Erkek Adamın El Kitabı · v1.1 · 28 Aralık 2026</small></div>
+  <div class="search">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    <input id="q" type="search" placeholder="Bulgu / dosya / anahtar kelime ara…" autocomplete="off">
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="side" id="nav">
+    <div class="lbl">Rapor</div>
+    <button data-tab="ozet" class="active"><span class="num">★</span> Genel Bakış</button>
+    <button data-tab="b1"><span class="num">1</span> Denetim Bulguları</button>
+    <button data-tab="b2"><span class="num">2</span> QA Test Matrisi</button>
+    <button data-tab="b3"><span class="num">3</span> Uygulama Kodları</button>
+    <button data-tab="b4"><span class="num">4</span> Altyapı &amp; Mağaza</button>
+    <button data-tab="b5"><span class="num">5</span> Dağıtım Rehberi</button>
+    <button data-tab="b6"><span class="num">6</span> Manuel Aksiyonlar</button>
+    <button data-tab="veri"><span class="num">DB</span> Veri Tabanı &amp; Depolama</button>
+    <div class="foot">
+      Tek dosyalık, çevrimdışı rapor. Harici CDN yoktur.<br><br>
+      Kod bloklarını <b>Kopyala</b> ile alabilir, manuel aksiyonları işaretleyebilirsiniz (tarayıcıda saklanır).
+    </div>
+  </nav>
+
+  <main>
+    <!-- ================= GENEL BAKIŞ ================= -->
+    <section class="tab active" id="tab-ozet">
+      <h1>Genel Bakış</h1>
+      <p class="lead">Erkek Adamın El Kitabı — 15 bağımsız site, tek kaynak (<code>src/</code> + <code>pages-src/</code>): Web PWA (Cloudflare Pages) + bağımsız Android (<code>.aab</code>) + bağımsız iOS (Capacitor 7, <code>ios/App</code>). Mobil uygulama canlı siteye bağlanmaz; tüm içerik pakete gömülüdür.</p>
+
+      <div class="grid c4">
+        <div class="stat ok"><div class="k">Lint</div><div class="v">0 / 0</div><div class="s">hata / uyarı</div></div>
+        <div class="stat ok"><div class="k">Web Build</div><div class="v">2.0 sn</div><div class="s">15 sayfa + 404</div></div>
+        <div class="stat ok"><div class="k">Audit</div><div class="v">0</div><div class="s">zafiyet (dev dahil)</div></div>
+        <div class="stat ok"><div class="k">Android AAB</div><div class="v">71.7 MB</div><div class="s">imzalı · Capacitor</div></div>
+      </div>
+      <div class="grid c4" style="margin-top:14px">
+        <div class="stat info"><div class="k">İçerik</div><div class="v">707.274</div><div class="s">kelime · 13 derin modül</div></div>
+        <div class="stat info"><div class="k">Sürüm</div><div class="v">1.0.0</div><div class="s">versionCode 10000 (senkron)</div></div>
+        <div class="stat ok"><div class="k">Bağımsız Mobil</div><div class="v">server.url yok</div><div class="s">dist/ gömülü · offline</div></div>
+        <div class="stat ok"><div class="k">iOS</div><div class="v">ios/App hazır</div><div class="s">.ipa yalnız macOS'ta</div></div>
+      </div>
+
+      <h2>Proje Tespiti</h2>
+      <div class="grid c2">
+        <div class="card">
+          <h3 style="margin-top:0">Teknik Yığın</h3>
+          <ul class="clean">
+            <li>Dil: <b>JavaScript (JSX)</b> — TypeScript yok</li>
+            <li>Paketleyici: <b>Vite 7</b> → <code>dist/</code></li>
+            <li>React 19 + React Router 7 (yalnızca Arabalar, HashRouter)</li>
+            <li>Mobil: <b>Capacitor 7.6.11</b> (core, android, ios, cli)</li>
+            <li>Native eklentiler: app, status-bar, splash-screen, keyboard, network, preferences</li>
+            <li>Yayın: Cloudflare Pages + Google Play (.aab) + App Store (.ipa)</li>
+            <li>Paket adı / Bundle ID: <code>com.erkekadaminelkitabi</code></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0">Koşullu Yapılar</h3>
+          <ul class="clean">
+            <li>Firebase / Firestore / Auth / Admin: <b>yok</b> → ilgili adımlar <i>“Projede kullanılmadığı için atlandı”</i></li>
+            <li>Giriş Seçenekleri modülü, Hesabımı Sil akışı: <b>gerekmez</b> (hesap yok)</li>
+            <li><code>.db</code> / SQLite: yok</li>
+            <li>Sunucu tarafı sır / private key: yok → Workers proxy gerekmez</li>
+            <li>Kişisel veri toplanmıyor; çerez / analytics yok</li>
+            <li>Mobil yerel tercih: <code>@capacitor/preferences</code> + localStorage aynası</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2>Web + Mobil Eş Zamanlılık (Tek Kaynak)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Katman</th><th>Kaynak</th><th>Web</th><th>Android</th><th>iOS</th></tr></thead>
+          <tbody>
+            <tr><td>İçerik / UI</td><td><code>src/</code> + <code>pages-src/</code></td><td>Vite build → <code>dist/</code></td><td>aynı <code>dist/</code> → <code>assets/public/</code></td><td>aynı <code>dist/</code> → <code>App/App/public/</code></td></tr>
+            <tr><td>Yerel tercih</td><td><code>src/lib/storage.js</code></td><td>localStorage (<code>ea:*</code>)</td><td>localStorage + Preferences</td><td>localStorage + Preferences</td></tr>
+            <tr><td>Service Worker</td><td><code>src/lib/register-sw.js</code></td><td>Kayıtlı (<code>ea-v2</code>)</td><td>Kapalı (native)</td><td>Kapalı (native)</td></tr>
+            <tr><td>Native köprü</td><td><code>src/lib/mobile.js</code></td><td>No-op</td><td>StatusBar, Splash, Back, Network, Keyboard</td><td>StatusBar, Splash, Network, Keyboard</td></tr>
+            <tr><td>Sürüm</td><td><code>package.json</code> 1.0.0</td><td>—</td><td><code>versionName 1.0.0</code> / <code>versionCode 10000</code></td><td><code>1.0.0</code> / Build <code>10000</code></td></tr>
+            <tr><td>Güvenlik başlıkları</td><td><code>public/_headers</code></td><td>Aktif (Cloudflare)</td><td>WebView (<code>cleartext=false</code>)</td><td>ATS sıkı</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Canlı / Gerçek Doğrulama Özeti</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Kontrol</th><th>Sonuç</th></tr></thead>
+          <tbody>
+            <tr><td>Web önizleme: 8 URL (dizin, futbol, arabalar, modüller, manifest, sw, theme-boot)</td><td class="yes">8/8 → 200</td></tr>
+            <tr><td>Dizin sayfası (tarayıcı)</td><td class="yes">15 kart, 0 konsol hatası</td></tr>
+            <tr><td>Tema kalıcılığı (localStorage + storage.js)</td><td class="yes">light → #f4f1ea, meta renk güncel, 0 hata</td></tr>
+            <tr><td>Modül sayfası (Sohbet Sanatı)</td><td class="yes">h1 doğru, 8 bölüm kademeli, SW kayıtlı</td></tr>
+            <tr><td>Arabalar (HashRouter)</td><td class="yes">h1 doğru, 6 görsel, favicon eklendi</td></tr>
+            <tr><td>Sürüm senkronu <code>version-sync --check</code></td><td class="yes">1.0.0 / 10000 · 16 sayfa gömülü</td></tr>
+            <tr><td>Android <code>bundleRelease</code> (Gradle 8.11.1 + AGP 8.9.1 + JDK 21)</td><td class="yes">BUILD SUCCESSFUL</td></tr>
+            <tr><td>AAB imza doğrulama (<code>jarsigner -verify</code>)</td><td class="yes">jar verified · SHA-256 71:61:F0…CD:89</td></tr>
+            <tr><td>AAB içerik</td><td class="yes"><code>assets/public/index.html</code> + 15 site klasörü + <code>assets/capacitor.config.json</code> (url yok)</td></tr>
+            <tr><td>Merged manifest</td><td class="yes">package com.erkekadaminelkitabi · versionCode 10000 · versionName 1.0.0 · allowBackup=false · cleartext=false</td></tr>
+            <tr><td>Capacitor senkronu (<code>npx cap sync android</code>)</td><td class="yes">6 eklenti bulundu, dist kopyalandı</td></tr>
+            <tr><td><code>npm audit</code> (tar 8.2.2 override)</td><td class="yes">0 zafiyet</td></tr>
+            <tr><td>Lighthouse (önceki tur, web)</td><td class="yes">100 / 100 / 100</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note ok" style="margin-top:16px">
+        <b>Sonuç:</b> Web, Android ve iOS tek kaynaktan üretiliyor; mobil paket canlı siteye bağlanmıyor. Kalan işler yalnızca hesap/donanım gerektiren manuel aksiyonlardır (Bölüm 6).
+      </div>
+    </section>
+
+    <!-- ================= BÖLÜM 1 ================= -->
+    <section class="tab" id="tab-b1">
+      <h1>Bölüm 1 — Denetim Bulguları</h1>
+      <p class="lead">Bu turda öne çıkan bulgular (web + bağımsız mobil + sürüm senkronu) ve önceki turlardan devam eden kayıtlar. Tümü kapatıldı.</p>
+
+      <div class="pill-row">
+        <span class="pill">11 kritik</span><span class="pill">22 orta</span><span class="pill">12 düşük</span><span class="pill">Tümü kapatıldı</span>
+      </div>
+
+      <h2>Kritik</h2>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-kritik">Kritik</span><span class="badge b-mobil">Mobil</span><span class="badge b-guvenlik">Güvenlik</span><span class="title">capacitor.config.json canlı siteye bağlanıyordu (<code>server.url</code>)</span></div>
+        <div class="meta"><code>capacitor.config.json</code></div>
+        <div class="row"><b>Risk</b><span>Uygulama <code>https://erkekadaminelkitabi.pages.dev</code> adresini uzaktan yüklüyordu; internetsiz açılmıyor, Apple 4.2 / Play "web sarmalayıcı" reddi riski taşıyordu.</span></div>
+        <div class="row"><b>Çözüm</b><span><code>server.url</code> kaldırıldı, <code>allowNavigation: []</code>, <code>cleartext: false</code>. <code>scripts/version-sync.mjs</code> artık <code>server.url</code>/<code>hostname</code> varsa hata verir; <code>mobil-build.bat</code> ve CI da kontrol eder.</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-kritik">Kritik</span><span class="badge b-mobil">Mobil</span><span class="badge b-hata">Hata / Mağaza</span><span class="title">Android paketi TWA'ydı, içerik gömülü değildi</span></div>
+        <div class="meta"><code>store-assets/google-play/twa-build</code> → <code>ATIK/twa-eski/</code>; yeni: <code>android/</code> + <code>ios/</code></div>
+        <div class="row"><b>Risk</b><span>Trusted Web Activity canlı siteyi Chrome ile açar; çevrimdışı çalışmaz ve "bağımsız uygulama" şartını karşılamaz.</span></div>
+        <div class="row"><b>Çözüm</b><span>Capacitor 7 projeleri eklendi (<code>npx cap add android/ios</code>), imzalı AAB yeniden üretildi (71.7 MB). Tüm <code>dist/</code> <code>assets/public/</code> içinde. iOS projesi <code>ios/App</code> altında.</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-kritik">Kritik</span><span class="badge b-mobil">Mobil</span><span class="badge b-hata">Hata</span><span class="title">Mobilde Service Worker kaydı çakışma riski</span></div>
+        <div class="meta"><code>src/lib/register-sw.js</code></div>
+        <div class="row"><b>Risk</b><span>Capacitor WebView (<code>capacitor://</code> / <code>https://localhost</code>) altında SW kaydı bayat önbellek / boş ekran üretebilir.</span></div>
+        <div class="row"><b>Çözüm</b><span>Native platform ve <code>capacitor:</code> protokolünde kayıt atlanır; web'de yalnızca <code>PROD</code>. Ayrıca <code>/api</code>, <code>/.well-known</code>, <code>/auth</code>, <code>/login</code>, <code>/logout</code>, <code>/account</code> yolları asla cache'lenmez, önbellek <code>ea-v2</code> oldu.</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-kritik">Kritik</span><span class="badge b-mobil">Mobil</span><span class="badge b-hata">Veri kalıcılığı</span><span class="title">Mobilde yalnızca localStorage'a güveniliyordu</span></div>
+        <div class="meta"><code>src/lib/storage.js</code> (yeni) · <code>src/lib/hooks.js</code> · <code>src/lib/theme.js</code></div>
+        <div class="row"><b>Risk</b><span>WebView verisi temizlenirse tema, ziyaret ve kontrol listesi kaybolur.</span></div>
+        <div class="row"><b>Çözüm</b><span>Tüm <code>ea:*</code> anahtarları <code>@capacitor/preferences</code> (SharedPreferences/UserDefaults, grup <code>ElKitabiPrefs</code>) ile aynalanır; açılışta eksikler localStorage'a geri yüklenir. Web'de davranış aynı kalır.</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-kritik">Kritik</span><span class="badge b-mobil">Mobil</span><span class="badge b-hata">Sürüm</span><span class="title">Sürümler senkron değildi</span></div>
+        <div class="meta"><code>scripts/version-sync.mjs</code> (yeni) · <code>android/app/build.gradle</code> · <code>ios/App/App/Info.plist</code> · <code>project.pbxproj</code></div>
+        <div class="row"><b>Risk</b><span>package.json 1.0.0, Android versionName 1.0, iOS 1.0, versionCode 1 — Play "version code already used" ve mağaza tutarsızlığı.</span></div>
+        <div class="row"><b>Çözüm</b><span>Tek kaynak package.json → Android <code>versionName</code>/<code>versionCode</code> (1.0.0 → 10000) ve iOS <code>CFBundleShortVersionString</code>/<code>CFBundleVersion</code>/<code>MARKETING_VERSION</code>/<code>CURRENT_PROJECT_VERSION</code>. <code>--check</code> CI ve betiklerde çalışır.</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-kritik">Kritik</span><span class="badge b-mobil">Mobil</span><span class="badge b-guvenlik">Güvenlik</span><span class="title">Android manifest ve imza sertleştirmesi yoktu</span></div>
+        <div class="meta"><code>android/app/src/main/AndroidManifest.xml</code> · <code>android/app/build.gradle</code></div>
+        <div class="row"><b>Risk</b><span><code>allowBackup=true</code>, release imzası yok, yedekleme kuralları tanımsız, debug WebView açık olabilir.</span></div>
+        <div class="row"><b>Çözüm</b><span><code>allowBackup=false</code>, <code>fullBackupContent=false</code>, <code>data_extraction_rules.xml</code>, <code>usesCleartextTraffic=false</code>, <code>webContentsDebuggingEnabled=false</code>; <code>signingConfigs.release</code> <code>store-assets/google-play/keystore.properties</code>'ten okunur; R8 + shrinkResources açık; yalnızca INTERNET + ACCESS_NETWORK_STATE izni.</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-kritik">Kritik</span><span class="badge b-guvenlik">Güvenlik</span><span class="title">Güvenlik başlıkları yoktu</span></div>
+        <div class="meta"><code>public/_headers</code></div>
+        <div class="row"><b>Çözüm</b><span>CSP (<code>script-src 'self'; worker-src 'self'; object-src 'none'; frame-ancestors 'none'; frame-src youtube-nocookie; font-src 'self' data:</code>), <code>X-Frame-Options: DENY</code>, <code>nosniff</code>, <code>Referrer-Policy</code>, <code>Permissions-Policy</code>, COOP/CORP. Canlıda doğrulandı.</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-kritik">Kritik</span><span class="badge b-hata">Hata</span><span class="title">Dizin araması (Ctrl+K) çöküyordu</span></div>
+        <div class="meta"><code>src/components/Layout.jsx → SearchModal</code></div>
+        <div class="row"><b>Çözüm</b><span><code>modules</code> import edildi + <code>useDialog</code> ile a11y. Canlıda 10 çip, odak arama alanında, 0 hata.</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-kritik">Kritik</span><span class="badge b-hata">Hata</span><span class="title">/arabalar/ altında uygulama 404 veriyordu; video oynatıcı boş kalıyordu</span></div>
+        <div class="meta"><code>pages-src/arabalar/src/App.jsx</code> · <code>Videos.jsx</code> · <code>vite.config.js</code></div>
+        <div class="row"><b>Çözüm</b><span><code>HashRouter</code> + <code>base: './'</code>; <code>VITE_MEDIA_BASE</code> + <code>onError</code> ile "Video bu sürümde yer almıyor" + açıklama + modül bağlantısı. Favicon eklendi (404 konsol gürültüsü giderildi).</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-kritik">Kritik</span><span class="badge b-hata">Hata</span><span class="title">ErrorBoundary yoktu</span></div>
+        <div class="meta"><code>src/components/ErrorBoundary.jsx</code> · <code>src/entry-index.jsx</code> · <code>src/standalone.jsx</code></div>
+        <div class="row"><b>Çözüm</b><span>Her iki giriş sarmalandı; Türkçe mesaj, "Yeniden dene", "Ana sayfa", <code>role="alert"</code>.</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-kritik">Kritik</span><span class="badge b-hata">Hata / DevOps</span><span class="title">Cloudflare derlemesi 0 saniyede "Build failed" veriyordu</span></div>
+        <div class="meta"><code>pages-src/arabalar/</code> gitlink (mode 160000)</div>
+        <div class="row"><b>Çözüm</b><span>İç içe <code>.git</code> depo dışına taşındı, dosyalar normal eklendi. <code>git ls-files -s | grep '^160000'</code> boş; CF success.</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-kritik">Kritik</span><span class="badge b-gizlilik">Gizlilik / Telif</span><span class="title">Görsel kataloğunda kaynak/lisans/sanatçı verisi vardı</span></div>
+        <div class="meta"><code>src/data/imageCatalog.json</code> · <code>src/lib/images.js</code></div>
+        <div class="row"><b>Çözüm</b><span>67 kayıttan <code>source</code>, <code>license</code>, <code>artist</code>, <code>creditLabel</code> kaldırıldı.</span></div>
+      </div>
+
+      <h2>Orta</h2>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-orta">Orta</span><span class="badge b-mobil">Mobil</span><span class="badge b-eksik">Eksik</span><span class="title">Native deneyim eksikti (durum çubuğu, splash, geri tuşu, klavye, ağ durumu)</span></div>
+        <div class="meta"><code>src/lib/mobile.js</code> (yeni) · <code>src/boot.js</code> · <code>index.html</code> · <code>src/styles/base.css</code> · <code>states.css</code></div>
+        <div class="row"><b>Çözüm</b><span><code>initNative()</code> açılışta: StatusBar (koyu), SplashScreen.hide, <code>App.backButton</code> (modal → geçmiş → kökte çıkış), <code>Keyboard.setResizeMode</code>, <code>Network</code> + üstte <code>.ea-offline-bar</code> şeridi, <code>appStateChange</code>. <code>viewport-fit=cover</code> + <code>env(safe-area-inset-*)</code> zaten mevcut.</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-orta">Orta</span><span class="badge b-mobil">Mobil</span><span class="badge b-eksik">Eksik</span><span class="title">Uygulama ikonu ve splash görselleri yoktu</span></div>
+        <div class="meta"><code>assets/</code> · <code>android/app/src/main/res/*</code> · <code>ios/App/App/Assets.xcassets</code></div>
+        <div class="row"><b>Çözüm</b><span>Brand ikonundan 1024 ikon, adaptive ön plan/arka plan, 2732 splash üretildi; Android 148, iOS 14 görsel dosyası oluşturuldu. Play ikonu (512) ve öne çıkan görsel (1024×500) <code>store-assets/google-play/</code>'de.</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-orta">Orta</span><span class="badge b-guvenlik">Güvenlik / Bağımlılık</span><span class="title">@capacitor/assets zafiyetli bağımlılık getirdi (dev)</span></div>
+        <div class="meta"><code>package.json</code></div>
+        <div class="row"><b>Risk</b><span><code>node-html-parser → css-what/domutils</code> (orta/yüksek) ve <code>@capacitor/cli → tar@7.5.24</code> (yüksek, çok sayıda advisory).</span></div>
+        <div class="row"><b>Çözüm</b><span><code>@capacitor/assets</code> kaldırıldı (üretilen görseller depoda). <code>overrides: { "tar": "^8.2.2" }</code> eklendi. <code>npm audit</code> → <strong>0 zafiyet</strong>.</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-orta">Orta</span><span class="badge b-hata">CI / DevOps</span><span class="title">CTRL: GitHub Actions modül derlemelerinde taban yol yanlıştı</span></div>
+        <div class="meta"><code>scripts/build-modules.mjs</code></div>
+        <div class="row"><b>Risk</b><span><code>GITHUB_ACTIONS</code> ortamında <code>EA_ASSET_BASE='/erkekadaminelkitabi/'</code> üretiliyordu; artık GitHub Pages'e yayın yok, Cloudflare kök kullanıyor.</span></div>
+        <div class="row"><b>Çözüm</b><span><code>assetBase = process.env.VITE_BASE || '/'</code>.</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-orta">Orta</span><span class="badge b-hata">DevOps</span><span class="title">Gradle wrapper indirme zaman aşımı (10 sn) ve JDK sürümü</span></div>
+        <div class="meta"><code>android/gradle/wrapper/gradle-wrapper.properties</code> · <code>android/build.gradle</code> · <code>android/app/build.gradle</code></div>
+        <div class="row"><b>Risk</b><span>Yavaş bağlantıda wrapper indirmesi başarısız; Capacitor 7 Java 21 ister (<code>invalid source release: 21</code>).</span></div>
+        <div class="row"><b>Çözüm</b><span><code>networkTimeout=60000</code>; AGP 8.9.1 (Gradle 8.11.1 uyumlu); <code>buildToolsVersion "36.0.0"</code>; dokümantasyonda <code>JAVA_HOME = JDK 21</code> (bu makinede <code>C:\dev\AndroidBuild\jdk\jdk-21.0.13.1+2</code>).</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-orta">Orta</span><span class="badge b-performans">Performans</span><span class="title">203 bölümlü sayfa tek seferde DOM'a basılıyordu</span></div>
+        <div class="meta"><code>src/components/Dossier.jsx</code></div>
+        <div class="row"><b>Çözüm</b><span>8'lik kademeli render + <code>IntersectionObserver</code> + <code>revealUpTo()</code>; scroll <code>requestAnimationFrame</code>; kelime sayımı <code>WeakMap</code>. Ölçüm: 15.788 → 1.953 düğüm, DCL ~279 ms.</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-orta">Orta</span><span class="badge b-performans">Performans</span><span class="title">Sayfa içi arama her tuşta ~1 MB metni yeniden küçültüyordu</span></div>
+        <div class="meta"><code>src/lib/search-core.js</code></div>
+        <div class="row"><b>Çözüm</b><span><code>_title</code> / <code>_haystack</code> indeks kurulurken bir kez normalize ediliyor.</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-orta">Orta</span><span class="badge b-a11y">a11y</span><span class="title">Modal diyaloglarında odak tuzağı, Esc, odak iadesi ve gövde kilidi yoktu</span></div>
+        <div class="meta"><code>src/lib/useDialog.js</code></div>
+        <div class="row"><b>Çözüm</b><span>Dizin araması, sayfa içi arama, içerik envanteri paneline bağlandı.</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-orta">Orta</span><span class="badge b-hata">Hata</span><span class="title">320 px ekranda 10 px yatay taşma</span></div>
+        <div class="meta"><code>src/styles/base.css</code></div>
+        <div class="row"><b>Çözüm</b><span><code>min-width</code> kaldırıldı; 320/360/375 px'te taşma 0 px.</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-orta">Orta</span><span class="badge b-hata">Hata / DevOps</span><span class="title">Derleme makineye bağımlıydı (<code>C:\arabalar</code>, GitHub Actions base)</span></div>
+        <div class="meta"><code>vite.config.js</code></div>
+        <div class="row"><b>Çözüm</b><span><code>ARABALAR_MEDIA_ROOT</code>, <code>VITE_BASE || '/'</code>, klasör yoksa güvenli 404, yol kaçışı koruması.</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-orta">Orta</span><span class="badge b-eksik">Eksik</span><span class="title">ESLint yapılandırması yoktu</span></div>
+        <div class="meta"><code>eslint.config.js</code></div>
+        <div class="row"><b>Çözüm</b><span>Flat config (React + hooks + globals + browser/node) → 0 hata / 0 uyarı.</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-orta">Orta</span><span class="badge b-eksik">Eksik / CI</span><span class="title">CI doğrulaması zayıftı</span></div>
+        <div class="meta"><code>.github/workflows/ci-check.yml</code></div>
+        <div class="row"><b>Çözüm</b><span><code>npm ci → lint → verify → audit --omit=dev → build → version:check → cap sync android → zorunlu çıktılar (web + mobil)</code>. Yayın yapmaz.</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-orta">Orta</span><span class="badge b-eksik">Eksik</span><span class="title">PWA manifest çakışması + çevrimdışı altyapı</span></div>
+        <div class="meta"><code>public/manifest.json</code> · <code>public/sw.js</code> · <code>src/lib/register-sw.js</code> · <code>src/lib/pwa.js</code></div>
+        <div class="row"><b>Çözüm</b><span><code>site.webmanifest</code> → <code>ATIK/eski-manifest/</code>; manifest (id, scope, 6 ikon + maskable, 2 kısayol); SW network-first HTML / cache-first statik + <code>ea-v2</code> temizliği; native'de kapalı; PWA kurulum düğmesi native'de gizli.</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-orta">Orta</span><span class="badge b-eksik">Eksik / SEO</span><span class="title">Cloudflare yönlendirmeleri / 404 / sitemap / robots</span></div>
+        <div class="meta"><code>public/_redirects</code> · <code>public/sitemap.xml</code> · <code>public/robots.txt</code> · <code>scripts/legacy-redirects.mjs</code></div>
+        <div class="row"><b>Çözüm</b><span>15 eski <code>/pages/&lt;slug&gt;/*</code> → 301; SPA catch-all sonda; sitemap 16 URL; robots <code>Disallow: /pages/</code>; yönlendirme sayfalarında inline script yok (CSP uyumlu meta refresh).</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-orta">Orta</span><span class="badge b-guvenlik">Güvenlik</span><span class="title">CSP gömülü <code>data:</code> fontunu engelliyordu</span></div>
+        <div class="meta"><code>public/_headers</code></div>
+        <div class="row"><b>Çözüm</b><span><code>font-src 'self' data:</code>. Canlı konsol hatası 0.</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-orta">Orta</span><span class="badge b-a11y">a11y</span><span class="title">Lighthouse <code>label-content-name-mismatch</code></span></div>
+        <div class="meta"><code>src/components/Layout.jsx</code> · <code>src/components/site/SiteShell.jsx</code></div>
+        <div class="row"><b>Çözüm</b><span><code>aria-label="Ara (Ctrl K) — …"</code>. Lighthouse mobil: 100 / 100 / 100.</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-orta">Orta</span><span class="badge b-eksik">Eksik / Standart</span><span class="title">Dosya/klasör isimlendirme standardı ve TWA artıkları</span></div>
+        <div class="meta"><code>Veri Tabanı.txt</code> → <code>VERI_TABANI.txt</code>; TWA dosyaları → <code>ATIK/twa-eski/</code></div>
+        <div class="row"><b>Çözüm</b><span>Klasörler İngilizce/boşluksuz: <code>store-assets/google-play</code>, <code>store-assets/apple-app-store</code>. Eski TWA projesi arşivlendi; tek aktif mobil yol Capacitor.</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-orta">Orta</span><span class="badge b-hata">Hata</span><span class="title">Yakalanmayan Promise redleri sessizce kayboluyordu / kurulum istemi reddi</span></div>
+        <div class="meta"><code>src/boot.js</code> · <code>src/lib/pwa.js</code></div>
+        <div class="row"><b>Çözüm</b><span>Global <code>unhandledrejection</code> (yalnızca DEV'de log) + <code>promptInstall</code> içinde <code>try/catch</code>.</span></div>
+      </div>
+
+      <div class="finding" data-find>
+        <div class="head"><span class="badge b-orta">Orta</span><span class="badge b-guvenlik">Güvenlik — doğrulandı</span><span class="title">İstemci taraflı veri sızıntısı / XSS taraması temiz</span></div>
+        <div class="meta"><code>src/**</code></div>
+        <div class="row"><b>Sonuç</b><span><code>dangerouslySetInnerHTML</code> yok; <code>innerHTML</code> yalnız sabit metin; <code>console.log</code>/<code>debugger</code> yok; <code>target="_blank"</code> yok; localStorage yalnızca <code>ea:*</code> (PII yok); cookie/sessionStorage/IndexedDB yok; üçüncü taraf istek yalnızca tıklanınca <code>youtube-nocookie.com</code>; <code>.env</code>'de sır yok → Workers proxy gerekmez.</span></div>
+      </div>
+
+      <h2>Düşük</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>#</th><th>Bulgu</th><th>Dosya</th><th>Çözüm</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>Meta açıklama “12 sayfa”</td><td><code>index.html</code></td><td>15 sayfa + og/twitter</td></tr>
+            <tr><td>2</td><td>Envanter başlığı sabit “12 dikey”</td><td><code>ContentStats.jsx</code></td><td><code>{totals.modules}</code> dinamik</td></tr>
+            <tr><td>3</td><td>Hesaplayıcı çıktıları bildirilmiyor</td><td><code>Blocks.jsx</code></td><td><code>aria-live="polite"</code></td></tr>
+            <tr><td>4</td><td>Ölü bileşen/betik/hook</td><td><code>LegacyFrame</code>, <code>StandaloneShell</code>, <code>useMediaQuery</code>, 6 betik</td><td><code>ATIK/</code></td></tr>
+            <tr><td>5</td><td>Eski manifest</td><td><code>public/site.webmanifest</code></td><td><code>ATIK/eski-manifest/</code></td></tr>
+            <tr><td>6</td><td>“İçeriğe geç” bağlantısı stili</td><td><code>states.css</code></td><td><code>.ea-skip-link</code></td></tr>
+            <tr><td>7</td><td>Kullanılmayan CSS</td><td><code>.ea-chip-gold</code>, <code>.ea-index-title em</code></td><td>Silindi</td></tr>
+            <tr><td>8</td><td><code>data-theme</code> FOUC</td><td><code>index.html</code></td><td>CSP uyumlu <code>public/theme-boot.js</code></td></tr>
+            <tr><td>9</td><td>Arabalar favicon 404 (2 istek)</td><td><code>pages-src/arabalar/index.html</code></td><td><code>/brand/icon-32.png</code> + apple-touch-icon eklendi</td></tr>
+            <tr><td>10</td><td>iOS Info.plist armv7 + display adı bozuk</td><td><code>ios/App/App/Info.plist</code></td><td>arm64, “El Kitabı”, portrait, ATS sıkı, non-exempt encryption=false</td></tr>
+            <tr><td>11</td><td>Android izni fazlalığı / cleartext</td><td><code>AndroidManifest.xml</code></td><td>Yalnız INTERNET + ACCESS_NETWORK_STATE; cleartext kapalı</td></tr>
+            <tr><td>12</td><td>Android <code>enableSiteSettingsShortcut</code>/TWA artıkları</td><td><code>store-assets/google-play</code></td><td><code>ATIK/twa-eski/</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ================= BÖLÜM 2 ================= -->
+    <section class="tab" id="tab-b2">
+      <h1>Bölüm 2 — QA Test Matrisi</h1>
+      <p class="lead">Testler web önizlemesi (vite preview), tarayıcı oturumu, Android Gradle derlemesi ve AAB incelemesi üzerinde yapıldı. Mobil emülatör bu ortamda yok; native eklenti çağrıları kod incelemesi + başarılı derleme ile doğrulandı.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Özellik / Bileşen</th><th>Test Edilen Senaryo</th><th>İlk Durum</th><th>Nihai Durum ve Düzeltme</th></tr></thead>
+          <tbody>
+            <tr><td>Bağımsız mobil yapı</td><td>capacitor.config.json içinde server.url var mı?</td><td class="no">❌ Vardı (canlı site)</td><td class="yes">✅ Yok · webDir dist · allowNavigation [] · version-sync hata verir</td></tr>
+            <tr><td>Android paketleme</td><td>bundleRelease + AAB içeriği</td><td class="no">❌ TWA, içerik dışarıda</td><td class="yes">✅ Capacitor AAB 71.7 MB; assets/public/index.html + 15 site klasörü</td></tr>
+            <tr><td>Android imza</td><td>jarsigner -verify + keytool</td><td class="no">❌ imza yapılandırması yok</td><td class="yes">✅ jar verified; SHA-256 71:61:F0…CD:89; alias elkitabi</td></tr>
+            <tr><td>Android manifest</td><td>merged manifest</td><td class="part">allowBackup=true, sürüm 1.0</td><td class="yes">✅ versionCode 10000, versionName 1.0.0, allowBackup=false, cleartext=false</td></tr>
+            <tr><td>Android izinleri</td><td>uses-permission listesi</td><td class="yes">INTERNET</td><td class="yes">✅ INTERNET + ACCESS_NETWORK_STATE (çevrimdışı şerit)</td></tr>
+            <tr><td>Android ikon/splash</td><td>res/mipmap + drawable</td><td class="no">❌ varsayılan Capacitor ikonu</td><td class="yes">✅ 148 dosya (adaptive ikon, tüm yoğunluklar, splash)</td></tr>
+            <tr><td>iOS projesi</td><td>cap add ios + Info.plist + privacy manifest</td><td class="no">❌ yok</td><td class="yes">✅ ios/App; sürüm 1.0.0/10000; arm64; PrivacyInfo.xcprivacy; 14 görsel</td></tr>
+            <tr><td>Sürüm senkronu</td><td>package.json ↔ android ↔ ios</td><td class="no">❌ 1.0.0 / 1.0 / 1.0</td><td class="yes">✅ version-sync --check: 1.0.0 / 10000</td></tr>
+            <tr><td>Capacitor eklentileri</td><td>cap sync android</td><td class="no">❌ yok</td><td class="yes">✅ 6 eklenti: app, keyboard, network, preferences, splash-screen, status-bar</td></tr>
+            <tr><td>Yerel depolama aynası</td><td>ea:* → Preferences</td><td class="no">❌ yalnız localStorage</td><td class="yes">✅ storage.js; açılışta hidrasyon; yazma her iki katmana</td></tr>
+            <tr><td>Service worker</td><td>web'de kayıt / native'de kapalı</td><td class="part">native'de de kaydoluyordu</td><td class="yes">✅ web: kayıtlı (ea-v2); native/capacitor: atlanır; /api,/auth cache dışı</td></tr>
+            <tr><td>PWA kurulum düğmesi</td><td>native'de görünürlük</td><td class="part">native'de pwaEnabled=true</td><td class="yes">✅ isNative() → false</td></tr>
+            <tr><td>Native geri tuşu</td><td>modal açık → geçmiş → kök</td><td class="no">❌ varsayılan çıkış</td><td class="yes">✅ App.backButton; modal Esc, history.back, root→exitApp</td></tr>
+            <tr><td>Çevrimdışı şerit</td><td>Network status</td><td class="no">❌ yok</td><td class="yes">✅ .ea-offline-bar (role=status) + is-offline sınıfı</td></tr>
+            <tr><td>StatusBar / Splash / Keyboard</td><td>açılış sırası</td><td class="no">❌ yok</td><td class="yes">✅ initNative: StatusBar koyu → Splash.hide → Keyboard body</td></tr>
+            <tr><td>Güvenli alan</td><td>viewport-fit=cover + env()</td><td class="yes">✅ önceki tur</td><td class="yes">✅ index.html + base.css + states.css (native)</td></tr>
+            <tr><td>Dizin sayfası</td><td>15 kart, kategori, arama</td><td class="yes">—</td><td class="yes">✅ 15 kart, 0 konsol hatası (tarayıcı)</td></tr>
+            <tr><td>Dizin araması (Ctrl+K)</td><td>modal aç/kapat</td><td class="no">❌ modules undefined</td><td class="yes">✅ 10 çip, odak INPUT, Esc kapatır, gövde kilidi</td></tr>
+            <tr><td>Tema kalıcılığı</td><td>light + reload</td><td class="yes">—</td><td class="yes">✅ data-theme=light, bg rgb(244,241,234), meta #f4f1ea, 0 hata</td></tr>
+            <tr><td>Ziyaret kaydı</td><td>modül açılışı → ea:visited</td><td class="yes">—</td><td class="yes">✅ localStorage'da ea:visited yazıldı</td></tr>
+            <tr><td>Kademeli render</td><td>Sohbet Sanatı (86 bölüm)</td><td class="yes">—</td><td class="yes">✅ 8 bölüm ilk yükleme, 0 hata</td></tr>
+            <tr><td>Derin bağlantı</td><td>#bolum-kapanis-umut (203 bölüm)</td><td class="yes">—</td><td class="yes">✅ 189 bölüm açıldı, kaydırma</td></tr>
+            <tr><td>Arabalar</td><td>/arabalar/ + hash route</td><td class="no">❌ 404</td><td class="yes">✅ h1 doğru, 6 görsel 200, favicon eklendi</td></tr>
+            <tr><td>Arabalar videosu</td><td>medya yokken</td><td class="no">❌ boş oynatıcı</td><td class="yes">✅ açıklama + modül linki</td></tr>
+            <tr><td>16 URL erişimi</td><td>/ + 15 modül</td><td class="yes">✅</td><td class="yes">✅ 16/16 200</td></tr>
+            <tr><td>SW cache sürümü</td><td>ea-v2 + bypass</td><td class="part">ea-v1, bypass yok</td><td class="yes">✅ ea-v2 + shouldBypass</td></tr>
+            <tr><td>Görseller (lazy)</td><td>6 model görseli</td><td class="yes">—</td><td class="yes">✅ 6/6 200, 0 kırık</td></tr>
+            <tr><td>Mobil taşma</td><td>320/360/375 px</td><td class="yes">✅</td><td class="yes">✅ 0 px (5 sayfa)</td></tr>
+            <tr><td>Lighthouse (mobil)</td><td>dizin + modül</td><td class="yes">✅</td><td class="yes">✅ 100 / 100 / 100</td></tr>
+            <tr><td>Güvenlik başlıkları</td><td>canlı fetch</td><td class="yes">✅</td><td class="yes">✅ CSP + DENY + nosniff + Referrer + Permissions + COOP/CORP</td></tr>
+            <tr><td><code>.gitignore</code></td><td>store-assets, keystore, env, native build</td><td class="part">Capacitor çıktıları eklenmedi</td><td class="yes">✅ android/.gradle, build, assets/public, ios/Pods, keystore.properties eklendi</td></tr>
+            <tr><td>Audit</td><td>npm audit</td><td class="no">❌ @capacitor/assets + tar</td><td class="yes">✅ 0 zafiyet (dev dahil)</td></tr>
+            <tr><td>Lint</td><td>npm run lint</td><td class="yes">✅</td><td class="yes">✅ 0 / 0</td></tr>
+            <tr><td>Build (web)</td><td>npm run build</td><td class="yes">✅</td><td class="yes">✅ 2.05 s · 15 sayfa · 707.274 kelime</td></tr>
+            <tr><td>CI</td><td>ci-check.yml</td><td class="part">cap sync yoktu</td><td class="yes">✅ version:check + cap sync android + çıktı kontrolü</td></tr>
+            <tr><td>mobil-build.bat</td><td>uçtan uca</td><td class="no">❌ yoktu</td><td class="yes">✅ build → version → server.url kontrol → cap sync</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Build / Lint / Audit Özeti (gerçek çıktı)</h2>
+      <pre><code>npm run lint    → eslint src scripts --max-warnings=0 → 0 hata, 0 uyarı
+npm run verify  → Toplam: 707.274 kelime / 13 modül → 0 hata
+npm run build   → ✓ içerik envanteri: 707.274 kelime · 15 sayfa
+                  ✓ built in 2.05s
+                  ✓ 404.html (dizin) yazıldı
+npm audit       → found 0 vulnerabilities
+version:check   → ✓ sürüm senkron: 1.0.0 (versionCode 10000) · webDir=dist · 16 sayfa gömülü
+cap sync android→ 6 eklenti · Sync finished
+gradlew bundleRelease (JDK 21, Gradle 8.11.1, AGP 8.9.1) → BUILD SUCCESSFUL
+jarsigner -verify app-release-bundle.aab → jar verified (71.7 MB)</code></pre>
+
+      <h2>Web vs. Standalone Mobil Eş Zamanlılık Özeti</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Senaryo</th><th>Web</th><th>Mobil (Android/iOS)</th></tr></thead>
+          <tbody>
+            <tr><td>İçerik güncellemesi</td><td><code>npm run build</code> + push → ~2 dk</td><td>Aynı <code>dist/</code> → <code>cap sync</code> → mağaza incelemesi</td></tr>
+            <tr><td>Kullanıcıya ulaşma</td><td>Anında</td><td>Android: 1–7 gün inceleme + kullanıcı güncellemesi · iOS: 1–3+ gün + TestFlight/otomatik güncelleme</td></tr>
+            <tr><td>Çevrimdışı</td><td>SW (<code>ea-v2</code>) önbelleği, ilk ziyaretten sonra</td><td>Tamamen gömülü, ilk açılıştan itibaren</td></tr>
+            <tr><td>Sürüm</td><td>Push anındaki içerik</td><td><code>versionName</code>/<code>versionCode</code> senkron (package.json)</td></tr>
+            <tr><td>Tercihler</td><td>localStorage</td><td>localStorage + Preferences aynası</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ================= BÖLÜM 3 ================= -->
+    <section class="tab" id="tab-b3">
+      <h1>Bölüm 3 — Uygulama Kodları</h1>
+      <p class="lead">Bu turda eklenen/değiştirilen uygulama dosyaları. Diğer dosyalar (Layout, IndexPage, ContentStats, SiteShell…) önceki turlarda düzeltildi ve değişmedi. Tam kodlar aşağıda, kopyalanabilir.</p>
+
+      <details class="acc" open>
+        <summary>capacitor.config.json <span class="path">capacitor.config.json</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">capacitor.config.json</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:capacitor.config.json@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>src/lib/mobile.js <span class="path">src/lib/mobile.js</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">src/lib/mobile.js</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:src/lib/mobile.js@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>src/lib/storage.js <span class="path">src/lib/storage.js</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">src/lib/storage.js</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:src/lib/storage.js@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>src/lib/hooks.js <span class="path">src/lib/hooks.js</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">src/lib/hooks.js</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:src/lib/hooks.js@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>src/lib/theme.js <span class="path">src/lib/theme.js</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">src/lib/theme.js</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:src/lib/theme.js@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>src/lib/register-sw.js <span class="path">src/lib/register-sw.js</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">src/lib/register-sw.js</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:src/lib/register-sw.js@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>src/lib/pwa.js <span class="path">src/lib/pwa.js</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">src/lib/pwa.js</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:src/lib/pwa.js@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>src/entry-index.jsx <span class="path">src/entry-index.jsx</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">src/entry-index.jsx</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:src/entry-index.jsx@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>src/standalone.jsx <span class="path">src/standalone.jsx</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">src/standalone.jsx</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:src/standalone.jsx@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>src/boot.js <span class="path">src/boot.js</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">src/boot.js</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:src/boot.js@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>src/styles/base.css <span class="path">src/styles/base.css</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">src/styles/base.css</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:src/styles/base.css@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>src/styles/states.css <span class="path">src/styles/states.css</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">src/styles/states.css</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:src/styles/states.css@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>index.html <span class="path">index.html</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">index.html</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:index.html@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>vite.config.js <span class="path">vite.config.js</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">vite.config.js</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:vite.config.js@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>package.json <span class="path">package.json</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">package.json</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:package.json@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>scripts/version-sync.mjs <span class="path">scripts/version-sync.mjs</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">scripts/version-sync.mjs</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:scripts/version-sync.mjs@@</code></pre>
+        </div>
+      </details>
+    </section>
+
+    <!-- ================= BÖLÜM 4 ================= -->
+    <section class="tab" id="tab-b4">
+      <h1>Bölüm 4 — Altyapı, Otomasyon, Mağaza Dosyaları ve Temizlik</h1>
+
+      <h2>4.1 Ortam, Git ve Güvenlik</h2>
+
+      <details class="acc" open>
+        <summary>.env.example <span class="path">.env.example</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">.env.example</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:.env.example@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>.env (yerel, git dışı) <span class="path">.env</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">.env</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:.env@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>.gitignore <span class="path">.gitignore</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">.gitignore</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:.gitignore@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>public/_headers <span class="path">public/_headers</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">public/_headers</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:public/_headers@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>public/_redirects <span class="path">public/_redirects</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">public/_redirects</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:public/_redirects@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>public/manifest.json <span class="path">public/manifest.json</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">public/manifest.json</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:public/manifest.json@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>public/sw.js <span class="path">public/sw.js</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">public/sw.js</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:public/sw.js@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>public/robots.txt <span class="path">public/robots.txt</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">public/robots.txt</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:public/robots.txt@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>public/sitemap.xml <span class="path">public/sitemap.xml</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">public/sitemap.xml</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:public/sitemap.xml@@</code></pre>
+        </div>
+      </details>
+
+      <div class="note info"><b>Firebase:</b> Projede Firebase / Auth / Admin / <code>.db</code> kullanılmadığı için <code>firebase-rules.rules</code>, <code>storage.rules</code>, 6 sağlayıcılı “Giriş Seçenekleri” modülü ve “Hesabımı Sil” akışı <i>“Projede kullanılmadığı için atlandı.”</i></div>
+
+      <h2>4.2 Otomasyon Betikleri ve CI</h2>
+
+      <details class="acc">
+        <summary>baslat.bat <span class="path">baslat.bat</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">baslat.bat</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:baslat.bat@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>mobil-build.bat <span class="path">mobil-build.bat</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">mobil-build.bat</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:mobil-build.bat@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>github-push-et.bat <span class="path">github-push-et.bat</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">github-push-et.bat</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:github-push-et.bat@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>.github/workflows/ci-check.yml <span class="path">.github/workflows/ci-check.yml</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">.github/workflows/ci-check.yml</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:.github/workflows/ci-check.yml@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>eslint.config.js <span class="path">eslint.config.js</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">eslint.config.js</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:eslint.config.js@@</code></pre>
+        </div>
+      </details>
+
+      <h2>4.3 Native Mobil Projeler (Capacitor)</h2>
+
+      <details class="acc">
+        <summary>android/app/build.gradle <span class="path">android/app/build.gradle</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">android/app/build.gradle</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:android/app/build.gradle@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>android/app/src/main/AndroidManifest.xml <span class="path">android/app/src/main/AndroidManifest.xml</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">android/app/src/main/AndroidManifest.xml</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:android/app/src/main/AndroidManifest.xml@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>android/app/src/main/res/xml/data_extraction_rules.xml <span class="path">android/app/src/main/res/xml/data_extraction_rules.xml</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">data_extraction_rules.xml</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:android/app/src/main/res/xml/data_extraction_rules.xml@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>ios/App/App/Info.plist <span class="path">ios/App/App/Info.plist</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">ios/App/App/Info.plist</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:ios/App/App/Info.plist@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>ios/App/App/PrivacyInfo.xcprivacy <span class="path">ios/App/App/PrivacyInfo.xcprivacy</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">PrivacyInfo.xcprivacy</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:ios/App/App/PrivacyInfo.xcprivacy@@</code></pre>
+        </div>
+      </details>
+
+      <h2>4.4 Mağaza Dosyaları (store-assets — git dışı)</h2>
+
+      <details class="acc">
+        <summary>store-assets/google-play/build.gradle <span class="path">store-assets/google-play/build.gradle</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">store-assets/google-play/build.gradle</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:store-assets/google-play/build.gradle@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>store-assets/google-play/AndroidManifest.xml <span class="path">store-assets/google-play/AndroidManifest.xml</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">store-assets/google-play/AndroidManifest.xml</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:store-assets/google-play/AndroidManifest.xml@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>store-assets/google-play/keystore-olustur.bat <span class="path">store-assets/google-play/keystore-olustur.bat</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">keystore-olustur.bat</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:store-assets/google-play/keystore-olustur.bat@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>store-assets/google-play/README.md <span class="path">store-assets/google-play/README.md</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">store-assets/google-play/README.md</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:store-assets/google-play/README.md@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>store-assets/google-play/yukleme-adimlari.md <span class="path">store-assets/google-play/yukleme-adimlari.md</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">store-assets/google-play/yukleme-adimlari.md</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:store-assets/google-play/yukleme-adimlari.md@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>store-assets/google-play/magaza-metni.md <span class="path">store-assets/google-play/magaza-metni.md</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">store-assets/google-play/magaza-metni.md</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:store-assets/google-play/magaza-metni.md@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>store-assets/google-play/IMZALAMA-BILGILERI.txt <span class="path">store-assets/google-play/IMZALAMA-BILGILERI.txt</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">IMZALAMA-BILGILERI.txt</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:store-assets/google-play/IMZALAMA-BILGILERI.txt@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>store-assets/apple-app-store/Info.plist <span class="path">store-assets/apple-app-store/Info.plist</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">store-assets/apple-app-store/Info.plist</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:store-assets/apple-app-store/Info.plist@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>store-assets/apple-app-store/PrivacyInfo.xcprivacy <span class="path">store-assets/apple-app-store/PrivacyInfo.xcprivacy</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">PrivacyInfo.xcprivacy</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:store-assets/apple-app-store/PrivacyInfo.xcprivacy@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>store-assets/apple-app-store/ExportOptions.plist <span class="path">store-assets/apple-app-store/ExportOptions.plist</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">ExportOptions.plist</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:store-assets/apple-app-store/ExportOptions.plist@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>store-assets/apple-app-store/README.md <span class="path">store-assets/apple-app-store/README.md</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">store-assets/apple-app-store/README.md</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:store-assets/apple-app-store/README.md@@</code></pre>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>store-assets/apple-app-store/yukleme-adimlari.md <span class="path">store-assets/apple-app-store/yukleme-adimlari.md</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">store-assets/apple-app-store/yukleme-adimlari.md</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:store-assets/apple-app-store/yukleme-adimlari.md@@</code></pre>
+        </div>
+      </details>
+
+      <h2>4.5 ATIK Listesi (Arşivlenen, Kullanılmayan)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Yol</th><th>Neden arşivlendi</th></tr></thead>
+          <tbody>
+            <tr><td><code>ATIK/kullanilmayan-bilesenler/LegacyFrame.jsx</code></td><td>iframe sarmalayıcı import edilmiyor</td></tr>
+            <tr><td><code>ATIK/kullanilmayan-bilesenler/StandaloneShell.jsx</code></td><td>Yerini <code>SiteShell.jsx</code> aldı</td></tr>
+            <tr><td><code>ATIK/eski-kaynaklar/*.mjs</code> (6 betik)</td><td>Tek seferlik katalog/görsel/geçiş/telif betikleri</td></tr>
+            <tr><td><code>ATIK/eski-manifest/site.webmanifest</code></td><td>Yerini <code>public/manifest.json</code> aldı</td></tr>
+            <tr><td><code>ATIK/twa-eski/</code></td><td>Eski Trusted Web Activity projesi (twa-manifest, twa-build, TWA manifest/build.gradle, assetlinks şablonu). Yerini Capacitor <code>android/</code> + <code>ios/</code> aldı.</td></tr>
+            <tr><td><code>ATIK/README.md</code></td><td>Tablo + geri alma talimatı</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <details class="acc" style="margin-top:12px">
+        <summary>ATIK/README.md <span class="path">ATIK/README.md</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">ATIK/README.md</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:ATIK/README.md@@</code></pre>
+        </div>
+      </details>
+
+      <p style="margin-top:10px;font-size:13px;color:var(--muted)"><b>Kaldırılan ölü kod / bağımlılık:</b> <code>useMediaQuery</code>, <code>getImageByFile / creditLabel / failedImages</code>, <code>imageCatalog.json</code> kaynak/lisans/artist, eski <code>deploy.yml</code>, <code>@capacitor/assets</code> (zafiyetli dev bağımlılık; görseller üretildikten sonra kaldırıldı). <b>Kaldırılmayanlar:</b> <code>src/data/content/*.js</code> (13 dosya) — <code>deep/*/index.js</code> bunları <code>base</code> olarak import ediyor.</p>
+    </section>
+
+    <!-- ================= BÖLÜM 5 ================= -->
+    <section class="tab" id="tab-b5">
+      <h1>Bölüm 5 — Dağıtım Rehberi</h1>
+
+      <h2>5.1 Tek kaynaktan üç hedef</h2>
+      <pre><code>src/ + pages-src/ ──npm run build──▶ dist/
+                                     ├── Cloudflare Pages (web PWA, ~2 dk)
+                                     ├── android/  (Capacitor, gömülü) ──▶ .aab ──▶ Play Store
+                                     └── ios/App  (Capacitor, gömülü) ──▶ .ipa ──▶ App Store (macOS)</code></pre>
+
+      <h2>5.2 Sürüm senkronu (her release)</h2>
+      <pre><code># package.json version = tek kaynak
+npm version patch --no-git-tag-version   # 1.0.0 -> 1.0.1
+npm run version:sync                     # Android + iOS + store referansı
+npm run version:check                    # CI ile aynı kontrol
+# 1.0.0 -> versionCode/Build 10000 · 1.0.1 -> 10001</code></pre>
+      <div class="note">Web push'tan ~2 dakikada güncellenir. Android Play incelemesi + kullanıcı güncellemesi (1–7 gün), iOS App Store incelemesi (1–3+ gün) nedeniyle mobil sürüm geride kalabilir. İçerik şeması aynı olduğu için sorun oluşmaz; acil düzeltmeler önce web'e çıkar, mobil bir sonraki sürümde güncellenir.</div>
+
+      <h2>5.3 Cloudflare Pages (Web)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Alan</th><th>Değer</th></tr></thead>
+          <tbody>
+            <tr><td>Production branch</td><td><code>main</code></td></tr>
+            <tr><td>Build command</td><td><code>npm run build:fast</code></td></tr>
+            <tr><td>Build output directory</td><td><code>dist</code></td></tr>
+            <tr><td>Node version</td><td><code>22</code></td></tr>
+            <tr><td>Env</td><td><code>VITE_SITE_URL</code>, <code>VITE_MEDIA_BASE</code> (boş), <code>VITE_ENABLE_PWA_INSTALL=1</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <pre><code>BASE=https://erkekadaminelkitabi.pages.dev
+curl -sI $BASE/ | grep -iE 'content-security|x-frame|referrer|permissions'
+curl -s -o /dev/null -w '%{http_code} -> %{redirect_url}\n' $BASE/pages/futbol/   # 301 -> /futbol/</code></pre>
+
+      <h2>5.4 Android — Capacitor bağımsız .aab</h2>
+      <pre><code># Windows: mobil-build.bat (build + version + cap sync)
+cd android
+set JAVA_HOME=C:\dev\AndroidBuild\jdk\jdk-21.0.13.1+2
+set ANDROID_HOME=C:\dev\PageScanner\android-sdk
+gradlew.bat bundleRelease --no-daemon
+
+# Çıktı: android\app\build\outputs\bundle\release\app-release.aab
+# Kopyası: store-assets\google-play\app-release-bundle.aab
+
+"%JAVA_HOME%\bin\jarsigner.exe" -verify store-assets\google-play\app-release-bundle.aab</code></pre>
+      <ul class="clean">
+        <li>Paket <code>com.erkekadaminelkitabi</code> · minSdk 23 · targetSdk 35 · versionName 1.0.0 · versionCode 10000.</li>
+        <li>İmza: <code>store-assets/google-play/keystore.properties</code> (alias <code>elkitabi</code>, SHA-256 <code>71:61:F0:…:CD:89</code>).</li>
+        <li>Tüm içerik <code>android/app/src/main/assets/public/</code> içinde — uçak modunda çalışır.</li>
+        <li>Play Console: Data safety “No data collected / No data shared”, Ads “No ads”, içerik derecelendirmesi 18+, Internal testing → Production %10.</li>
+      </ul>
+      <div class="note info"><b>Play Store ↔ Play Kitaplar:</b> Bu proje etkileşimli bir <b>uygulama</b> → Play Store <code>.aab</code>. EPUB/PDF e-kitap dağıtımı ayrı kanaldır (Play Books Partner Center, ISBN önerilir) ve bu paketi etkilemez. Ayrıntı: <code>store-assets/google-play/README.md</code>.</div>
+
+      <h2>5.5 iOS — Capacitor (macOS + Xcode 15+)</h2>
+      <div class="note err">Windows'ta <code>.ipa</code> derlenemez; <code>pod install</code> ve <code>xcodebuild</code> yalnızca macOS'ta çalışır. Windows'ta yalnızca <code>npx cap sync ios</code> ile <code>dist</code> kopyası güncellenir.</div>
+      <pre><code>npm ci &amp;&amp; npm run build &amp;&amp; npm run version:sync
+npx cap sync ios
+npx cap open ios        # Signing Team → Product → Archive → Upload
+
+# Komut satırı alternatifi (teamID doldurulmuş ExportOptions.plist ile):
+xcodebuild -workspace ios/App/App.xcworkspace -scheme App -configuration Release \
+  -archivePath build/App.xcarchive archive
+xcodebuild -exportArchive -archivePath build/App.xcarchive \
+  -exportOptionsPlist store-assets/apple-app-store/ExportOptions.plist -exportPath build/ipa</code></pre>
+      <ul class="clean">
+        <li>Bundle ID <code>com.erkekadaminelkitabi</code> · 1.0.0 / 10000 · iPhone portrait · arm64.</li>
+        <li><code>Info.plist</code>: <code>ITSAppUsesNonExemptEncryption=false</code>, ATS sıkı, izin istenmez.</li>
+        <li><code>PrivacyInfo.xcprivacy</code>: tracking yok, veri yok, UserDefaults + FileTimestamp (CA92.1/C617.1).</li>
+        <li>App Store Connect: App Privacy “Data Not Collected”, 17+; inceleme notunda çevrimdışı + native deneyim (4.2) vurgulanır.</li>
+      </ul>
+
+      <h2>5.6 Mobil paket native deneyim özeti</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Özellik</th><th>Uygulama</th></tr></thead>
+          <tbody>
+            <tr><td>Çevrimdışı</td><td>Tüm <code>dist/</code> pakette; ağ gerekmez</td></tr>
+            <tr><td>Tercih kalıcılığı</td><td><code>@capacitor/preferences</code> + localStorage aynası (<code>ea:*</code>)</td></tr>
+            <tr><td>Durum çubuğu / splash</td><td>StatusBar koyu · Splash ilk boyamadan sonra gizlenir</td></tr>
+            <tr><td>Geri tuşu</td><td>Modal → geçmiş → kökte çıkış</td></tr>
+            <tr><td>Klavye / ağ</td><td>Keyboard body resize · Network + çevrimdışı şerit</td></tr>
+            <tr><td>Güvenlik</td><td>allowBackup=false, cleartext=false, debugging=false, SW kapalı, yalnız 2 izin</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ================= BÖLÜM 6 ================= -->
+    <section class="tab" id="tab-b6">
+      <h1>Bölüm 6 — Manuel Aksiyonlar</h1>
+      <p class="lead">Kodla çözülemeyen, dış hesap / donanım / karar gerektiren maddeler. İşaretledikleriniz tarayıcıda saklanır.</p>
+
+      <div class="progress"><div class="bar"><span id="pbar"></span></div><b id="ptxt">0 / 0</b></div>
+
+      <h2>Zorunlu (yayın öncesi)</h2>
+      <label class="chk" data-chk="c1"><input type="checkbox"><div><div class="t">Commit + push</div><div class="d">Değişiklikleri GitHub'a gönder; Cloudflare otomatik derler.</div></div></label>
+      <label class="chk" data-chk="c2"><input type="checkbox"><div><div class="t">Canlı başlık doğrulaması</div><div class="d">CSP / X-Frame / Referrer başlıklarını <code>curl -sI</code> ile kontrol et.</div></div></label>
+      <label class="chk" data-chk="c3"><input type="checkbox"><div><div class="t">AAB yükle (Play Console)</div><div class="d"><code>store-assets/google-play/app-release-bundle.aab</code> → Internal testing → Production.</div></div></label>
+      <label class="chk" data-chk="c4"><input type="checkbox"><div><div class="t">iOS arşivi (macOS + Xcode)</div><div class="d"><code>npx cap sync ios</code> → Xcode Archive → App Store Connect.</div></div></label>
+      <label class="chk" data-chk="c5"><input type="checkbox"><div><div class="t">store-assets klasörünü yedekle</div><div class="d"><code>android.keystore</code>, <code>keystore.properties</code>, <code>IMZALAMA-BILGILERI.txt</code> git dışında; kaybedilirse upload key reset gerekir.</div></div></label>
+      <label class="chk" data-chk="c6"><input type="checkbox"><div><div class="t">İlk sürümden sonra sürüm ritüeli</div><div class="d"><code>package.json</code> version artır → <code>npm run version:sync</code> → web push + <code>mobil-build.bat</code> + AAB/IPA.</div></div></label>
+
+      <h2>Hesap / donanım</h2>
+      <label class="chk" data-chk="c7"><input type="checkbox"><div><div class="t">Play Console geliştirici hesabı</div><div class="d">Uygulama oluşturma, 18+ derecelendirme, veri güvenliği formu, ekran görüntüleri.</div></div></label>
+      <label class="chk" data-chk="c8"><input type="checkbox"><div><div class="t">Apple Developer Program + macOS/Xcode</div><div class="d">iOS arşivi ve yükleme yalnızca macOS'ta yapılır.</div></div></label>
+      <label class="chk" data-chk="c9"><input type="checkbox"><div><div class="t">Cloudflare API token (opsiyonel)</div><div class="d"><code>npm run deploy:cf</code> için <code>CLOUDFLARE_API_TOKEN</code> + <code>CLOUDFLARE_ACCOUNT_ID</code> (yerel <code>.env</code>).</div></div></label>
+      <label class="chk" data-chk="c10"><input type="checkbox"><div><div class="t">Video barındırma adresi (opsiyonel)</div><div class="d">9 video (~488 MB) için R2/S3/BunnyCDN seç → <code>VITE_MEDIA_BASE</code>.</div></div></label>
+      <label class="chk" data-chk="c11"><input type="checkbox"><div><div class="t">Özel alan adı (opsiyonel)</div><div class="d"><code>VITE_SITE_URL</code>, <code>sitemap.xml</code>, <code>robots.txt</code> birlikte güncellenmeli.</div></div></label>
+
+      <h2>İçerik / hukuk</h2>
+      <label class="chk" data-chk="c12"><input type="checkbox"><div><div class="t">18+ yaş kapısı kararı</div><div class="d">Mağazalarda 17/18+ işaretlendi; web'de yaş kapısı yok.</div></div></label>
+      <label class="chk" data-chk="c13"><input type="checkbox"><div><div class="t">Gizlilik / KVKK sayfası (opsiyonel)</div><div class="d">Veri toplanmıyor, çerez yok; yine de bir “Gizlilik” sayfası güven verir.</div></div></label>
+      <label class="chk" data-chk="c14"><input type="checkbox"><div><div class="t">Sağlık / ilk yardım sorumluluk reddi</div><div class="d">Finans modülünde uyarı var; sağlık/ilk yardım için benzer not eklenebilir.</div></div></label>
+      <label class="chk" data-chk="c15"><input type="checkbox"><div><div class="t">Görsel telif son kontrolü</div><div class="d">Katalogdan kaynak/lisans alanları kaldırıldı; kullanım hakkı sizin sorumluluğunuzda.</div></div></label>
+      <label class="chk" data-chk="c16"><input type="checkbox"><div><div class="t">Gerçek cihaz testi</div><div class="d">Android 8+ ve iOS 15+ fiziksel cihazda: uçak modu, geri tuşu, tema kalıcılığı, çevrimdışı şerit.</div></div></label>
+      <label class="chk" data-chk="c17"><input type="checkbox"><div><div class="t">Lighthouse / PageSpeed (yayın sonrası)</div><div class="d"><code>npx lighthouse https://erkekadaminelkitabi.pages.dev --view</code></div></div></label>
+      <label class="chk" data-chk="c18"><input type="checkbox"><div><div class="t">Cloudflare Web Analytics (opsiyonel)</div><div class="d">Çerezsiz; eklenirse CSP <code>connect-src</code> güncellenmeli.</div></div></label>
+
+      <h2>Bilinen sınırlar (dürüstlük notu)</h2>
+      <ul class="clean">
+        <li>Bu ortamda Android emülatörü / iOS simülatörü yok; native eklenti çağrıları başarılı derleme + kod incelemesiyle doğrulandı.</li>
+        <li><code>.ipa</code> Windows'ta derlenemez; iOS projesi oluşturuldu ve senkronlandı.</li>
+        <li><code>_headers</code> / <code>_redirects</code> yalnızca Cloudflare'de etkin; <code>vite preview</code> uygulamaz.</li>
+        <li>Arabalar videoları makinede yok; “video yok” durumu test edildi, oynatma test edilemedi.</li>
+        <li>ErrorBoundary kod incelemesiyle doğrulandı; yapay hata enjekte edilmedi.</li>
+        <li>AAB 71.7 MB (görseller gömülü). Play limitleri içinde (AAB ≤ 200 MB, base indirme ≤ 150 MB).</li>
+      </ul>
+
+      <div class="note ok" style="margin-top:18px">
+        Web, Android ve iOS tek kaynaktan üretildi ve doğrulandı. Kalan işler yalnızca hesap/donanım gerektirir.
+      </div>
+    </section>
+
+    <!-- ================= VERİ TABANI ================= -->
+    <section class="tab" id="tab-veri">
+      <h1>Veri Tabanı ve Depolama Envanteri</h1>
+      <p class="lead">Sunucu veritabanı, Firebase ve kimlik doğrulama yoktur. Aşağıdaki tablo web + mobil (Capacitor) depolama katmanlarının tamamını gösterir.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Depolama</th><th>Kullanım</th><th>İçerik / Anahtarlar</th><th>PII</th><th>Web</th><th>Android</th><th>iOS</th></tr></thead>
+          <tbody>
+            <tr><td>Sunucu DB / <code>.db</code> / SQLite</td><td class="no">Kullanılmıyor</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+            <tr><td>Firebase (Firestore / RTDB / Auth / Storage)</td><td class="no">Kullanılmıyor</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+            <tr><td>Auth / Admin / Giriş Seçenekleri / Hesap silme</td><td class="no">Kullanılmıyor (gerekmez)</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+            <tr><td><code>localStorage</code></td><td>Kullanılıyor</td><td><code>ea:theme</code>, <code>ea:bluelight</code>, <code>ea:visited</code>, <code>ea:check:&lt;key&gt;</code></td><td class="yes">Hayır</td><td class="yes">✔</td><td class="yes">✔</td><td class="yes">✔</td></tr>
+            <tr><td><code>@capacitor/preferences</code></td><td>Kullanılıyor (mobil)</td><td>Aynı <code>ea:*</code> anahtarlarının aynası · grup <code>ElKitabiPrefs</code></td><td class="yes">Hayır</td><td>—</td><td class="yes">✔ SharedPreferences</td><td class="yes">✔ UserDefaults</td></tr>
+            <tr><td><code>@capacitor/sqlite</code></td><td class="no">Kullanılmıyor</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+            <tr><td><code>sessionStorage</code></td><td class="no">Kullanılmıyor</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+            <tr><td><code>IndexedDB</code></td><td class="no">Kullanılmıyor</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+            <tr><td><code>Cookies</code></td><td class="no">Kullanılmıyor</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+            <tr><td><code>Cache API</code> (Service Worker)</td><td>Kullanılıyor (yalnız web)</td><td><code>ea-v2</code> · same-origin GET · HTML + hash'li varlık; <code>/api</code>, <code>/.well-known</code>, <code>/auth|login|logout|account</code> hariç</td><td class="yes">Hayır</td><td class="yes">✔</td><td class="no">Kapalı</td><td class="no">Kapalı</td></tr>
+            <tr><td>Uygulama içi gömülü veri</td><td>Kullanılıyor (mobil)</td><td><code>dist/</code> tamamı: 15 site HTML/JS/CSS, 67 görsel, fontlar, JSON</td><td class="yes">Hayır</td><td>—</td><td class="yes">✔ assets/public</td><td class="yes">✔ App/App/public</td></tr>
+            <tr><td>Android yedekleme</td><td class="no">Kapalı</td><td><code>allowBackup=false</code> + <code>data_extraction_rules.xml</code></td><td>—</td><td>—</td><td class="yes">✔</td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Kod: src/lib/storage.js (özet davranış)</h2>
+      <ul class="clean">
+        <li>Web: <code>localStorage</code> eşzamanlı okuma/yazma (önceki davranış aynen).</li>
+        <li>Mobil: <code>initNativeStorage()</code> açılışta Preferences'taki <code>ea:*</code> anahtarlarını eksikse localStorage'a geri yükler; her <code>writeRaw</code> iki katmana yazar.</li>
+        <li>Okuma sırasında bozuk JSON <code>fallback</code> değerine düşer (dayanıklılık).</li>
+      </ul>
+
+      <h2>Tam envanter: VERI_TABANI.txt</h2>
+      <details class="acc" open>
+        <summary>VERI_TABANI.txt <span class="path">VERI_TABANI.txt</span></summary>
+        <div class="body">
+          <div class="codebar"><span class="name">VERI_TABANI.txt</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:VERI_TABANI.txt@@</code></pre>
+        </div>
+      </details>
+
+      <div class="note info">
+        <b>KVKK / GDPR:</b> Kişisel veri toplanmıyor, çerez yok, üçüncü taraf izleme yok. Silme: tarayıcı verilerini temizlemek veya uygulamayı kaldırmak yeterlidir.
+      </div>
+    </section>
+
+    <footer class="foot">
+      <span>Erkek Adamın El Kitabı — Uygulama Geliştirici Raporu v1.1</span>
+      <span>Çevrimdışı tek dosya · harici kaynak yok</span>
+    </footer>
+  </main>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---- Sekmeler ---- */
+  var navButtons = Array.prototype.slice.call(document.querySelectorAll('#nav button'));
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('section.tab'));
+  function show(tab) {
+    navButtons.forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-tab') === tab); });
+    tabs.forEach(function (s) { s.classList.toggle('active', s.id === 'tab-' + tab); });
+    try { history.replaceState(null, '', '#' + tab); } catch (e) {}
+    window.scrollTo(0, 0);
+  }
+  navButtons.forEach(function (b) {
+    b.addEventListener('click', function () { show(b.getAttribute('data-tab')); });
+  });
+  var hash = (location.hash || '').replace('#', '');
+  if (hash && document.getElementById('tab-' + hash)) show(hash);
+
+  /* ---- Kopyala ---- */
+  function copyText(text, cb) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(cb, function () { fallback(text, cb); });
+    } else {
+      fallback(text, cb);
+    }
+  }
+  function fallback(text, cb) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+    cb();
+  }
+  Array.prototype.slice.call(document.querySelectorAll('[data-copy]')).forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var pre = btn.closest('.body').querySelector('pre code');
+      if (!pre) return;
+      copyText(pre.textContent, function () {
+        var old = btn.textContent;
+        btn.textContent = 'Kopyalandı ✓';
+        btn.classList.add('done');
+        setTimeout(function () { btn.textContent = old; btn.classList.remove('done'); }, 1400);
+      });
+    });
+  });
+
+  /* ---- Manuel aksiyon kontrol listesi ---- */
+  var boxes = Array.prototype.slice.call(document.querySelectorAll('[data-chk]'));
+  var KEY = 'ea:dev:check:';
+  function refresh() {
+    var done = 0;
+    boxes.forEach(function (l) {
+      var input = l.querySelector('input');
+      l.classList.toggle('done', input.checked);
+      if (input.checked) done++;
+    });
+    var pct = boxes.length ? Math.round((done / boxes.length) * 100) : 0;
+    var bar = document.getElementById('pbar');
+    var txt = document.getElementById('ptxt');
+    if (bar) bar.style.width = pct + '%';
+    if (txt) txt.textContent = done + ' / ' + boxes.length;
+  }
+  boxes.forEach(function (l) {
+    var input = l.querySelector('input');
+    var id = l.getAttribute('data-chk');
+    try { input.checked = localStorage.getItem(KEY + id) === '1'; } catch (e) {}
+    input.addEventListener('change', function () {
+      try { localStorage.setItem(KEY + id, input.checked ? '1' : '0'); } catch (e) {}
+      refresh();
+    });
+  });
+  refresh();
+
+  /* ---- Arama ---- */
+  var q = document.getElementById('q');
+  q.addEventListener('input', function () {
+    var term = q.value.trim().toLowerCase();
+    var scope = document.querySelector('section.tab.active') || document;
+    var items = Array.prototype.slice.call(scope.querySelectorAll('[data-find], details.acc, table tr, .chk, .card'));
+    items.forEach(function (el) {
+      if (!term) { el.classList.remove('hidden'); return; }
+      el.classList.toggle('hidden', el.textContent.toLowerCase().indexOf(term) === -1);
+    });
+    if (term) {
+      Array.prototype.slice.call(scope.querySelectorAll('details.acc')).forEach(function (d) {
+        if (!d.classList.contains('hidden')) d.open = true;
+      });
+    }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && document.activeElement === q) { q.value = ''; q.dispatchEvent(new Event('input')); q.blur(); }
+  });
+})();
+</script>
+</body>
+</html>

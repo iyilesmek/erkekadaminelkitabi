@@ -1,0 +1,53 @@
+{
+  "packageId": "com.erkekadaminelkitabi",
+  "host": "erkekadaminelkitabi.pages.dev",
+  "name": "Erkek Adamın El Kitabı",
+  "launcherName": "El Kitabı",
+  "display": "standalone",
+  "themeColor": "#0a0a0c",
+  "themeColorDark": "#0a0a0c",
+  "navigationColor": "#0a0a0c",
+  "navigationColorDark": "#0a0a0c",
+  "backgroundColor": "#0a0a0c",
+  "startUrl": "/",
+  "iconUrl": "https://erkekadaminelkitabi.pages.dev/brand/icon-512.png",
+  "maskableIconUrl": "https://erkekadaminelkitabi.pages.dev/brand/icon-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "elkitabi"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [
+    {
+      "name": "Futbol",
+      "url": "/futbol/"
+    },
+    {
+      "name": "Sohbet Sanatı",
+      "url": "/sohbet-ve-iletisim/"
+    }
+  ],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://erkekadaminelkitabi.pages.dev/manifest.json",
+  "fallbackType": "customtabs",
+  "features": {
+    "playBilling": {
+      "enabled": false
+    }
+  },
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableNotifications": false,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://erkekadaminelkitabi.pages.dev/",
+  "minSdkVersion": 21,
+  "orientation": "portrait-primary",
+  "fingerprints": [],
+  "additionalTrustedOrigins": [],
+  "retainedBundles": [],
+  "appVersion": "1.0.0"
+}

@@ -1,0 +1,56 @@
+// Referans şablon — Bubblewrap üretimi.
+// Elle derleme yapacaksanız bu dosyayı Bubblewrap'ın ürettiği proje içine kopyalayın.
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.erkekadaminelkitabi.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.erkekadaminelkitabi.app"
+        minSdk 21
+        targetSdk 34
+        versionCode 10000
+        versionName "1.0.0"
+        resValue "string", "app_name", "El Kitabı"
+    }
+
+    signingConfigs {
+        release {
+            // gradle.properties içinden okunur; anahtar depoya girmez.
+            if (project.hasProperty('RELEASE_STORE_FILE')) {
+                storeFile file(RELEASE_STORE_FILE)
+                storePassword RELEASE_STORE_PASSWORD
+                keyAlias RELEASE_KEY_ALIAS
+                keyPassword RELEASE_KEY_PASSWORD
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            if (project.hasProperty('RELEASE_STORE_FILE')) {
+                signingConfig signingConfigs.release
+            }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    bundle {
+        language { enableSplit = false }
+    }
+}
+
+dependencies {
+    implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.5.0'
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+}

@@ -2,7 +2,7 @@
   "name": "erkek-adamin-el-kitabi",
   "private": true,
   "version": "1.0.0",
-  "description": "Erkek Adamın El Kitabı — 15 bağımsız interaktif sayfa",
+  "description": "Erkek Adamın El Kitabı — 15 bağımsız interaktif sayfa (Web PWA + Capacitor Android/iOS)",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -17,9 +17,21 @@
     "build:modules": "node scripts/build-modules.mjs",
     "build:sites": "node scripts/scaffold-sites.mjs && node scripts/build-modules.mjs",
     "deploy": "npm run build && node scripts/deploy-cf.mjs",
-    "deploy:cf": "npm run build && node scripts/deploy-cf.mjs"
+    "deploy:cf": "npm run build && node scripts/deploy-cf.mjs",
+    "version:sync": "node scripts/version-sync.mjs",
+    "version:check": "node scripts/version-sync.mjs --check",
+    "mobile:sync": "npm run build && node scripts/version-sync.mjs && npx cap sync",
+    "mobile:android": "npm run build && node scripts/version-sync.mjs && npx cap sync android",
+    "mobile:ios": "npm run build && node scripts/version-sync.mjs && npx cap sync ios"
   },
   "dependencies": {
+    "@capacitor/app": "~7.1.2",
+    "@capacitor/core": "~7.6.11",
+    "@capacitor/keyboard": "~7.0.6",
+    "@capacitor/network": "~7.0.4",
+    "@capacitor/preferences": "~7.0.4",
+    "@capacitor/splash-screen": "~7.0.5",
+    "@capacitor/status-bar": "~7.0.6",
     "@fontsource-variable/fraunces": "^5.2.8",
     "@fontsource-variable/manrope": "^5.2.7",
     "@fontsource-variable/space-grotesk": "^5.2.8",
@@ -29,11 +41,17 @@
     "react-router-dom": "^7.1.1"
   },
   "devDependencies": {
+    "@capacitor/android": "~7.6.11",
+    "@capacitor/cli": "~7.6.11",
+    "@capacitor/ios": "~7.6.11",
     "@vitejs/plugin-react": "^5.0.0",
     "eslint": "^9.39.5",
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^5.2.0",
     "globals": "^15.15.0",
     "vite": "^7.1.0"
+  },
+  "overrides": {
+    "tar": "^8.2.2"
   }
 }

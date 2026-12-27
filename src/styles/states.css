@@ -117,3 +117,36 @@
 .ea-skip-link:focus {
   left: 0;
 }
+
+/* ---------------- Çevrimdışı şerit (Capacitor / Network) ---------------- */
+
+.ea-offline-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  z-index: 200;
+  padding: calc(8px + env(safe-area-inset-top, 0px)) 16px 8px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: 0.01em;
+  background: #3b2a12;
+  color: #f3dfc0;
+  border-bottom: 1px solid rgba(200, 150, 79, 0.45);
+}
+
+/* ---------------- Mobil (Capacitor) ince ayarlar ---------------- */
+
+html.is-native {
+  -webkit-tap-highlight-color: transparent;
+  text-size-adjust: 100%;
+}
+
+html.is-native body {
+  overscroll-behavior-y: none;
+}
+
+html.is-native .ea-topbar {
+  padding-top: env(safe-area-inset-top, 0px);
+}

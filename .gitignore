@@ -41,6 +41,7 @@ Thumbs.db
 /android/app/*.jks
 /ios/*.p12
 /ios/*.mobileprovision
+keystore.properties
 *.jks
 *.keystore
 *.p12
@@ -50,6 +51,23 @@ GoogleService-Info.plist
 *.aab
 *.apk
 *.ipa
+
+# Capacitor / native derleme çıktıları (web paketi dist/ ayrıca yok sayılır)
+/android/.gradle/
+/android/build/
+/android/app/build/
+/android/local.properties
+/android/app/src/main/assets/public/
+/android/app/src/main/assets/capacitor.config.json
+/android/app/src/main/assets/capacitor.plugins.json
+/android/capacitor-cordova-android-plugins/
+/ios/App/Pods/
+/ios/App/App/public/
+/ios/App/App/capacitor.config.json
+/ios/App/App/config.xml
+/ios/DerivedData/
+/ios/App/App.xcworkspace/xcuserdata/
+/ios/App/App.xcodeproj/xcuserdata/
 
 # Firebase kuralları (Firebase projede kullanılmıyor; ileride eklenirse güvenli varsayılan)
 firebase-rules.rules

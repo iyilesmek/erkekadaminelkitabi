@@ -10,7 +10,7 @@
  * Kişisel veri, çerez veya kimlik bilgisi saklanmaz.
  */
 
-const CACHE = 'ea-v1'
+const CACHE = 'ea-v2'
 const OFFLINE_FALLBACK = '/index.html'
 
 self.addEventListener('install', () => {
@@ -27,7 +27,13 @@ self.addEventListener('activate', (event) => {
   )
 })
 
+const shouldBypass = (url) =>
+  url.pathname.startsWith('/api/') ||
+  url.pathname.startsWith('/.well-known/') ||
+  /\/(auth|login|logout|account)(\/|$)/.test(url.pathname)
+
 const isCacheable = (request, url) => {
+  if (shouldBypass(url)) return false
   if (request.method !== 'GET') return false
   if (url.origin !== self.location.origin) return false
   if (request.headers.get('range')) return false

@@ -1,8 +1,8 @@
 name: CI Check
 
 # Yalnızca main dalına push / pull request geldiğinde çalışır.
-# Yayına ALMAZ; sadece bağımlılık kurulumu, lint ve derleme doğrulaması yapar.
-# Yayın: push sonrası Cloudflare Pages'in kendi entegrasyonu ile yürür.
+# Yayına ALMAZ; bağımlılık kurulumu, lint, içerik, web derlemesi ve
+# bağımsız mobil paket bütünlüğünü doğrular.
 
 on:
   push:
@@ -19,9 +19,9 @@ concurrency:
 
 jobs:
   check:
-    name: npm ci · lint · build
+    name: npm ci · lint · build · mobil senkron
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
 
     steps:
       - name: Depoyu al
@@ -45,10 +45,16 @@ jobs:
       - name: Bağımlılık güvenlik denetimi (üretim)
         run: npm audit --omit=dev
 
-      - name: Derleme
-        run: npm run build:fast
+      - name: Web derlemesi
+        run: npm run build
 
-      - name: Zorunlu çıktı dosyalarını doğrula
+      - name: Sürüm + bağımsız mobil yapılandırma kontrolü
+        run: node scripts/version-sync.mjs --check
+
+      - name: Capacitor senkronu (Android projesine dist kopyalanır)
+        run: npx cap sync android
+
+      - name: Zorunlu web ve mobil çıktıları doğrula
         run: |
           test -f dist/index.html
           test -f dist/404.html
@@ -56,4 +62,8 @@ jobs:
           test -f dist/_redirects
           test -f dist/manifest.json
           test -f dist/sw.js
-          echo "✓ derleme çıktısı tamam"
+          test -f android/app/src/main/assets/public/index.html
+          test -f android/app/src/main/assets/public/futbol/index.html
+          test -f android/app/src/main/assets/public/sohbet-ve-iletisim/index.html
+          ! grep -q '"url"' capacitor.config.json
+          echo "✓ web + mobil paket bütünlüğü tamam"

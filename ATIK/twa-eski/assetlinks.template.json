@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.erkekadaminelkitabi",
+      "sha256_cert_fingerprints": [
+        "71:61:F0:8A:4D:56:D3:0B:44:56:20:B9:A3:D9:AF:03:D2:1C:F5:26:B9:8E:18:47:AF:72:ED:59:5D:DF:CD:89"
+      ]
+    }
+  }
+]
