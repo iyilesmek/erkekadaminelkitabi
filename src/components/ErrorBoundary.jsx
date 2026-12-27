@@ -1,4 +1,5 @@
 import { Component } from 'react'
+import { SUPPORT_EMAIL, SUPPORT_MAILTO } from '../lib/contact'
 
 /**
  * Hata sınırı (Error Boundary).
@@ -42,6 +43,9 @@ export default class ErrorBoundary extends Component {
           <p>
             Sayfa yüklenirken bir sorun oluştu. İçerik kaybolmadı; aşağıdaki
             düğmeyle yeniden deneyebilir veya sayfa dizinine dönebilirsiniz.
+          </p>
+          <p className="ea-error-contact">
+            Sorun devam ederse: <a href={SUPPORT_MAILTO}>{SUPPORT_EMAIL}</a>
           </p>
           <div className="ea-error-actions">
             <button type="button" className="ea-btn" onClick={this.handleReset}>

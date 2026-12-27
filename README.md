@@ -94,6 +94,11 @@ ATIK/                       kullanılmayan eski dosyalar (arşiv)
 - Harici CDN yoktur (fontlar ve ikonlar paket içinde).
 - Detaylı envanter: `VERI_TABANI.txt` · Geliştirici raporu: `UYGULAMA_GELISTIRICI.html`.
 
+## İletişim
+
+- Geliştirici / destek e-postası: [serhatnehir.dev@gmail.com](mailto:serhatnehir.dev@gmail.com)
+- Gizlilik, hata bildirimi ve veri silme talepleri aynı adrese iletilir.
+
 ## Yayın
 
 - Web: Cloudflare Pages (`erkekadaminelkitabi.pages.dev`), build `npm run build:fast`, çıktı `dist`.

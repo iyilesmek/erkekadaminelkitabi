@@ -271,6 +271,7 @@
             <li>Sunucu tarafı sır / private key: yok → Workers proxy gerekmez</li>
             <li>Kişisel veri toplanmıyor; çerez / analytics yok</li>
             <li>Mobil yerel tercih: <code>@capacitor/preferences</code> + localStorage aynası</li>
+            <li>Geliştirici / destek e-postası: <a href="mailto:serhatnehir.dev@gmail.com">serhatnehir.dev@gmail.com</a> (<code>VITE_SUPPORT_EMAIL</code>)</li>
           </ul>
         </div>
       </div>
@@ -308,6 +309,7 @@
             <tr><td>Capacitor senkronu (<code>npx cap sync android</code>)</td><td class="yes">6 eklenti bulundu, dist kopyalandı</td></tr>
             <tr><td><code>npm audit</code> (tar 8.2.2 override)</td><td class="yes">0 zafiyet</td></tr>
             <tr><td>Lighthouse (önceki tur, web)</td><td class="yes">100 / 100 / 100</td></tr>
+            <tr><td>Geliştirici / destek e-postası</td><td class="yes">serhatnehir.dev@gmail.com — dizin alt bilgisi, modül alt bilgisi, hata ekranı, <code>.well-known/security.txt</code>, mağaza metinleri</td></tr>
           </tbody>
         </table>
       </div>
@@ -1163,6 +1165,7 @@ xcodebuild -exportArchive -archivePath build/App.xcarchive \
       <label class="chk" data-chk="c16"><input type="checkbox"><div><div class="t">Gerçek cihaz testi</div><div class="d">Android 8+ ve iOS 15+ fiziksel cihazda: uçak modu, geri tuşu, tema kalıcılığı, çevrimdışı şerit.</div></div></label>
       <label class="chk" data-chk="c17"><input type="checkbox"><div><div class="t">Lighthouse / PageSpeed (yayın sonrası)</div><div class="d"><code>npx lighthouse https://erkekadaminelkitabi.pages.dev --view</code></div></div></label>
       <label class="chk" data-chk="c18"><input type="checkbox"><div><div class="t">Cloudflare Web Analytics (opsiyonel)</div><div class="d">Çerezsiz; eklenirse CSP <code>connect-src</code> güncellenmeli.</div></div></label>
+      <label class="chk" data-chk="c19"><input type="checkbox"><div><div class="t">Mağaza konsollarına destek e-postasını gir</div><div class="d">Play Console → Store settings → Developer contact email; App Store Connect → App Information / inceleme notu: <code>serhatnehir.dev@gmail.com</code>. Uygulama içi alt bilgi ve hata ekranında zaten görünür.</div></div></label>
 
       <h2>Bilinen sınırlar (dürüstlük notu)</h2>
       <ul class="clean">

@@ -166,3 +166,11 @@ npx cap open ios        # Xcode → Signing Team → Product → Archive → Upl
 4. (Opsiyonel) Video barındırma adresi seç → `VITE_MEDIA_BASE`.
 5. (Opsiyonel) Özel alan adı: `VITE_SITE_URL`, `sitemap.xml`, `robots.txt` birlikte güncellenmeli.
 6. Her yeni sürümde: `package.json` version → `npm run version:sync` → web push + mobil derleme.
+
+## 8. İletişim bilgisi
+
+- Geliştirici / destek e-postası (web, Android, iOS ortak): `serhatnehir.dev@gmail.com`
+- Play Console → Store settings → Developer contact email: `serhatnehir.dev@gmail.com`
+- App Store Connect → App Information → Support / iletişim: `serhatnehir.dev@gmail.com`
+- Uygulama içinde dizin alt bilgisi, modül alt bilgisi ve hata ekranında bu adres görünür.
+- Derleme sırasında değiştirmek için: `.env` içinde `VITE_SUPPORT_EMAIL=serhatnehir.dev@gmail.com`

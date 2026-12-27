@@ -6,6 +6,7 @@ import { modules, categories } from '../data/modules'
 import { useVisited } from '../lib/hooks'
 import { asset, pageHref } from '../lib/asset'
 import { getContentStats, formatNumber } from '../lib/stats'
+import { SUPPORT_EMAIL, SUPPORT_MAILTO } from '../lib/contact'
 
 export default function IndexPage() {
   const [category, setCategory] = useState('all')
@@ -125,6 +126,13 @@ export default function IndexPage() {
         )}
 
         <ContentStats open={statsOpen} onClose={() => setStatsOpen(false)} />
+
+        <footer className="ea-index-foot">
+          <span>Reklam yok, izleme yok, hesap gerekmez.</span>
+          <span>
+            Geliştirici & destek: <a href={SUPPORT_MAILTO}>{SUPPORT_EMAIL}</a>
+          </span>
+        </footer>
       </div>
     </Layout>
   )

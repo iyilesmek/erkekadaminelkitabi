@@ -150,3 +150,18 @@ html.is-native body {
 html.is-native .ea-topbar {
   padding-top: env(safe-area-inset-top, 0px);
 }
+
+.ea-error-contact {
+  margin: 14px 0 0;
+  font-size: 12.5px;
+  color: var(--ea-muted-2, #6f7889);
+}
+
+.ea-error-contact a {
+  color: var(--ea-brass-soft, #e2b978);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  overflow-wrap: anywhere;
+}
+
+.ea-error-contact a:hover { border-bottom-color: currentColor; }

@@ -7,6 +7,7 @@ import { buildModuleIndex, searchIn, slugify } from '../../lib/search-core'
 import { homeHref } from '../../lib/asset'
 import { useDialog } from '../../lib/useDialog'
 import { pwaEnabled, subscribe, promptInstall } from '../../lib/pwa'
+import { SUPPORT_EMAIL, SUPPORT_MAILTO } from '../../lib/contact'
 
 function countWords(value) {
   if (!value) return 0
@@ -264,6 +265,9 @@ export default function SiteShell({ module, content, children }) {
             <span>{stats.chapters} bölüm · {stats.words.toLocaleString('tr-TR')} kelime</span>
             <span>{stats.minutes} dakika okuma</span>
             <span>{visited.length} sayfa görüldü</span>
+            <span>
+              Destek: <a href={SUPPORT_MAILTO}>{SUPPORT_EMAIL}</a>
+            </span>
             <a href={homeHref()}>Diğer sayfalar <Icon name="ArrowRight" size={12} /></a>
           </div>
         </div>
