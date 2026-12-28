@@ -309,3 +309,15 @@
 }
 
 .ea-index-foot a:hover { border-bottom-color: currentColor; }
+
+
+.ea-index-foot-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+}
+
+.ea-index-foot-links a {
+  color: var(--ea-brass-soft);
+}

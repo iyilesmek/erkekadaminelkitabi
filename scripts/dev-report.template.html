@@ -222,6 +222,7 @@
     <button data-tab="b4"><span class="num">4</span> Altyapı &amp; Mağaza</button>
     <button data-tab="b5"><span class="num">5</span> Dağıtım Rehberi</button>
     <button data-tab="b6"><span class="num">6</span> Manuel Aksiyonlar</button>
+    <button data-tab="yayin"><span class="num">Y</span> Mağaza Yayın Bilgileri</button>
     <button data-tab="veri"><span class="num">DB</span> Veri Tabanı &amp; Depolama</button>
     <div class="foot">
       Tek dosyalık, çevrimdışı rapor. Harici CDN yoktur.<br><br>
@@ -1179,6 +1180,144 @@ xcodebuild -exportArchive -archivePath build/App.xcarchive \
 
       <div class="note ok" style="margin-top:18px">
         Web, Android ve iOS tek kaynaktan üretildi ve doğrulandı. Kalan işler yalnızca hesap/donanım gerektirir.
+      </div>
+    </section>
+
+    <!-- ================= MAĞAZA YAYIN BİLGİLERİ ================= -->
+    <section class="tab" id="tab-yayin">
+      <h1>Mağaza Yayın Bilgileri</h1>
+      <p class="lead">Google Play Console ve App Store Connect formlarına kopyala-yapıştır için hazır bilgiler. Tüm alanlar uygulamanın gerçek durumuyla (veri toplanmıyor, reklam yok, hesap yok) uyumludur.</p>
+
+      <div class="grid c2">
+        <div class="card" style="border-color:rgba(52,211,153,.4);background:rgba(52,211,153,.06)">
+          <h3 style="margin-top:0">Gizlilik Politikası (yayında)</h3>
+          <p style="margin-bottom:8px;font-size:13px;color:var(--muted)">Google Play <b>Privacy policy</b> ve App Store <b>Privacy Policy URL</b> alanlarına bu adreslerden birini yazın:</p>
+          <div class="body" style="background:transparent;border:0;padding:0">
+            <div class="codebar" style="border-radius:10px 10px 0 0"><span class="name">Türkçe — Play &amp; App Store</span><button class="copy" data-copy>Kopyala</button></div>
+            <pre style="border-radius:0 0 10px 10px"><code>https://erkekadaminelkitabi.pages.dev/gizlilik/</code></pre>
+          </div>
+          <div class="body" style="background:transparent;border:0;padding:0;margin-top:8px">
+            <div class="codebar" style="border-radius:10px 10px 0 0"><span class="name">English (opsiyonel)</span><button class="copy" data-copy>Kopyala</button></div>
+            <pre style="border-radius:0 0 10px 10px"><code>https://erkekadaminelkitabi.pages.dev/privacy/</code></pre>
+          </div>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0">Destek ve İletişim</h3>
+          <div class="body" style="background:transparent;border:0;padding:0">
+            <div class="codebar" style="border-radius:10px 10px 0 0"><span class="name">Support URL (App Store)</span><button class="copy" data-copy>Kopyala</button></div>
+            <pre style="border-radius:0 0 10px 10px"><code>https://erkekadaminelkitabi.pages.dev/destek/</code></pre>
+          </div>
+          <div class="body" style="background:transparent;border:0;padding:0;margin-top:8px">
+            <div class="codebar" style="border-radius:10px 10px 0 0"><span class="name">Destek / geliştirici e-postası</span><button class="copy" data-copy>Kopyala</button></div>
+            <pre style="border-radius:0 0 10px 10px"><code>serhatnehir.dev@gmail.com</code></pre>
+          </div>
+          <p style="margin:10px 0 0;font-size:12px;color:var(--muted)">Play Console → Store settings → Developer contact email · App Store Connect → App Information → Support URL</p>
+        </div>
+      </div>
+
+      <h2>Google Play Store — form cevapları</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Alan</th><th>Değer</th></tr></thead>
+          <tbody>
+            <tr><td>App name</td><td>Erkek Adamın El Kitabı</td></tr>
+            <tr><td>Package name</td><td><code>com.erkekadaminelkitabi</code></td></tr>
+            <tr><td>Version</td><td>1.0.0 · versionCode <code>10000</code></td></tr>
+            <tr><td>Category</td><td>Education (Eğitim)</td></tr>
+            <tr><td>App type / Price</td><td>App · Free</td></tr>
+            <tr><td>Privacy policy</td><td><code>https://erkekadaminelkitabi.pages.dev/gizlilik/</code></td></tr>
+            <tr><td>Developer contact email</td><td><code>serhatnehir.dev@gmail.com</code></td></tr>
+            <tr><td>Ads</td><td>No ads</td></tr>
+            <tr><td>App access</td><td>All functionality is available without special access (no login / no account)</td></tr>
+            <tr><td>Target audience</td><td>18+ (içerik: cinsel sağlık ve madde bağımlılığı eğitimi)</td></tr>
+            <tr><td>Content rating</td><td>Anketi doldur → 18+ beklenir (şiddet yok, cinsellik eğitim amaçlı, madde kullanımı tedavi/bilgilendirme odaklı)</td></tr>
+            <tr><td>Data safety</td><td><b>No data collected · No data shared</b> · veri türü seçilmez · uygulama içi satın alma yok · reklam yok</td></tr>
+            <tr><td>Government apps / News / COVID / Financial / Health</td><td>Hepsi <b>No</b> (sağlık içeriği eğitim amaçlıdır; sağlık verisi veya izni yoktur)</td></tr>
+            <tr><td>Account deletion</td><td>Gerekmez (hesap yok). Gizlilik sayfasında açıklanmıştır.</td></tr>
+            <tr><td>AAB</td><td><code>store-assets/google-play/app-release-bundle.aab</code> (68.4 MiB, imzalı)</td></tr>
+            <tr><td>Imza SHA-256</td><td><code>71:61:F0:8A:4D:56:D3:0B:44:56:20:B9:A3:D9:AF:03:D2:1C:F5:26:B9:8E:18:47:AF:72:ED:59:5D:DF:CD:89</code></td></tr>
+            <tr><td>Mağaza görselleri</td><td>512×512 ikon: <code>play-icon-512.png</code> · 1024×500 öne çıkan: <code>play-feature-1024x500.png</code> · en az 2 telefon ekran görüntüsü</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Kısa açıklama (≤80 karakter)</h3>
+      <div class="body" style="background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+        <div class="codebar"><span class="name">Short description</span><button class="copy" data-copy>Kopyala</button></div>
+        <pre><code>15 bağımsız rehber: spor, tamir, ilişki, finans, sağlık ve iletişim.</code></pre>
+      </div>
+
+      <h3>Tam açıklama kaynağı</h3>
+      <p>Tam açıklama (4.000 karakter sınırı) <code>store-assets/google-play/magaza-metni.md</code> dosyasında hazırdır; “Tam açıklama” başlığı altındaki bloğu Play Console’a kopyalayın.</p>
+
+      <h2>Apple App Store — form cevapları</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Alan</th><th>Değer</th></tr></thead>
+          <tbody>
+            <tr><td>App name (30)</td><td>Erkek Adamın El Kitabı</td></tr>
+            <tr><td>Bundle ID</td><td><code>com.erkekadaminelkitabi</code></td></tr>
+            <tr><td>SKU (öneri)</td><td><code>erkekadaminelkitabi</code></td></tr>
+            <tr><td>Version / Build</td><td>1.0.0 (10000)</td></tr>
+            <tr><td>Primary category</td><td>Education</td></tr>
+            <tr><td>Subtitle (30)</td><td>15 rehber, tek uygulama</td></tr>
+            <tr><td>Promotional text (170)</td><td>Spor, tamir, ilişki, finans, sağlık ve iletişim: gündelik hayatta işe yarayan bilgi, reklamsız ve hesapsız.</td></tr>
+            <tr><td>Keywords (100)</td><td><code>erkek, rehber, sohbet, tamir, finans, sağlık, spor, ilişki, eğitim, ansiklopedi</code></td></tr>
+            <tr><td>Copyright</td><td>2026 Erkek Adamın El Kitabı</td></tr>
+            <tr><td>Support URL</td><td><code>https://erkekadaminelkitabi.pages.dev/destek/</code></td></tr>
+            <tr><td>Privacy Policy URL</td><td><code>https://erkekadaminelkitabi.pages.dev/gizlilik/</code> (EN: <code>/privacy/</code>)</td></tr>
+            <tr><td>App Privacy</td><td><b>Data Not Collected</b> · Tracking: <b>No</b> · üçüncü taraf SDK yok</td></tr>
+            <tr><td>Age Rating</td><td><b>17+</b> önerilir: cinsel sağlık ve madde bağımlılığı eğitimi; açık görsel/şiddet/kumar yok</td></tr>
+            <tr><td>Export Compliance</td><td>Uses non-exempt encryption: <b>No</b> (<code>ITSAppUsesNonExemptEncryption=false</code>)</td></tr>
+            <tr><td>Sign-in required / Demo account</td><td>No / gerekmez</td></tr>
+            <tr><td>Ekran görüntüleri</td><td>6.7" ve 6.1" iPhone, en az 3’er adet (iPad destekleniyorsa iPad görselleri)</td></tr>
+            <tr><td>Arşivleme</td><td>macOS + Xcode 15+: <code>npx cap sync ios</code> → <code>ios/App/App.xcworkspace</code> → Archive → Upload</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>App Store açıklaması</h3>
+      <div class="body" style="background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+        <div class="codebar"><span class="name">Description (App Store)</span><button class="copy" data-copy>Kopyala</button></div>
+        <pre><code>Erkek Adamın El Kitabı; on beş bağımsız rehberi tek uygulamada toplar. Hesap açmadan, reklam görmeden, izlenmeden okursunuz. Tüm içerik uygulamanın içine gömülüdür; internet bağlantısı olmadan da çalışır.
+
+Bölümler:
+• Futbol — kurallar, taktikler, ligler, efsaneler
+• Arabalar — motor, güvenlik, lastik, ikinci el
+• Dövüş sporları — boks, kickboks, Muay Thai, tekvando, MMA
+• Tamir &amp; Tadilat — tesisat, elektrik, boya, alçıpan
+• Cinsel ve duygusal hayat — yakınlık, iletişim, sınırlar
+• Savunma sanayii — platformlar ve teknik karşılaştırmalar
+• Doğa ve hayatta kalma — ateş, barınak, su, yön bulma
+• Finans ve kariyer — bütçe, yatırım, maaş pazarlığı
+• Stil ve saat — kesim, kumaş, ayakkabı, bakım
+• Ateş ve mutfak — et, bıçak, kahve
+• Kondisyon ve ilk yardım — form, sakatlanma, acil müdahale
+• Mentalite ve liderlik — stoacılık, öfke, kriz kararı
+• Uyuşturucu ve bağımlılık — maddeler, belirtiler, tedavi
+• Eril enerji ve maskülanite — sağlıklı ve toksik ayrımı
+• Sohbet sanatı — sohbet açma, sürdürme, mizah
+
+Öne çıkanlar:
+– Çevrimdışı okuma: tüm içerik cihazda
+– Karanlık, aydınlık, krem tema ve mavi ışık filtresi
+– Bölüm navigasyonu, sayfa içi arama, okuma ilerlemesi
+– Bileşik getiri ve bütçe hesaplayıcıları, kontrol listeleri
+– Hesap yok, reklam yok, izleme yok, kişisel veri toplanmaz</code></pre>
+      </div>
+
+      <h3>App Review Notes</h3>
+      <div class="body" style="background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+        <div class="codebar"><span class="name">Review notes</span><button class="copy" data-copy>Kopyala</button></div>
+        <pre><code>Erkek Adamın El Kitabı, Capacitor 7 ile paketlenmiş bağımsız bir iOS uygulamasıdır. On beş modülün tamamı, görseller ve yazı tipleri uygulama paketine gömülüdür; internet bağlantısı olmadan da tam çalışır. Yerel deneyim: durum çubuğu, açılış ekranı, klavye uyumu, çevrimdışı uyarı şeridi, tema ve kontrol listesi tercihleri (UserDefaults). Hesap, ödeme, reklam, izleme ve kullanıcı verisi yoktur. Destek: serhatnehir.dev@gmail.com — Gizlilik Politikası: https://erkekadaminelkitabi.pages.dev/gizlilik/</code></pre>
+      </div>
+
+      <div class="note info">
+        <b>Veri güvenliği / App Privacy ortak cevap:</b> Uygulama hiçbir kişisel veri toplamaz, saklamaz, paylaşmaz veya satmaz; hesap yoktur, çerez/analitik/reklam yoktur. Cihazda yalnızca tema, görülen sayfa ve kontrol listesi tercihleri tutulur (<code>ea:*</code>), bunlar cihazdan çıkmaz. Tek isteğe bağlı üçüncü taraf içerik, kullanıcı bir video kartına tıkladığında yüklenen <code>youtube-nocookie.com</code> gömülü oynatıcısıdır.
+      </div>
+
+      <div class="note">
+        <b>Sayfalar nerede?</b> <code>public/gizlilik/index.html</code> · <code>public/privacy/index.html</code> · <code>public/destek/index.html</code>. Statik HTML'dir (script yok, CSP uyumlu), <code>npm run build</code> ile <code>dist/</code> ve mobil pakete kopyalanır; uygulama içinden de çevrimdışı açılır.
       </div>
     </section>
 

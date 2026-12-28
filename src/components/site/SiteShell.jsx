@@ -268,6 +268,7 @@ export default function SiteShell({ module, content, children }) {
             <span>
               Destek: <a href={SUPPORT_MAILTO}>{SUPPORT_EMAIL}</a>
             </span>
+            <a href="/gizlilik/">Gizlilik Politikası</a>
             <a href={homeHref()}>Diğer sayfalar <Icon name="ArrowRight" size={12} /></a>
           </div>
         </div>

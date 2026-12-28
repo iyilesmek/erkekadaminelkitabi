@@ -174,3 +174,11 @@ npx cap open ios        # Xcode → Signing Team → Product → Archive → Upl
 - App Store Connect → App Information → Support / iletişim: `serhatnehir.dev@gmail.com`
 - Uygulama içinde dizin alt bilgisi, modül alt bilgisi ve hata ekranında bu adres görünür.
 - Derleme sırasında değiştirmek için: `.env` içinde `VITE_SUPPORT_EMAIL=serhatnehir.dev@gmail.com`
+
+## 9. Gizlilik Politikası ve Destek sayfaları
+
+- Gizlilik Politikası (TR): `https://erkekadaminelkitabi.pages.dev/gizlilik/` → `public/gizlilik/index.html`
+- Gizlilik Politikası (EN): `https://erkekadaminelkitabi.pages.dev/privacy/` → `public/privacy/index.html`
+- Destek sayfası: `https://erkekadaminelkitabi.pages.dev/destek/` → `public/destek/index.html`
+- Bu sayfalar statiktir, script içermez (CSP uyumlu), `dist/` ve mobil pakete gömülür; çevrimdışı da açılır.
+- Play Console → Privacy policy: `https://erkekadaminelkitabi.pages.dev/gizlilik/` · App Store Connect → Privacy Policy URL: `https://erkekadaminelkitabi.pages.dev/gizlilik/` · Support URL: `https://erkekadaminelkitabi.pages.dev/destek/`

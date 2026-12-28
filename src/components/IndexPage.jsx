@@ -129,8 +129,12 @@ export default function IndexPage() {
 
         <footer className="ea-index-foot">
           <span>Reklam yok, izleme yok, hesap gerekmez.</span>
-          <span>
-            Geliştirici & destek: <a href={SUPPORT_MAILTO}>{SUPPORT_EMAIL}</a>
+          <span className="ea-index-foot-links">
+            <a href="/gizlilik/">Gizlilik Politikası</a>
+            <a href="/privacy/" lang="en">Privacy</a>
+            <span>
+              Destek: <a href={SUPPORT_MAILTO}>{SUPPORT_EMAIL}</a>
+            </span>
           </span>
         </footer>
       </div>
