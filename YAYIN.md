@@ -94,10 +94,10 @@ gradlew.bat bundleRelease --no-daemon
 ```
 
 Çıktı: `android/app/build/outputs/bundle/release/app-release.aab`
-Kopyası: `store-assets/google-play/app-release-bundle.aab`
+Kopyası: `MOBİL UYGULAMALARI/Google Play Store/app-release-bundle.aab`
 
-- İmza: `store-assets/google-play/keystore.properties` → `android/app/build.gradle`
-  `signingConfigs.release` (keystore: `store-assets/google-play/android.keystore`,
+- İmza: `MOBİL UYGULAMALARI/Google Play Store/keystore.properties` → `android/app/build.gradle`
+  `signingConfigs.release` (keystore: `MOBİL UYGULAMALARI/Google Play Store/android.keystore`,
   alias `elkitabi`, SHA-256 `71:61:F0:...:CD:89`).
 - Paket: `com.erkekadaminelkitabi`, minSdk 23, targetSdk 35, Hermes yok (WebView).
 - İçerik: `android/app/src/main/assets/public/` (tüm `dist/` gömülü) — uçak modunda çalışır.
@@ -105,14 +105,14 @@ Kopyası: `store-assets/google-play/app-release-bundle.aab`
   `@capacitor/app` (geri tuşu), `@capacitor/keyboard`, `@capacitor/network`
   (çevrimdışı şerit), `@capacitor/preferences` (`ea:*` tercih aynası).
 - İmza doğrulama:
-  `"%JAVA_HOME%\bin\jarsigner.exe" -verify store-assets\google-play\app-release-bundle.aab`
+  `"%JAVA_HOME%\bin\jarsigner.exe" -verify "MOBİL UYGULAMALARI\Google Play Store\app-release-bundle.aab"`
 - Play Console: Data safety **No data collected**, Ads **No ads**, içerik
   derecelendirmesi 18+ → Internal testing → Production.
 
 **Google Play Store ile Google Play Kitaplar farkı:** Bu proje etkileşimli bir
 **uygulamadır** → Play Store (`.aab`). EPUB/PDF e-kitap dağıtımı ayrı bir kanaldır
 (Play Books Partner Center, ISBN önerilir) ve `.aab` paketini etkilemez. Ayrıntı:
-`store-assets/google-play/README.md`.
+`MOBİL UYGULAMALARI/Google Play Store/README.md`.
 
 ---
 
@@ -134,7 +134,7 @@ npx cap open ios        # Xcode → Signing Team → Product → Archive → Upl
   ATS sıkı, kamera/konum izni yok.
 - `ios/App/App/PrivacyInfo.xcprivacy`: tracking yok, toplanan veri yok,
   UserDefaults + FileTimestamp (CA92.1/C617.1).
-- `store-assets/apple-app-store/ExportOptions.plist` (teamID doldur) ile
+- `MOBİL UYGULAMALARI/App Store/ExportOptions.plist` (teamID doldur) ile
   komut satırından export.
 - App Store Connect: **App Privacy: Data Not Collected**, 17+, inceleme notunda
   çevrimdışı çalıştığı ve 4.2'ye uygun native deneyim vurgulanır.
@@ -160,7 +160,7 @@ npx cap open ios        # Xcode → Signing Team → Product → Archive → Upl
 
 ## 7. Manuel aksiyonlar (kodla çözülemez)
 
-1. `store-assets/` klasörünü yedekle (`android.keystore`, `keystore.properties`, `IMZALAMA-BILGILERI.txt`).
+1. `MOBİL UYGULAMALARI/` klasörünü yedekle (`android.keystore`, `keystore.properties`, `IMZALAMA-BILGILERI.txt`).
 2. Play Console hesabı (~25 USD tek seferlik), mağaza metni, ekran görüntüleri.
 3. Apple Developer Program + macOS/Xcode ile arşivleme.
 4. (Opsiyonel) Video barındırma adresi seç → `VITE_MEDIA_BASE`.

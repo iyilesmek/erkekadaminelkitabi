@@ -82,12 +82,12 @@ patch(
 
 // 3) Store referans dosyaları (senkron kalmalı)
 patch(
-  'store-assets/google-play/build.gradle',
+  'MOBİL UYGULAMALARI/Google Play Store/build.gradle',
   (src) =>
     src
       .replace(/versionCode\s+\d+/, `versionCode ${versionCode}`)
       .replace(/versionName\s+"[^"]*"/, `versionName "${semver}"`),
-  'store-assets/google-play/build.gradle',
+  'MOBİL UYGULAMALARI/Google Play Store/build.gradle',
 )
 
 // 4) capacitor.config.json güvenlik kontrolleri

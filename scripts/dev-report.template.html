@@ -340,7 +340,7 @@
 
       <div class="finding" data-find>
         <div class="head"><span class="badge b-kritik">Kritik</span><span class="badge b-mobil">Mobil</span><span class="badge b-hata">Hata / Mağaza</span><span class="title">Android paketi TWA'ydı, içerik gömülü değildi</span></div>
-        <div class="meta"><code>store-assets/google-play/twa-build</code> → <code>ATIK/twa-eski/</code>; yeni: <code>android/</code> + <code>ios/</code></div>
+        <div class="meta"><code>MOBİL UYGULAMALARI/Google Play Store/twa-build</code> → <code>ATIK/twa-eski/</code>; yeni: <code>android/</code> + <code>ios/</code></div>
         <div class="row"><b>Risk</b><span>Trusted Web Activity canlı siteyi Chrome ile açar; çevrimdışı çalışmaz ve "bağımsız uygulama" şartını karşılamaz.</span></div>
         <div class="row"><b>Çözüm</b><span>Capacitor 7 projeleri eklendi (<code>npx cap add android/ios</code>), imzalı AAB yeniden üretildi (71.7 MB). Tüm <code>dist/</code> <code>assets/public/</code> içinde. iOS projesi <code>ios/App</code> altında.</span></div>
       </div>
@@ -370,7 +370,7 @@
         <div class="head"><span class="badge b-kritik">Kritik</span><span class="badge b-mobil">Mobil</span><span class="badge b-guvenlik">Güvenlik</span><span class="title">Android manifest ve imza sertleştirmesi yoktu</span></div>
         <div class="meta"><code>android/app/src/main/AndroidManifest.xml</code> · <code>android/app/build.gradle</code></div>
         <div class="row"><b>Risk</b><span><code>allowBackup=true</code>, release imzası yok, yedekleme kuralları tanımsız, debug WebView açık olabilir.</span></div>
-        <div class="row"><b>Çözüm</b><span><code>allowBackup=false</code>, <code>fullBackupContent=false</code>, <code>data_extraction_rules.xml</code>, <code>usesCleartextTraffic=false</code>, <code>webContentsDebuggingEnabled=false</code>; <code>signingConfigs.release</code> <code>store-assets/google-play/keystore.properties</code>'ten okunur; R8 + shrinkResources açık; yalnızca INTERNET + ACCESS_NETWORK_STATE izni.</span></div>
+        <div class="row"><b>Çözüm</b><span><code>allowBackup=false</code>, <code>fullBackupContent=false</code>, <code>data_extraction_rules.xml</code>, <code>usesCleartextTraffic=false</code>, <code>webContentsDebuggingEnabled=false</code>; <code>signingConfigs.release</code> <code>MOBİL UYGULAMALARI/Google Play Store/keystore.properties</code>'ten okunur; R8 + shrinkResources açık; yalnızca INTERNET + ACCESS_NETWORK_STATE izni.</span></div>
       </div>
 
       <div class="finding" data-find>
@@ -420,7 +420,7 @@
       <div class="finding" data-find>
         <div class="head"><span class="badge b-orta">Orta</span><span class="badge b-mobil">Mobil</span><span class="badge b-eksik">Eksik</span><span class="title">Uygulama ikonu ve splash görselleri yoktu</span></div>
         <div class="meta"><code>assets/</code> · <code>android/app/src/main/res/*</code> · <code>ios/App/App/Assets.xcassets</code></div>
-        <div class="row"><b>Çözüm</b><span>Brand ikonundan 1024 ikon, adaptive ön plan/arka plan, 2732 splash üretildi; Android 148, iOS 14 görsel dosyası oluşturuldu. Play ikonu (512) ve öne çıkan görsel (1024×500) <code>store-assets/google-play/</code>'de.</span></div>
+        <div class="row"><b>Çözüm</b><span>Brand ikonundan 1024 ikon, adaptive ön plan/arka plan, 2732 splash üretildi; Android 148, iOS 14 görsel dosyası oluşturuldu. Play ikonu (512) ve öne çıkan görsel (1024×500) <code>MOBİL UYGULAMALARI/Google Play Store/</code>'de.</span></div>
       </div>
 
       <div class="finding" data-find>
@@ -513,7 +513,7 @@
       <div class="finding" data-find>
         <div class="head"><span class="badge b-orta">Orta</span><span class="badge b-eksik">Eksik / Standart</span><span class="title">Dosya/klasör isimlendirme standardı ve TWA artıkları</span></div>
         <div class="meta"><code>Veri Tabanı.txt</code> → <code>VERI_TABANI.txt</code>; TWA dosyaları → <code>ATIK/twa-eski/</code></div>
-        <div class="row"><b>Çözüm</b><span>Klasörler İngilizce/boşluksuz: <code>store-assets/google-play</code>, <code>store-assets/apple-app-store</code>. Eski TWA projesi arşivlendi; tek aktif mobil yol Capacitor.</span></div>
+        <div class="row"><b>Çözüm</b><span>Mağaza klasörleri kullanıcı talebiyle <code>MOBİL UYGULAMALARI/Google Play Store</code> ve <code>MOBİL UYGULAMALARI/App Store</code> altında toplandı (git dışı). Eski TWA projesi arşivlendi; tek aktif mobil yol Capacitor.</span></div>
       </div>
 
       <div class="finding" data-find>
@@ -544,7 +544,7 @@
             <tr><td>9</td><td>Arabalar favicon 404 (2 istek)</td><td><code>pages-src/arabalar/index.html</code></td><td><code>/brand/icon-32.png</code> + apple-touch-icon eklendi</td></tr>
             <tr><td>10</td><td>iOS Info.plist armv7 + display adı bozuk</td><td><code>ios/App/App/Info.plist</code></td><td>arm64, “El Kitabı”, portrait, ATS sıkı, non-exempt encryption=false</td></tr>
             <tr><td>11</td><td>Android izni fazlalığı / cleartext</td><td><code>AndroidManifest.xml</code></td><td>Yalnız INTERNET + ACCESS_NETWORK_STATE; cleartext kapalı</td></tr>
-            <tr><td>12</td><td>Android <code>enableSiteSettingsShortcut</code>/TWA artıkları</td><td><code>store-assets/google-play</code></td><td><code>ATIK/twa-eski/</code></td></tr>
+            <tr><td>12</td><td>Android <code>enableSiteSettingsShortcut</code>/TWA artıkları</td><td><code>MOBİL UYGULAMALARI/Google Play Store</code></td><td><code>ATIK/twa-eski/</code></td></tr>
           </tbody>
         </table>
       </div>
@@ -589,7 +589,7 @@
             <tr><td>Mobil taşma</td><td>320/360/375 px</td><td class="yes">✅</td><td class="yes">✅ 0 px (5 sayfa)</td></tr>
             <tr><td>Lighthouse (mobil)</td><td>dizin + modül</td><td class="yes">✅</td><td class="yes">✅ 100 / 100 / 100</td></tr>
             <tr><td>Güvenlik başlıkları</td><td>canlı fetch</td><td class="yes">✅</td><td class="yes">✅ CSP + DENY + nosniff + Referrer + Permissions + COOP/CORP</td></tr>
-            <tr><td><code>.gitignore</code></td><td>store-assets, keystore, env, native build</td><td class="part">Capacitor çıktıları eklenmedi</td><td class="yes">✅ android/.gradle, build, assets/public, ios/Pods, keystore.properties eklendi</td></tr>
+            <tr><td><code>.gitignore</code></td><td>MOBİL UYGULAMALARI, keystore, env, native build</td><td class="part">Capacitor çıktıları eklenmedi</td><td class="yes">✅ android/.gradle, build, assets/public, ios/Pods, keystore.properties eklendi</td></tr>
             <tr><td>Audit</td><td>npm audit</td><td class="no">❌ @capacitor/assets + tar</td><td class="yes">✅ 0 zafiyet (dev dahil)</td></tr>
             <tr><td>Lint</td><td>npm run lint</td><td class="yes">✅</td><td class="yes">✅ 0 / 0</td></tr>
             <tr><td>Build (web)</td><td>npm run build</td><td class="yes">✅</td><td class="yes">✅ 2.05 s · 15 sayfa · 707.274 kelime</td></tr>
@@ -924,101 +924,101 @@ jarsigner -verify app-release-bundle.aab → jar verified (71.7 MB)</code></pre>
         </div>
       </details>
 
-      <h2>4.4 Mağaza Dosyaları (store-assets — git dışı)</h2>
+      <h2>4.4 Mağaza Dosyaları (MOBİL UYGULAMALARI — git dışı)</h2>
 
       <details class="acc">
-        <summary>store-assets/google-play/build.gradle <span class="path">store-assets/google-play/build.gradle</span></summary>
+        <summary>MOBİL UYGULAMALARI/Google Play Store/build.gradle <span class="path">MOBİL UYGULAMALARI/Google Play Store/build.gradle</span></summary>
         <div class="body">
-          <div class="codebar"><span class="name">store-assets/google-play/build.gradle</span><button class="copy" data-copy>Kopyala</button></div>
-          <pre><code>@@FILE:store-assets/google-play/build.gradle@@</code></pre>
+          <div class="codebar"><span class="name">MOBİL UYGULAMALARI/Google Play Store/build.gradle</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:MOBİL UYGULAMALARI/Google Play Store/build.gradle@@</code></pre>
         </div>
       </details>
 
       <details class="acc">
-        <summary>store-assets/google-play/AndroidManifest.xml <span class="path">store-assets/google-play/AndroidManifest.xml</span></summary>
+        <summary>MOBİL UYGULAMALARI/Google Play Store/AndroidManifest.xml <span class="path">MOBİL UYGULAMALARI/Google Play Store/AndroidManifest.xml</span></summary>
         <div class="body">
-          <div class="codebar"><span class="name">store-assets/google-play/AndroidManifest.xml</span><button class="copy" data-copy>Kopyala</button></div>
-          <pre><code>@@FILE:store-assets/google-play/AndroidManifest.xml@@</code></pre>
+          <div class="codebar"><span class="name">MOBİL UYGULAMALARI/Google Play Store/AndroidManifest.xml</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:MOBİL UYGULAMALARI/Google Play Store/AndroidManifest.xml@@</code></pre>
         </div>
       </details>
 
       <details class="acc">
-        <summary>store-assets/google-play/keystore-olustur.bat <span class="path">store-assets/google-play/keystore-olustur.bat</span></summary>
+        <summary>MOBİL UYGULAMALARI/Google Play Store/keystore-olustur.bat <span class="path">MOBİL UYGULAMALARI/Google Play Store/keystore-olustur.bat</span></summary>
         <div class="body">
           <div class="codebar"><span class="name">keystore-olustur.bat</span><button class="copy" data-copy>Kopyala</button></div>
-          <pre><code>@@FILE:store-assets/google-play/keystore-olustur.bat@@</code></pre>
+          <pre><code>@@FILE:MOBİL UYGULAMALARI/Google Play Store/keystore-olustur.bat@@</code></pre>
         </div>
       </details>
 
       <details class="acc">
-        <summary>store-assets/google-play/README.md <span class="path">store-assets/google-play/README.md</span></summary>
+        <summary>MOBİL UYGULAMALARI/Google Play Store/README.md <span class="path">MOBİL UYGULAMALARI/Google Play Store/README.md</span></summary>
         <div class="body">
-          <div class="codebar"><span class="name">store-assets/google-play/README.md</span><button class="copy" data-copy>Kopyala</button></div>
-          <pre><code>@@FILE:store-assets/google-play/README.md@@</code></pre>
+          <div class="codebar"><span class="name">MOBİL UYGULAMALARI/Google Play Store/README.md</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:MOBİL UYGULAMALARI/Google Play Store/README.md@@</code></pre>
         </div>
       </details>
 
       <details class="acc">
-        <summary>store-assets/google-play/yukleme-adimlari.md <span class="path">store-assets/google-play/yukleme-adimlari.md</span></summary>
+        <summary>MOBİL UYGULAMALARI/Google Play Store/yukleme-adimlari.md <span class="path">MOBİL UYGULAMALARI/Google Play Store/yukleme-adimlari.md</span></summary>
         <div class="body">
-          <div class="codebar"><span class="name">store-assets/google-play/yukleme-adimlari.md</span><button class="copy" data-copy>Kopyala</button></div>
-          <pre><code>@@FILE:store-assets/google-play/yukleme-adimlari.md@@</code></pre>
+          <div class="codebar"><span class="name">MOBİL UYGULAMALARI/Google Play Store/yukleme-adimlari.md</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:MOBİL UYGULAMALARI/Google Play Store/yukleme-adimlari.md@@</code></pre>
         </div>
       </details>
 
       <details class="acc">
-        <summary>store-assets/google-play/magaza-metni.md <span class="path">store-assets/google-play/magaza-metni.md</span></summary>
+        <summary>MOBİL UYGULAMALARI/Google Play Store/magaza-metni.md <span class="path">MOBİL UYGULAMALARI/Google Play Store/magaza-metni.md</span></summary>
         <div class="body">
-          <div class="codebar"><span class="name">store-assets/google-play/magaza-metni.md</span><button class="copy" data-copy>Kopyala</button></div>
-          <pre><code>@@FILE:store-assets/google-play/magaza-metni.md@@</code></pre>
+          <div class="codebar"><span class="name">MOBİL UYGULAMALARI/Google Play Store/magaza-metni.md</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:MOBİL UYGULAMALARI/Google Play Store/magaza-metni.md@@</code></pre>
         </div>
       </details>
 
       <details class="acc">
-        <summary>store-assets/google-play/IMZALAMA-BILGILERI.txt <span class="path">store-assets/google-play/IMZALAMA-BILGILERI.txt</span></summary>
+        <summary>MOBİL UYGULAMALARI/Google Play Store/IMZALAMA-BILGILERI.txt <span class="path">MOBİL UYGULAMALARI/Google Play Store/IMZALAMA-BILGILERI.txt</span></summary>
         <div class="body">
           <div class="codebar"><span class="name">IMZALAMA-BILGILERI.txt</span><button class="copy" data-copy>Kopyala</button></div>
-          <pre><code>@@FILE:store-assets/google-play/IMZALAMA-BILGILERI.txt@@</code></pre>
+          <pre><code>@@FILE:MOBİL UYGULAMALARI/Google Play Store/IMZALAMA-BILGILERI.txt@@</code></pre>
         </div>
       </details>
 
       <details class="acc">
-        <summary>store-assets/apple-app-store/Info.plist <span class="path">store-assets/apple-app-store/Info.plist</span></summary>
+        <summary>MOBİL UYGULAMALARI/App Store/Info.plist <span class="path">MOBİL UYGULAMALARI/App Store/Info.plist</span></summary>
         <div class="body">
-          <div class="codebar"><span class="name">store-assets/apple-app-store/Info.plist</span><button class="copy" data-copy>Kopyala</button></div>
-          <pre><code>@@FILE:store-assets/apple-app-store/Info.plist@@</code></pre>
+          <div class="codebar"><span class="name">MOBİL UYGULAMALARI/App Store/Info.plist</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:MOBİL UYGULAMALARI/App Store/Info.plist@@</code></pre>
         </div>
       </details>
 
       <details class="acc">
-        <summary>store-assets/apple-app-store/PrivacyInfo.xcprivacy <span class="path">store-assets/apple-app-store/PrivacyInfo.xcprivacy</span></summary>
+        <summary>MOBİL UYGULAMALARI/App Store/PrivacyInfo.xcprivacy <span class="path">MOBİL UYGULAMALARI/App Store/PrivacyInfo.xcprivacy</span></summary>
         <div class="body">
           <div class="codebar"><span class="name">PrivacyInfo.xcprivacy</span><button class="copy" data-copy>Kopyala</button></div>
-          <pre><code>@@FILE:store-assets/apple-app-store/PrivacyInfo.xcprivacy@@</code></pre>
+          <pre><code>@@FILE:MOBİL UYGULAMALARI/App Store/PrivacyInfo.xcprivacy@@</code></pre>
         </div>
       </details>
 
       <details class="acc">
-        <summary>store-assets/apple-app-store/ExportOptions.plist <span class="path">store-assets/apple-app-store/ExportOptions.plist</span></summary>
+        <summary>MOBİL UYGULAMALARI/App Store/ExportOptions.plist <span class="path">MOBİL UYGULAMALARI/App Store/ExportOptions.plist</span></summary>
         <div class="body">
           <div class="codebar"><span class="name">ExportOptions.plist</span><button class="copy" data-copy>Kopyala</button></div>
-          <pre><code>@@FILE:store-assets/apple-app-store/ExportOptions.plist@@</code></pre>
+          <pre><code>@@FILE:MOBİL UYGULAMALARI/App Store/ExportOptions.plist@@</code></pre>
         </div>
       </details>
 
       <details class="acc">
-        <summary>store-assets/apple-app-store/README.md <span class="path">store-assets/apple-app-store/README.md</span></summary>
+        <summary>MOBİL UYGULAMALARI/App Store/README.md <span class="path">MOBİL UYGULAMALARI/App Store/README.md</span></summary>
         <div class="body">
-          <div class="codebar"><span class="name">store-assets/apple-app-store/README.md</span><button class="copy" data-copy>Kopyala</button></div>
-          <pre><code>@@FILE:store-assets/apple-app-store/README.md@@</code></pre>
+          <div class="codebar"><span class="name">MOBİL UYGULAMALARI/App Store/README.md</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:MOBİL UYGULAMALARI/App Store/README.md@@</code></pre>
         </div>
       </details>
 
       <details class="acc">
-        <summary>store-assets/apple-app-store/yukleme-adimlari.md <span class="path">store-assets/apple-app-store/yukleme-adimlari.md</span></summary>
+        <summary>MOBİL UYGULAMALARI/App Store/yukleme-adimlari.md <span class="path">MOBİL UYGULAMALARI/App Store/yukleme-adimlari.md</span></summary>
         <div class="body">
-          <div class="codebar"><span class="name">store-assets/apple-app-store/yukleme-adimlari.md</span><button class="copy" data-copy>Kopyala</button></div>
-          <pre><code>@@FILE:store-assets/apple-app-store/yukleme-adimlari.md@@</code></pre>
+          <div class="codebar"><span class="name">MOBİL UYGULAMALARI/App Store/yukleme-adimlari.md</span><button class="copy" data-copy>Kopyala</button></div>
+          <pre><code>@@FILE:MOBİL UYGULAMALARI/App Store/yukleme-adimlari.md@@</code></pre>
         </div>
       </details>
 
@@ -1091,16 +1091,16 @@ set ANDROID_HOME=C:\dev\PageScanner\android-sdk
 gradlew.bat bundleRelease --no-daemon
 
 # Çıktı: android\app\build\outputs\bundle\release\app-release.aab
-# Kopyası: store-assets\google-play\app-release-bundle.aab
+# Kopyası: "MOBİL UYGULAMALARI\Google Play Store\app-release-bundle.aab"
 
-"%JAVA_HOME%\bin\jarsigner.exe" -verify store-assets\google-play\app-release-bundle.aab</code></pre>
+"%JAVA_HOME%\bin\jarsigner.exe" -verify "MOBİL UYGULAMALARI\Google Play Store\app-release-bundle.aab"</code></pre>
       <ul class="clean">
         <li>Paket <code>com.erkekadaminelkitabi</code> · minSdk 23 · targetSdk 35 · versionName 1.0.0 · versionCode 10000.</li>
-        <li>İmza: <code>store-assets/google-play/keystore.properties</code> (alias <code>elkitabi</code>, SHA-256 <code>71:61:F0:…:CD:89</code>).</li>
+        <li>İmza: <code>MOBİL UYGULAMALARI/Google Play Store/keystore.properties</code> (alias <code>elkitabi</code>, SHA-256 <code>71:61:F0:…:CD:89</code>).</li>
         <li>Tüm içerik <code>android/app/src/main/assets/public/</code> içinde — uçak modunda çalışır.</li>
         <li>Play Console: Data safety “No data collected / No data shared”, Ads “No ads”, içerik derecelendirmesi 18+, Internal testing → Production %10.</li>
       </ul>
-      <div class="note info"><b>Play Store ↔ Play Kitaplar:</b> Bu proje etkileşimli bir <b>uygulama</b> → Play Store <code>.aab</code>. EPUB/PDF e-kitap dağıtımı ayrı kanaldır (Play Books Partner Center, ISBN önerilir) ve bu paketi etkilemez. Ayrıntı: <code>store-assets/google-play/README.md</code>.</div>
+      <div class="note info"><b>Play Store ↔ Play Kitaplar:</b> Bu proje etkileşimli bir <b>uygulama</b> → Play Store <code>.aab</code>. EPUB/PDF e-kitap dağıtımı ayrı kanaldır (Play Books Partner Center, ISBN önerilir) ve bu paketi etkilemez. Ayrıntı: <code>MOBİL UYGULAMALARI/Google Play Store/README.md</code>.</div>
 
       <h2>5.5 iOS — Capacitor (macOS + Xcode 15+)</h2>
       <div class="note err">Windows'ta <code>.ipa</code> derlenemez; <code>pod install</code> ve <code>xcodebuild</code> yalnızca macOS'ta çalışır. Windows'ta yalnızca <code>npx cap sync ios</code> ile <code>dist</code> kopyası güncellenir.</div>
@@ -1112,7 +1112,7 @@ npx cap open ios        # Signing Team → Product → Archive → Upload
 xcodebuild -workspace ios/App/App.xcworkspace -scheme App -configuration Release \
   -archivePath build/App.xcarchive archive
 xcodebuild -exportArchive -archivePath build/App.xcarchive \
-  -exportOptionsPlist store-assets/apple-app-store/ExportOptions.plist -exportPath build/ipa</code></pre>
+  -exportOptionsPlist MOBİL UYGULAMALARI/App Store/ExportOptions.plist -exportPath build/ipa</code></pre>
       <ul class="clean">
         <li>Bundle ID <code>com.erkekadaminelkitabi</code> · 1.0.0 / 10000 · iPhone portrait · arm64.</li>
         <li><code>Info.plist</code>: <code>ITSAppUsesNonExemptEncryption=false</code>, ATS sıkı, izin istenmez.</li>
@@ -1146,9 +1146,9 @@ xcodebuild -exportArchive -archivePath build/App.xcarchive \
       <h2>Zorunlu (yayın öncesi)</h2>
       <label class="chk" data-chk="c1"><input type="checkbox"><div><div class="t">Commit + push</div><div class="d">Değişiklikleri GitHub'a gönder; Cloudflare otomatik derler.</div></div></label>
       <label class="chk" data-chk="c2"><input type="checkbox"><div><div class="t">Canlı başlık doğrulaması</div><div class="d">CSP / X-Frame / Referrer başlıklarını <code>curl -sI</code> ile kontrol et.</div></div></label>
-      <label class="chk" data-chk="c3"><input type="checkbox"><div><div class="t">AAB yükle (Play Console)</div><div class="d"><code>store-assets/google-play/app-release-bundle.aab</code> → Internal testing → Production.</div></div></label>
+      <label class="chk" data-chk="c3"><input type="checkbox"><div><div class="t">AAB yükle (Play Console)</div><div class="d"><code>MOBİL UYGULAMALARI/Google Play Store/app-release-bundle.aab</code> → Internal testing → Production.</div></div></label>
       <label class="chk" data-chk="c4"><input type="checkbox"><div><div class="t">iOS arşivi (macOS + Xcode)</div><div class="d"><code>npx cap sync ios</code> → Xcode Archive → App Store Connect.</div></div></label>
-      <label class="chk" data-chk="c5"><input type="checkbox"><div><div class="t">store-assets klasörünü yedekle</div><div class="d"><code>android.keystore</code>, <code>keystore.properties</code>, <code>IMZALAMA-BILGILERI.txt</code> git dışında; kaybedilirse upload key reset gerekir.</div></div></label>
+      <label class="chk" data-chk="c5"><input type="checkbox"><div><div class="t">MOBİL UYGULAMALARI klasörünü yedekle</div><div class="d"><code>android.keystore</code>, <code>keystore.properties</code>, <code>IMZALAMA-BILGILERI.txt</code> git dışında; kaybedilirse upload key reset gerekir.</div></div></label>
       <label class="chk" data-chk="c6"><input type="checkbox"><div><div class="t">İlk sürümden sonra sürüm ritüeli</div><div class="d"><code>package.json</code> version artır → <code>npm run version:sync</code> → web push + <code>mobil-build.bat</code> + AAB/IPA.</div></div></label>
 
       <h2>Hesap / donanım</h2>
@@ -1234,7 +1234,7 @@ xcodebuild -exportArchive -archivePath build/App.xcarchive \
             <tr><td>Data safety</td><td><b>No data collected · No data shared</b> · veri türü seçilmez · uygulama içi satın alma yok · reklam yok</td></tr>
             <tr><td>Government apps / News / COVID / Financial / Health</td><td>Hepsi <b>No</b> (sağlık içeriği eğitim amaçlıdır; sağlık verisi veya izni yoktur)</td></tr>
             <tr><td>Account deletion</td><td>Gerekmez (hesap yok). Gizlilik sayfasında açıklanmıştır.</td></tr>
-            <tr><td>AAB</td><td><code>store-assets/google-play/app-release-bundle.aab</code> (68.4 MiB, imzalı)</td></tr>
+            <tr><td>AAB</td><td><code>MOBİL UYGULAMALARI/Google Play Store/app-release-bundle.aab</code> (68.4 MiB, imzalı)</td></tr>
             <tr><td>Imza SHA-256</td><td><code>71:61:F0:8A:4D:56:D3:0B:44:56:20:B9:A3:D9:AF:03:D2:1C:F5:26:B9:8E:18:47:AF:72:ED:59:5D:DF:CD:89</code></td></tr>
             <tr><td>Mağaza görselleri</td><td>512×512 ikon: <code>play-icon-512.png</code> · 1024×500 öne çıkan: <code>play-feature-1024x500.png</code> · en az 2 telefon ekran görüntüsü</td></tr>
           </tbody>
@@ -1248,7 +1248,7 @@ xcodebuild -exportArchive -archivePath build/App.xcarchive \
       </div>
 
       <h3>Tam açıklama kaynağı</h3>
-      <p>Tam açıklama (4.000 karakter sınırı) <code>store-assets/google-play/magaza-metni.md</code> dosyasında hazırdır; “Tam açıklama” başlığı altındaki bloğu Play Console’a kopyalayın.</p>
+      <p>Tam açıklama (4.000 karakter sınırı) <code>MOBİL UYGULAMALARI/Google Play Store/magaza-metni.md</code> dosyasında hazırdır; “Tam açıklama” başlığı altındaki bloğu Play Console’a kopyalayın.</p>
 
       <h2>Apple App Store — form cevapları</h2>
       <div class="table-wrap">

@@ -1,8 +1,8 @@
 apply plugin: 'com.android.application'
 
-// İmza bilgileri depo dışında (store-assets/ .gitignore içinde) tutulur.
+// İmza bilgileri depo dışında (MOBİL UYGULAMALARI/ .gitignore içinde) tutulur.
 // Dosya yoksa release derlemesi imzasız üretilir; CI yalnızca debug/derleme kontrolü yapar.
-def keystorePropertiesFile = rootProject.file("../store-assets/google-play/keystore.properties")
+def keystorePropertiesFile = rootProject.file("../MOBİL UYGULAMALARI/Google Play Store/keystore.properties")
 def keystoreProperties = new Properties()
 def hasReleaseKey = false
 if (keystorePropertiesFile.exists()) {
@@ -30,7 +30,8 @@ android {
     signingConfigs {
         release {
             if (hasReleaseKey) {
-                storeFile file(keystoreProperties['storeFile'])
+                def storeFilePath = keystoreProperties['storeFile']
+                storeFile storeFilePath ? file(storeFilePath) : new File(keystorePropertiesFile.parentFile, 'android.keystore')
                 storePassword keystoreProperties['storePassword']
                 keyAlias keystoreProperties['keyAlias']
                 keyPassword keystoreProperties['keyPassword']

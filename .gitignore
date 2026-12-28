@@ -36,7 +36,7 @@ Thumbs.db
 /Veri Tabanı.txt
 
 # Mağaza varlıkları, paketler ve imzalama dosyaları
-/store-assets/
+/MOBİL UYGULAMALARI/
 /android/app/*.keystore
 /android/app/*.jks
 /ios/*.p12

@@ -60,7 +60,7 @@ gradlew.bat bundleRelease
 - `capacitor.config.json`: `webDir: "dist"`, **`server.url` yoktur**.
 - Sürüm senkronu: `package.json` `version` → Android `versionName`/`versionCode`
   ve iOS `CFBundleShortVersionString`/`CFBundleVersion` (`npm run version:sync`).
-- Mağaza metinleri, ikonlar ve imza şablonları: `store-assets/` (git dışı).
+- Mağaza metinleri, ikonlar ve imza şablonları: `MOBİL UYGULAMALARI/` (git dışı).
 - Yayın rehberi: `YAYIN.md`.
 
 ## Mimari
@@ -78,7 +78,7 @@ pages-src/<slug>/           her modülün bağımsız Vite projesi (scaffold ür
 public/                     statik kök varlıklar (manifest, sw, _headers, _redirects, tema boot, görseller)
 scripts/                    build, verify, version-sync, scaffold, deploy
 android/  ios/              Capacitor native projeleri (git'te; build çıktıları hariç)
-store-assets/               mağaza dosyaları + imza anahtarı (git dışı)
+MOBİL UYGULAMALARI/               mağaza dosyaları + imza anahtarı (git dışı)
 ATIK/                       kullanılmayan eski dosyalar (arşiv)
 ```
 
@@ -104,5 +104,5 @@ ATIK/                       kullanılmayan eski dosyalar (arşiv)
 ## Yayın
 
 - Web: Cloudflare Pages (`erkekadaminelkitabi.pages.dev`), build `npm run build:fast`, çıktı `dist`.
-- Android: Play Console `.aab` → `store-assets/google-play/app-release-bundle.aab`.
+- Android: Play Console `.aab` → `MOBİL UYGULAMALARI/Google Play Store/app-release-bundle.aab`.
 - iOS: macOS + Xcode ile `ios/App` arşivi (Windows'ta `.ipa` derlenemez).
