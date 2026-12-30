@@ -159,7 +159,7 @@ export const positions = [
       'İlk savunma hattında baskı yapmak',
     ],
     traits: ['Bitiricilik', 'Konumlanma', 'Fizik', 'Hava topu', 'Soğukkanlılık'],
-    players: ['Ronaldo Nazário', 'Robert Lewandowski', 'Thierry Henry', 'Hakan Şükür', 'Erling Haaland'],
+    players: ['Ronaldo Nazário', 'Robert Lewandowski', 'Thierry Henry', 'Erling Haaland'],
   },
   {
     id: 'rw',

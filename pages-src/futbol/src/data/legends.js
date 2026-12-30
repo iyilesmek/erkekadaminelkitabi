@@ -272,23 +272,6 @@ export const legends = [
     quote: 'Futbol, centilmenlikle güzeldir.',
   },
   {
-    id: 'hakan-sukur',
-    name: 'Hakan Şükür',
-    fullName: 'Hakan Şükür',
-    flag: 'tr',
-    country: 'Türkiye',
-    era: '1971–',
-    position: 'Santrfor',
-    group: 'Hücum',
-    region: 'turkiye',
-    clubs: 'Galatasaray · Torino · Inter · Parma · Blackburn',
-    nickname: 'Boğaz’ın Kralı',
-    bio:
-      'Süper Lig tarihinin en golcü oyuncusu (249 gol). 2002 Dünya Kupası’nda Güney Kore’ye karşı 10,8 saniyede attığı golle Dünya Kupası tarihinin en hızlı golünü kaydetti. Türkiye’nin 2002’deki üçüncülüğünün sembolü.',
-    achievement: '249 Süper Lig golü · Dünya Kupası tarihinin en hızlı golü',
-    quote: 'Gol atmak benim işim.',
-  },
-  {
     id: 'rustu',
     name: 'Rüştü Reçber',
     fullName: 'Rüştü Reçber',

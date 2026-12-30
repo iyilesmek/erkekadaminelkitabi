@@ -98,7 +98,7 @@ export const timeline = [
   {
     year: '2002',
     title: 'Türkiye’nin dünya üçüncülüğü',
-    text: 'Türkiye, 2002 Dünya Kupası’nda üçüncü oldu. Hakan Şükür’ün 10,8 saniyedeki golü turnuva tarihinin en hızlısı olarak kayıtlara geçti.',
+    text: 'Türkiye, 2002 Dünya Kupası’nda üçüncü olarak tarihindeki en büyük başarısına ulaştı.',
     icon: '🥉',
   },
   {

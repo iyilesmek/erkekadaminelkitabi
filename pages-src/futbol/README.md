@@ -17,7 +17,7 @@ efsanelerden futbol sözlüğüne kadar geniş bir içerik sunar.
   gibi 19 lig. Son şampiyonlar ve lig detayları.
 - **Turnuvalar** — Dünya Kupası, Şampiyonlar Ligi, Avrupa Ligi, EURO, Copa América,
   AFCON, Türkiye Kupası ve daha fazlası; şampiyonluk tablolarıyla.
-- **Efsaneler** — Pelé, Maradona, Messi, Cruyff, Zidane, Metin Oktay, Hakan Şükür, Alex
+- **Efsaneler** — Pelé, Maradona, Messi, Cruyff, Zidane, Metin Oktay, Alex
   de Souza gibi 22 isim; biyografi, başarılar ve unutulmaz sözler.
 - **Tarih** — 1863'ten 2025'e uzanan zaman çizgisi ve dört futbol dönemi.
 - **Sözlük** — 70 terim, kategori filtresi ve anlık arama.

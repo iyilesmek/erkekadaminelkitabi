@@ -8,7 +8,7 @@ import { leagues } from '../data/leagues'
 import { legends } from '../data/legends'
 
 const featuredLeagues = ['super-lig', 'premier-league', 'la-liga', 'serie-a', 'bundesliga', 'brasileirao', 'saudi-pro-league', 'mls']
-const spotlightIds = ['messi', 'maradona', 'hakan-sukur']
+const spotlightIds = ['messi', 'maradona', 'lefter']
 
 const heroPlayers = formations[0].positions.map((player, index) => ({
   ...player,

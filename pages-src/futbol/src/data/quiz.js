@@ -61,11 +61,11 @@ export const quizQuestions = [
       'Real Madrid, 15 kezle Şampiyonlar Ligi’nin (ve eski Avrupa Kupası’nın) en başarılı kulübüdür. 2016-2018 arasında üst üste üç kez kazandı.',
   },
   {
-    question: 'Süper Lig tarihinin en golcü oyuncusu kimdir?',
-    options: ['Alex de Souza', 'Hakan Şükür', 'Metin Oktay', 'Burak Yılmaz'],
+    question: 'Süper Lig tarihinde en çok şampiyonluk yaşayan kulüp hangisidir?',
+    options: ['Fenerbahçe', 'Galatasaray', 'Beşiktaş', 'Trabzonspor'],
     answer: 1,
     explanation:
-      'Hakan Şükür, 249 golle Süper Lig tarihinin en golcü oyuncusudur. Ayrıca 2002 Dünya Kupası’nda 10,8 saniyede gol atarak turnuva tarihinin en hızlı golünü kaydetti.',
+      'Galatasaray, 25 şampiyonlukla Süper Lig tarihinin en başarılı kulübüdür. Ligin ilk sezonu 1959’da oynanmıştır.',
   },
   {
     question: 'Total Football hangi ülkenin futbol ekolüdür?',
@@ -112,7 +112,7 @@ export const quizQuestions = [
 export const dailyFacts = [
   'Bir futbolcu bir maçta ortalama 10–12 kilometre koşar. Orta saha oyuncuları bu mesafeyi 13 kilometreye çıkarabilir.',
   'Profesyonel bir futbolcunun şut hızı 120 km/s’yi aşabilir. En sert şutlardan biri 2006’da Ronny Heberson’un 211 km/s’lik vuruşudur.',
-  '2002 Dünya Kupası’nda Hakan Şükür, Güney Kore’ye karşı 10,8 saniyede gol atarak Dünya Kupası tarihinin en hızlı golünü kaydetti.',
+  'Dünya Kupası tarihinin en golcü oyuncusu 16 golle Miroslav Klose’dir.',
   'Futbolun modern kuralları 1863’te yazıldı; ancak top oyunlarının kökeni 2.000 yıldan fazla geriye gider.',
   'Şampiyonlar Ligi marşı, 1992’den beri maçlardan önce çalınır. Marş üç dilde (İngilizce, Almanca, Fransızca) söylenir.',
   '2026 Dünya Kupası, ilk kez 48 takımla düzenlenecek. ABD, Kanada ve Meksika ortak ev sahipliği yapacak.',

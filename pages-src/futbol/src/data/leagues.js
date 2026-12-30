@@ -19,7 +19,7 @@ export const leagues = [
     desc:
       'Türk futbolunun en üst ligi. 1959’da kurulan lig, Galatasaray, Fenerbahçe, Beşiktaş ve Trabzonspor’un rekabetiyle şekillenen köklü bir futbol kültürüne sahip.',
     funFact:
-      'Süper Lig’in en golcü ismi 249 golle Hakan Şükür’dür. Lig tarihinde en çok şampiyonluk yaşayan takım ise 25 kezle Galatasaray’dır.',
+      'Süper Lig’de en çok şampiyonluk yaşayan takım 25 kezle Galatasaray’dır; lig, üç büyüklerin ve Trabzonspor’un rekabetiyle şekillenmiştir.',
     clubs: ['Galatasaray', 'Fenerbahçe', 'Beşiktaş', 'Trabzonspor', 'Başakşehir', 'Samsunspor'],
     recent: [
       ['2024-25', 'Galatasaray'],

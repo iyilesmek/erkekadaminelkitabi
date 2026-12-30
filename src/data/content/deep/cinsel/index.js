@@ -1,3 +1,4 @@
+import { parts0 } from './parts0.js'
 import { parts1 } from './parts1.js'
 import { parts2 } from './parts2.js'
 import { parts3 } from './parts3.js'
@@ -26,7 +27,7 @@ import { parts25 } from './parts25.js'
 
 export default {
   lead:
-    'Cinsellik, orgazm, erken boşalma, ilişki dinamikleri, aldatma, narsisizm ve duygusal şema. On bölümlük derin dosya; her bölüm kendi içinde bütünlüklü bir rehber olarak kurgulanmıştır.',
-  parts: [...parts1, ...parts2, ...parts3, ...parts4, ...parts5, ...parts6, ...parts7, ...parts8, ...parts9, ...parts10, ...parts11, ...parts12, ...parts13, ...parts14, ...parts15, ...parts16, ...parts17, ...parts18, ...parts19, ...parts20, ...parts21, ...parts22, ...parts23, ...parts24, ...parts25],
+    'Bu modül, İslami ahlak çerçevesinde evlilik içindeki cinselliği ve duygusal ilişkileri ele alır. Evlilik teşvik edilir; zina ve evlilik dışı ilişkiler açıkça reddedilir. Orgazm, erken boşalma, iletişim, onarım, aldatma ve duygusal şema; her bölüm kendi içinde bütünlüklü bir rehber olarak kurgulanmıştır.',
+  parts: [...parts0, ...parts1, ...parts2, ...parts3, ...parts4, ...parts5, ...parts6, ...parts7, ...parts8, ...parts9, ...parts10, ...parts11, ...parts12, ...parts13, ...parts14, ...parts15, ...parts16, ...parts17, ...parts18, ...parts19, ...parts20, ...parts21, ...parts22, ...parts23, ...parts24, ...parts25],
 }
 
