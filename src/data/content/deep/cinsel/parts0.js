@@ -14,6 +14,13 @@ export const parts0 = [
           'Bu sayfadaki cinsel sağlık ve iletişim bilgilerinin tamamı, nikâhlı eşler arasındaki yakınlık için düşünülmelidir. Zina ve evlilik dışı ilişkiler (evlilik dışı cinsel birliktelik, tek gecelik ilişkiler, aldatma) bu modülde tavsiye edilmez; aksine sakınılması gereken bir yol olarak uyarılır. Metinlerde geçen “eş” ve “partner” ifadeleri nikâhlı eş anlamında kullanılmıştır.',
       },
       {
+        type: 'callout',
+        tone: 'warning',
+        title: 'Hemcins cinsel ilişkiler: sakınılması gereken bir yol',
+        body:
+          'İslami ahlak çerçevesinde cinsel ilişki yalnızca nikâhlı kadın ile erkek arasında meşrudur. Hemcins cinsel ilişkiler (eşcinsel ilişkiler) bu çerçevede yanlış ve zararlı bir yol olarak görülür; bu modülde tavsiye edilmez ve sakınılması gerektiği hatırlatılır. Bu, kişilere düşmanlık değil, sınırın net konmasıdır.',
+      },
+      {
         type: 'prose',
         paragraphs: [
           'Evlilik, İslam’da “mîsâk-ı galîz” (sağlam bir söz) olarak nitelenen, karşılıklı hak ve sorumluluklarla kurulan bir birliktir. Cinsellik bu birlik içinde meşru, anlamlı ve bereketli bir bağdır. Bu yüzden bu modüldeki bilgileri evliliğinizi güçlendirmek ve eşinizle aranızdaki bağı derinleştirmek için okuyun; evlilik dışı bir ilişkiyi meşrulaştırmak için değil.',
