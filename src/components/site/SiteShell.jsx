@@ -4,7 +4,7 @@ import ThemeMenu from '../ThemeMenu'
 import { useTheme } from '../../lib/theme'
 import { useVisited } from '../../lib/hooks'
 import { buildModuleIndex, searchIn, slugify } from '../../lib/search-core'
-import { homeHref } from '../../lib/asset'
+import { homeHref, staticPageHref } from '../../lib/asset'
 import { useDialog } from '../../lib/useDialog'
 import { pwaEnabled, subscribe, promptInstall } from '../../lib/pwa'
 import { SUPPORT_EMAIL, SUPPORT_MAILTO } from '../../lib/contact'
@@ -268,7 +268,7 @@ export default function SiteShell({ module, content, children }) {
             <span>
               Destek: <a href={SUPPORT_MAILTO}>{SUPPORT_EMAIL}</a>
             </span>
-            <a href="/gizlilik/">Gizlilik Politikası</a>
+            <a href={staticPageHref('gizlilik')}>Gizlilik Politikası</a>
             <a href={homeHref()}>Diğer sayfalar <Icon name="ArrowRight" size={12} /></a>
           </div>
         </div>

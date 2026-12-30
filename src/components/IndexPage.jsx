@@ -4,7 +4,7 @@ import ContentStats from './ContentStats'
 import Layout from './Layout'
 import { modules, categories } from '../data/modules'
 import { useVisited } from '../lib/hooks'
-import { asset, pageHref } from '../lib/asset'
+import { asset, pageHref, staticPageHref } from '../lib/asset'
 import { getContentStats, formatNumber } from '../lib/stats'
 import { SUPPORT_EMAIL, SUPPORT_MAILTO } from '../lib/contact'
 
@@ -130,8 +130,8 @@ export default function IndexPage() {
         <footer className="ea-index-foot">
           <span>Reklam yok, izleme yok, hesap gerekmez.</span>
           <span className="ea-index-foot-links">
-            <a href="/gizlilik/">Gizlilik Politikası</a>
-            <a href="/privacy/" lang="en">Privacy</a>
+            <a href={staticPageHref('gizlilik')}>Gizlilik Politikası</a>
+            <a href={staticPageHref('privacy')} lang="en">Privacy</a>
             <span>
               Destek: <a href={SUPPORT_MAILTO}>{SUPPORT_EMAIL}</a>
             </span>

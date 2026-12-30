@@ -599,6 +599,27 @@
         </table>
       </div>
 
+      <h2>Emülatör Testi — Android 15 (API 35, Pixel 6 profili, x86_64)</h2>
+      <p style="font-size:13px;color:var(--muted)">Gerçek Android emülatöründe (WHPX hızlandırmalı, 1080×2400 @420dpi) imzalı <code>app-release.apk</code> kuruldu ve uçtan uca test edildi.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Senaryo</th><th>İlk Sonuç</th><th>Düzeltme / Nihai Sonuç</th></tr></thead>
+          <tbody>
+            <tr><td>Kurulum & soğuk açılış</td><td class="yes">✅ 1 sn içinde açıldı, çökme yok</td><td class="yes">✅ Capacitor köprüsü + 6 eklenti yüklendi</td></tr>
+            <tr><td>Durum çubuğu / Android 15 edge-to-edge</td><td class="no">❌ Üst bar ve sayfa başlığı durum çubuğunun altına giriyordu</td><td class="yes">✅ <code>windowOptOutEdgeToEdgeEnforcement=true</code> (styles.xml) + <code>states.css</code> safe-area düzeltmesi</td></tr>
+            <tr><td>Modül gezinme (dizin → Futbol / Dövüş / Finans)</td><td class="no">❌ <code>/futbol/</code> isteği Capacitor html5mode ile kök <code>index.html</code>'e düşüyordu</td><td class="yes">✅ <code>pageHref</code> native'de <code>/&lt;slug&gt;/index.html</code> döndürür; 3 modül de açıldı</td></tr>
+            <tr><td>Gizlilik / Destek sayfaları (native)</td><td class="no">❌ Aynı SPA düşüşü riski</td><td class="yes">✅ <code>staticPageHref</code> eklendi; TR ve EN gizlilik sayfaları uygulama içinde açıldı</td></tr>
+            <tr><td>Sayfa içi arama sonucu → bölüm içi başlığa atlama</td><td class="no">❌ Geç bölümdeki başlık kademeli render yüzünden DOM'da yoktu</td><td class="yes">✅ Dossier hedefin bölümünü açar, öğe belirene kadar bekler; "Boks: Bilimin Yumruklaşması" başlığına indi</td></tr>
+            <tr><td>Android geri tuşu</td><td class="yes">✅ Modülden dizine, dizinden çıkış</td><td class="yes">✅ <code>App.backButton</code> beklendiği gibi</td></tr>
+            <tr><td>Uçak modu (çevrimdışı)</td><td class="yes">✅ Dizin + modül içeriği gömülü açıldı</td><td class="yes">✅ Ağ gerekmedi</td></tr>
+            <tr><td>Tercih kalıcılığı (Preferences)</td><td class="yes">✅ Tema + ziyaret <code>CapacitorStorage.xml</code>'de</td><td class="yes">✅ localStorage silinip uygulama açıldığında Preferences'tan geri yüklendi</td></tr>
+            <tr><td>Klavye / arama modalı</td><td class="yes">✅ Klavye açıldı, modal görünür kaldı</td><td class="yes">✅ <code>Keyboard.resize=body</code></td></tr>
+            <tr><td>Konsol / çökme logu</td><td class="yes">✅ 0 JS hatası, 0 crash</td><td class="yes">✅</td></tr>
+            <tr><td>iOS simülatörü</td><td class="part">—</td><td class="part">Windows'ta Xcode yok; iOS tarafı macOS'ta arşivlenecek</td></tr>
+          </tbody>
+        </table>
+      </div>
+
       <h2>Build / Lint / Audit Özeti (gerçek çıktı)</h2>
       <pre><code>npm run lint    → eslint src scripts --max-warnings=0 → 0 hata, 0 uyarı
 npm run verify  → Toplam: 707.274 kelime / 13 modül → 0 hata

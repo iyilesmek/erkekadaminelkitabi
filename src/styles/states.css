@@ -165,3 +165,39 @@ html.is-native .ea-topbar {
 }
 
 .ea-error-contact a:hover { border-bottom-color: currentColor; }
+
+/* ---------------------------------------------------------------------------
+   Safe-area düzeltmeleri (states.css en son yüklenir; layout.css'teki
+   .ea-topbar ve .ea-page kurallarını güvenli alanlarla birlikte ezer).
+   Android 15 edge-to-edge WebView ve çentikli cihazlarda içerik durum
+   çubuğunun altına girmez.
+   --------------------------------------------------------------------------- */
+html.is-native .ea-topbar {
+  height: calc(var(--ea-topbar) + env(safe-area-inset-top, 0px));
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+html.is-native .ea-page {
+  padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px));
+}
+
+html.is-native .st-main {
+  padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px));
+}
+
+html.is-native .st-footer-inner {
+  padding-bottom: calc(56px + env(safe-area-inset-bottom, 0px));
+}
+
+@media (max-width: 720px) {
+  html.is-native .ea-topbar {
+    height: calc(var(--ea-topbar) + env(safe-area-inset-top, 0px));
+    padding: env(safe-area-inset-top, 0px) 16px 0;
+  }
+}
+
+@media (max-width: 640px) {
+  html.is-native .st-footer-inner {
+    padding-bottom: calc(56px + env(safe-area-inset-bottom, 0px));
+  }
+}

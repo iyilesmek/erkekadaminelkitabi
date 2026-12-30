@@ -27,6 +27,28 @@ export function partWordCount(part) {
   return total
 }
 
+/** Bir bölümdeki blok başlığı kimliklerini (Section id) toplar. */
+const anchorCache = new WeakMap()
+
+function collectAnchors(blocks, prefix, out) {
+  for (const block of blocks || []) {
+    if (block.title) out.add(slugify(`${prefix} ${block.title}`))
+    if (block.type === 'tabs' && Array.isArray(block.tabs)) {
+      for (const tab of block.tabs) collectAnchors(tab.blocks, `${prefix} ${tab.label}`, out)
+    }
+  }
+  return out
+}
+
+/** Bölüme ait tüm blok başlığı kimlikleri (bir kez hesaplanır). */
+export function partAnchors(part) {
+  if (!part || !part.blocks) return new Set()
+  if (anchorCache.has(part)) return anchorCache.get(part)
+  const anchors = collectAnchors(part.blocks, '', new Set())
+  anchorCache.set(part, anchors)
+  return anchors
+}
+
 export default function Dossier({ parts }) {
   // Kademeli render: 200+ bölümü tek seferde DOM'a basmak mobilde ağır.
   const [visible, setVisible] = useState(() => Math.min(BATCH, parts.length))
@@ -105,19 +127,50 @@ export default function Dossier({ parts }) {
     }
   }, [parts])
 
-  // Doğrudan bağlantılar ve arama sonuçları #bolum-<id> kullanır.
+  // Doğrudan bağlantılar ve arama sonuçları #bolum-<id> ya da bölüm içi blok
+  // başlığı (#boks-bilimin-yumruklaşması) kullanır. Kademeli render nedeniyle
+  // hedef henüz DOM'da olmayabilir: bölüm açılır, öğe belirene kadar beklenir.
   useEffect(() => {
-    const scrollToHash = () => {
-      const hash = decodeURIComponent(window.location.hash.replace('#', ''))
-      if (!hash.startsWith('bolum-')) return
-      if (!revealUpTo(hash)) return
-      window.setTimeout(() => {
-        document.getElementById(hash)?.scrollIntoView({ behavior: 'auto', block: 'start' })
-      }, 90)
+    let cancelled = false
+
+    const scrollToElement = (id) => {
+      let tries = 0
+      const tick = () => {
+        if (cancelled) return
+        const el = document.getElementById(id)
+        if (el) {
+          el.scrollIntoView({ behavior: 'auto', block: 'start' })
+          return
+        }
+        if (tries++ < 120) requestAnimationFrame(tick)
+      }
+      requestAnimationFrame(tick)
     }
+
+    const scrollToHash = () => {
+      const raw = window.location.hash.replace('#', '')
+      if (!raw) return
+      const hash = decodeURIComponent(raw)
+
+      if (hash.startsWith('bolum-')) {
+        if (revealUpTo(hash)) scrollToElement(hash)
+        return
+      }
+
+      // Bölüm içi blok başlığı: hedefin bulunduğu bölümü aç, sonra öğeye kaydır.
+      const index = parts.findIndex((part) => partAnchors(part).has(hash))
+      if (index >= 0) {
+        setVisible((count) => (count > index ? count : Math.min(parts.length, index + 1)))
+        scrollToElement(hash)
+      }
+    }
+
     scrollToHash()
     window.addEventListener('hashchange', scrollToHash)
-    return () => window.removeEventListener('hashchange', scrollToHash)
+    return () => {
+      cancelled = true
+      window.removeEventListener('hashchange', scrollToHash)
+    }
   }, [parts, revealUpTo])
 
   const rendered = parts.slice(0, visible)
