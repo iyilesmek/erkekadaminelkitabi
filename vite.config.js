@@ -98,6 +98,68 @@ function legacyMedia() {
 }
 
 /**
+ * Geliştirme sunucusunda (npm run dev) alt sayfaları sunar.
+ *
+ * Modül siteleri `public/<slug>/index.html` olarak derlenmiş halde durur.
+ * Vite dev sunucusu dizin isteklerini (`/futbol/`, `/gizlilik/` …) kendi
+ * SPA yedeğiyle kök `index.html`'e düşürdüğü için, tıklanan alt sayfa
+ * açılmıyor gibi görünüyordu. Bu ara katman isteği ilgili `public/<yol>/index.html`
+ * dosyasından sunar; `vite preview` ve Cloudflare zaten doğru çalışır.
+ */
+function devStaticSubpages() {
+  const publicDir = path.resolve(process.cwd(), 'public')
+
+  const handler = (req, res, next) => {
+    if (!req.url || (req.method !== 'GET' && req.method !== 'HEAD')) return next()
+    let pathname
+    try {
+      pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname)
+    } catch {
+      return next()
+    }
+    if (pathname === '/' || pathname.startsWith('/@') || pathname.startsWith('/src/') || pathname.startsWith('/node_modules/')) {
+      return next()
+    }
+
+    const candidate = path.resolve(publicDir, pathname.replace(/^\/+/, ''))
+    if (!candidate.startsWith(publicDir + path.sep)) return next()
+
+    let file = null
+    try {
+      const stat = fs.statSync(candidate)
+      if (stat.isDirectory()) {
+        const index = path.join(candidate, 'index.html')
+        if (!fs.existsSync(index)) return next()
+        if (!pathname.endsWith('/')) {
+          res.statusCode = 302
+          res.setHeader('Location', pathname + '/')
+          return res.end()
+        }
+        file = index
+      } else if (stat.isFile() && pathname.endsWith('.html')) {
+        file = candidate
+      }
+    } catch {
+      return next()
+    }
+
+    if (!file) return next()
+    res.statusCode = 200
+    res.setHeader('Content-Type', 'text/html; charset=utf-8')
+    res.setHeader('Cache-Control', 'no-cache')
+    if (req.method === 'HEAD') return res.end()
+    return res.end(fs.readFileSync(file))
+  }
+
+  return {
+    name: 'dev-static-subpages',
+    configureServer(server) {
+      server.middlewares.use(handler)
+    },
+  }
+}
+
+/**
  * Kök derleme YALNIZCA dizin sayfasını üretir.
  * Modül sayfaları scripts/build-modules.mjs ile ayrı ayrı derlenir.
  *
@@ -112,7 +174,7 @@ export default defineConfig({
   define: {
     __EA_ASSET_BASE__: JSON.stringify(BASE),
   },
-  plugins: [react(), legacyMedia()],
+  plugins: [react(), legacyMedia(), devStaticSubpages()],
   server: { port: 5173, open: false },
   preview: { port: 4173, open: false },
   build: {
