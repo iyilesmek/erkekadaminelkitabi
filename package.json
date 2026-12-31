@@ -1,7 +1,7 @@
 {
   "name": "erkek-adamin-el-kitabi",
   "private": true,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "author": "serhatnehir.dev@gmail.com",
   "description": "Erkek Adamın El Kitabı — 15 bağımsız interaktif sayfa (Web PWA + Capacitor Android/iOS)",
   "type": "module",
