@@ -1,11 +1,12 @@
 # ---------------------------------------------------------------------------
-# Erkek Adamın El Kitabı — .gitignore
-# Hiçbir sır, yerel kaynak belgesi veya mağaza/imzalama dosyası depoya girmez.
+# Erkek Adamın El Kitabı - .gitignore
+# Hiçbir sır, yerel kaynak belgesi, derlenmiş paket veya imza dosyası depoya girmez.
 # ---------------------------------------------------------------------------
 
 # Bağımlılıklar ve derleme çıktıları
 node_modules/
 dist/
+build/
 .legacy-build/
 .wrangler/
 .vite/
@@ -13,6 +14,7 @@ dist/
 *.log
 .DS_Store
 Thumbs.db
+push-error.tmp
 
 # Ortam dosyaları (sırlar yalnızca yerelde kalır)
 .env
@@ -21,10 +23,10 @@ Thumbs.db
 .env.*.local
 !.env.example
 
-# Geliştirici raporu (yerel dokümantasyon; depoya girmez)
+# Geliştirici raporu (yerel dokümantasyon; ASLA GitHub'a girmez)
 /UYGULAMA_GELISTIRICI.html
 
-# Yerel kaynak belgeler (2 GB'a yakın; depoya ve GitHub'a gönderilmez)
+# Yerel kaynak belgeler (depoya ve GitHub'a gönderilmez)
 /KAYNAK DOSYALARI/
 /KAYNAK_DOSYALARI/
 *.docx
@@ -35,22 +37,33 @@ Thumbs.db
 /VERI_TABANI.txt
 /Veri Tabanı.txt
 
-# Mağaza varlıkları, paketler ve imzalama dosyaları
-/MOBİL UYGULAMALARI/
-/android/app/*.keystore
-/android/app/*.jks
-/ios/*.p12
-/ios/*.mobileprovision
-keystore.properties
+# Platform klasörleri: derlenmiş paketler, imza/sertifika dosyaları (git dışı)
+/Web Sürümü/dist/
+/Web Sürümü/ota/*.zip
+/public/ota/
+/Android Sürümü/releases/
+/Android Sürümü/*.aab
+/Android Sürümü/*.apk
+/Android Sürümü/*.keystore
+/Android Sürümü/*.jks
+/Android Sürümü/keystore.properties
+/Android Sürümü/IMZALAMA-BILGILERI.txt
+/Apple Store Sürümü/releases/
+/Apple Store Sürümü/certificates/
+/Apple Store Sürümü/*.ipa
+*.aab
+*.apk
+*.ipa
 *.jks
 *.keystore
 *.p12
 *.mobileprovision
+keystore.properties
 google-services.json
 GoogleService-Info.plist
-*.aab
-*.apk
-*.ipa
+
+# Eski klasör adı (geriye dönük uyumluluk)
+/MOBİL UYGULAMALARI/
 
 # Capacitor / native derleme çıktıları (web paketi dist/ ayrıca yok sayılır)
 /android/.gradle/

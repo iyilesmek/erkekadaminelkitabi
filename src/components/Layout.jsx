@@ -2,6 +2,8 @@ import { useEffect, useMemo, useState } from 'react'
 import { useTheme } from '../lib/theme'
 import Icon from './Icon'
 import ThemeMenu from './ThemeMenu'
+import SettingsModal from './SettingsModal'
+import AdBanner from './AdBanner'
 import { homeHref, pageHref, asset } from '../lib/asset'
 import { useDialog } from '../lib/useDialog'
 import { modules } from '../data/modules'
@@ -129,6 +131,7 @@ function InstallButton() {
 
 export default function Layout({ children, module = null, isIndex = false }) {
   const [searchOpen, setSearchOpen] = useState(false)
+  const [settingsOpen, setSettingsOpen] = useState(false)
   const { theme, setTheme, bluelight, toggleBluelight } = useTheme()
 
   useEffect(() => {
@@ -176,6 +179,16 @@ export default function Layout({ children, module = null, isIndex = false }) {
               toggleBluelight={toggleBluelight}
             />
             <button
+              type="button"
+              className="ea-settings-trigger"
+              onClick={() => setSettingsOpen(true)}
+              aria-label="Ayarlar ve Hata Bildir"
+              title="Ayarlar"
+            >
+              <Icon name="Settings" size={17} />
+              <span>Ayarlar</span>
+            </button>
+            <button
               className="ea-search-trigger"
               onClick={() => setSearchOpen(true)}
               aria-label="Ara (Ctrl K) — sayfalarda ara"
@@ -193,7 +206,16 @@ export default function Layout({ children, module = null, isIndex = false }) {
         <main className="ea-page" id="ana-icerik">{children}</main>
       </div>
 
+      <AdBanner />
       <SearchModal open={searchOpen} onClose={() => setSearchOpen(false)} />
+      <SettingsModal
+        open={settingsOpen}
+        onClose={() => setSettingsOpen(false)}
+        theme={theme}
+        setTheme={setTheme}
+        bluelight={bluelight}
+        toggleBluelight={toggleBluelight}
+      />
     </div>
   )
 }

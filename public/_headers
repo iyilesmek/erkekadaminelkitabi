@@ -4,7 +4,7 @@
 # ---------------------------------------------------------------------------
 
 /*
-  Content-Security-Policy: default-src 'self'; script-src 'self'; worker-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com; media-src 'self' https: blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com https://googleads.g.doubleclick.net https://fundingchoicesmessages.google.com; worker-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://www.google.com; font-src 'self' data:; connect-src 'self' https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://fundingchoicesmessages.google.com; frame-src https://www.youtube-nocookie.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com; media-src 'self' https: blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
@@ -41,4 +41,14 @@
 
 # Tema ön yükleme betiği küçük ve sürüm duyarlı
 /theme-boot.js
+  Cache-Control: public, max-age=0, must-revalidate
+
+# Sürüm bildirimi (OTA / güncelleme kontrolü) asla önbelleklenmez
+/version.json
+  Cache-Control: no-store
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+# Gizlilik politikası her zaman taze
+/privacy-policy.html
   Cache-Control: public, max-age=0, must-revalidate

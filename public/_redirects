@@ -21,5 +21,11 @@
 /pages/eril-enerji-ve-maskulanite/*  /eril-enerji-ve-maskulanite/:splat  301
 /pages/sohbet-ve-iletisim/*    /sohbet-ve-iletisim/:splat  301
 
+# Gizlilik politikası tek kanonik sayfa (eski adresler yönlendirilir)
+/gizlilik            /privacy-policy.html     301
+/gizlilik/*          /privacy-policy.html     301
+/privacy             /privacy-policy.html#en  301
+/privacy/*           /privacy-policy.html     301
+
 # SPA kabuğu: eşleşmeyen her yol dizin sayfasını 200 ile döndürür
 /*    /index.html    200

@@ -134,7 +134,12 @@ function TabsBlock({ block, renderBlocks, prefix = '' }) {
   // Deep-link support: search results target a section heading inside a tab.
   useEffect(() => {
     const syncFromHash = () => {
-      const hash = decodeURIComponent(window.location.hash.replace('#', ''))
+      let hash
+      try {
+        hash = decodeURIComponent(window.location.hash.replace('#', ''))
+      } catch {
+        return
+      }
       if (!hash) return
       const index = block.tabs.findIndex((tab) =>
         tab.blocks.some((b) => b.title && slugify(`${tab.label} ${b.title}`) === hash),
@@ -408,6 +413,22 @@ function toSeconds(stamp) {
   return parts.reduce((acc, n) => acc * 60 + n, 0)
 }
 
+/** YouTube kimliği yalnızca güvenli karakterlerden oluşabilir (iframe injection koruması). */
+function safeYoutubeId(value) {
+  const id = String(value || '').trim()
+  return /^[A-Za-z0-9_-]{6,20}$/.test(id) ? id : ''
+}
+
+/** Video/poster adresi: yalnızca göreli yol veya https. javascript:/data: reddedilir. */
+function safeMediaUrl(value) {
+  const url = String(value || '').trim()
+  if (!url) return ''
+  if (/^https:\/\/[^\s"'()]+$/i.test(url)) return url
+  if (/^\/[^\s"'()]*$/.test(url)) return url
+  if (/^\.\/[^\s"'()]*$/.test(url)) return url
+  return ''
+}
+
 function VideosBlock({ block, prefix }) {
   const [activeId, setActiveId] = useState(block.items[0]?.id)
   const [start, setStart] = useState(0)
@@ -420,10 +441,12 @@ function VideosBlock({ block, prefix }) {
   const mediaBase = import.meta.env.VITE_MEDIA_BASE || '/media/'
   const srcOf = (item) => {
     if (!item?.file) return ''
-    if (item.src) return item.src
+    if (item.src) return safeMediaUrl(item.src)
     const base = mediaBase.endsWith('/') ? mediaBase : `${mediaBase}/`
     return `${base}${encodeURIComponent(item.file)}`
   }
+  const youtubeId = safeYoutubeId(active?.youtubeId)
+  const posterUrl = safeMediaUrl(active?.poster)
 
   useEffect(() => {
     setFailed(false)
@@ -468,19 +491,24 @@ function VideosBlock({ block, prefix }) {
                 playsInline
                 preload="metadata"
                 src={srcOf(active)}
-                poster={active.poster}
+                poster={posterUrl || undefined}
                 onError={() => setFailed(true)}
               />
-            ) : playing && active?.youtubeId ? (
+            ) : playing && youtubeId ? (
               <iframe
                 key={`${active.id}-${start}`}
-                src={`https://www.youtube-nocookie.com/embed/${active.youtubeId}?start=${start}&autoplay=1&rel=0&modestbranding=1`}
+                src={`https://www.youtube-nocookie.com/embed/${youtubeId}?start=${start}&autoplay=1&rel=0&modestbranding=1`}
                 title={active.title}
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
+                referrerPolicy="strict-origin-when-cross-origin"
               />
             ) : (
-              <button className="ea-video-poster" onClick={() => setPlaying(true)} style={active?.poster ? { backgroundImage: `url(${active.poster})` } : undefined}>
+              <button
+                className="ea-video-poster"
+                onClick={() => setPlaying(true)}
+                style={posterUrl ? { backgroundImage: `url("${posterUrl.replace(/"/g, '%22')}")` } : undefined}
+              >
                 <span className="ea-video-play"><Icon name="Play" size={24} /></span>
                 <span className="ea-video-poster-meta">
                   <strong>{active?.title}</strong>

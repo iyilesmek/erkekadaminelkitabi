@@ -20,9 +20,11 @@ export default class ErrorBoundary extends Component {
   }
 
   componentDidCatch(error, info) {
-    // Geliştiriciye yol gösterir; üretimde kullanıcıya gösterilmez.
-    console.error('[EA] Beklenmeyen hata:', error?.message || error)
-    if (info?.componentStack) console.error(info.componentStack)
+    // Ayrıntılar yalnızca geliştirme konsolunda; üretimde hassas bilgi sızmaz.
+    if (import.meta.env.DEV) {
+      console.error('[EA] Beklenmeyen hata:', error?.message || error)
+      if (info?.componentStack) console.error(info.componentStack)
+    }
   }
 
   handleReset() {

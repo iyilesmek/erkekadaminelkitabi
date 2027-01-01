@@ -1,15 +1,16 @@
 /**
- * Sürüm senkronizasyonu (tek kaynak: package.json → Android + iOS).
+ * Sürüm senkronizasyonu (tek kaynak: package.json -> Android + iOS + web).
  *
- *   node scripts/version-sync.mjs            → senkronlar
- *   node scripts/version-sync.mjs --check    → yalnızca kontrol eder (CI)
+ *   node scripts/version-sync.mjs            -> senkronlar
+ *   node scripts/version-sync.mjs --check    -> yalnızca kontrol eder (CI)
  *
  * Kurallar:
- *  - Semver: package.json "version" (ör. 1.0.0)
+ *  - Semver: package.json "version" (ör. 1.0.5)
  *  - Android versionName = semver, versionCode = major*10000 + minor*100 + patch
- *    (1.0.0 → 10000). VERSION_CODE ortam değişkeni verilirse o kullanılır.
+ *    (1.0.5 -> 10005). VERSION_CODE ortam değişkeni verilirse o kullanılır.
  *  - iOS CFBundleShortVersionString = semver, CFBundleVersion = versionCode
- *  - capacitor.config.json appId / webDir / server.url yok kontrolü
+ *  - public/version.json: web + mobil OTA güncelleme bildirimi
+ *  - capacitor.config.json: appId / webDir / server.url yok kontrolü
  */
 import fs from 'node:fs'
 import path from 'node:path'
@@ -57,7 +58,7 @@ patch(
   'android/app/build.gradle',
 )
 
-// 2) iOS Info.plist (macOS'ta `npx cap add ios` sonrası oluşur)
+// 2) iOS Info.plist
 patch(
   'ios/App/App/Info.plist',
   (src) =>
@@ -80,17 +81,74 @@ patch(
   'ios/App/App.xcodeproj/project.pbxproj',
 )
 
-// 3) Store referans dosyaları (senkron kalmalı)
+// 3) Mağaza referans dosyaları (senkron kalmalı)
 patch(
-  'MOBİL UYGULAMALARI/Google Play Store/build.gradle',
+  'Android Sürümü/build.gradle',
   (src) =>
     src
       .replace(/versionCode\s+\d+/, `versionCode ${versionCode}`)
       .replace(/versionName\s+"[^"]*"/, `versionName "${semver}"`),
-  'MOBİL UYGULAMALARI/Google Play Store/build.gradle',
+  'Android Sürümü/build.gradle',
 )
 
-// 4) capacitor.config.json güvenlik kontrolleri
+// 3b) Apple Store Sürümü/Info.plist referansı
+patch(
+  'Apple Store Sürümü/Info.plist',
+  (src) =>
+    src
+      .replace(
+        /(<key>CFBundleShortVersionString<\/key>\s*<string>)[^<]*(<\/string>)/,
+        `$1${semver}$2`,
+      )
+      .replace(/(<key>CFBundleVersion<\/key>\s*<string>)[^<]*(<\/string>)/, `$1${versionCode}$2`),
+  'Apple Store Sürümü/Info.plist',
+)
+
+// 4) public/version.json (web + OTA manifesti)
+const versionJsonPath = path.join(root, 'public', 'version.json')
+let existingVersion = {}
+try {
+  existingVersion = JSON.parse(fs.readFileSync(versionJsonPath, 'utf8'))
+} catch {
+  existingVersion = {}
+}
+const sameVersion = existingVersion.version === semver && Number(existingVersion.versionCode) === versionCode
+const releasedAt = sameVersion && existingVersion.releasedAt
+  ? existingVersion.releasedAt
+  : new Date().toISOString().slice(0, 10)
+const keepOta =
+  existingVersion.ota && existingVersion.ota.version === semver ? existingVersion.ota : null
+const versionJson = {
+  name: 'Erkek Adamın El Kitabı',
+  version: semver,
+  versionCode,
+  releasedAt,
+  webUrl: 'https://erkekadaminelkitabi.pages.dev',
+  privacyUrl: 'https://erkekadaminelkitabi.pages.dev/privacy-policy.html',
+  supportEmail: 'nehirdijital.dev@gmail.com',
+  ota: keepOta,
+}
+const versionJsonText = JSON.stringify(versionJson, null, 2) + '\n'
+const beforeVersionJson = fs.existsSync(versionJsonPath) ? fs.readFileSync(versionJsonPath, 'utf8') : ''
+if (beforeVersionJson !== versionJsonText) {
+  if (checkOnly) {
+    const current = (() => {
+      try {
+        return JSON.parse(beforeVersionJson)
+      } catch {
+        return {}
+      }
+    })()
+    if (Number(current.versionCode) !== versionCode || current.version !== semver) {
+      problems.push(`public/version.json senkron değil (beklenen ${semver} / ${versionCode})`)
+    }
+  } else {
+    fs.writeFileSync(versionJsonPath, versionJsonText, 'utf8')
+    updates.push('public/version.json')
+  }
+}
+
+// 5) capacitor.config.json güvenlik kontrolleri
 const capPath = path.join(root, 'capacitor.config.json')
 if (!fs.existsSync(capPath)) {
   problems.push('capacitor.config.json yok')
@@ -105,11 +163,11 @@ if (!fs.existsSync(capPath)) {
   }
   const webDir = path.join(root, cap.webDir || 'dist')
   if (!fs.existsSync(path.join(webDir, 'index.html'))) {
-    problems.push(`${cap.webDir || 'dist'}/index.html yok — önce npm run build`)
+    problems.push(`${cap.webDir || 'dist'}/index.html yok - önce npm run build`)
   }
 }
 
-// 5) Paket içine gömülü site sayfaları (dist/<slug>/index.html)
+// 6) Paket içine gömülü site sayfaları (dist/<slug>/index.html)
 const sites = [
   'futbol',
   'arabalar',
@@ -129,6 +187,11 @@ const sites = [
 ]
 const missing = sites.filter((s) => !fs.existsSync(path.join(root, 'dist', s, 'index.html')))
 if (missing.length) problems.push(`dist içinde eksik site: ${missing.join(', ')}`)
+
+// 7) Gizlilik politikası tek kanonik dosya
+if (!fs.existsSync(path.join(root, 'public', 'privacy-policy.html'))) {
+  problems.push('public/privacy-policy.html yok')
+}
 
 if (problems.length) {
   console.error('✗ Sürüm / mobil yapılandırma sorunları:')

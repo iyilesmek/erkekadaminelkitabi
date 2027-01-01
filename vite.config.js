@@ -169,10 +169,22 @@ function devStaticSubpages() {
  */
 const BASE = process.env.VITE_BASE || '/'
 
+const pkg = JSON.parse(fs.readFileSync(path.resolve(process.cwd(), 'package.json'), 'utf8'))
+const appVersion = String(pkg.version || '1.0.0')
+const semverMatch = appVersion.match(/^(\d+)\.(\d+)\.(\d+)/)
+const appVersionCode = semverMatch
+  ? Number(semverMatch[1]) * 10000 + Number(semverMatch[2]) * 100 + Number(semverMatch[3])
+  : 10000
+
 export default defineConfig({
+  // Kök derleme Cloudflare Pages + Capacitor için '/' tabanıyla çalışır;
+  // bağımsız modül siteleri scripts/build-modules.mjs içinde göreli base ('./')
+  // ile ayrı ayrı derlenir (mutlak yollar asset() ile çözülür).
   base: BASE,
   define: {
     __EA_ASSET_BASE__: JSON.stringify(BASE),
+    __EA_APP_VERSION__: JSON.stringify(appVersion),
+    __EA_APP_VERSION_CODE__: JSON.stringify(appVersionCode),
   },
   plugins: [react(), legacyMedia(), devStaticSubpages()],
   server: { port: 5173, open: false },

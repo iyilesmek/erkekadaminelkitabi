@@ -46,8 +46,12 @@ for (const app of ['futbol', 'arabalar']) {
 
   // Önceki sürüm varsa temizle.
   html = html.replace(/<style data-ea-back>[\s\S]*?<\/style>\s*<a class="ea-back-home"[\s\S]*?<\/a>/, '')
+  html = html.replace(/<script data-ea-widget[\s\S]*?<\/script>/g, '')
 
-  html = html.replace('</body>', `${BLOCK}</body>`)
+  html = html.replace(
+    '</body>',
+    `${BLOCK}<script data-ea-widget src="/site-widget.js" defer></script></body>`,
+  )
   fs.writeFileSync(file, html, 'utf8')
   console.log(`✓ ${app}: dönüş bağlantısı güncellendi`)
 }

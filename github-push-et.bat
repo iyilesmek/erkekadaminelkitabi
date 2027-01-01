@@ -1,20 +1,20 @@
 @echo off
 setlocal enabledelayedexpansion
 chcp 65001 >nul
-title Erkek Adamin El Kitabi - GitHub'a Gonder
+title Erkek Adamın El Kitabı - GitHub'a Gönder
 
 cd /d "%~dp0"
 
 echo ==========================================================
-echo   GITHUB'A GONDER (guvenli stage + commit + push)
+echo   GITHUB'A GÖNDER (güvenli stage + commit + push)
 echo ==========================================================
 echo.
 
 rem --- 1) Git kurulu mu? -----------------------------------------------------
 where git >nul 2>nul
 if errorlevel 1 (
-  echo [HATA] Git bulunamadi.
-  echo Cozum: https://git-scm.com/download/win adresinden kurun, terminali yeniden acin.
+  echo [HATA] Git bulunamadı.
+  echo Çözüm: https://git-scm.com/download/win adresinden kurun, terminali yeniden açın.
   echo.
   pause
   exit /b 1
@@ -22,69 +22,84 @@ if errorlevel 1 (
 
 git rev-parse --is-inside-work-tree >nul 2>nul
 if errorlevel 1 (
-  echo [HATA] Bu klasor bir Git deposu degil (.git yok).
-  echo Cozum: Once "git init" ve "git remote add origin ^<adres^>" calistirin.
+  echo [HATA] Bu klasör bir Git deposu değil (.git yok).
+  echo Çözüm: Önce "git init" ve "git remote add origin ^<adres^>" çalıştırın.
   echo.
   pause
   exit /b 1
 )
 
-rem --- 2) Remote var mi? -----------------------------------------------------
+rem --- 2) Remote var mı? -----------------------------------------------------
 for /f "delims=" %%r in ('git remote 2^>nul') do set HAS_REMOTE=1
 if not defined HAS_REMOTE (
-  echo [HATA] Bagli bir uzak depo (remote) yok.
-  echo Cozum: git remote add origin https://github.com/KULLANICI/REPO.git
+  echo [HATA] Bağlı bir uzak depo (remote) yok.
+  echo Çözüm: git remote add origin https://github.com/KULLANICI/REPO.git
   echo.
   pause
   exit /b 1
 )
 
-rem --- 3) 100 MB uzeri izlenmeyen dosya uyarisi -----------------------------
-echo [1/5] Depo durumu kontrol ediliyor...
+rem --- 3) Geliştirici raporu daima git dışı (uzak depodan geri sil) ----------
+echo [1/6] UYGULAMA_GELISTIRICI.html takip kontrolü yapılıyor...
+git ls-files --error-unmatch "UYGULAMA_GELISTIRICI.html" >nul 2>nul
+if not errorlevel 1 (
+  echo       [GÜVENLİK] UYGULAMA_GELISTIRICI.html Git tarafından izleniyor!
+  git rm --cached -- "UYGULAMA_GELISTIRICI.html" >nul 2>nul
+  if errorlevel 1 (
+    echo       [HATA] git rm --cached UYGULAMA_GELISTIRICI.html başarısız.
+    echo       Çözüm: dosyayı kapatın ve bu betiği tekrar çalıştırın.
+    echo.
+    pause
+    exit /b 1
+  )
+  echo       Takip dışı bırakıldı (yerel dosya korunur); commit ile uzak depodan silinecek.
+)
+
+rem .gitignore'a rağmen izlenen .env gibi riskli dosyaları uzak depodan çıkar
+git ls-files --error-unmatch ".env" >nul 2>nul
+if not errorlevel 1 (
+  echo       [GÜVENLİK] .env Git tarafından izleniyor; takipten çıkarılıyor...
+  git rm --cached -- ".env" >nul 2>nul
+)
+
+rem 100 MB üzeri izlenmeyen dosya uyarısı
 for /f "delims=" %%f in ('git ls-files -o --exclude-standard 2^>nul') do (
   if exist "%%f" (
     for %%s in ("%%f") do (
       if %%~zs GTR 104857600 (
-        echo [UYARI] 100 MB uzeri izlenmeyen dosya: %%f
-        echo         Depoya eklemeyin; buluta tasiyin veya .gitignore'a ekleyin.
+        echo [UYARI] 100 MB üzeri izlenmeyen dosya: %%f
+        echo         Depoya eklemeyin; buluta taşıyın veya .gitignore'a ekleyin.
       )
     )
   )
 )
 
-rem .gitignore'a ragmen izlenen .env gibi riskli dosyalari uyar
-git ls-files --error-unmatch .env >nul 2>nul
-if not errorlevel 1 (
-  echo [KRITIK UYARI] .env dosyasi Git tarafindan izleniyor!
-  echo Cozum: git rm --cached .env  (sonra commit edin)
-)
-
 echo.
-echo [2/5] Degisiklikler:
+echo [2/6] Değişiklikler:
 git status --short
 echo.
 
 if "%~1"=="" (
-  set /p MSG=Commit mesaji: 
+  set /p MSG=Commit mesajı: 
 ) else (
   set MSG=%~1
 )
 
 if "!MSG!"=="" (
-  echo [HATA] Bos commit mesaji girildi. Islem iptal edildi.
+  echo [HATA] Boş commit mesajı girildi. İşlem iptal edildi.
   echo.
   pause
   exit /b 1
 )
 
-rem --- 4) Derleme + dogrulama ------------------------------------------------
+rem --- 4) Derleme + doğrulama ------------------------------------------------
 echo.
-echo [3/5] Derleme ve dogrulama (npm run build:fast)...
+echo [3/6] Derleme ve doğrulama (npm run build:fast)...
 call npm run build:fast
 if errorlevel 1 (
   echo.
-  echo [HATA] Derleme basarisiz. Hatali kod gonderilmedi.
-  echo Cozum: Yukaridaki hata mesajini okuyun, duzeltin ve tekrar deneyin.
+  echo [HATA] Derleme başarısız. Hatalı kod gönderilmedi.
+  echo Çözüm: Yukarıdaki hata mesajını okuyun, düzeltin ve tekrar deneyin.
   echo.
   pause
   exit /b 1
@@ -92,10 +107,10 @@ if errorlevel 1 (
 
 rem --- 5) Stage + commit -----------------------------------------------------
 echo.
-echo [4/5] Degisiklikler hazirlaniyor (.gitignore kurallarina uyulur)...
+echo [4/6] Değişiklikler hazırlanıyor (.gitignore kurallarına uyulur)...
 git add -A
 if errorlevel 1 (
-  echo [HATA] git add basarisiz.
+  echo [HATA] git add başarısız.
   echo.
   pause
   exit /b 1
@@ -103,14 +118,14 @@ if errorlevel 1 (
 
 git diff --cached --quiet
 if not errorlevel 1 (
-  echo [BILGI] Commit edilecek yeni degisiklik yok. Yine de push denenecek.
+  echo [BİLGİ] Commit edilecek yeni değişiklik yok. Yine de push denenecek.
 ) else (
   git commit -m "!MSG!"
   if errorlevel 1 (
-    echo [HATA] Commit basarisiz.
-    echo Cozum: git kullanici adi/e-postanizi ayarlayin:
+    echo [HATA] Commit başarısız.
+    echo Çözüm: git kullanıcı adı/e-postanızı ayarlayın:
     echo   git config --global user.name "Ad Soyad"
-    echo   git config --global user.email "ornek@eposta.com"
+    echo   git config --global user.email "nehirdijital.dev@gmail.com"
     echo.
     pause
     exit /b 1
@@ -119,7 +134,7 @@ if not errorlevel 1 (
 
 rem --- 6) Push ---------------------------------------------------------------
 echo.
-echo [5/5] Uzak depoya gonderiliyor...
+echo [5/6] Uzak depoya gönderiliyor...
 git push 2>push-error.tmp
 set PUSH_CODE=%ERRORLEVEL%
 set PUSH_ERR=
@@ -130,20 +145,20 @@ if exist push-error.tmp (
 
 if not "%PUSH_CODE%"=="0" (
   echo.
-  echo [HATA] Push basarisiz.
+  echo [HATA] Push başarısız.
   echo ----------------------------------------------------------
-  if defined PUSH_ERR echo Ayrinti: !PUSH_ERR!
+  if defined PUSH_ERR echo Ayrıntı: !PUSH_ERR!
   echo.
-  echo Sik nedenler ve cozumler:
-  echo  1^) Uzak dal geride kalmis / cakisma (rejected - non-fast-forward):
+  echo Sık nedenler ve çözümler:
+  echo  1^) Uzak dal geride kalmış / çakışma (rejected - non-fast-forward):
   echo       git pull --rebase origin main
   echo       git push
-  echo  2^) Kimlik dogrulama hatasi (Authentication failed / 403):
-  echo       GitHub kullanici adi ve Personal Access Token ile giris yapin.
+  echo  2^) Kimlik doğrulama hatası (Authentication failed / 403):
+  echo       GitHub kullanıcı adı ve Personal Access Token ile giriş yapın.
   echo       git config --global credential.helper manager
-  echo  3^) Ag / DNS hatasi (Could not resolve host / timeout):
-  echo       Internet baglantinizi ve proxy ayarlarinizi kontrol edin.
-  echo  4^) Dal adi farkli (main yerine master vb.):
+  echo  3^) Ağ / DNS hatası (Could not resolve host / timeout):
+  echo       İnternet bağlantınızı ve proxy ayarlarınızı kontrol edin.
+  echo  4^) Dal adı farklı (main yerine master vb.):
   echo       git branch --show-current
   echo       git push -u origin ^<dal-adi^>
   echo ----------------------------------------------------------
@@ -152,10 +167,19 @@ if not "%PUSH_CODE%"=="0" (
   exit /b 1
 )
 
+rem --- 7) Son doğrulama ------------------------------------------------------
+echo.
+echo [6/6] Uzak depo doğrulaması...
+git ls-files --error-unmatch "UYGULAMA_GELISTIRICI.html" >nul 2>nul
+if not errorlevel 1 (
+  echo [UYARI] UYGULAMA_GELISTIRICI.html hala uzak depo listesinde görünüyor.
+  echo         git rm --cached UYGULAMA_GELISTIRICI.html ve commit/push yineleyin.
+)
+
 echo.
 echo ==========================================================
-echo   TAMAM. GitHub'a gonderildi.
-echo   Cloudflare Pages ~2 dakika icinde yayina alir:
+echo   TAMAM. GitHub'a gönderildi.
+echo   Cloudflare Pages ~2 dakika içinde yayına alır:
 echo   https://erkekadaminelkitabi.pages.dev
 echo ==========================================================
 echo.

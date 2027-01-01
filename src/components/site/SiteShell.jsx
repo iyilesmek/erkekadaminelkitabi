@@ -1,10 +1,12 @@
 import { useEffect, useMemo, useState } from 'react'
 import Icon from '../Icon'
 import ThemeMenu from '../ThemeMenu'
+import SettingsModal from '../SettingsModal'
+import AdBanner from '../AdBanner'
+import { asset, homeHref } from '../../lib/asset'
 import { useTheme } from '../../lib/theme'
 import { useVisited } from '../../lib/hooks'
 import { buildModuleIndex, searchIn, slugify } from '../../lib/search-core'
-import { homeHref, staticPageHref } from '../../lib/asset'
 import { useDialog } from '../../lib/useDialog'
 import { pwaEnabled, subscribe, promptInstall } from '../../lib/pwa'
 import { SUPPORT_EMAIL, SUPPORT_MAILTO } from '../../lib/contact'
@@ -141,6 +143,7 @@ function InstallButton() {
 
 export default function SiteShell({ module, content, children }) {
   const [searchOpen, setSearchOpen] = useState(false)
+  const [settingsOpen, setSettingsOpen] = useState(false)
   const { theme, setTheme, bluelight, toggleBluelight } = useTheme()
   const { visited } = useVisited()
 
@@ -201,9 +204,19 @@ export default function SiteShell({ module, content, children }) {
               toggleBluelight={toggleBluelight}
             />
             <button
+              type="button"
+              className="ea-settings-trigger"
+              onClick={() => setSettingsOpen(true)}
+              aria-label="Ayarlar ve Hata Bildir"
+              title="Ayarlar"
+            >
+              <Icon name="Settings" size={17} />
+              <span>Ayarlar</span>
+            </button>
+            <button
               className="ea-search-trigger"
               onClick={() => setSearchOpen(true)}
-              aria-label={`Ara (Ctrl K) — ${module.title} içinde`}
+              aria-label={`Ara (Ctrl K) - ${module.title} içinde`}
             >
               <Icon name="Search" size={16} />
               <span>Ara</span>
@@ -268,7 +281,7 @@ export default function SiteShell({ module, content, children }) {
             <span>
               Destek: <a href={SUPPORT_MAILTO}>{SUPPORT_EMAIL}</a>
             </span>
-            <a href={staticPageHref('gizlilik')}>Gizlilik Politikası</a>
+            <a href={asset('/privacy-policy.html')}>Gizlilik Politikası</a>
             <a href={homeHref()}>Diğer sayfalar <Icon name="ArrowRight" size={12} /></a>
           </div>
         </div>
@@ -279,7 +292,16 @@ export default function SiteShell({ module, content, children }) {
         <span>Diğer sayfalar</span>
       </a>
 
+      <AdBanner />
       <SiteSearch open={searchOpen} onClose={() => setSearchOpen(false)} module={module} index={index} />
+      <SettingsModal
+        open={settingsOpen}
+        onClose={() => setSettingsOpen(false)}
+        theme={theme}
+        setTheme={setTheme}
+        bluelight={bluelight}
+        toggleBluelight={toggleBluelight}
+      />
     </div>
   )
 }

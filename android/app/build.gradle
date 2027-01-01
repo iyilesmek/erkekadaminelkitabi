@@ -1,8 +1,8 @@
 apply plugin: 'com.android.application'
 
-// İmza bilgileri depo dışında (MOBİL UYGULAMALARI/ .gitignore içinde) tutulur.
+// İmza bilgileri depo dışında (Android Sürümü/ (git dışı) klasöründe
 // Dosya yoksa release derlemesi imzasız üretilir; CI yalnızca debug/derleme kontrolü yapar.
-def keystorePropertiesFile = rootProject.file("../MOBİL UYGULAMALARI/Google Play Store/keystore.properties")
+def keystorePropertiesFile = rootProject.file("../Android Sürümü/keystore.properties")
 def keystoreProperties = new Properties()
 def hasReleaseKey = false
 if (keystorePropertiesFile.exists()) {
@@ -15,11 +15,12 @@ android {
     compileSdk rootProject.ext.compileSdkVersion
     buildToolsVersion "36.0.0"
     defaultConfig {
+        manifestPlaceholders = [admobAppId: (project.findProperty("admobAppId") ?: System.getenv("ADMOB_APP_ID") ?: "ca-app-pub-3940256099942544~3347511713")]
         applicationId "com.erkekadaminelkitabi"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 10004
-        versionName "1.0.4"
+        versionCode 10005
+        versionName "1.0.5"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
@@ -31,7 +32,8 @@ android {
         release {
             if (hasReleaseKey) {
                 def storeFilePath = keystoreProperties['storeFile']
-                storeFile storeFilePath ? file(storeFilePath) : new File(keystorePropertiesFile.parentFile, 'android.keystore')
+                // storeFile degeri keystore.properties dosyasinin bulundugu klasore gore cozulur (Turkce karakterli mutlak yol sorununu onler)
+                storeFile storeFilePath ? new File(keystorePropertiesFile.parentFile, storeFilePath) : new File(keystorePropertiesFile.parentFile, 'android.keystore')
                 storePassword keystoreProperties['storePassword']
                 keyAlias keystoreProperties['keyAlias']
                 keyPassword keystoreProperties['keyPassword']

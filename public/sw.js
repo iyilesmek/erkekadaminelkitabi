@@ -10,7 +10,7 @@
  * Kişisel veri, çerez veya kimlik bilgisi saklanmaz.
  */
 
-const CACHE = 'ea-v2'
+const CACHE = 'ea-v3'
 const OFFLINE_FALLBACK = '/index.html'
 
 self.addEventListener('install', () => {
@@ -28,6 +28,7 @@ self.addEventListener('activate', (event) => {
 })
 
 const shouldBypass = (url) =>
+  url.pathname === '/version.json' ||
   url.pathname.startsWith('/api/') ||
   url.pathname.startsWith('/.well-known/') ||
   /\/(auth|login|logout|account)(\/|$)/.test(url.pathname)

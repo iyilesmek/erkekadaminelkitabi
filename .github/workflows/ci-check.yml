@@ -62,8 +62,16 @@ jobs:
           test -f dist/_redirects
           test -f dist/manifest.json
           test -f dist/sw.js
+          test -f dist/version.json
+          test -f dist/privacy-policy.html
           test -f android/app/src/main/assets/public/index.html
           test -f android/app/src/main/assets/public/futbol/index.html
           test -f android/app/src/main/assets/public/sohbet-ve-iletisim/index.html
+          test -f android/app/src/main/assets/public/privacy-policy.html
           ! grep -q '"url"' capacitor.config.json
-          echo "✓ web + mobil paket bütünlüğü tamam"
+          ! git ls-files --error-unmatch UYGULAMA_GELISTIRICI.html
+          echo "web + mobil paket bütünlüğü tamam"
+
+      # Not: Capacitor CLI'da `npx cap sync --dry-run` seçeneği yoktur;
+      # senkron öncesi doğrulama `npx cap sync android` + version-sync --check
+      # + server.url reddi ile yapılır.

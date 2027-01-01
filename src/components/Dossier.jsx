@@ -150,7 +150,12 @@ export default function Dossier({ parts }) {
     const scrollToHash = () => {
       const raw = window.location.hash.replace('#', '')
       if (!raw) return
-      const hash = decodeURIComponent(raw)
+      let hash
+      try {
+        hash = decodeURIComponent(raw)
+      } catch {
+        return
+      }
 
       if (hash.startsWith('bolum-')) {
         if (revealUpTo(hash)) scrollToElement(hash)

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Xcode arşivini App Store Connect'e yüklemek için kullanılan dışa aktarma ayarları.
+  Kullanım (macOS):
+    xcodebuild -exportArchive \
+      -archivePath build/App.xcarchive \
+      -exportOptionsPlist MOBİL UYGULAMALARI/App Store/ExportOptions.plist \
+      -exportPath build/ipa
+  Ekip kimliğini (teamID) Apple Developer hesabınızdan kontrol edin.
+-->
+<plist version="1.0">
+<dict>
+  <key>method</key>
+  <string>app-store-connect</string>
+  <key>destination</key>
+  <string>upload</string>
+  <key>signingStyle</key>
+  <string>automatic</string>
+  <key>teamID</key>
+  <string>BURAYA_TEAM_ID_YAZILACAK</string>
+  <key>stripSwiftSymbols</key>
+  <true/>
+  <key>uploadSymbols</key>
+  <true/>
+  <key>manageAppVersionAndBuildNumber</key>
+  <false/>
+  <key>compileBitcode</key>
+  <false/>
+</dict>
+</plist>

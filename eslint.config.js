@@ -32,6 +32,8 @@ export default [
         ...globals.browser,
         ...globals.node,
         __EA_ASSET_BASE__: 'readonly',
+        __EA_APP_VERSION__: 'readonly',
+        __EA_APP_VERSION_CODE__: 'readonly',
       },
       parserOptions: {
         ecmaFeatures: { jsx: true },

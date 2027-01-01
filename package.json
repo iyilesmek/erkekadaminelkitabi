@@ -1,14 +1,14 @@
 {
   "name": "erkek-adamin-el-kitabi",
   "private": true,
-  "version": "1.0.4",
+  "version": "1.0.5",
   "author": "nehirdijital.dev@gmail.com",
   "description": "Erkek Adamın El Kitabı — 15 bağımsız interaktif sayfa (Web PWA + Capacitor Android/iOS)",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/verify-content.mjs && node scripts/gen-stats.mjs && node scripts/scaffold-sites.mjs && node scripts/app-backlink.mjs && node scripts/build-modules.mjs && vite build && node scripts/legacy-redirects.mjs && node scripts/spa-fallback.mjs",
-    "build:fast": "node scripts/gen-stats.mjs && node scripts/scaffold-sites.mjs && node scripts/app-backlink.mjs && node scripts/build-modules.mjs && vite build && node scripts/legacy-redirects.mjs && node scripts/spa-fallback.mjs",
+    "build": "node scripts/verify-content.mjs && node scripts/gen-stats.mjs && node scripts/scaffold-sites.mjs && node scripts/gen-site-widget.mjs && node scripts/app-backlink.mjs && node scripts/build-modules.mjs && vite build && node scripts/legacy-redirects.mjs && node scripts/spa-fallback.mjs",
+    "build:fast": "node scripts/gen-stats.mjs && node scripts/scaffold-sites.mjs && node scripts/gen-site-widget.mjs && node scripts/app-backlink.mjs && node scripts/build-modules.mjs && vite build && node scripts/legacy-redirects.mjs && node scripts/spa-fallback.mjs",
     "preview": "vite preview",
     "serve": "node scripts/serve.mjs 4173",
     "lint": "eslint src scripts --max-warnings=0",
@@ -23,9 +23,12 @@
     "version:check": "node scripts/version-sync.mjs --check",
     "mobile:sync": "npm run build && node scripts/version-sync.mjs && npx cap sync",
     "mobile:android": "npm run build && node scripts/version-sync.mjs && npx cap sync android",
-    "mobile:ios": "npm run build && node scripts/version-sync.mjs && npx cap sync ios"
+    "mobile:ios": "npm run build && node scripts/version-sync.mjs && npx cap sync ios",
+    "ota:package": "node scripts/ota-package.mjs",
+    "version:bump": "node scripts/bump-version.mjs"
   },
   "dependencies": {
+    "@capacitor-community/admob": "^7.2.0",
     "@capacitor/app": "~7.1.2",
     "@capacitor/core": "~7.6.11",
     "@capacitor/keyboard": "~7.0.6",
@@ -33,6 +36,7 @@
     "@capacitor/preferences": "~7.0.4",
     "@capacitor/splash-screen": "~7.0.5",
     "@capacitor/status-bar": "~7.0.6",
+    "@capgo/capacitor-updater": "^7.54.14",
     "@fontsource-variable/fraunces": "^5.2.8",
     "@fontsource-variable/manrope": "^5.2.7",
     "@fontsource-variable/space-grotesk": "^5.2.8",

@@ -1,0 +1,97 @@
+===========================================================================
+ ERKEK ADAMIN EL KİTABI - KAPALI TEST (12 TEST KULLANICISI / 14 GÜN)
+ Google Play zorunlu kapalı test süreci: kurulum, paylaşım ve takip
+===========================================================================
+
+Uygulama : Erkek Adamın El Kitabı
+Paket    : com.erkekadaminelkitabi
+Play Console: https://play.google.com/console/u/0/developers/6147440481501817050/home
+Geliştirici / destek e-postası: nehirdijital.dev@gmail.com
+
+---------------------------------------------------------------------------
+1) GOOGLE GROUPS KURULUM ADIMLARI
+---------------------------------------------------------------------------
+1. https://groups.google.com adresine geliştirici Google hesabıyla giriş yapın.
+2. "Gruplarım" > "Grup oluştur" (Create group).
+3. Grup adı: Erkek Adamın El Kitabı Test Kullanıcıları
+   Grup adı: Erkek Adamın El Kitabı Test Kullanıcıları (uygun ve benzersiz bir ad)
+   Açıklama: Erkek Adamın El Kitabı kapalı test topluluğu.
+4. Gizlilik: "Herkese açık" veya "Bağlantıya sahip olan herkes" seçin;
+   "Yeni üyeleri davet et" seçeneğini açın (üyelerin katılması için).
+5. Grup oluştuktan sonra grup bağlantısını veya grup adresini kopyalayın
+   (Google Groups > grubunuz > "Üye davet et" / "Bağlantıyı kopyala").
+6. Play Console > Test etme > Kapalı test > Test kullanıcıları sekmesi:
+   - "Google Gruplar" seçeneğini işaretleyin.
+   - Grup e-posta adresini (veya grup bağlantısını) ekleyin.
+   - "Kaydet" de tıklayın.
+   - Alternatif: "E-posta listeleri" ile test kullanıcılarının e-postalarını
+     (en az 12, güvenli olsun diye 15-20) doğrudan ekleyebilirsiniz.
+7. Ülke/bölgeler: Türkiye'yi eklemeyi unutmayın (Kapalı test > Ülkeler/bölgeler).
+8. Kapalı test sürümünü yayınlayın; "Bağlantıyı kopyala" ile Play Store test
+   katılım bağlantısını alın: https://play.google.com/apps/testing/com.erkekadaminelkitabi
+   (Google Group üyesi olan hesaplar bu bağlantıdan test programına katılabilir.)
+
+NOT: Kapalı testin sayılması için en az 12 test kullanıcısının test programına
+KAYDOLMASI ve uygulamayı en az 14 gün boyunca kullanılabilir durumda tutması
+gerekir. Üretim başvurusu ancak bu şartlar sağlanınca açılır.
+
+---------------------------------------------------------------------------
+2) HAZIR TÜRKÇE PAYLAŞIM ŞABLONU (WhatsApp / R10 / DonanımHaber / arkadaşlar)
+---------------------------------------------------------------------------
+Merhaba! "Erkek Adamın El Kitabı" adlı bağımsız uygulamam Google Play'de
+kapalı teste açıldı. Tüm içerik çevrimdışı çalışan 15 modüllük bir rehber:
+futbol, arabalar, dövüş sporları, tamir, finans, mutfak, kondisyon ve daha
+fazlası. Hesap yok, izleme yok; yalnızca alt kısımda kişiselleştirilmemiş
+aile dostu reklam var.
+
+Teste katılmak için 2 kısa adım:
+1) Google grubuna katılın: [GOOGLE GROUP LİNKİ]
+   (veya gruba gönderdiğim e-postayı kabul edin)
+2) Play Store test bağlantısına girip "Test programına katıl" deyin:
+   [PLAY STORE TEST LİNKİ]
+   Ardından uygulamayı kurup 1-2 dakika gezin.
+
+14 gün boyunca uygulamayı silmeden kurulu tutmanız yeterli; geri bildirim
+için uygulama içi Ayarlar > Hata Bildir veya nehirdijital.dev@gmail.com.
+Katılımınız için teşekkürler!
+
+---------------------------------------------------------------------------
+3) HAZIR İNGİLİZCE PAYLAŞIM ŞABLONU (Reddit r/AndroidClosedTesting, Discord)
+---------------------------------------------------------------------------
+Hi! I need 12+ testers for my closed testing (Google Play requires 14 days
+of closed testing for new personal developer accounts).
+
+App: Erkek Adamın El Kitabı (Men's Handbook) - an offline-first, 15-module
+reference app (sports, cars, repair, finance, cooking, fitness and more).
+No account, no tracking, family-friendly non-personalized bottom banner ads.
+
+Test-for-test:
+1) Join the Google Group: [GOOGLE GROUP LİNKİ]
+2) Join the closed test and install: [PLAY STORE TEST LİNKİ]
+3) Keep the app installed for 14 days.
+
+Leave a comment with your app and I will test yours back. Thanks a lot!
+
+---------------------------------------------------------------------------
+4) 14 GÜNLÜK TEST TAKİP KONTROL LİSTESİ
+---------------------------------------------------------------------------
+[ ] 0. Gün  - Google Group oluşturuldu ve Play Console'a bağlandı
+[ ] 0. Gün  - Ülke: Türkiye eklendi; kapalı test sürümü (AAB) yayınlandı
+[ ] 0. Gün  - En az 15-20 kişiye davet gönderildi (WhatsApp, R10, DonanımHaber)
+[ ] 1. Gün  - En az 12 test kullanıcısı kaydoldu (Play Console'da kontrol edin)
+[ ] 1. Gün  - 3-5 kişiden ekran görüntüsü / geri bildirim toplandı
+[ ] 2. Gün  - Test kullanıcıları uygulamayı kurdu ve geri bildirim verdi
+[ ] 3. Gün  - Hata bildirimi geldiyse düzeltildi mi? (yeni AAB gerekebilir)
+[ ] 5. Gün  - Kullanıcı sayısı 12'nin üzerinde mi? Eksikse yeni davet gönderin
+[ ] 7. Gün  - Birinci hafta değerlendirmesi: 12+ kullanıcı hâlâ kurulu mu?
+[ ] 10. Gün - İkinci hafta: kritik hata yok mu? (Ayarlar > Hata Bildir kayıtları)
+[ ] 12. Gün - Toplam 14 günün dolmasına 2 gün kaldı; kullanıcıları bilgilendirin
+[ ] 14. Gün - 12+ test kullanıcısı ve 14 gün şartı tamamlandı
+[ ] 14. Gün - Play Console > Kontrol paneli > "Üretime başvur" başvurusu yapıldı
+[ ] 15+ Gün - Onay geldi; Production > yeni sürüm oluştur > AAB yükle > incele
+[ ] Yayın sonrası - Gizlilik URL'si, ekran görüntüleri, açıklamalar doğrulandı
+
+Not: 14 gün, ilk test kullanıcısının kayıt olduğu tarihten itibaren değil,
+kapalı test sürümünün yayınlanmasından itibaren sayılır; kullanıcı sayısı
+12'nin altına düşerse süre durabilir.
+===========================================================================
