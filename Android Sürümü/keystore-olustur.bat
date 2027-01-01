@@ -52,7 +52,7 @@ echo.
 echo [TAMAM] %KEYSTORE% olusturuldu.
 echo SHA-256 parmak izini almak icin:
 echo   keytool -list -v -keystore %KEYSTORE% -alias %ALIAS%
-echo Ciktiyi MOBİL UYGULAMALARI\google-play\assetlinks.template.json icine yazin.
+echo Ciktiyi Android Surumu\IMZALAMA-BILGILERI.txt icine yazin.
 echo.
 pause
 endlocal
