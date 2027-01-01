@@ -169,11 +169,11 @@ npx cap open ios        # Xcode → Signing Team → Product → Archive → Upl
 
 ## 8. İletişim bilgisi
 
-- Geliştirici / destek e-postası (web, Android, iOS ortak): `serhatnehir.dev@gmail.com`
-- Play Console → Store settings → Developer contact email: `serhatnehir.dev@gmail.com`
-- App Store Connect → App Information → Support / iletişim: `serhatnehir.dev@gmail.com`
+- Geliştirici / destek e-postası (web, Android, iOS ortak): `nehirdijital.dev@gmail.com`
+- Play Console → Store settings → Developer contact email: `nehirdijital.dev@gmail.com`
+- App Store Connect → App Information → Support / iletişim: `nehirdijital.dev@gmail.com`
 - Uygulama içinde dizin alt bilgisi, modül alt bilgisi ve hata ekranında bu adres görünür.
-- Derleme sırasında değiştirmek için: `.env` içinde `VITE_SUPPORT_EMAIL=serhatnehir.dev@gmail.com`
+- Derleme sırasında değiştirmek için: `.env` içinde `VITE_SUPPORT_EMAIL=nehirdijital.dev@gmail.com`
 
 ## 9. Gizlilik Politikası ve Destek sayfaları
 

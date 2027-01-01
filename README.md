@@ -96,7 +96,7 @@ ATIK/                       kullanılmayan eski dosyalar (arşiv)
 
 ## İletişim
 
-- Geliştirici / destek e-postası: [serhatnehir.dev@gmail.com](mailto:serhatnehir.dev@gmail.com)
+- Geliştirici / destek e-postası: [nehirdijital.dev@gmail.com](mailto:nehirdijital.dev@gmail.com)
 - Gizlilik Politikası: [https://erkekadaminelkitabi.pages.dev/gizlilik/](https://erkekadaminelkitabi.pages.dev/gizlilik/) · [English](https://erkekadaminelkitabi.pages.dev/privacy/)
 - Destek sayfası: [https://erkekadaminelkitabi.pages.dev/destek/](https://erkekadaminelkitabi.pages.dev/destek/)
 - Gizlilik, hata bildirimi ve veri silme talepleri aynı adrese iletilir.

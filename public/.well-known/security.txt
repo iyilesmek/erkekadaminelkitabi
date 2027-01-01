@@ -1,4 +1,4 @@
-Contact: mailto:serhatnehir.dev@gmail.com
+Contact: mailto:nehirdijital.dev@gmail.com
 Preferred-Languages: tr, en
 Canonical: https://erkekadaminelkitabi.pages.dev/.well-known/security.txt
 Policy: https://erkekadaminelkitabi.pages.dev/gizlilik/
