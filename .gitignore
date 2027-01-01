@@ -39,7 +39,6 @@ push-error.tmp
 
 # Platform klasörleri: derlenmiş paketler, imza/sertifika dosyaları (git dışı)
 /Web Sürümü/dist/
-/Web Sürümü/ota/*.zip
 /public/ota/
 /Android Sürümü/releases/
 /Android Sürümü/*.aab

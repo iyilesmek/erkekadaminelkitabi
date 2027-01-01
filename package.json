@@ -7,8 +7,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/verify-content.mjs && node scripts/gen-stats.mjs && node scripts/scaffold-sites.mjs && node scripts/gen-site-widget.mjs && node scripts/app-backlink.mjs && node scripts/build-modules.mjs && vite build && node scripts/legacy-redirects.mjs && node scripts/spa-fallback.mjs",
-    "build:fast": "node scripts/gen-stats.mjs && node scripts/scaffold-sites.mjs && node scripts/gen-site-widget.mjs && node scripts/app-backlink.mjs && node scripts/build-modules.mjs && vite build && node scripts/legacy-redirects.mjs && node scripts/spa-fallback.mjs",
+    "build": "node scripts/verify-content.mjs && node scripts/gen-stats.mjs && node scripts/scaffold-sites.mjs && node scripts/gen-site-widget.mjs && node scripts/app-backlink.mjs && node scripts/build-modules.mjs && vite build && node scripts/legacy-redirects.mjs && node scripts/spa-fallback.mjs && node scripts/cf-ota-publish.mjs",
+    "build:fast": "node scripts/gen-stats.mjs && node scripts/scaffold-sites.mjs && node scripts/gen-site-widget.mjs && node scripts/app-backlink.mjs && node scripts/build-modules.mjs && vite build && node scripts/legacy-redirects.mjs && node scripts/spa-fallback.mjs && node scripts/cf-ota-publish.mjs",
     "preview": "vite preview",
     "serve": "node scripts/serve.mjs 4173",
     "lint": "eslint src scripts --max-warnings=0",
