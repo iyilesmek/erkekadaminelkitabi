@@ -25,6 +25,13 @@ const BLOCK = `
   .ea-back-home:hover span,.ea-back-home:focus-visible span{opacity:1}
   .ea-back-home:focus-visible{outline:2px solid #e2b978;outline-offset:2px}
   @media print{.ea-back-home{display:none}}
+  @media (max-width:720px),(hover:none){
+    .ea-back-home{bottom:calc(16px + env(safe-area-inset-bottom,0px));right:14px}
+    .ea-back-home:hover,.ea-back-home:focus-visible{width:38px;gap:0;padding-left:0}
+    .ea-back-home:hover svg,.ea-back-home:focus-visible svg{margin-right:10px}
+    .ea-back-home span{display:none}
+  }
+  html.ea-has-banner .ea-back-home{bottom:calc(84px + env(safe-area-inset-bottom,0px))}
 </style>
 <a class="ea-back-home" href="../" ${MARKER} aria-label="Erkek Adamın El Kitabı ana sayfa" title="Erkek Adamın El Kitabı">
   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"

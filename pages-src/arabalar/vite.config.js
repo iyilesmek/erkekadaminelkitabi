@@ -72,6 +72,9 @@ function mediaServer() {
 export default defineConfig({
   // Site /arabalar/ altında yayınlanır; varlık yolları göreli olmalı.
   base: './',
+  // Görseller kökteki public/images altından /images/... ile servis edilir;
+  // pages-src/arabalar/public/images kopyası pakete girmemeli (AAB boyutu).
+  publicDir: false,
   plugins: [react(), mediaServer()],
   server: {
     port: 5173,

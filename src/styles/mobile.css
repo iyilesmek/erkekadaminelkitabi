@@ -1,0 +1,267 @@
+/* ---------------------------------------------------------------------------
+   Mobil uyum katmanı (%100 mobil) — en son yüklenir, önceki kuralları ezer.
+   Hedef: 320–720 px telefonlar, safe-area (çentik), dokunma hedefleri ≥ 40 px,
+   yatay taşma yok, iOS otomatik yakınlaştırmasını önleyen 16 px form alanları.
+   --------------------------------------------------------------------------- */
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Modal katmanı telefonda kenarlardan boşluk bırakmaz */
+.ea-modal-backdrop {
+  padding: 10px;
+  padding-bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+}
+
+/* Reklam banner'ı varken yüzen öğeler banner'ın üstünde kalır */
+html.has-ea-banner .st-home-bubble,
+html.has-ea-banner .ea-back-home {
+  bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+}
+
+html.has-ea-banner .ea-update-bar {
+  bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+}
+
+/* Android geri tuşu / native kenar boşlukları */
+html.is-native .st-home-bubble {
+  bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+}
+
+@media (max-width: 720px) {
+  /* iOS Safari form alanına dokununca yakınlaştırmasın + 44 px dokunma hedefi */
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+  textarea,
+  select {
+    font-size: 16px !important;
+    min-height: 44px;
+  }
+
+  input[type="number"] {
+    padding: 10px 12px;
+  }
+
+  input[type="range"] {
+    min-height: 40px;
+    accent-color: var(--ea-brass, #c8964f);
+  }
+
+  /* Dokunma hedefleri */
+  .ea-hub-search,
+  .ea-hub-search input {
+    min-height: 44px;
+  }
+
+  .ea-search-input {
+    min-height: 48px;
+  }
+
+  .ea-search-input input {
+    min-height: 24px;
+  }
+
+  /* Tema paneli telefonda ekran genişliğine sığsın (taşma yok) */
+  .ea-theme-panel {
+    position: fixed;
+    top: calc(var(--ea-topbar, 68px) + env(safe-area-inset-top, 0px) + 8px);
+    left: 12px;
+    right: 12px;
+    width: auto;
+    max-height: calc(100dvh - var(--ea-topbar, 68px) - env(safe-area-inset-top, 0px) - 24px);
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .ea-settings-facts a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+  }
+
+  .ea-index-foot-links a,
+  .ea-index-foot-links span,
+  .st-footer-meta a,
+  .st-footer-meta span,
+  .ea-settings-note a,
+  .ea-settings-links .ea-btn {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+  }
+
+  .ea-index-foot-links {
+    gap: 2px 14px;
+    flex-wrap: wrap;
+  }
+
+  .ea-text-btn {
+    min-height: 38px;
+    padding: 8px 10px;
+  }
+
+  .ea-check-item {
+    padding: 9px 0;
+    gap: 11px;
+    font-size: 13.5px;
+    line-height: 1.5;
+  }
+
+  .ea-check-box {
+    width: 20px;
+    height: 20px;
+  }
+
+  .ea-filter-chips button,
+  .ea-filter-pill,
+  .ea-chip {
+    min-height: 34px;
+  }
+
+  .ea-update-bar {
+    left: 10px;
+    right: 10px;
+    padding: 10px 10px 10px 12px;
+    font-size: 12.5px;
+  }
+
+  .ea-update-bar-btn {
+    min-height: 38px;
+    padding: 0 14px;
+  }
+
+  .ea-update-bar-close {
+    display: inline-grid;
+    place-items: center;
+    min-width: 34px;
+    min-height: 34px;
+    font-size: 20px;
+  }
+
+  /* Alt "Diğer sayfalar" balonu telefonda daima ikon boyutunda (hover yok) */
+  .st-home-bubble,
+  .st-home-bubble:hover,
+  .st-home-bubble:focus-visible {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    right: 14px;
+    gap: 0;
+  }
+
+  .st-home-bubble span {
+    display: none;
+  }
+
+  .st-home-bubble svg,
+  .st-home-bubble:hover svg,
+  .st-home-bubble:focus-visible svg {
+    margin: 0 auto;
+  }
+
+  /* Modallar telefonda tam genişlik */
+  .ea-search-modal,
+  .ea-settings-modal,
+  .ea-settings-modal,
+  .ea-search-modal,
+  .ea-stats-modal {
+    width: 100%;
+    max-width: 100%;
+    border-radius: 16px;
+  }
+
+  .ea-settings-modal,
+  .ea-search-modal {
+    max-height: calc(100dvh - 20px);
+  }
+
+  .ea-settings-actions .ea-btn,
+  .ea-settings-links .ea-btn {
+    min-height: 44px;
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+
+  /* Yerel reklam kartı ve banner */
+  .ea-ad-native-card {
+    padding: 13px 14px;
+    border-radius: 13px;
+  }
+
+  .ea-ad-native-btn {
+    min-height: 42px;
+  }
+
+  .ea-ad-banner ins.adsbygoogle {
+    max-width: 100%;
+  }
+
+  /* Ayarlar / Hakkında satırları */
+  .ea-settings-facts dd,
+  .ea-settings-facts a,
+  .ea-error-contact a,
+  .st-footer-meta a {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  /* İçerik başlıkları taşmasın */
+  .ea-index-title,
+  .ea-index-sub,
+  .ea-index-desc,
+  .ea-info-card h3,
+  .ea-compare-card h3,
+  .st-hero h1,
+  .ea-dossier-part-head h2 {
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 380px) {
+  .ea-topbar {
+    padding: 0 12px;
+    gap: 6px;
+  }
+
+  .ea-topbar-actions {
+    gap: 5px;
+  }
+
+  .ea-brand-copy strong,
+  .ea-brand-copy em {
+    font-size: 12.5px;
+  }
+
+  .ea-index-head h1 {
+    font-size: 30px;
+  }
+
+  .ea-settings-tabs {
+    gap: 0;
+  }
+
+  .ea-settings-tab {
+    padding-left: 9px;
+    padding-right: 9px;
+    font-size: 12px;
+  }
+
+  .ea-page {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .ea-ad-native-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

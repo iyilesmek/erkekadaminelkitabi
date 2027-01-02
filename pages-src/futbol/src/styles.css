@@ -29,6 +29,9 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 body {
@@ -4739,6 +4742,60 @@ kbd {
   .score-ring-inner strong {
     font-size: 34px;
   }
+}
+
+
+@media (max-width: 900px) {
+  .hero-visual { overflow: hidden; }
+  .filter-pill, .text-link, .filter-row button { min-height: 38px; padding-top: 8px; padding-bottom: 8px; }
+  .hero-orbit { max-width: 100%; }
+
+  .nav-link {
+    min-height: 44px;
+    padding: 12px 14px;
+    font-size: 14px;
+  }
+
+  .footer-links button {
+    min-height: 40px;
+    padding: 10px 0;
+    font-size: 13px;
+  }
+
+  .main-content {
+    padding-bottom: calc(78px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .site-header {
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+
+  .ea-w-btn {
+    bottom: calc(64px + env(safe-area-inset-bottom, 0px));
+  }
+
+  html.ea-has-banner .ea-w-btn,
+  html.ea-has-banner .ea-back-home {
+    bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+  }
+
+  html.ea-has-banner .main-content {
+    padding-bottom: calc(140px + env(safe-area-inset-bottom, 0px));
+  }
+
+  img, video { max-width: 100%; height: auto; }
+
+  .search-trigger, .menu-trigger { min-width: 44px; min-height: 44px; }
+  .brand { min-height: 44px; }
+
+  .quiz-cta-ball { font-size: 84px; right: -10px; }
+}
+
+@media (max-width: 380px) {
+  .header-inner { padding: 0 12px; gap: 8px; }
+  .hero-copy h1 { font-size: clamp(2.2rem, 11.5vw, 3rem); }
+  .main-content { padding-left: 14px; padding-right: 14px; }
+  .stat-strip { gap: 12px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

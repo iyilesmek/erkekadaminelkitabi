@@ -13,6 +13,7 @@ import './styles/index.css'
 import './styles/site.css'
 import './styles/states.css'
 import './styles/settings.css'
+import './styles/mobile.css'
 
 import { registerServiceWorker } from './lib/register-sw.js'
 import { initUpdateLayer } from './lib/update.js'

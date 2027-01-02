@@ -97,7 +97,9 @@ const script = `/* Üretildi: scripts/gen-site-widget.mjs — elle düzenlemeyin
     '.ea-w-toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,16px);opacity:0;z-index:2147483002;padding:10px 15px;border-radius:10px;background:#10241c;border:1px solid rgba(52,211,153,.45);color:#b9f6d8;font:600 12px/1.4 "Segoe UI",system-ui,sans-serif;pointer-events:none;transition:all .18s ease}',
     '.ea-w-toast.on{opacity:1;transform:translate(-50%,0)}',
     '.ea-w-toast.err{background:#2a1414;border-color:rgba(248,113,113,.45);color:#fecaca}',
-    'html.ea-has-banner body{padding-bottom:64px}'
+    'html.ea-has-banner body{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}',
+    'html.ea-has-banner .ea-w-btn{bottom:calc(84px + env(safe-area-inset-bottom,0px))}',
+    '@media (max-width:720px){.ea-w-btn{min-height:44px;height:44px;bottom:calc(64px + env(safe-area-inset-bottom,0px));padding:0 15px;font-size:13px}.ea-w-modal{border-radius:14px}.ea-w-actions button,.ea-w-actions a{min-height:44px;flex:1 1 auto;justify-content:center}.ea-w-ta{font-size:16px}.ea-w-close{width:40px;height:40px}}'
   ].join('\\n');
 
   var GEAR = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>';

@@ -1,16 +1,16 @@
 {
   "name": "Erkek Adamın El Kitabı",
-  "version": "1.0.6",
-  "versionCode": 10006,
+  "version": "1.0.7",
+  "versionCode": 10007,
   "releasedAt": "2027-01-02",
   "webUrl": "https://erkekadaminelkitabi.pages.dev",
   "privacyUrl": "https://erkekadaminelkitabi.pages.dev/privacy-policy.html",
   "supportEmail": "nehirdijital.dev@gmail.com",
   "ota": {
-    "version": "1.0.6",
-    "versionCode": 10006,
-    "url": "https://erkekadaminelkitabi.pages.dev/ota/update-1.0.6.zip",
-    "checksum": "f50e0f75a52d0d209d309ecf8b18b8f559d69d7385b3af1006cff006db56ea70",
+    "version": "1.0.7",
+    "versionCode": 10007,
+    "url": "https://erkekadaminelkitabi.pages.dev/ota/update-1.0.7.zip",
+    "checksum": "1aec05c2a003bfc30a73f528b9b6aefdab40132b4f05453c0c48f2818fca525f",
     "releasedAt": "2027-01-02"
   }
 }
