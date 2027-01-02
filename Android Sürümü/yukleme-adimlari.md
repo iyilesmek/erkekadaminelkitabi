@@ -48,7 +48,7 @@ set JAVA_HOME=C:\dev\AndroidBuild\jdk\jdk-21.0.13.1+2
 Beklenen SHA-256: `71:61:F0:8A:4D:56:D3:0B:44:56:20:B9:A3:D9:AF:03:D2:1C:F5:26:B9:8E:18:47:AF:72:ED:59:5D:DF:CD:89`
 (anahtar `Android Sürümü/IMZALAMA-BILGILERI.txt` içinde; git dışı — yedekleyin.)
 
-## 4) Reklam kimlikleri (mağaza öncesi zorunlu)
+## 4) Reklam kimlikleri ve IAP ürünü (mağaza öncesi zorunlu)
 
 1. AdMob: `https://admob.google.com` → Uygulamalar → Android uygulaması ekle
    (`com.erkekadaminelkitabi`). Uygulama kimliği `ca-app-pub-...~...` ve
@@ -59,11 +59,20 @@ Beklenen SHA-256: `71:61:F0:8A:4D:56:D3:0B:44:56:20:B9:A3:D9:AF:03:D2:1C:F5:26:B
    ```
    VITE_ADMOB_TEST_MODE=0
    VITE_ADMOB_BANNER_ID_ANDROID=ca-app-pub-.../...
+   VITE_ADMOB_INTERSTITIAL_ID_ANDROID=ca-app-pub-.../...
+   VITE_ADMOB_REWARDED_ID_ANDROID=ca-app-pub-.../...
+   VITE_IAP_REMOVE_ADS_ID=com.erkekadaminelkitabi.removeads
    ```
+   Sıklık: `VITE_ADS_INTERSTITIAL_EVERY=3`, `VITE_ADS_INTERSTITIAL_MAX_PER_DAY=3`, `VITE_ADS_REWARDED_MAX_PER_DAY=5`, `VITE_ADS_REWARDED_FREE_HOURS=24` (varsayılanlar).
+
+   **IAP ürünü:** Play Console > Monetize > Products > In-app products > Create product: Product ID `com.erkekadaminelkitabi.removeads`, ad `Reklamları Kaldır`, açıklama, fiyat **499,00 TL** (KDV dahil), durum Active. Ürün Active olmadan satın alma ekranı “Ürün mağazada henüz yayında değil” mesajı verir.
+
+   **Google Play Billing izni:** `com.android.vending.BILLING` eklenti manifestinden otomatik gelir (`capacitor-plugin-cdv-purchase`).
 4. AdMob > Privacy & messaging: kişiselleştirilmemiş + çocuk dostu ayarlarını
-   doğrulayın. AdMob > Blocking controls > Ad categories: **alkol, kumar/bahis,
-   flört, yetişkin/cinsel, kişisel bakım/hijyen, din/siyaset, kilo verme, şiddet
-   içerikli oyunlar** kategorilerini engelleyin (kontrol listesi
+   doğrulayın. AdMob > Blocking controls > Ad categories: **alkol, sigara/tütün,
+   kumar/bahis, sohbet/flört, yetişkin/cinsel, kişisel bakım/hijyen, faizli
+   finans/kredi, İslam dininin haram kıldığı ürün/hizmet/içerikler, taraflı
+   din/siyaset, kilo verme, şiddet içerikli oyunlar** kategorilerini engelleyin (kontrol listesi
    `UYGULAMA_GELISTIRICI.html` > Gizlilik Politikası & Reklam sekmesinde).
 5. `npm run build` → `npx cap sync android` → AAB yeniden derleyin.
 
@@ -73,7 +82,8 @@ Beklenen SHA-256: `71:61:F0:8A:4D:56:D3:0B:44:56:20:B9:A3:D9:AF:03:D2:1C:F5:26:B
    (Geliştirici adı: Nehir Dijital; adres: Ankara, Türkiye).
 2. **App content:**
    - Privacy policy: `https://erkekadaminelkitabi.pages.dev/privacy-policy.html`
-   - Ads: **Evet, uygulamam reklam içeriyor** (yalnızca banner, aile dostu)
+   - Ads: **Evet, uygulamam reklam içeriyor** (banner + geçiş + ödüllü + yerel; aile dostu, NPA)
+   - In-app purchases: **Evet** — tek seferlik “Reklamları Kaldır” (499,00 TL KDV dahil)
    - Content rating: anketi doldurun → hedef **tüm yaşlar / PEGI 3 / Everyone / 4+**
    - Target audience: **Tüm yaş grupları (genel kitle)**
    - Data safety: geliştirici verisi yok; üçüncü taraf AdMob için **Cihaz veya

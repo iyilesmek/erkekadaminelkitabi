@@ -12,7 +12,15 @@ import {
   DEVELOPER_NAME,
   platformInfo,
 } from '../lib/appInfo'
-import { ADS_CONFIG } from '../lib/ads'
+import { ADS_CONFIG, getAdState, showRewarded, subscribeAdState } from '../lib/ads'
+import {
+  IAP_FALLBACK_PRICE,
+  IAP_PRICE_NOTE,
+  getIapState,
+  purchaseRemoveAds,
+  restorePurchases,
+  subscribeIap,
+} from '../lib/iap'
 import {
   buildErrorReport,
   copyToClipboard,
@@ -24,6 +32,7 @@ import {
 
 const TABS = [
   { id: 'report', label: 'Hata Bildir', icon: 'Bug' },
+  { id: 'purchase', label: 'Reklamı Kaldır', icon: 'Megaphone' },
   { id: 'appearance', label: 'Görünüm', icon: 'Palette' },
   { id: 'about', label: 'Hakkında', icon: 'Info' },
 ]
@@ -38,13 +47,21 @@ function Toast({ message, tone }) {
   )
 }
 
+function remainingText(ms) {
+  const total = Math.max(0, Math.ceil(ms / 1000))
+  const h = Math.floor(total / 3600)
+  const m = Math.floor((total % 3600) / 60)
+  if (h > 0) return `${h} sa ${m} dk`
+  return `${Math.max(1, m)} dk`
+}
+
 /**
- * Ayarlar modalı: Hata Bildir (zorunlu), Görünüm ve Hakkında sekmeleri.
+ * Ayarlar modalı: Hata Bildir, Reklamı Kaldır (IAP), Görünüm, Hakkında.
  *
- * "Hata Bildir" formu; uygulama adı, sürüm ve platform bilgisini otomatik
- * ekler; raporu `nehirdijital.dev@gmail.com` adresine mailto ile hazırlar ve
- * panoya kopyalama yedeği sunar. Çift tıklama kilidi, boş mesaj kontrolü ve
- * toast bildirimi vardır.
+ * "Reklamı Kaldır": 499,00 TL KDV dahil, tek seferlik (non-consumable).
+ * Satın alma Google Play Billing / Apple StoreKit üzerinden yapılır; "Satın
+ * Alımları Geri Yükle" mağaza hesabındaki sahipliği yeniden okur. Ödüllü
+ * reklam izleyerek 24 saat reklamsız kullanım da (mobilde) mümkündür.
  */
 export default function SettingsModal({
   open,
@@ -60,8 +77,12 @@ export default function SettingsModal({
   const [error, setError] = useState('')
   const [toast, setToast] = useState({ message: '', tone: 'ok' })
   const [isSubmitting, setIsSubmitting] = useState(false)
+  const [iap, setIap] = useState(() => getIapState())
+  const [adState, setAdState] = useState(() => getAdState())
+  const [rewardBusy, setRewardBusy] = useState(false)
   const toastTimer = useRef(0)
   const submitTimer = useRef(0)
+  const clockTimer = useRef(0)
   const dialogRef = useDialog({ open, onClose, initialFocusSelector: '[data-autofocus="true"]' })
 
   const platform = useMemo(() => platformInfo(), [])
@@ -74,17 +95,32 @@ export default function SettingsModal({
     }
   }, [open, initialTab])
 
+  useEffect(() => subscribeIap(setIap), [])
+
+  useEffect(() => {
+    setAdState(getAdState())
+    return subscribeAdState(setAdState)
+  }, [])
+
+  // Ödüllü reklamsız süre sayacı (sadece sekme açıkken)
+  useEffect(() => {
+    if (!open || tab !== 'purchase') return undefined
+    clockTimer.current = window.setInterval(() => setAdState(getAdState()), 30000)
+    return () => window.clearInterval(clockTimer.current)
+  }, [open, tab])
+
   useEffect(() => {
     return () => {
       window.clearTimeout(toastTimer.current)
       window.clearTimeout(submitTimer.current)
+      window.clearInterval(clockTimer.current)
     }
   }, [])
 
   const showToast = (text, tone = 'ok') => {
     setToast({ message: text, tone })
     window.clearTimeout(toastTimer.current)
-    toastTimer.current = window.setTimeout(() => setToast({ message: '', tone: 'ok' }), 3800)
+    toastTimer.current = window.setTimeout(() => setToast({ message: '', tone: 'ok' }), 4200)
   }
 
   const releaseSubmit = () => {
@@ -134,6 +170,62 @@ export default function SettingsModal({
     releaseSubmit()
   }
 
+  const handleBuy = async () => {
+    if (iap.busy || iap.owned) return
+    const result = await purchaseRemoveAds()
+    if (result.ok && result.owned) {
+      showToast('Reklamlar kaldırıldı. Teşekkürler!')
+      return
+    }
+    if (result.ok && result.pending) {
+      showToast('Satın alma işlemi mağazada onaylanıyor...')
+      return
+    }
+    if (result.reason === 'web') {
+      showToast('Satın alma yalnızca Google Play / App Store uygulamasında kullanılabilir.', 'error')
+      return
+    }
+    if (result.reason === 'unavailable') {
+      showToast('Ürün mağazada henüz yayında değil. Lütfen daha sonra tekrar deneyin.', 'error')
+      return
+    }
+    showToast('Satın alma tamamlanamadı. Lütfen tekrar deneyin.', 'error')
+  }
+
+  const handleRestore = async () => {
+    if (iap.restoring) return
+    const result = await restorePurchases()
+    if (result.ok && result.owned) {
+      showToast('Satın alım geri yüklendi. Reklamlar kaldırıldı.')
+      return
+    }
+    if (result.ok && !result.owned) {
+      showToast('Bu mağaza hesabında “Reklamları Kaldır” satın alımı bulunamadı.', 'error')
+      return
+    }
+    if (result.reason === 'web') {
+      showToast('Geri yükleme yalnızca mobil uygulamada kullanılabilir.', 'error')
+      return
+    }
+    showToast('Geri yükleme başarısız oldu. Lütfen tekrar deneyin.', 'error')
+  }
+
+  const handleRewarded = async () => {
+    if (rewardBusy || adState.adFree) return
+    setRewardBusy(true)
+    const result = await showRewarded()
+    setRewardBusy(false)
+    if (result.ok) {
+      showToast('Ödüllü reklam tamamlandı: 24 saat reklamsız kullanım aktif.')
+    } else if (result.reason === 'daily-limit') {
+      showToast('Bugün için ödüllü reklam limitine ulaşıldı.', 'error')
+    } else if (result.reason === 'web') {
+      showToast('Ödüllü reklam yalnızca mobil uygulamada kullanılabilir.', 'error')
+    } else if (result.reason !== 'not-completed') {
+      showToast('Ödüllü reklam şu anda gösterilemiyor.', 'error')
+    }
+  }
+
   const handleClose = () => {
     if (isSubmitting) return
     onClose?.()
@@ -141,10 +233,21 @@ export default function SettingsModal({
 
   if (!open) return null
 
-  const bannerOn = ADS_CONFIG.enabled && ADS_CONFIG.formats.banner
-  const adText = bannerOn
-    ? 'Bu uygulama kişiselleştirilmemiş, aile dostu reklam gösterir (yalnızca alt banner). Hassas reklam kategorileri engellenmiştir.'
+  const formatsText = [
+    ADS_CONFIG.formats.banner ? 'banner' : null,
+    ADS_CONFIG.formats.interstitial ? 'geçiş' : null,
+    ADS_CONFIG.formats.rewarded ? 'ödüllü' : null,
+    ADS_CONFIG.formats.native ? 'yerel' : null,
+  ]
+    .filter(Boolean)
+    .join(', ')
+  const adText = ADS_CONFIG.enabled
+    ? `Bu uygulama kişiselleştirilmemiş, aile dostu reklam gösterir (${formatsText}). Yasaklı/hassas reklam kategorileri engellenmiştir.`
     : 'Bu sürümde reklam gösterilmez.'
+
+  const price = iap.price || IAP_FALLBACK_PRICE
+  const freeMinutes = adState.freeUntil ? Math.round((adState.freeUntil - Date.now()) / 60000) : 0
+  const canReward = ADS_CONFIG.enabled && ADS_CONFIG.formats.rewarded && iap.native && !adState.adFree
 
   return (
     <div className="ea-modal-backdrop ea-settings-backdrop" onClick={handleClose} role="presentation">
@@ -178,6 +281,7 @@ export default function SettingsModal({
             >
               <Icon name={t.icon} size={15} />
               {t.label}
+              {t.id === 'purchase' && iap.owned && <Icon name="Check" size={13} />}
             </button>
           ))}
         </div>
@@ -252,6 +356,108 @@ export default function SettingsModal({
               <p className="ea-settings-note">
                 Rapor cihazınızdan otomatik gönderilmez; e-posta uygulamanız açılır ve siz gönderirsiniz.
                 İsterseniz kopyalayıp <strong>{SUPPORT_EMAIL}</strong> adresine yapıştırabilirsiniz.
+              </p>
+            </section>
+          )}
+
+          {tab === 'purchase' && (
+            <section className="ea-settings-section" aria-label="Reklamı Kaldır">
+              {iap.owned ? (
+                <div className="ea-iap-owned">
+                  <span className="ea-iap-owned-badge"><Icon name="CheckCircle2" size={16} /> Reklamlar kaldırıldı</span>
+                  <p>
+                    “Reklamları Kaldır” satın alımınız etkin. Bu cihazda hiçbir reklam (banner, geçiş,
+                    ödüllü, yerel) gösterilmiyor. Teşekkürler!
+                  </p>
+                </div>
+              ) : adState.adFree ? (
+                <div className="ea-iap-owned is-temp">
+                  <span className="ea-iap-owned-badge"><Icon name="Clock" size={16} /> Geçici reklamsız mod</span>
+                  <p>
+                    Ödüllü reklamla kazandığınız reklamsız süre devam ediyor: yaklaşık{' '}
+                    <strong>{remainingText(Math.max(0, adState.freeUntil - Date.now()))}</strong> kaldı.
+                  </p>
+                </div>
+              ) : (
+                <div className="ea-iap-offer">
+                  <span className="ea-iap-kicker">Tek seferlik satın alma</span>
+                  <div className="ea-iap-price-row">
+                    <strong className="ea-iap-price">{price}</strong>
+                    <span className="ea-iap-price-note">{IAP_PRICE_NOTE}</span>
+                  </div>
+                  <ul className="ea-iap-benefits">
+                    <li><Icon name="Check" size={13} /> Banner, geçiş, ödüllü ve yerel reklamlar tamamen kapanır</li>
+                    <li><Icon name="Check" size={13} /> Kalıcıdır; uygulama silinip kurulsa da geri yüklenebilir</li>
+                    <li><Icon name="Check" size={13} /> Tüm modüller ve içerik zaten ücretsizdir; ek kilit yoktur</li>
+                  </ul>
+                </div>
+              )}
+
+              <div className="ea-settings-actions">
+                {!iap.owned && (
+                  <button
+                    type="button"
+                    className="ea-btn ea-settings-primary ea-iap-buy"
+                    onClick={handleBuy}
+                    disabled={iap.busy || !iap.native}
+                    aria-busy={iap.busy}
+                  >
+                    <Icon name="ShieldCheck" size={15} /> {iap.busy ? 'İşleniyor...' : `Reklamları Kaldır · ${price}`}
+                  </button>
+                )}
+                <button
+                  type="button"
+                  className="ea-btn ea-btn-ghost"
+                  onClick={handleRestore}
+                  disabled={iap.restoring || !iap.native}
+                >
+                  <Icon name="RotateCcw" size={15} /> {iap.restoring ? 'Geri yükleniyor...' : 'Satın Alımları Geri Yükle'}
+                </button>
+              </div>
+
+              {!iap.native && (
+                <p className="ea-settings-note">
+                  Satın alma ve geri yükleme yalnızca <strong>Google Play</strong> (Android) veya{' '}
+                  <strong>App Store</strong> (iOS) uygulamasında kullanılabilir. Web sürümünde reklamlar
+                  yalnızca reklam ortağı üzerinden (tanımlıysa) gösterilir.
+                </p>
+              )}
+              {iap.native && !iap.available && !iap.initializing && !iap.owned && (
+                <p className="ea-settings-note">
+                  Mağaza bağlantısı şu anda kurulamadı. İnternet bağlantınızı kontrol edip tekrar deneyin;
+                  ürün mağazada yayındaysa fiyat ve satın alma burada görünür.
+                </p>
+              )}
+
+              {canReward && (
+                <>
+                  <div className="ea-settings-divider" />
+                  <p className="ea-settings-subtitle">Ödüllü reklamla reklamsız gün</p>
+                  <button
+                    type="button"
+                    className="ea-btn ea-btn-ghost ea-iap-reward"
+                    onClick={handleRewarded}
+                    disabled={rewardBusy || adState.rewardedLeftToday <= 0 || freeMinutes > 0}
+                  >
+                    <Icon name="Play" size={15} />{' '}
+                    {rewardBusy
+                      ? 'Reklam yükleniyor...'
+                      : adState.rewardedLeftToday <= 0
+                        ? 'Bugünkü ödüllü limit doldu'
+                        : `Kısa reklam izle · 24 saat reklamsız (bugün ${adState.rewardedLeftToday} hak)`}
+                  </button>
+                  <p className="ea-settings-note">
+                    Ödüllü reklam isteğe bağlıdır; izlemezseniz hiçbir şey değişmez. Reklamlar her zaman
+                    kişiselleştirilmemiş ve aile dostudur.
+                  </p>
+                </>
+              )}
+
+              <div className="ea-settings-divider" />
+              <p className="ea-settings-note">{adText}</p>
+              <p className="ea-settings-note">
+                Ödeme Google Play / App Store hesabınız üzerinden alınır; kart bilgileriniz uygulamaya
+                girilmez. Fiyat mağazada KDV dahil olarak gösterilir.
               </p>
             </section>
           )}

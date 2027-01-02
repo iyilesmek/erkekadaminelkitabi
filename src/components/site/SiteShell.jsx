@@ -3,7 +3,9 @@ import Icon from '../Icon'
 import ThemeMenu from '../ThemeMenu'
 import SettingsModal from '../SettingsModal'
 import AdBanner from '../AdBanner'
+import NativeAdCard from '../NativeAdCard'
 import { asset, homeHref } from '../../lib/asset'
+import { onOpenSettings } from '../../lib/ui'
 import { useTheme } from '../../lib/theme'
 import { useVisited } from '../../lib/hooks'
 import { buildModuleIndex, searchIn, slugify } from '../../lib/search-core'
@@ -144,7 +146,17 @@ function InstallButton() {
 export default function SiteShell({ module, content, children }) {
   const [searchOpen, setSearchOpen] = useState(false)
   const [settingsOpen, setSettingsOpen] = useState(false)
+  const [settingsTab, setSettingsTab] = useState('report')
   const { theme, setTheme, bluelight, toggleBluelight } = useTheme()
+
+  useEffect(
+    () =>
+      onOpenSettings((tab) => {
+        setSettingsTab(tab)
+        setSettingsOpen(true)
+      }),
+    [],
+  )
   const { visited } = useVisited()
 
   const index = useMemo(() => buildModuleIndex(module, content), [module, content])
@@ -206,7 +218,10 @@ export default function SiteShell({ module, content, children }) {
             <button
               type="button"
               className="ea-settings-trigger"
-              onClick={() => setSettingsOpen(true)}
+              onClick={() => {
+                setSettingsTab('report')
+                setSettingsOpen(true)
+              }}
               aria-label="Ayarlar ve Hata Bildir"
               title="Ayarlar"
             >
@@ -266,7 +281,12 @@ export default function SiteShell({ module, content, children }) {
         </aside>
       </section>
 
-      <main className="st-main" id="icerik">{children}</main>
+      <main className="st-main" id="icerik">
+        {children}
+        <div className="st-native-ad-wrap">
+          <NativeAdCard />
+        </div>
+      </main>
 
       <footer className="st-footer">
         <div className="st-footer-inner">
@@ -301,6 +321,7 @@ export default function SiteShell({ module, content, children }) {
         setTheme={setTheme}
         bluelight={bluelight}
         toggleBluelight={toggleBluelight}
+        initialTab={settingsTab}
       />
     </div>
   )

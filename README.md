@@ -5,11 +5,13 @@ Türkçe dijital platform. **Tek kaynak** (`src/` + `pages-src/`) → hem web PW
 (Cloudflare Pages) hem de bağımsız Android (`.aab`) ve iOS (`.ipa`) uygulaması
 (Capacitor 7) olarak paketlenir.
 
+- Sürüm: `1.0.6` / `versionCode 10006` (tek kaynak: `package.json`)
+- Gelir modeli: Ücretsiz + Reklamlı + IAP — **Reklamları Kaldır** (tek seferlik, KDV dahil **499,00 TL**, `com.erkekadaminelkitabi.removeads`)
 - Dil: **JavaScript (JSX)** · Paketleyici: **Vite 7** → `dist/`
 - React 19 · React Router 7 (yalnızca Arabalar) · lucide-react · `@fontsource-variable` (yerel fontlar)
-- Capacitor 7 + `@capacitor-community/admob` + `@capgo/capacitor-updater`
+- Capacitor 7 + `@capacitor-community/admob` + `@capgo/capacitor-updater` + `capacitor-plugin-cdv-purchase` (Play Billing 8 / StoreKit 2)
 - Geliştirici: **Nehir Dijital** — Ankara, Türkiye · `nehirdijital.dev@gmail.com`
-- Reklam: yalnızca alt banner (AdMob), aile dostu, kişiselleştirilmemiş, hassas kategoriler engelli
+- Reklam: banner + geçiş (her 3 sayfada 1, günde max 3) + ödüllü (istek üzerine, günde max 5, 24 saat reklamsız) + yerel kart; aile dostu, kişiselleştirilmemiş (NPA), G; 11 yasak kategori engelli
 - Hedef kitle: tüm yaş grupları (genel kitle — PEGI 3 / Everyone / 4+)
 
 ## Modüller
@@ -71,12 +73,14 @@ src/                        ortak React kabuğu, içerik, stiller, yardımcılar
   entry-index.jsx           dizin girişi (ErrorBoundary + initNative)
   standalone.jsx            modül girişi (mountModule)
   lib/mobile.js             Capacitor: StatusBar, SplashScreen, App (geri tuşu), Network, Keyboard
-  lib/ads.js                AdMob / AdSense katmanı (aile dostu, NPA, sadece alt banner)
+  lib/ads.js                AdMob / AdSense katmanı (aile dostu, NPA; banner + geçiş + ödüllü + yerel)
+  lib/iap.js                IAP: Reklamları Kaldır (Play Billing / StoreKit 2, 499,00 TL)
   lib/update.js             version.json kontrolü + Capgo OTA (self-hosted manifest)
   lib/errorReport.js        Hata Bildir rapor üretimi + panoya kopyalama
   lib/storage.js            localStorage + @capacitor/preferences aynası
   lib/register-sw.js        SW kaydı (yalnızca web; native'de kapalı)
-  components/SettingsModal.jsx  Ayarlar: Hata Bildir / Görünüm / Hakkında
+  components/SettingsModal.jsx  Ayarlar: Hata Bildir / Reklamı Kaldır (IAP) / Görünüm / Hakkında
+  components/NativeAdCard.jsx  Yerel (native) reklam kartı / “Sponsorlu” kart
   data/content/deep/*       13 modülün içerik parçaları
 pages-src/<slug>/           her modülün bağımsız Vite projesi (scaffold üretir)
 public/                     statik kök varlıklar (manifest, sw, version.json, privacy-policy.html, _headers, _redirects, görseller)
@@ -93,7 +97,7 @@ ATIK/                       kullanılmayan eski dosyalar (arşiv)
 - Geliştirici olarak kişisel veri toplanmaz; çerez/analitik yok;
   `localStorage`/Preferences yalnızca tema, ziyaret, kontrol listesi ve güncelleme
   bildirimi anahtarlarını tutar.
-- Reklam: yalnızca alt banner; `npa=true`, `tagForChildDirectedTreatment=true`,
+- Reklam: 4 format (banner, geçiş, ödüllü, yerel); `npa=true`, `tagForChildDirectedTreatment=true`,
   `tagForUnderAgeOfConsent=true`, `maxAdContentRating=G`; AD_ID izni kaldırıldı;
   iOS ATT yok, `NSPrivacyTracking=false`.
 - CSP + `X-Frame-Options: DENY` + `nosniff` + `Referrer-Policy` + `Permissions-Policy`

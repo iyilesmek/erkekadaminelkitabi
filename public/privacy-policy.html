@@ -84,11 +84,11 @@
 
   <span class="kicker">Gizlilik Politikası</span>
   <h1>Verileriniz sizde kalır.</h1>
-  <p class="meta">Son güncelleme: 1 Ocak 2027 · Yürürlük tarihi: 1 Ocak 2027 · Sürüm 1.0.5</p>
-  <p class="lead">Erkek Adamın El Kitabı; web sitesi (<strong>erkekadaminelkitabi.pages.dev</strong>), Android uygulaması ve iOS uygulaması olarak <strong>Nehir Dijital</strong> (Ankara, Türkiye) tarafından sunulur. İşletmeci olarak kişisel veri toplamayız, hesap açmanızı istemeyiz ve sizi izlemeyiz. Uygulama, tüm yaş gruplarına (genel kitle) uygun, çevrimdışı çalışan bir başvuru kaynağıdır.</p>
+  <p class="meta">Son güncelleme: 2 Ocak 2027 · Yürürlük tarihi: 2 Ocak 2027 · Sürüm 1.0.6</p>
+  <p class="lead">Erkek Adamın El Kitabı; web sitesi (<strong>erkekadaminelkitabi.pages.dev</strong>), Android uygulaması ve iOS uygulaması olarak <strong>Nehir Dijital</strong> (Ankara, Türkiye) tarafından sunulur. İşletmeci olarak kişisel veri toplamayız, hesap açmanızı istemeyiz ve sizi izlemeyiz. Uygulama, tüm yaş gruplarına (genel kitle) uygun, çevrimdışı çalışan bir başvuru kaynağıdır. Gelir modeli: ücretsiz + kişiselleştirilmemiş aile dostu reklamlar ve isteğe bağlı tek seferlik <strong>“Reklamları Kaldır”</strong> satın alımı (KDV dahil 499,00 TL).</p>
 
   <div class="card ok">
-    <strong>Kısa özet:</strong> Hesap yok, e-posta/telefon istemeyiz, sizi izlemeyiz. Uygulama yalnızca tema, görülen sayfa ve kontrol listesi tercihlerinizi <em>kendi cihazınızda</em> saklar. Uygulamada kişiselleştirilmemiş, aile dostu alt banner reklam gösterilir (Google AdMob/AdSense); reklam ortağı Google, reklam sunumu ve sahtekârlık önleme için sınırlı teknik bilgileri işleyebilir. Reklam kimliği izleme amacıyla kullanılmaz, kişiselleştirilmiş reklam yapılmaz.
+    <strong>Kısa özet:</strong> Hesap yok, e-posta/telefon istemeyiz, sizi izlemeyiz. Uygulama yalnızca tema, görülen sayfa ve kontrol listesi tercihlerinizi <em>kendi cihazınızda</em> saklar. Uygulamada kişiselleştirilmemiş, aile dostu reklamlar (alt banner, geçiş, ödüllü ve yerel kart) gösterilir; Google AdMob/AdSense reklam sunumu ve sahtekârlık önleme için sınırlı teknik bilgileri işleyebilir. Reklam kimliği izleme amacıyla kullanılmaz, kişiselleştirilmiş reklam yapılmaz. İsteğe bağlı tek seferlik <strong>“Reklamları Kaldır”</strong> (KDV dahil 499,00 TL) satın alımıyla tüm reklamlar kalıcı kapanır.
   </div>
 
   <h2>1. Topladığımız veriler</h2>
@@ -111,6 +111,8 @@
         <tr><td><code>ea:visited</code></td><td>Sayfa kimlikleri listesi</td><td>"Görüldü" işareti</td></tr>
         <tr><td><code>ea:check:&lt;anahtar&gt;</code></td><td>İşaretli maddeler</td><td>Kontrol listesi ilerlemesi</td></tr>
         <tr><td><code>ea:update:notified:*</code></td><td>Sürüm etiketi</td><td>Güncelleme bildirimini bir kez gösterme</td></tr>
+        <tr><td><code>ea:iap:removeads</code></td><td>"1"</td><td>“Reklamları Kaldır” satın alımının cihazdaki kaydı (mağaza doğrulamalı)</td></tr>
+        <tr><td><code>ea:ads:*</code></td><td>Sayaç / zaman damgası</td><td>Reklam sıklık limitleri ve ödüllü reklamsız süre (24 saat)</td></tr>
       </tbody>
     </table>
   </div>
@@ -118,14 +120,22 @@
 
   <h2>3. Reklamlar (aile dostu, kişiselleştirilmemiş)</h2>
   <ul>
-    <li>Uygulamanın alt kısmında <strong>yalnızca alt banner</strong> reklam gösterilir; tam ekran geçiş, ödüllü veya yerel reklam kullanılmaz.</li>
+    <li>Reklam türleri: <strong>alt banner</strong> (her ekranda), <strong>geçiş reklamı</strong> (her 3 sayfa görüntülemede 1, günde en fazla 3), <strong>ödüllü reklam</strong> (istek üzerine; izleyene 24 saat reklamsız kullanım, günde en fazla 5) ve <strong>yerel kart</strong> (içerik içinde “Sponsorlu” etiketli).</li>
     <li>Reklam ortağı: <strong>Google AdMob</strong> (Android/iOS) ve tanımlıysa <strong>Google AdSense</strong> (web). Reklam istekleri <strong>kişiselleştirilmemiştir</strong> (<code>npa=true</code>), <code>tagForChildDirectedTreatment=true</code>, <code>tagForUnderAgeOfConsent=true</code> ve <code>maxAdContentRating=G</code> ayarlarıyla yapılır.</li>
-    <li>Alkol, kumar/bahis, flört, yetişkin/cinsel içerik, kişisel bakım/hijyen, din/siyaset, kilo verme ve şiddet içerikli oyun reklamları AdMob/AdSense panelinde engellenmiştir.</li>
+    <li>Şu reklam kategorileri AdMob/AdSense panelinde <strong>engellenmiştir</strong>: alkol, sigara/tütün, kumar/bahis, sohbet/flört, yetişkin/cinsel içerik, kişisel bakım ve hijyen (kadın pedi vb.), faizli finans/kredi, İslam dininin haram kıldığı ürün/hizmet/içerikler, taraflı din/siyaset, kilo verme ve şiddet içerikli oyunlar.</li>
     <li>Google Mobile Ads SDK; reklam sunumu, ölçüm ve sahtekârlık önleme amacıyla cihaz/uygulama bilgileri, IP adresi ve reklam etkileşimlerini işleyebilir. Bu işleme Google'in gizlilik politikasına tabidir: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a></li>
     <li>Android'de <code>com.google.android.gms.permission.AD_ID</code> izni kaldırılmıştır; iOS'ta App Tracking Transparency (ATT) izni istenmez ve <code>NSPrivacyTracking=false</code> olarak beyan edilmiştir. Reklamlar sizi kişiler arası olarak takip etmez.</li>
     <li>Çerez yoktur; analitik, piksel, ısı haritası veya A/B testi kullanılmaz.</li>
   </ul>
   <p>Google'ın reklam tercihleri ve veri kullanımı hakkında: <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">myadcenter.google.com</a> · <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">policies.google.com/technologies/ads</a></p>
+
+  <h2>3.1 Uygulama içi satın alma (IAP)</h2>
+  <ul>
+    <li>Ürün: <strong>“Reklamları Kaldır”</strong> — tek seferlik (non-consumable), Android ve iOS'ta <code>com.erkekadaminelkitabi.removeads</code>, KDV dahil <strong>499,00 TL</strong> (mağaza fiyatı; ekranda mağazanın yerelleştirilmiş fiyatı gösterilir).</li>
+    <li>Ödeme <strong>Google Play Billing</strong> (Android) veya <strong>Apple StoreKit</strong> (iOS) üzerinden alınır; kart/banka bilgileriniz uygulamaya girilmez ve tarafımızca görülmez. Satın alma sonrası tüm reklamlar bu cihazda kalıcı olarak kapanır; “Satın Alımları Geri Yükle” ile mağaza hesabınızdan tekrar etkinleştirilebilir.</li>
+    <li>Satın alma durumu yalnızca cihazda (<code>ea:iap:removeads</code>) tutulur; geliştiriciye kişisel veri aktarılmaz. Apple/Google, işlemi kendi gizlilik politikalarına göre işler.</li>
+    <li>Ödüllü reklam ödülü (24 saat reklamsız) ve reklam sıklık sayaçları cihazda <code>ea:ads:*</code> anahtarlarıyla saklanır; kişisel veri değildir.</li>
+  </ul>
 
   <h2>4. Üçüncü taraf içerik (YouTube) ve güncelleme katmanı</h2>
   <p>"Dövüş Sporları" bölümündeki teknik video kartları <strong>yalnızca siz karta tıkladığınızda</strong> gizlilik dostu <code>youtube-nocookie.com</code> üzerinden yüklenir. Bu durumda YouTube/Google sunucularına IP adresiniz gibi teknik veriler iletilir. Karta tıklamazsanız YouTube'a istek gitmez.</p>
@@ -138,6 +148,7 @@
       <tbody>
         <tr><td>Android</td><td><code>INTERNET</code></td><td>Reklam, isteğe bağlı YouTube videosu ve sürüm/OTA kontrolü</td></tr>
         <tr><td>Android</td><td><code>ACCESS_NETWORK_STATE</code></td><td>Çevrimdışıyken uyarı şeridi göstermek</td></tr>
+        <tr><td>Android</td><td><code>com.android.vending.BILLING</code></td><td>Yalnızca uygulama içi “Reklamları Kaldır” satın alımı (Google Play Billing)</td></tr>
         <tr><td>Android</td><td><code>AD_ID</code> kaldırıldı</td><td>Reklam kimliği okunmaz</td></tr>
         <tr><td>iOS</td><td>Yok (ATT istenmez)</td><td>Kamera, konum, mikrofon, bildirim, takip izni istenmez</td></tr>
       </tbody>
@@ -162,11 +173,11 @@
   <hr class="lang-sep" id="en">
   <span class="kicker" lang="en">Privacy Policy (English)</span>
   <h1 lang="en">Your data stays with you.</h1>
-  <p class="meta" lang="en">Last updated: January 1, 2027 · Effective: January 1, 2027 · Version 1.0.5</p>
-  <p class="lead" lang="en">Erkek Adamın El Kitabı (Men's Handbook) is provided as a website (<strong>erkekadaminelkitabi.pages.dev</strong>), an Android app and an iOS app by <strong>Nehir Dijital</strong> (Ankara, Türkiye). We do not collect personal data, do not require an account and do not track you. The app is a general-audience, offline-first reference for all ages.</p>
+  <p class="meta" lang="en">Last updated: January 2, 2027 · Effective: January 2, 2027 · Version 1.0.6</p>
+  <p class="lead" lang="en">Erkek Adamın El Kitabı (Men's Handbook) is provided as a website (<strong>erkekadaminelkitabi.pages.dev</strong>), an Android app and an iOS app by <strong>Nehir Dijital</strong> (Ankara, Türkiye). We do not collect personal data, do not require an account and do not track you. The app is a general-audience, offline-first reference for all ages. Business model: free with non-personalized, family-friendly ads plus an optional one-time <strong>“Remove Ads”</strong> purchase (499.00 TRY incl. VAT).</p>
 
   <div class="card ok" lang="en">
-    <strong>In short:</strong> No account, no email or phone request, no tracking. Preferences (theme, visited pages, checklists) are stored only on your device. The app shows non-personalized, family-friendly bottom banner ads (Google AdMob/AdSense); the ad partner may process limited technical information for ad delivery and fraud prevention. Advertising ID is not used for tracking, no personalized ads are shown.
+    <strong>In short:</strong> No account, no email or phone request, no tracking. Preferences (theme, visited pages, checklists) are stored only on your device. The app shows non-personalized, family-friendly ads (bottom banner, interstitial, rewarded and native card); the ad partner may process limited technical information for ad delivery and fraud prevention. Advertising ID is not used for tracking, no personalized ads are shown. An optional one-time “Remove Ads” purchase (499.00 TRY incl. VAT) removes all ads permanently.
   </div>
 
   <h2 lang="en">1. Data we collect</h2>
@@ -177,18 +188,25 @@
 
   <h2 lang="en">3. Ads (family-friendly, non-personalized)</h2>
   <ul lang="en">
-    <li>Only a <strong>bottom banner</strong> is shown; no interstitials, rewarded ads or native ads.</li>
+    <li>Ad formats: <strong>bottom banner</strong> on every screen, <strong>interstitial</strong> (once every 3 page views, max 3/day), <strong>rewarded</strong> (user-initiated; 24 hours ad-free, max 5/day) and a <strong>native card</strong> labelled “Sponsored”.</li>
     <li>Ad partners: <strong>Google AdMob</strong> (Android/iOS) and, when configured, <strong>Google AdSense</strong> (web). Requests are non-personalized (<code>npa=true</code>), with <code>tagForChildDirectedTreatment=true</code>, <code>tagForUnderAgeOfConsent=true</code> and <code>maxAdContentRating=G</code>.</li>
-    <li>Alcohol, gambling, dating, adult/sexual content, personal care/hygiene, religion/politics, weight-loss and violent-game ads are blocked in the AdMob/AdSense console.</li>
+    <li><strong>Blocked categories</strong> in the AdMob/AdSense console: alcohol, tobacco, gambling/betting, dating/chat, adult/sexual content, personal care &amp; hygiene (feminine hygiene etc.), interest-bearing loans/credit, anything Islam considers haram, partisan religion/politics, weight-loss and violent games.</li>
     <li>The Google Mobile Ads SDK may process device/app information, IP address and ad interactions for ad delivery, measurement and fraud prevention under Google's privacy policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a></li>
     <li>Android <code>AD_ID</code> permission is removed; iOS does not request App Tracking Transparency and declares <code>NSPrivacyTracking=false</code>. No cookies, analytics or cross-app tracking.</li>
+  </ul>
+
+  <h2 lang="en">3.1 In-app purchases (IAP)</h2>
+  <ul lang="en">
+    <li>Product: <strong>“Remove Ads”</strong> — one-time non-consumable, id <code>com.erkekadaminelkitabi.removeads</code>, <strong>499.00 TRY incl. VAT</strong> (the store’s localized price is shown in-app).</li>
+    <li>Payment is handled by <strong>Google Play Billing</strong> (Android) or <strong>Apple StoreKit</strong> (iOS); card/bank details are never entered into or visible to the app. After purchase all ads stop permanently on the device and can be restored via “Restore Purchases”.</li>
+    <li>Ownership is stored only on-device (<code>ea:iap:removeads</code>); no personal data is sent to the developer. Google/Apple process the transaction under their own privacy policies.</li>
   </ul>
 
   <h2 lang="en">4. Third-party content (YouTube) and update layer</h2>
   <p lang="en">YouTube videos in the "Combat Sports" section load only after you tap a video card, via <code>youtube-nocookie.com</code>. The app checks its own <code>version.json</code> for updates without sending any device ID. Mobile OTA bundles are downloaded over HTTPS only, verified by SHA-256, and the bundled offline copy keeps working without internet. OTA telemetry is disabled.</p>
 
   <h2 lang="en">5. Permissions</h2>
-  <p lang="en">Android: <code>INTERNET</code> (ads, optional YouTube video, version/OTA check) and <code>ACCESS_NETWORK_STATE</code> (offline banner). <code>AD_ID</code> is removed. iOS: no tracking or sensitive permissions. Android backup is disabled (<code>allowBackup=false</code>).</p>
+  <p lang="en">Android: <code>INTERNET</code> (ads, optional YouTube video, version/OTA check), <code>ACCESS_NETWORK_STATE</code> (offline banner) and <code>com.android.vending.BILLING</code> (one-time in-app purchase via Google Play Billing). <code>AD_ID</code> is removed. iOS: no tracking or sensitive permissions. Android backup is disabled (<code>allowBackup=false</code>).</p>
 
   <h2 lang="en">6. All ages and children's privacy</h2>
   <p lang="en">The app is offered as general-audience content for all ages (PEGI 3 / Everyone / 4+). We do not knowingly collect any personal data from children. Ads are served with child-directed, non-personalized, G-rated settings. Parents can erase device preferences by uninstalling the app. Sensitive ad categories are blocked for Google Play Families and Apple Kids &amp; Privacy compliance.</p>
@@ -200,7 +218,7 @@
   <p lang="en">No personal data is stored on our servers; no international data transfer takes place. Changes to this policy are published on this page with an updated "Last updated" date.</p>
 
   <footer>
-    <span>© 2027 Erkek Adamın El Kitabı · Nehir Dijital</span>
+    <span>© 2027 Erkek Adamın El Kitabı · Nehir Dijital · Sürüm 1.0.6</span>
     <span><a href="/">Ana sayfa</a> · <a href="/destek/">Destek</a> · <a href="mailto:nehirdijital.dev@gmail.com">nehirdijital.dev@gmail.com</a></span>
   </footer>
 </div>

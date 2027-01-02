@@ -4,7 +4,9 @@ import Icon from './Icon'
 import ThemeMenu from './ThemeMenu'
 import SettingsModal from './SettingsModal'
 import AdBanner from './AdBanner'
+import NativeAdCard from './NativeAdCard'
 import { homeHref, pageHref, asset } from '../lib/asset'
+import { onOpenSettings } from '../lib/ui'
 import { useDialog } from '../lib/useDialog'
 import { modules } from '../data/modules'
 import { pwaEnabled, subscribe, promptInstall } from '../lib/pwa'
@@ -132,11 +134,21 @@ function InstallButton() {
 export default function Layout({ children, module = null, isIndex = false }) {
   const [searchOpen, setSearchOpen] = useState(false)
   const [settingsOpen, setSettingsOpen] = useState(false)
+  const [settingsTab, setSettingsTab] = useState('report')
   const { theme, setTheme, bluelight, toggleBluelight } = useTheme()
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'auto' })
   }, [])
+
+  useEffect(
+    () =>
+      onOpenSettings((tab) => {
+        setSettingsTab(tab)
+        setSettingsOpen(true)
+      }),
+    [],
+  )
 
   useEffect(() => {
     const onKey = (e) => {
@@ -181,7 +193,10 @@ export default function Layout({ children, module = null, isIndex = false }) {
             <button
               type="button"
               className="ea-settings-trigger"
-              onClick={() => setSettingsOpen(true)}
+              onClick={() => {
+                setSettingsTab('report')
+                setSettingsOpen(true)
+              }}
               aria-label="Ayarlar ve Hata Bildir"
               title="Ayarlar"
             >
@@ -204,6 +219,9 @@ export default function Layout({ children, module = null, isIndex = false }) {
         </header>
 
         <main className="ea-page" id="ana-icerik">{children}</main>
+        <div className="ea-page-narrow">
+          <NativeAdCard />
+        </div>
       </div>
 
       <AdBanner />
@@ -215,6 +233,7 @@ export default function Layout({ children, module = null, isIndex = false }) {
         setTheme={setTheme}
         bluelight={bluelight}
         toggleBluelight={toggleBluelight}
+        initialTab={settingsTab}
       />
     </div>
   )

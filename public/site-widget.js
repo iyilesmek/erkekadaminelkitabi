@@ -3,8 +3,8 @@
   'use strict';
   var CFG = {
   "appName": "Erkek Adamın El Kitabı",
-  "version": "1.0.5",
-  "versionCode": 10005,
+  "version": "1.0.6",
+  "versionCode": 10006,
   "email": "nehirdijital.dev@gmail.com",
   "developer": "Nehir Dijital",
   "location": "Ankara, Türkiye",
@@ -15,7 +15,20 @@
   "bannerAndroid": "",
   "bannerIos": "",
   "testBannerAndroid": "ca-app-pub-3940256099942544/6300978111",
-  "testBannerIos": "ca-app-pub-3940256099942544/2934735716"
+  "testBannerIos": "ca-app-pub-3940256099942544/2934735716",
+  "interstitialAndroid": "",
+  "interstitialIos": "",
+  "rewardedAndroid": "",
+  "rewardedIos": "",
+  "testInterstitialAndroid": "ca-app-pub-3940256099942544/1033173712",
+  "testInterstitialIos": "ca-app-pub-3940256099942544/4411468910",
+  "testRewardedAndroid": "ca-app-pub-3940256099942544/5224354917",
+  "testRewardedIos": "ca-app-pub-3940256099942544/1712485313",
+  "interstitialEvery": 3,
+  "maxInterstitialsPerDay": 3,
+  "maxRewardedPerDay": 5,
+  "rewardedFreeHours": 24,
+  "removeAdsPrice": "499,00 TL"
 };
   if (window.__eaSiteWidgetLoaded) return;
   window.__eaSiteWidgetLoaded = true;
@@ -48,6 +61,8 @@
     '.ea-w-ghost{border:1px solid #2a2a30;background:transparent;color:#f4f1ea}',
     '.ea-w-primary:disabled,.ea-w-ghost:disabled{opacity:.6;cursor:default}',
     '.ea-w-note{margin:0;font-size:11.3px;color:#6f7889;line-height:1.6}',
+    '.ea-w-adbox{display:grid;gap:8px;margin-top:4px;padding:11px 13px;border:1px dashed #2a2a30;border-radius:11px;background:#17171d}',
+    '.ea-w-adtitle{font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#c8964f}',
     '.ea-w-toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,16px);opacity:0;z-index:2147483002;padding:10px 15px;border-radius:10px;background:#10241c;border:1px solid rgba(52,211,153,.45);color:#b9f6d8;font:600 12px/1.4 "Segoe UI",system-ui,sans-serif;pointer-events:none;transition:all .18s ease}',
     '.ea-w-toast.on{opacity:1;transform:translate(-50%,0)}',
     '.ea-w-toast.err{background:#2a1414;border-color:rgba(248,113,113,.45);color:#fecaca}',
@@ -176,6 +191,14 @@
             '<a class="ea-w-ghost" href="' + esc(CFG.supportUrl) + '">Destek</a>' +
           '</div>' +
           '<p class="ea-w-note">Rapor cihazınızdan otomatik gönderilmez; e-posta uygulamanız açılır ve siz gönderirsiniz. İsterseniz kopyalayıp <strong>' + esc(CFG.email) + '</strong> adresine yapıştırabilirsiniz.</p>' +
+          '<div class="ea-w-adbox">' +
+            '<span class="ea-w-adtitle">Reklamlar</span>' +
+            '<p class="ea-w-note" data-ad-status>Kişiselleştirilmemiş, aile dostu reklamlar. Reklamları kalıcı kaldırmak için ana sayfada <strong>Ayarlar &gt; Reklamı Kaldır</strong> (' + esc(CFG.removeAdsPrice) + ', tek seferlik).</p>' +
+            '<div class="ea-w-actions">' +
+              '<button type="button" class="ea-w-ghost" data-act="reward" hidden>Kısa reklam izle · 24 saat reklamsız</button>' +
+              '<a class="ea-w-ghost" href="../">Ana sayfaya git</a>' +
+            '</div>' +
+          '</div>' +
         '</div>' +
       '</div>';
     document.body.appendChild(modal);
@@ -187,6 +210,31 @@
     var mailBtn = modal.querySelector('[data-act="mail"]');
     var copyBtn = modal.querySelector('[data-act="copy"]');
     var closeBtn = modal.querySelector('.ea-w-close');
+    var rewardBtn = modal.querySelector('[data-act="reward"]');
+    var adStatus = modal.querySelector('[data-ad-status]');
+    if (adStatus && isAdFree()) {
+      adStatus.textContent = localStorageFree()
+        ? 'Reklamlar kaldırıldı. Bu cihazda hiçbir reklam gösterilmiyor. Teşekkürler!'
+        : 'Ödüllü reklamla reklamsız süre devam ediyor.';
+      if (rewardBtn) rewardBtn.hidden = true;
+    }
+    if (rewardBtn && !rewardBtn.hidden) {
+      rewardBtn.hidden = !(platformInfo().native && setRewardAdId(platformInfo()) && rewardedLeft() > 0);
+      rewardBtn.addEventListener('click', function () {
+        rewardBtn.disabled = true;
+        showRewarded().then(function (ok) {
+          rewardBtn.disabled = false;
+          if (ok) {
+            toast('Ödüllü reklam tamamlandı: 24 saat reklamsız kullanım aktif.');
+            if (adStatus) adStatus.textContent = 'Ödüllü reklamla reklamsız süre devam ediyor (24 saat).';
+            rewardBtn.hidden = true;
+            removeNativeBanner();
+          } else {
+            toast('Ödüllü reklam şu anda gösterilemiyor.', true);
+          }
+        });
+      });
+    }
 
     closeBtn.addEventListener('click', closeModal);
     modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
@@ -237,17 +285,87 @@
     document.body.appendChild(b);
   }
 
+  function readNum(k) { var n = Number(localStorage.getItem(k)); return isFinite(n) && n > 0 ? n : 0; }
+  function todayKey() { var d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
+  function dayCount(key) { return localStorage.getItem('ea:ads:day') === todayKey() ? readNum(key) : 0; }
+  function bumpDay(key) { localStorage.setItem('ea:ads:day', todayKey()); localStorage.setItem(key, String(dayCount(key) + 1)); }
+  function localStorageFree() { return localStorage.getItem('ea:iap:removeads') === '1'; }
+  function freeUntil() { var v = readNum('ea:ads:freeUntil'); return v > Date.now() ? v : 0; }
+  function isAdFree() { return localStorageFree() || freeUntil() > 0; }
+  function rewardedLeft() { return Math.max(0, CFG.maxRewardedPerDay - dayCount('ea:ads:rewToday')); }
+
   function adBannerId(p) {
-    if (!CFG.adsEnabled) return '';
+    if (!CFG.adsEnabled || isAdFree()) return '';
     var id = p.key === 'ios' ? CFG.bannerIos : CFG.bannerAndroid;
     if (id) return id;
     if (!CFG.testMode) return '';
     return p.key === 'ios' ? CFG.testBannerIos : CFG.testBannerAndroid;
   }
+  function setInterstitialAdId(p) {
+    if (!CFG.adsEnabled || isAdFree()) return '';
+    var id = p.key === 'ios' ? CFG.interstitialIos : CFG.interstitialAndroid;
+    if (id) return id;
+    if (!CFG.testMode) return '';
+    return p.key === 'ios' ? CFG.testInterstitialIos : CFG.testInterstitialAndroid;
+  }
+  function setRewardAdId(p) {
+    if (!CFG.adsEnabled || isAdFree()) return '';
+    var id = p.key === 'ios' ? CFG.rewardedIos : CFG.rewardedAndroid;
+    if (id) return id;
+    if (!CFG.testMode) return '';
+    return p.key === 'ios' ? CFG.testRewardedIos : CFG.testRewardedAndroid;
+  }
+  function getAdMob() {
+    var cap = window.Capacitor;
+    return cap && cap.Plugins && cap.Plugins.AdMob;
+  }
+  function removeNativeBanner() {
+    try { var ad = getAdMob(); if (ad && ad.removeBanner) ad.removeBanner(); } catch (e) {}
+    document.documentElement.classList.remove('ea-has-banner');
+  }
+  function showRewarded() {
+    return new Promise(function (resolve) {
+      var p = platformInfo();
+      if (!p.native || isAdFree() || rewardedLeft() <= 0) return resolve(false);
+      var id = setRewardAdId(p);
+      if (!id) return resolve(false);
+      var ad = getAdMob();
+      if (!ad || !ad.prepareRewardVideoAd) return resolve(false);
+      Promise.resolve(ad.prepareRewardVideoAd({ adId: id, isTesting: CFG.testMode, npa: true }))
+        .then(function () { return ad.showRewardVideoAd(); })
+        .then(function (reward) {
+          if (reward) {
+            bumpDay('ea:ads:rewToday');
+            localStorage.setItem('ea:ads:freeUntil', String(Date.now() + CFG.rewardedFreeHours * 3600 * 1000));
+            resolve(true);
+          } else resolve(false);
+        }).catch(function () { resolve(false); });
+    });
+  }
+  function maybeShowInterstitial() {
+    var p = platformInfo();
+    if (!p.native || !CFG.adsEnabled || isAdFree()) return;
+    var actions = readNum('ea:ads:actions') + 1;
+    localStorage.setItem('ea:ads:actions', String(actions));
+    if (actions % CFG.interstitialEvery !== 0) return;
+    if (dayCount('ea:ads:intToday') >= CFG.maxInterstitialsPerDay) return;
+    var id = setInterstitialAdId(p);
+    if (!id) return;
+    var ad = getAdMob();
+    if (!ad || !ad.prepareInterstitial) return;
+    setTimeout(function () {
+      if (isAdFree()) return;
+      Promise.resolve(ad.prepareInterstitial({ adId: id, isTesting: CFG.testMode, npa: true }))
+        .then(function () { return ad.showInterstitial(); })
+        .then(function () { bumpDay('ea:ads:intToday'); })
+        .catch(function () {});
+    }, 1100);
+  }
 
   function showNativeBanner() {
     var p = platformInfo();
     if (!p.native) return;
+    if (isAdFree()) { document.documentElement.classList.remove('ea-has-banner'); return; }
     var id = adBannerId(p);
     if (!id) return;
     try {
@@ -278,6 +396,7 @@
     if (!document.body) return;
     addButton();
     showNativeBanner();
+    maybeShowInterstitial();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();

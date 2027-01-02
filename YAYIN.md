@@ -8,7 +8,8 @@
 - OTA: `version.json` + `Web Sürümü/ota/update-<sürüm>.zip` (SHA-256) → `@capgo/capacitor-updater`
 - Geliştirici: **Nehir Dijital** — Ankara, Türkiye · **nehirdijital.dev@gmail.com**
 - Gizlilik Politikası (kanonik): https://erkekadaminelkitabi.pages.dev/privacy-policy.html
-- Reklam: yalnızca alt banner, aile dostu, kişiselleştirilmemiş; hassas kategoriler engelli
+- Gelir modeli: Ücretsiz + Reklamlı + IAP — **Reklamları Kaldır** (tek seferlik, KDV dahil **499,00 TL**, `com.erkekadaminelkitabi.removeads`)
+- Reklam: banner + geçiş (her 3 sayfada 1, günde max 3) + ödüllü (istek üzerine, günde max 5, 24 saat reklamsız) + yerel kart; aile dostu, kişiselleştirilmemiş (NPA), G; yasaklı kategoriler engelli
 - Hedef kitle: tüm yaş grupları (genel kitle — PEGI 3 / Everyone / 4+)
 
 ## 1. Gereksinimler
@@ -40,16 +41,16 @@
 Tek kaynak: `package.json` → `version`.
 
 ```bash
-npm run version:bump     # patch (1.0.5 -> 1.0.6)
+npm run version:bump     # patch (1.0.6 -> 1.0.7)
 npm run version:sync     # Android + iOS + public/version.json + platform referansları
 npm run version:check    # CI kontrolü (fark varsa hata)
 ```
 
 | Alan | Değer |
 |---|---|
-| package.json `version` | `1.0.5` |
-| Android `versionName` / `versionCode` | `1.0.5` / `10005` (major*10000+minor*100+patch) |
-| iOS `CFBundleShortVersionString` / `CFBundleVersion` | `1.0.5` / `10005` |
+| package.json `version` | `1.0.6` |
+| Android `versionName` / `versionCode` | `1.0.6` / `10006` (major*10000+minor*100+patch) |
+| iOS `CFBundleShortVersionString` / `CFBundleVersion` | `1.0.6` / `10006` |
 | `public/version.json` | `version`, `versionCode`, `releasedAt`, `ota` |
 | `capacitor.config.json` | appId `com.erkekadaminelkitabi`, webDir `dist`, `server.url` yok |
 
@@ -95,15 +96,16 @@ npm run version:check    # CI kontrolü (fark varsa hata)
   takip yok); Privacy Policy URL `https://erkekadaminelkitabi.pages.dev/privacy-policy.html`;
   Age Rating tüm yaşlar / 4+; ATT istenmez.
 
-## 7. Reklam (aile dostu, kişiselleştirilmemiş)
+## 7. Reklam (aile dostu, kişiselleştirilmemiş) ve IAP
 
-- Canlıda yalnızca **alt banner**; geçiş/ödüllü/yerel formatlar kodda hazır ama kapalı.
+- Reklam formatları (dördü de açık): **alt banner** her ekranda; **geçiş** her 3 sayfa görüntülemede 1, günde en fazla 3; **ödüllü** istek üzerine, günde en fazla 5, ödül 24 saat reklamsız; **yerel kart** içerik içinde “Sponsorlu” etiketli (web AdSense in-article / mobil birinci taraf “Reklamları Kaldır” kartı).
+- IAP: **Reklamları Kaldır** — tek seferlik (non-consumable), ürün ID `com.erkekadaminelkitabi.removeads`, KDV dahil **499,00 TL**. Google Play Billing 8 / Apple StoreKit 2 (`capacitor-plugin-cdv-purchase@13.20.1`). Satın alma sonrası tüm reklamlar kapanır; Ayarlar > Reklamı Kaldır > “Satın Alımları Geri Yükle” ile geri getirilir. Web'de IAP yoktur.
+- Play Console: Ads **Evet**, In-app purchases **Evet**; ürün Monetize > Products > In-app products altında Active yapılır. App Store Connect: In-App Purchases > Non-Consumable eklenir.
+- Gerçek reklam kimlikleri: `.env` (`VITE_ADMOB_TEST_MODE=0`, banner + interstitial + rewarded ID'leri, `VITE_ADSENSE_CLIENT/SLOT/NATIVE_SLOT`), `android/gradle.properties` (`admobAppId`), `ios/App/App/Info.plist` (`GADApplicationIdentifier`).
 - Ayarlar: `npa=true`, `tagForChildDirectedTreatment=true`,
   `tagForUnderAgeOfConsent=true`, `maxAdContentRating=General (G)`.
 - `AD_ID` izni kaldırıldı; iOS ATT yok, `NSPrivacyTracking=false`.
-- AdMob/AdSense panelinde engellenecek hassas kategoriler: alkol, kumar/bahis,
-  flört/arkadaşlık, yetişkin/cinsel, kişisel bakım/hijyen (kadın pedi vb.),
-  din/siyaset, kilo verme, şiddet içerikli oyunlar. Kontrol listesi
+- AdMob/AdSense panelinde engellenecek yasak kategoriler: alkol, sigara/tütün, kumar/bahis, sohbet/flört, yetişkin/cinsel, kişisel bakım/hijyen (kadın pedi vb.), faizli finans/kredi, İslam dininin haram kıldığı tüm ürün/hizmet/içerikler, taraflı din/siyaset, kilo verme, şiddet içerikli oyunlar. Kontrol listesi
   `UYGULAMA_GELISTIRICI.html` > Gizlilik Politikası & Reklam sekmesinde.
 - Gerçek reklam kimlikleri: `.env` (`VITE_ADMOB_BANNER_ID_ANDROID/IOS`,
   `VITE_ADSENSE_CLIENT/SLOT`, `VITE_ADMOB_TEST_MODE=0`) ve

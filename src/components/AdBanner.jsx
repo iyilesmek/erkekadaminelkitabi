@@ -1,39 +1,41 @@
-import { useEffect } from 'react'
-import { ADS_CONFIG, adsAvailable, removeBanner, showBanner } from '../lib/ads.js'
+import { useEffect, useState } from 'react'
+import {
+  ADS_CONFIG,
+  adsAvailable,
+  getAdState,
+  removeBanner,
+  showBanner,
+  subscribeAdState,
+} from '../lib/ads.js'
 import { platformInfo } from '../lib/appInfo.js'
-
-let adSenseScriptRequested = false
-
-function loadAdSenseScript(client) {
-  if (typeof document === 'undefined' || adSenseScriptRequested) return
-  adSenseScriptRequested = true
-  const existing = document.querySelector('script[data-ea-adsense]')
-  if (existing) return
-  const script = document.createElement('script')
-  script.async = true
-  script.crossOrigin = 'anonymous'
-  script.dataset.eaAdsense = '1'
-  script.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(client)}`
-  document.head.appendChild(script)
-}
+import { loadAdSenseScript, pushAdSense } from '../lib/adsense.js'
 
 /**
- * Alt banner reklamı.
+ * Alt banner reklamı (Banner formatı).
  *
  * - Mobil (Capacitor): native AdMob banner'ı (BOTTOM_CENTER, uyarlanabilir,
- *   kişiselleştirilmemiş + aile dostu). DOM'a eklemez; içerik alt boşluk
- *   `html.has-ea-banner` sınıfıyla korunur.
+ *   kişiselleştirilmemiş + aile dostu). Reklamsız modda (satın alma veya
+ *   ödüllü gün) kaldırılır.
  * - Web: yalnızca `VITE_ADSENSE_CLIENT` ve `VITE_ADSENSE_SLOT` tanımlıysa
  *   (onaylı AdSense hesabı) sabit alt banner gösterilir. Tanımlı değilse
  *   hiçbir harici istek yapılmaz.
- *
- * Geçiş / ödüllü / yerel formatlar sıklık kuralı gereği kapalıdır.
  */
 export default function AdBanner() {
   const native = platformInfo().native
+  const [adFree, setAdFree] = useState(() => getAdState().adFree)
 
   useEffect(() => {
-    if (!native || !ADS_CONFIG.enabled || !ADS_CONFIG.formats.banner) return undefined
+    setAdFree(getAdState().adFree)
+    return subscribeAdState((s) => setAdFree(s.adFree))
+  }, [])
+
+  useEffect(() => {
+    if (!native) return undefined
+    if (adFree || !ADS_CONFIG.enabled || !ADS_CONFIG.formats.banner) {
+      document.documentElement.classList.remove('has-ea-banner')
+      removeBanner()
+      return undefined
+    }
     let cancelled = false
     showBanner().then((shown) => {
       if (!cancelled && shown) document.documentElement.classList.add('has-ea-banner')
@@ -41,33 +43,23 @@ export default function AdBanner() {
     return () => {
       cancelled = true
       document.documentElement.classList.remove('has-ea-banner')
-      removeBanner()
     }
-  }, [native])
+  }, [native, adFree])
 
   useEffect(() => {
-    if (native || !adsAvailable()) return undefined
+    if (native || adFree || !adsAvailable()) return undefined
     const { client } = ADS_CONFIG.adSense
     loadAdSenseScript(client)
-    const push = () => {
-      try {
-        if (document.querySelector('.ea-ad-banner ins.adsbygoogle')) {
-          ;(window.adsbygoogle = window.adsbygoogle || []).push({})
-        }
-      } catch {
-        /* reklam engelleyici veya ağ hatası: yoksay */
-      }
-    }
     document.documentElement.classList.add('has-ea-banner')
-    const timer = window.setTimeout(push, 300)
+    const timer = window.setTimeout(pushAdSense, 300)
     return () => {
       window.clearTimeout(timer)
       document.documentElement.classList.remove('has-ea-banner')
     }
-  }, [native])
+  }, [native, adFree])
 
   if (!ADS_CONFIG.enabled || !ADS_CONFIG.formats.banner) return null
-  if (native || !adsAvailable()) return null
+  if (adFree || native || !adsAvailable()) return null
 
   const { client, slot } = ADS_CONFIG.adSense
   return (

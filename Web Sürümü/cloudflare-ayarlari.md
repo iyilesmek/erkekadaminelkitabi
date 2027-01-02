@@ -40,7 +40,8 @@ Not: `/privacy-policy.html` statik dosyası SPA kuralından önce sunulur.
 - Hash'li varlıklar: önce önbellek.
 
 ## OTA / Güncelleme
-- `public/version.json`: sürüm, versionCode, webUrl, privacyUrl, ota (url + sha256).
+- `public/version.json`: sürüm (1.0.6 / 10006), versionCode, webUrl, privacyUrl, ota (url + sha256).
+- Reklam (web): yalnızca `VITE_ADSENSE_CLIENT` + `VITE_ADSENSE_SLOT` (+ `_NATIVE_SLOT`) tanımlıysa alt banner ve in-article yerel kart; IAP web'de yoktur.
 - Web: yeni sürüm algılanınca alt şerit "Yeni sürüm yayında — Yenile" gösterilir.
 - Mobil: `@capgo/capacitor-updater` (autoUpdate=false, statsUrl="") —
   `version.json` içindeki `ota` alanı doluysa zip indirilir, SHA-256 doğrulanır

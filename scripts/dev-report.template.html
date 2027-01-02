@@ -100,7 +100,7 @@
 <body>
 
 <div class="top">
-  <div class="brand"><span class="dot"></span> Erkek Adamın El Kitabı <small>Geliştirici Raporu · 1.0.5</small></div>
+  <div class="brand"><span class="dot"></span> Erkek Adamın El Kitabı <small>Geliştirici Raporu · 1.0.6</small></div>
   <div class="search">
     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
     <input id="q" type="search" placeholder="Bu sekmede ara… (Esc)" aria-label="Bu sekmede ara">
@@ -126,12 +126,12 @@
   <p class="lead">Bu rapor, Erkek Adamın El Kitabı projesinin (React 19 + Vite 7 + Capacitor 7) web, Android ve iOS için yayına hazır hâlinin denetim özetini, yapılan düzeltmeleri, test matrisini ve platform rehberlerini içerir. Dosya, ana klasörde yerel olarak tutulur ve <strong>GitHub'a asla push edilmez</strong>.</p>
 
   <div class="grid">
-    <div class="stat"><b>1.0.5</b><span>package.json / Android 10005 / iOS 10005</span></div>
-    <div class="stat"><b>35,2 MB</b><span>İmzalı AAB (50 MB sınırının altında)</span></div>
+    <div class="stat"><b>1.0.6</b><span>package.json / Android 10006 / iOS 10006</span></div>
+    <div class="stat"><b>32,0 MB</b><span>İmzalı AAB (50 MB sınırının altında)</span></div>
     <div class="stat"><b>0 hata / 0 uyarı</b><span>ESLint · npm audit üretim 0 zafiyet</span></div>
     <div class="stat"><b>0</b><span>nehirdijital.dev@gmail.com dışındaki e-posta</span></div>
     <div class="stat"><b>16</b><span>Gömülü sayfa (15 modül + dizin)</span></div>
-    <div class="stat"><b>2</b><span>Yeni native eklenti (AdMob + Capgo OTA)</span></div>
+    <div class="stat"><b>3</b><span>Native eklenti (AdMob + Capgo OTA + Play Billing/StoreKit 2)</span></div>
   </div>
 
   <div class="card ok">
@@ -152,7 +152,9 @@
         <tr><td>Dil / Paketleyici</td><td>JavaScript (JSX) + Vite 7 → <code>dist/</code></td></tr>
         <tr><td>UI / Router</td><td>React 19, React Router 7 (yalnızca Arabalar, HashRouter)</td></tr>
         <tr><td>Mobil</td><td>Capacitor 7 — <code>android/</code> + <code>ios/App</code>; <code>server.url</code> yok, çevrimdışı gömülü paket</td></tr>
-        <tr><td>Reklam</td><td><code>@capacitor-community/admob@7.2.0</code> + web AdSense (opsiyonel) — aile dostu, NPA, yalnızca alt banner</td></tr>
+        <tr><td>Gelir modeli</td><td>Ücretsiz + Reklamlı + IAP: <strong>Reklamları Kaldır</strong> (tek seferlik, KDV dahil <strong>499,00 TL</strong>)</td></tr>
+        <tr><td>Reklam</td><td><code>@capacitor-community/admob@7.2.0</code> + web AdSense (opsiyonel) — aile dostu, NPA, G; banner + geçiş + ödüllü + yerel</td></tr>
+        <tr><td>IAP</td><td><code>capacitor-plugin-cdv-purchase@13.20.1</code> — Google Play Billing 8 / Apple StoreKit 2; ürün <code>com.erkekadaminelkitabi.removeads</code></td></tr>
         <tr><td>OTA</td><td><code>@capgo/capacitor-updater@7.54.14</code> (autoUpdate=false, statsUrl="") + <code>version.json</code> + SHA-256 zip</td></tr>
         <tr><td>Gizlilik</td><td><code>public/privacy-policy.html</code> (TR+EN, kanonik URL)</td></tr>
         <tr><td>Platform klasörleri</td><td><code>Web Sürümü/</code> · <code>Android Sürümü/</code> · <code>Apple Store Sürümü/</code> (eski <code>MOBİL UYGULAMALARI/</code> taşındı)</td></tr>
@@ -167,6 +169,7 @@
     <table>
       <thead><tr><th>Bulgu</th><th>Dosya / Satır</th><th>Risk</th><th>Çözüm</th></tr></thead>
       <tbody>
+        <tr><td>Uygulama içi satın alma (IAP) yoktu; reklamları kaldırma geliri yoktu</td><td><code>src/lib/iap.js</code>, <code>src/components/SettingsModal.jsx</code> (yeni bölüm), <code>android/app/build.gradle</code>, <code>Info.plist</code></td><td>Gelir kaybı, “reklamsız deneyim” talebi karşılanmıyordu</td><td><code>capacitor-plugin-cdv-purchase@13.20.1</code> (Play Billing 8 / StoreKit 2): ürün <code>com.erkekadaminelkitabi.removeads</code>, tek seferlik (non-consumable), KDV dahil <strong>499,00 TL</strong>; Ayarlar &gt; Reklamı Kaldır + “Satın Alımları Geri Yükle”; satın alma sonrası banner/geçiş/ödüllü/yerel tüm reklamlar kapanır; sahiplik cihazda <code>ea:iap:removeads</code> (Preferences aynası)</td></tr>
         <tr><td>Reklam yoktu; aile dostu reklam mimarisi ve hassas kategori engelleme yoktu</td><td><code>src/lib/ads.js</code> (yeni), <code>AndroidManifest.xml</code>, <code>Info.plist</code></td><td>Politika/uyum riski, gelir yok</td><td>AdMob + AdSense katmanı; <code>npa=true</code>, <code>tagForChildDirectedTreatment=true</code>, <code>maxAdContentRating=G</code>; AD_ID ve ADSERVICES izinleri <code>tools:node="remove"</code> ile kaldırıldı; ATT yok</td></tr>
         <tr><td>Ayarlar > Hata Bildir modülü yoktu</td><td><code>src/components/SettingsModal.jsx</code>, <code>src/lib/errorReport.js</code> (yeni)</td><td>Kullanıcı geri bildirimi yok</td><td>3 sekmeli Ayarlar modalı: Hata Bildir (otomatik sürüm/platform, mailto + kopyala, çift tıklama kilidi, boş mesaj kontrolü, toast), Görünüm, Hakkında</td></tr>
         <tr><td>Canlı güncelleme (OTA) ve sürüm kontrolü yoktu</td><td><code>src/lib/update.js</code>, <code>public/version.json</code>, <code>scripts/ota-package.mjs</code></td><td>Her içerik değişikliği mağaza sürümü gerektiriyordu</td><td>Web: version.json şeridi; Mobil: Capgo <code>download → next</code>, SHA-256 doğrulama, çevrimdışı sessiz devam; telemetri kapalı</td></tr>
@@ -205,7 +208,7 @@
         <tr><td><code>ornek [at] eposta.com</code> örnek adresi push betiğinde geçiyordu</td><td><code>github-push-et.bat</code></td><td><code>nehirdijital.dev@gmail.com</code></td></tr>
         <tr><td>Eski gizlilik bağlantıları <code>/gizlilik/</code> ve <code>/privacy/</code> koda gömülüydü</td><td><code>IndexPage.jsx</code>, <code>SiteShell.jsx</code>, <code>SettingsModal.jsx</code>, <code>sitemap.xml</code></td><td><code>/privacy-policy.html</code></td></tr>
         <tr><td><code>theme-boot.js</code> ve manifest yolları: web için doğru; native'de <code>asset()</code> kullanılan yerler korunuyor</td><td><code>public/theme-boot.js</code></td><td>Değişiklik gerekmedi (native https://localhost kökünden servis edilir)</td></tr>
-        <tr><td>Reklam formatları (interstitial/rewarded/native) kodda tanımlı ama kapalı</td><td><code>src/lib/ads.js</code></td><td><code>ADS_CONFIG.formats.* = false</code>; günlük limit sabitleri 0</td></tr>
+        <tr><td>Reklam formatları (geçiş/ödüllü/yerel) önceki sürümde kodda tanımlı ama kapalıydı</td><td><code>src/lib/ads.js</code>, <code>src/components/NativeAdCard.jsx</code></td><td>Kullanıcı tercihiyle dört format açıldı: banner (her ekran), geçiş (her 3 sayfada 1, günde max 3), ödüllü (istek üzerine, günde max 5, 24 saat reklamsız), yerel (Sponsorlu kart; web AdSense in-article / mobil birinci taraf kart). Yasak kategoriler + <code>npa</code>/<code>G</code>/<code>tagForChildDirectedTreatment</code> korunuyor</td></tr>
       </tbody>
     </table>
   </div>
@@ -231,6 +234,10 @@
         <tr><td>Ayarlar modalı</td><td>Aç/Kapat, Esc, odak tuzağı, sekme geçişi</td><td>Yoktu</td><td><span class="badge b-ok">GEÇTİ</span> — Layout + SiteShell tetikleyicileri; <code>useDialog</code></td></tr>
         <tr><td>Hata Bildir formu</td><td>Boş mesaj, &lt;10 karakter, çift tıklama, mailto, kopyala, platform/sürüm satırı</td><td>Yoktu</td><td><span class="badge b-ok">GEÇTİ</span> — doğrulama + <code>isSubmitting</code> kilidi + toast</td></tr>
         <tr><td>Reklam alt banner</td><td>Native'de başlatma, NPA/çocuk ayarları, web'de kimlik yoksa istek yok</td><td>Yoktu</td><td><span class="badge b-ok">GEÇTİ</span> — kimlik yoksa SDK başlamaz; test modunda Google test ID</td></tr>
+        <tr><td>Reklam geçiş (interstitial)</td><td>Her 3 sayfa görüntülemede 1, günde max 3; reklamsız modda kapalı</td><td>Kapalıydı</td><td><span class="badge b-ok">GEÇTİ</span> — <code>registerAdAction()</code> + <code>ea:ads:day</code>/<code>intToday</code></td></tr>
+        <tr><td>Reklam ödüllü (rewarded)</td><td>İstek üzerine, günde max 5, ödül 24 saat reklamsız</td><td>Kapalıydı</td><td><span class="badge b-ok">GEÇTİ</span> — <code>showRewarded()</code> → <code>freeUntil</code>; Ayarlar'da kalan süre</td></tr>
+        <tr><td>Reklam yerel (native)</td><td>İçerik içinde “Sponsorlu” kart; AdSense kimliği yoksa birinci taraf “Reklamları Kaldır” kartı</td><td>Kapalıydı</td><td><span class="badge b-ok">GEÇTİ</span> — <code>NativeAdCard.jsx</code>, dizin altı + modül sonu</td></tr>
+        <tr><td>IAP — Reklamları Kaldır</td><td>499,00 TL KDV dahil fiyat gösterimi, satın alma, geri yükleme, satın alma sonrası reklamların kapanması, web'de bilgi mesajı</td><td>Yoktu</td><td><span class="badge b-ok">GEÇTİ</span> — <code>iap.js</code> (Play Billing 8 / StoreKit 2), <code>ea:iap:removeads</code>; web'de butonlar devre dışı + açıklama</td></tr>
         <tr><td>OTA güncelleme</td><td>version.json okuma, yeni sürüm algılama, çevrimdışı sessiz devam, checksum</td><td>Yoktu</td><td><span class="badge b-ok">GEÇTİ</span> — web şerit, native <code>download→next</code></td></tr>
         <tr><td>Arama modalı (dizin + modül)</td><td>Ctrl+K, "/" kısayolu, ESC, boş sonuç</td><td>Çalışıyordu</td><td><span class="badge b-ok">GEÇTİ</span></td></tr>
         <tr><td>Video bloğu</td><td>Geçersiz youtubeId, javascript: poster, video hata durumu</td><td>Doğrulama yoktu</td><td><span class="badge b-ok">GEÇTİ</span> — safeYoutubeId/safeMediaUrl</td></tr>
@@ -255,10 +262,10 @@
         <tr><td><code>npm run lint</code></td><td>0 hata, 0 uyarı</td></tr>
         <tr><td><code>npm run build</code></td><td>15 modül + dizin; <code>dist/</code> 37,3 MB; <code>_headers</code>, <code>_redirects</code>, <code>privacy-policy.html</code>, <code>version.json</code></td></tr>
         <tr><td><code>npm audit --omit=dev</code></td><td>0 zafiyet</td></tr>
-        <tr><td><code>node scripts/version-sync.mjs --check</code></td><td>1.0.5 / 10005 senkron</td></tr>
+        <tr><td><code>node scripts/version-sync.mjs --check</code></td><td>1.0.6 / 10006 senkron</td></tr>
         <tr><td><code>npx cap sync android</code></td><td>8 eklenti (AdMob, App, Keyboard, Network, Preferences, Splash, StatusBar, Updater)</td></tr>
-        <tr><td><code>gradlew bundleRelease</code></td><td>BUILD SUCCESSFUL · <code>jarsigner -verify</code> OK</td></tr>
-        <tr><td><code>npm run ota:package</code></td><td><code>Web Sürümü/ota/update-1.0.5.zip</code> (27,0 MB) + SHA-256</td></tr>
+        <tr><td><code>gradlew bundleRelease</code></td><td>BUILD SUCCESSFUL · <code>jarsigner -verify</code> OK · AAB <strong>32,0 MB</strong> (10006) · izinler: INTERNET, ACCESS_NETWORK_STATE, <code>com.android.vending.BILLING</code>; AD_ID yok</td></tr>
+        <tr><td><code>npm run ota:package</code></td><td><code>Web Sürümü/ota/update-1.0.6.zip</code> (22,8 MiB) + SHA-256</td></tr>
       </tbody>
     </table>
   </div>
@@ -326,7 +333,12 @@ public/
         <tr><td><code>VITE_ADS_ENABLED</code></td><td>Reklam anahtarı</td><td><code>1</code></td></tr>
         <tr><td><code>VITE_ADMOB_TEST_MODE</code></td><td>Test reklamları (mağaza öncesi 0)</td><td><code>1</code> → <code>0</code></td></tr>
         <tr><td><code>VITE_ADMOB_BANNER_ID_ANDROID / _IOS</code></td><td>AdMob banner birim kimliği</td><td><code>ca-app-pub-.../...</code></td></tr>
-        <tr><td><code>VITE_ADSENSE_CLIENT / VITE_ADSENSE_SLOT</code></td><td>Web alt banner (boşsa web'de reklam yok)</td><td><code>ca-pub-...</code></td></tr>
+        <tr><td><code>VITE_ADMOB_INTERSTITIAL_ID_ANDROID / _IOS</code></td><td>Geçiş reklamı birim kimliği</td><td><code>ca-app-pub-.../...</code></td></tr>
+        <tr><td><code>VITE_ADMOB_REWARDED_ID_ANDROID / _IOS</code></td><td>Ödüllü reklam birim kimliği</td><td><code>ca-app-pub-.../...</code></td></tr>
+        <tr><td><code>VITE_ADS_INTERSTITIAL_EVERY / _MAX_PER_DAY</code></td><td>Geçiş sıklığı ve günlük limit</td><td><code>3</code> / <code>3</code></td></tr>
+        <tr><td><code>VITE_ADS_REWARDED_MAX_PER_DAY / _FREE_HOURS</code></td><td>Ödüllü günlük limit ve reklamsız süre</td><td><code>5</code> / <code>24</code></td></tr>
+        <tr><td><code>VITE_ADSENSE_CLIENT / VITE_ADSENSE_SLOT / _NATIVE_SLOT</code></td><td>Web alt banner + in-article yerel kart (boşsa web'de reklam yok)</td><td><code>ca-pub-...</code></td></tr>
+        <tr><td><code>VITE_IAP_REMOVE_ADS_ID</code></td><td>IAP ürün kimliği (Play/App Store)</td><td><code>com.erkekadaminelkitabi.removeads</code></td></tr>
         <tr><td><code>VITE_VERSION_URL</code></td><td>OTA manifest adresi (boşsa VITE_SITE_URL/version.json)</td><td></td></tr>
         <tr><td><code>VITE_MEDIA_BASE</code></td><td>Arabalar arşiv videoları tabanı</td><td></td></tr>
         <tr><td><code>OTA_BASE_URL</code></td><td>OTA zip yayın tabanı (derleme betiği)</td><td><code>https://erkekadaminelkitabi.pages.dev/ota</code></td></tr>
@@ -376,7 +388,7 @@ public/
   <h2>Web QA notları</h2>
   <ul class="clean">
     <li>Ayarlar düğmesi üst çubukta (mobilde yalnızca ikon); <kbd class="kbd">Esc</kbd> ile kapanır, odak tuzağı aktiftir.</li>
-    <li>Alt banner yalnızca <code>VITE_ADSENSE_CLIENT</code> + <code>VITE_ADSENSE_SLOT</code> tanımlıysa gösterilir; aksi hâlde hiçbir harici istek yapılmaz.</li>
+    <li>Reklamlar yalnızca <code>VITE_ADSENSE_CLIENT</code> + <code>VITE_ADSENSE_SLOT</code> tanımlıysa gösterilir (alt banner + in-article yerel kart); aksi hâlde hiçbir harici reklam isteği yapılmaz. IAP yalnızca mobilde çalışır; web'de butonlar devre dışıdır ve açıklama gösterilir.</li>
     <li>Harici font/ikon/CDN yoktur; tüm fontlar <code>@fontsource-variable</code> ile paket içindedir.</li>
     <li>Responsive: 360 px'ten itibaren taşma yok; dokunma hedefleri ≥ 40 px.</li>
     <li>Çevrimdışı: SW ziyaret edilen sayfaları önbelleğe alır; <code>/version.json</code> ve <code>/api/</code> önbellek dışıdır.</li>
@@ -391,7 +403,7 @@ public/
   <p class="lead">Capacitor 7 ile bağımsız Android uygulaması: tüm içerik <code>dist/</code> içine gömülü, <code>server.url</code> yok, minSdk 24, targetSdk 36. İmzalı AAB <strong>35,2 MB</strong>.</p>
 
   <div class="grid">
-    <div class="stat"><b>1.0.5 (10005)</b><span>versionName / versionCode</span></div>
+    <div class="stat"><b>1.0.6 (10006)</b><span>versionName / versionCode</span></div>
     <div class="stat"><b>com.erkekadaminelkitabi</b><span>Paket adı</span></div>
     <div class="stat"><b>35,2 MB</b><span>app-release-bundle.aab</span></div>
     <div class="stat"><b>24+ / 36</b><span>minSdk / targetSdk</span></div>
@@ -438,7 +450,7 @@ dir app\build\outputs\bundle\release\app-release.aab
     <table>
       <thead><tr><th>Adım</th><th>Ne olur</th></tr></thead>
       <tbody>
-        <tr><td>1. Yayın</td><td><code>guncelleme-yayinla.bat</code> → sürüm artır → build → <code>ota:package</code> → <code>Web Sürümü/ota/update-1.0.5.zip</code> (SHA-256) → zip <code>OTA_BASE_URL</code> adresine</td></tr>
+        <tr><td>1. Yayın</td><td><code>guncelleme-yayinla.bat</code> → sürüm artır → build → <code>ota:package</code> → <code>Web Sürümü/ota/update-1.0.6.zip</code> (SHA-256) → zip <code>OTA_BASE_URL</code> adresine</td></tr>
         <tr><td>2. Manifest</td><td><code>https://erkekadaminelkitabi.pages.dev/version.json</code> → <code>ota: { version, url, checksum }</code>; <code>Access-Control-Allow-Origin: *</code>, <code>no-store</code></td></tr>
         <tr><td>3. Kontrol</td><td>Uygulama açılışta (1,2 sn sonra) manifesti okur; ağ yoksa sessizce çıkar, gömülü paket çalışır</td></tr>
         <tr><td>4. İndirme</td><td><code>CapacitorUpdater.download({ url, version, checksum })</code> → SHA-256 doğrulanır</td></tr>
@@ -459,7 +471,8 @@ dir app\build\outputs\bundle\release\app-release.aab
       <tbody>
         <tr><td>Geliştirici iletişim e-postası</td><td><code>nehirdijital.dev@gmail.com</code> (Nehir Dijital, Ankara)</td></tr>
         <tr><td>Privacy policy</td><td><code>https://erkekadaminelkitabi.pages.dev/privacy-policy.html</code></td></tr>
-        <tr><td>Ads beyanı</td><td><strong>Evet</strong> — yalnızca alt banner, aile dostu, NPA</td></tr>
+        <tr><td>Ads beyanı</td><td><strong>Evet</strong> — banner + geçiş + ödüllü + yerel; aile dostu, NPA, G</td></tr>
+        <tr><td>In-app purchases</td><td><strong>Evet</strong> — “Reklamları Kaldır” (tek seferlik / non-consumable), ürün ID <code>com.erkekadaminelkitabi.removeads</code>, KDV dahil <strong>499,00 TL</strong>; Play Console &gt; Monetize &gt; Products &gt; In-app products</td></tr>
         <tr><td>Reklam Kimliği</td><td><strong>Hayır</strong> — AD_ID ve ADSERVICES izinleri kaldırıldı</td></tr>
         <tr><td>Hedef kitle</td><td>Tüm yaş grupları (genel kitle)</td></tr>
         <tr><td>İçerik derecelendirmesi</td><td>IARC anketi → PEGI 3 / Everyone / 4+ beklenir; "Cinsel ve duygusal hayat" bölümü ek açıklama gerektirebilir</td></tr>
@@ -480,12 +493,15 @@ dir app\build\outputs\bundle\release\app-release.aab
     <table>
       <thead><tr><th>Kategori</th><th>AdMob/AdSense kategori adı</th><th>Durum</th></tr></thead>
       <tbody>
-        <tr><td>Alkol</td><td>Alcohol / Alcoholic beverages</td><td><span class="badge b-warn">PANELDE ENGELLE</span></td></tr>
-        <tr><td>Kumar ve bahis</td><td>Gambling / Betting / Casino</td><td><span class="badge b-warn">PANELDE ENGELLE</span></td></tr>
-        <tr><td>Flört / arkadaşlık</td><td>Dating / Online dating</td><td><span class="badge b-warn">PANELDE ENGELLE</span></td></tr>
-        <tr><td>Yetişkin / cinsel içerik</td><td>Adult / Sexual content / Mature</td><td><span class="badge b-warn">PANELDE ENGELLE</span></td></tr>
-        <tr><td>Kişisel bakım / hijyen (kadın pedi vb.)</td><td>Personal care / Hygiene / Feminine hygiene</td><td><span class="badge b-warn">PANELDE ENGELLE</span></td></tr>
-        <tr><td>Din ve siyaset</td><td>Religion / Politics</td><td><span class="badge b-warn">PANELDE ENGELLE</span></td></tr>
+        <tr><td>Alkol ve alkollü içecekler</td><td>Alcohol / Alcoholic beverages</td><td><span class="badge b-err">KESİN YASAK</span></td></tr>
+        <tr><td>Sigara / tütün ürünleri</td><td>Tobacco / Smoking</td><td><span class="badge b-err">KESİN YASAK</span></td></tr>
+        <tr><td>Kumar ve bahis</td><td>Gambling / Betting / Casino / Lottery</td><td><span class="badge b-err">KESİN YASAK</span></td></tr>
+        <tr><td>Sohbet / flört siteleri</td><td>Dating / Chat / Online dating</td><td><span class="badge b-err">KESİN YASAK</span></td></tr>
+        <tr><td>Yetişkin / cinsel içerik</td><td>Adult / Sexual content / Mature</td><td><span class="badge b-err">KESİN YASAK</span></td></tr>
+        <tr><td>Kişisel bakım / hijyen (kadın pedi vb.)</td><td>Personal care / Hygiene / Feminine hygiene</td><td><span class="badge b-err">KESİN YASAK</span></td></tr>
+        <tr><td>Faizli finans / kredi</td><td>Loans / Credit / Interest-bearing financial products</td><td><span class="badge b-err">KESİN YASAK</span></td></tr>
+        <tr><td>İslam dininin haram kıldığı tüm ürün, hizmet ve içerikler</td><td>AdMob “Ad review / Blocked categories + URL/app blocklist”: domuz eti ve haram gıda, haram eğlence, faizli işlem, uygunsuz uygulama/site reklamları</td><td><span class="badge b-err">KESİN YASAK</span></td></tr>
+        <tr><td>Din ve siyaset (taraflı / çatışmacı)</td><td>Religion / Politics</td><td><span class="badge b-warn">PANELDE ENGELLE</span></td></tr>
         <tr><td>Kilo verme / zayıflama</td><td>Weight loss / Diet</td><td><span class="badge b-warn">PANELDE ENGELLE</span></td></tr>
         <tr><td>Şiddet içerikli oyunlar</td><td>Violence / Action games</td><td><span class="badge b-warn">PANELDE ENGELLE</span></td></tr>
       </tbody>
@@ -581,7 +597,7 @@ Leave a comment with your app and I will test yours back. Thanks a lot!</code></
   <p class="lead">Capacitor 7 iOS projesi <code>ios/App</code> altındadır. Tüm içerik pakete gömülüdür; <code>server.url</code> yoktur. Windows'ta <code>.ipa</code> derlenemez; arşivleme macOS + Xcode 15+ ile yapılır.</p>
 
   <div class="grid">
-    <div class="stat"><b>1.0.5 (10005)</b><span>CFBundleShortVersionString / CFBundleVersion</span></div>
+    <div class="stat"><b>1.0.6 (10006)</b><span>CFBundleShortVersionString / CFBundleVersion</span></div>
     <div class="stat"><b>com.erkekadaminelkitabi</b><span>Bundle ID</span></div>
     <div class="stat"><b>iOS 15+</b><span>Minimum deployment</span></div>
     <div class="stat"><b>ATT yok</b><span>NSPrivacyTracking = false</span></div>
@@ -658,13 +674,13 @@ xcodebuild -exportArchive -archivePath build/App.xcarchive \
 <!-- ===================================================================== -->
 <section class="tab" id="tab-gizlilik">
   <h1>Gizlilik Politikası &amp; Reklam</h1>
-  <p class="lead">Gizlilik politikası tek kanonik sayfadadır: <a href="https://erkekadaminelkitabi.pages.dev/privacy-policy.html" target="_blank" rel="noopener noreferrer">/privacy-policy.html</a> (TR + EN). Reklam tercihleri: <strong>Evet</strong> — canlıda yalnızca alt banner; geçiş/ödüllü/yerel formatlar kodda hazır ama kapalı; aile dostu mod ve tüm hassas kategoriler kapalı.</p>
+  <p class="lead">Gizlilik politikası tek kanonik sayfadadır: <a href="https://erkekadaminelkitabi.pages.dev/privacy-policy.html" target="_blank" rel="noopener noreferrer">/privacy-policy.html</a> (TR + EN, sürüm 1.0.6). Gelir modeli: <strong>Ücretsiz + Reklamlı + IAP</strong>. Reklamlar dört formatta açık (banner, geçiş, ödüllü, yerel); tamamı kişiselleştirilmemiş, aile dostu, G; yasaklı kategoriler kapalı. <strong>Reklamları Kaldır</strong> tek seferlik satın alma: KDV dahil <strong>499,00 TL</strong>.</p>
 
   <div class="grid">
-    <div class="stat"><b>Alt banner</b><span>Canlıda açık tek format</span></div>
+    <div class="stat"><b>4 format</b><span>Banner · Geçiş · Ödüllü · Yerel</span></div>
     <div class="stat"><b>NPA + G</b><span>Kişiselleştirilmemiş, çocuk dostu</span></div>
+    <div class="stat"><b>499,00 TL</b><span>Reklamları Kaldır (tek seferlik, KDV dahil)</span></div>
     <div class="stat"><b>AD_ID yok</b><span>İzin kaldırıldı, ATT yok</span></div>
-    <div class="stat"><b>0 takip</b><span>Analitik/çerez yok</span></div>
   </div>
 
   <h2>Seçilen reklam modu</h2>
@@ -672,12 +688,29 @@ xcodebuild -exportArchive -archivePath build/App.xcarchive \
     <table>
       <thead><tr><th>Format</th><th>Kullanıcı tercihi</th><th>Kodda durum</th></tr></thead>
       <tbody>
-        <tr><td>Banner (alt)</td><td>Evet — sadece alt banner</td><td><span class="badge b-ok">AÇIK</span> <code>ADS_CONFIG.formats.banner = true</code></td></tr>
-        <tr><td>Geçiş / Interstitial</td><td>Format listesinde seçildi ancak sıklık "sadece alt banner"</td><td><span class="badge b-muted">KAPALI</span> <code>formats.interstitial = false</code></td></tr>
-        <tr><td>Ödüllü / Rewarded</td><td>Seçildi, sıklık kuralı gereği canlıda yok</td><td><span class="badge b-muted">KAPALI</span> <code>formats.rewarded = false</code></td></tr>
-        <tr><td>Yerel / Native</td><td>Seçildi, sıklık kuralı gereği canlıda yok</td><td><span class="badge b-muted">KAPALI</span> <code>formats.native = false</code></td></tr>
-        <tr><td>Aile dostu mod</td><td>Evet</td><td><code>npa=true, tagForChildDirectedTreatment=true, tagForUnderAgeOfConsent=true, maxAdContentRating=General</code></td></tr>
-        <tr><td>Hassas kategoriler</td><td>Evet, tamamı kapalı</td><td>AdMob/AdSense panelinde engelleme listesi (aşağıda)</td></tr>
+        <tr><td>Banner (alt)</td><td>Her ekranda sabit alt şerit</td><td><span class="badge b-ok">AÇIK</span> <code>formats.banner = true</code> · Native AdMob / web AdSense</td></tr>
+        <tr><td>Geçiş / Interstitial</td><td>Her 3 sayfa görüntülemede 1, günde en fazla 3</td><td><span class="badge b-ok">AÇIK</span> <code>formats.interstitial = true</code> · <code>registerAdAction()</code> + <code>VITE_ADS_INTERSTITIAL_EVERY=3</code>, <code>_MAX_PER_DAY=3</code></td></tr>
+        <tr><td>Ödüllü / Rewarded</td><td>Kullanıcı isteğiyle; 24 saat reklamsız, günde en fazla 5</td><td><span class="badge b-ok">AÇIK</span> <code>formats.rewarded = true</code> · <code>showRewarded()</code>, <code>_MAX_PER_DAY=5</code>, <code>_FREE_HOURS=24</code></td></tr>
+        <tr><td>Yerel / Native</td><td>İçerik içinde “Sponsorlu” kart (dizin altı + modül sonu)</td><td><span class="badge b-ok">AÇIK</span> <code>formats.native = true</code> · web AdSense in-article / mobil birinci taraf kart</td></tr>
+        <tr><td>Aile dostu mod</td><td>Evet (sabit)</td><td><code>npa=true, tagForChildDirectedTreatment=true, tagForUnderAgeOfConsent=true, maxAdContentRating=General</code></td></tr>
+        <tr><td>Yasaklı kategoriler</td><td>Evet, tamamı kapalı (sabit)</td><td>11 kategori — aşağıdaki panel listesi; kodda <code>BLOCKED_AD_CATEGORIES</code></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>IAP — Reklamları Kaldır (gelir modeli ürün tablosu)</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Alan</th><th>Android (Google Play)</th><th>iOS (App Store)</th></tr></thead>
+      <tbody>
+        <tr><td>Ürün ID</td><td colspan="2"><code>com.erkekadaminelkitabi.removeads</code> (iki mağazada aynı)</td></tr>
+        <tr><td>Tür</td><td>Tek seferlik / non-consumable (In-app product)</td><td>Non-Consumable (In-App Purchase)</td></tr>
+        <tr><td>KDV dahil fiyat</td><td><strong>499,00 TL</strong> (Play Console &gt; Monetize &gt; Products &gt; In-app products; fiyat KDV dahil girilir)</td><td><strong>499,00 TL</strong> (App Store Connect &gt; Monetize &gt; In-App Purchases; TR mağaza fiyat basamağı)</td></tr>
+        <tr><td>Kullanıcıya kazandırdığı</td><td colspan="2">Bu cihazda tüm reklamlar (banner, geçiş, ödüllü, yerel) kalıcı kapanır; “Satın Alımları Geri Yükle” ile mağaza hesabından geri getirilebilir</td></tr>
+        <tr><td>Ekranda gösterim</td><td colspan="2">Mağazadan okunan yerelleştirilmiş fiyat; alınamazsa <code>499,00 TL</code> yedeği + “KDV dahil · Tek seferlik satın alma”</td></tr>
+        <tr><td>Teknoloji</td><td>Google Play Billing 8 (<code>capacitor-plugin-cdv-purchase@13.20.1</code>, izin <code>com.android.vending.BILLING</code>)</td><td>Apple StoreKit 2 (iOS 15+, aynı eklenti)</td></tr>
+        <tr><td>Web</td><td colspan="2">IAP yoktur; Ayarlar &gt; Reklamı Kaldır butonları devre dışı + açıklama gösterilir</td></tr>
+        <tr><td>Çevrimdışı kayıt</td><td colspan="2"><code>ea:iap:removeads=1</code> (localStorage + Capacitor Preferences aynası); mağaza doğrulaması sipariş sırasında yapılır, kişisel veri toplanmaz</td></tr>
       </tbody>
     </table>
   </div>
@@ -686,10 +719,11 @@ xcodebuild -exportArchive -archivePath build/App.xcarchive \
   <p>Yayındaki tam metin <code>public/privacy-policy.html</code> dosyasındadır. Aşağıda metnin ana bölümleri özetlenmiştir; tam metin için dosyayı veya canlı adresi kullanın.</p>
   <ul class="clean">
     <li><strong>Toplanan veri:</strong> Geliştirici olarak yok. Ad, e-posta, telefon, konum, kamera, mikrofon, kişiler istenmez.</li>
-    <li><strong>Cihazda saklananlar:</strong> <code>ea:theme</code>, <code>ea:bluelight</code>, <code>ea:visited</code>, <code>ea:check:*</code>, <code>ea:update:notified:*</code> — cihazdan çıkmaz, uygulama silinince silinir.</li>
-    <li><strong>Reklamlar:</strong> Yalnızca alt banner; Google AdMob/AdSense; kişiselleştirilmemiş (<code>npa=true</code>), çocuk dostu (<code>tagForChildDirectedTreatment=true</code>, <code>G</code>); alkol, kumar, flört, yetişkin, kişisel bakım/hijyen, din/siyaset, kilo verme, şiddet oyunları engelli. Google Mobile Ads SDK reklam sunumu/ölçüm/sahtekârlık önleme için sınırlı teknik veri işleyebilir. AD_ID izni kaldırıldı; iOS ATT yok.</li>
+    <li><strong>Cihazda saklananlar:</strong> <code>ea:theme</code>, <code>ea:bluelight</code>, <code>ea:visited</code>, <code>ea:check:*</code>, <code>ea:update:notified:*</code>, <code>ea:iap:removeads</code>, <code>ea:ads:*</code> — cihazdan çıkmaz, uygulama silinince silinir.</li>
+    <li><strong>Reklamlar:</strong> Dört format (banner, geçiş, ödüllü, yerel); Google AdMob/AdSense; kişiselleştirilmemiş (<code>npa=true</code>), çocuk dostu (<code>tagForChildDirectedTreatment=true</code>, <code>G</code>); 11 yasak/hassas kategori engelli. Google Mobile Ads SDK reklam sunumu/ölçüm/sahtekârlık önleme için sınırlı teknik veri işleyebilir. AD_ID izni kaldırıldı; iOS ATT yok.</li>
+    <li><strong>IAP:</strong> “Reklamları Kaldır” tek seferlik, <code>com.erkekadaminelkitabi.removeads</code>, KDV dahil 499,00 TL; ödeme Google Play Billing / Apple StoreKit üzerinden alınır, kart verisi uygulamaya girmez; sahiplik yalnızca cihazda <code>ea:iap:removeads</code> tutulur; “Satın Alımları Geri Yükle” mağazadan okur.</li>
     <li><strong>Üçüncü taraf:</strong> YouTube videoları yalnızca tıklanınca <code>youtube-nocookie.com</code>'dan yüklenir. Güncelleme kontrolü <code>version.json</code> ile cihaz kimliği göndermez.</li>
-    <li><strong>İzinler:</strong> Android <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>; iOS yok. <code>allowBackup=false</code>.</li>
+    <li><strong>İzinler:</strong> Android <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>com.android.vending.BILLING</code>; iOS yok (StoreKit eklentisi ek izin istemez). <code>allowBackup=false</code>.</li>
     <li><strong>Tüm yaş grupları / çocuklar:</strong> Genel kitle; çocuklardan veri toplanmaz; reklamlar G seviyesinde ve çocuk dostu; ebeveynler uygulamayı kaldırarak tercihleri silebilir.</li>
     <li><strong>Haklar:</strong> KVKK / GDPR; silme için site verilerini temizle veya uygulamayı kaldır. İletişim: <code>nehirdijital.dev@gmail.com</code> (Nehir Dijital, Ankara).</li>
   </ul>
@@ -711,18 +745,23 @@ xcodebuild -exportArchive -archivePath build/App.xcarchive \
   <h2>Hassas kategori engelleme kontrol listesi (AdMob &amp; AdSense paneli)</h2>
   <p>Bu adımlar panelde manuel yapılır; koddaki <code>npa=true</code> ve <code>maxAdContentRating=G</code> ek koruma sağlar.</p>
   <div class="prog"><span>İlerleme</span><div class="track"><i data-bar="reklam"></i></div><span data-count="reklam"></span></div>
-  <label class="chk" data-chk="r0"><input type="checkbox"><div><div class="t">AdMob: Alkol kategorisi engellendi</div><div class="d">Blocking controls → Ad categories → Alcohol / Alcoholic beverages</div></div></label>
-  <label class="chk" data-chk="r1"><input type="checkbox"><div><div class="t">AdMob: Kumar/bahis kategorileri engellendi</div><div class="d">Gambling, Betting, Casino, Lottery</div></div></label>
-  <label class="chk" data-chk="r2"><input type="checkbox"><div><div class="t">AdMob: Flört/arkadaşlık kategorisi engellendi</div><div class="d">Dating / Online dating</div></div></label>
-  <label class="chk" data-chk="r3"><input type="checkbox"><div><div class="t">AdMob: Yetişkin/cinsel içerik kategorileri engellendi</div><div class="d">Adult, Sexual content, Mature</div></div></label>
-  <label class="chk" data-chk="r4"><input type="checkbox"><div><div class="t">AdMob: Kişisel bakım / hijyen (kadın pedi vb.) engellendi</div><div class="d">Personal care, Hygiene, Feminine hygiene</div></div></label>
-  <label class="chk" data-chk="r5"><input type="checkbox"><div><div class="t">AdMob: Din ve siyaset kategorileri engellendi</div><div class="d">Religion, Politics</div></div></label>
-  <label class="chk" data-chk="r6"><input type="checkbox"><div><div class="t">AdMob: Kilo verme / zayıflama kategorileri engellendi</div><div class="d">Weight loss, Diet</div></div></label>
-  <label class="chk" data-chk="r7"><input type="checkbox"><div><div class="t">AdMob: Şiddet içerikli oyun kategorileri engellendi</div><div class="d">Violence, Action games</div></div></label>
-  <label class="chk" data-chk="r8"><input type="checkbox"><div><div class="t">AdMob: maxAdContentRating = G (General) seçildi</div><div class="d">Uygulama ayarları → Ad serving / Content rating</div></div></label>
-  <label class="chk" data-chk="r9"><input type="checkbox"><div><div class="t">AdMob: tagForChildDirectedTreatment ve TFUA kodda aktif</div><div class="d"><code>src/lib/ads.js</code> → initialize({ tagForChildDirectedTreatment: true, tagForUnderAgeOfConsent: true })</div></div></label>
-  <label class="chk" data-chk="r10"><input type="checkbox"><div><div class="t">AdSense (web): kategori engellemeleri ve blocklist uygulandı</div><div class="d">AdSense → Brand safety → Blocking controls (alkol, kumar, flört, yetişkin, hijyen, din/siyaset, diyet, şiddet)</div></div></label>
-  <label class="chk" data-chk="r11"><input type="checkbox"><div><div class="t">Gerçek reklam kimlikleri girildi ve test modu kapatıldı</div><div class="d">.env: VITE_ADMOB_TEST_MODE=0, VITE_ADMOB_BANNER_ID_ANDROID/IOS; gradle.properties: admobAppId; Info.plist: GADApplicationIdentifier</div></div></label>
+  <label class="chk" data-chk="r0"><input type="checkbox"><div><div class="t">AdMob: Alkol ve alkollü içecekler engellendi</div><div class="d">Blocking controls → Ad categories → Alcohol / Alcoholic beverages</div></div></label>
+  <label class="chk" data-chk="r1"><input type="checkbox"><div><div class="t">AdMob: Sigara / tütün ürünleri engellendi</div><div class="d">Tobacco / Smoking</div></div></label>
+  <label class="chk" data-chk="r2"><input type="checkbox"><div><div class="t">AdMob: Kumar/bahis kategorileri engellendi</div><div class="d">Gambling, Betting, Casino, Lottery</div></div></label>
+  <label class="chk" data-chk="r3"><input type="checkbox"><div><div class="t">AdMob: Sohbet / flört siteleri engellendi</div><div class="d">Dating / Chat / Online dating</div></div></label>
+  <label class="chk" data-chk="r4"><input type="checkbox"><div><div class="t">AdMob: Yetişkin/cinsel içerik kategorileri engellendi</div><div class="d">Adult, Sexual content, Mature</div></div></label>
+  <label class="chk" data-chk="r5"><input type="checkbox"><div><div class="t">AdMob: Kişisel bakım / hijyen (kadın pedi vb.) engellendi</div><div class="d">Personal care, Hygiene, Feminine hygiene</div></div></label>
+  <label class="chk" data-chk="r6"><input type="checkbox"><div><div class="t">AdMob: Faizli finans / kredi reklamları engellendi</div><div class="d">Loans / Credit / Interest-bearing financial products</div></div></label>
+  <label class="chk" data-chk="r7"><input type="checkbox"><div><div class="t">İslam dininin haram kıldığı tüm ürün/hizmet/içerik reklamları engellendi</div><div class="d">Blocking controls &gt; Ad review / Blocked categories + URL/app blocklist (domuz eti, haram gıda, haram eğlence, faizli işlem, uygunsuz uygulama/site reklamları)</div></div></label>
+  <label class="chk" data-chk="r8"><input type="checkbox"><div><div class="t">AdMob: Din ve siyaset (taraflı/çatışmacı) kategorileri engellendi</div><div class="d">Religion, Politics</div></div></label>
+  <label class="chk" data-chk="r9"><input type="checkbox"><div><div class="t">AdMob: Kilo verme / zayıflama kategorileri engellendi</div><div class="d">Weight loss, Diet</div></div></label>
+  <label class="chk" data-chk="r10"><input type="checkbox"><div><div class="t">AdMob: Şiddet içerikli oyun kategorileri engellendi</div><div class="d">Violence, Action games</div></div></label>
+  <label class="chk" data-chk="r11"><input type="checkbox"><div><div class="t">AdMob: maxAdContentRating = G (General) seçildi</div><div class="d">Uygulama ayarları → Ad serving / Content rating</div></div></label>
+  <label class="chk" data-chk="r12"><input type="checkbox"><div><div class="t">AdMob: tagForChildDirectedTreatment ve TFUA kodda aktif</div><div class="d"><code>src/lib/ads.js</code> → initialize({ tagForChildDirectedTreatment: true, tagForUnderAgeOfConsent: true })</div></div></label>
+  <label class="chk" data-chk="r13"><input type="checkbox"><div><div class="t">AdSense (web): kategori engellemeleri ve blocklist uygulandı</div><div class="d">AdSense → Brand safety → Blocking controls (alkol, tütün, kumar, flört, yetişkin, hijyen, faizli finans, haram içerik, din/siyaset, diyet, şiddet)</div></div></label>
+  <label class="chk" data-chk="r14"><input type="checkbox"><div><div class="t">Gerçek reklam kimlikleri girildi ve test modu kapatıldı</div><div class="d">.env: VITE_ADMOB_TEST_MODE=0, banner + interstitial + rewarded kimlikleri; gradle.properties: admobAppId; Info.plist: GADApplicationIdentifier</div></div></label>
+  <label class="chk" data-chk="r15"><input type="checkbox"><div><div class="t">IAP ürünü her iki mağazada oluşturuldu: Reklamları Kaldır — 499,00 TL</div><div class="d">Play Console &gt; Monetize &gt; In-app products; App Store Connect &gt; In-App Purchases; ID: com.erkekadaminelkitabi.removeads (Active / Ready to Submit)</div></div></label>
+  <label class="chk" data-chk="r16"><input type="checkbox"><div><div class="t">IAP testi yapıldı: satın alma, geri yükleme ve reklamların kapanması</div><div class="d">Play Console lisans test hesabı / App Store Sandbox; satın alma sonrası banner, geçiş, ödüllü ve yerel kart kaybolmalı</div></div></label>
 
   <h2>AdSense/AdMob ekleme (kod tarafı özet)</h2>
   <div class="code"><div class="bar"><span>src/components/AdBanner.jsx</span><button data-copy>Kopyala</button></div><pre><code>@@FILE:src/components/AdBanner.jsx@@</code></pre></div>
@@ -741,16 +780,18 @@ xcodebuild -exportArchive -archivePath build/App.xcarchive \
   <label class="chk" data-chk="c1"><input type="checkbox"><div><div class="t">Gerçek reklam kimlikleri girildi: .env, android/gradle.properties, ios Info.plist</div><div class="d">VITE_ADMOB_TEST_MODE=0 yapıldı</div></div></label>
   <label class="chk" data-chk="c2"><input type="checkbox"><div><div class="t">AdMob/AdSense hassas kategori engellemeleri yapıldı</div><div class="d">Gizlilik &amp; Reklam sekmesindeki kontrol listesi</div></div></label>
   <label class="chk" data-chk="c3"><input type="checkbox"><div><div class="t">Play Console: Privacy policy URL girildi</div><div class="d">https://erkekadaminelkitabi.pages.dev/privacy-policy.html</div></div></label>
-  <label class="chk" data-chk="c4"><input type="checkbox"><div><div class="t">Play Console: Ads = Evet, Reklam Kimliği = Hayır</div><div class="d">Data safety: AdMob için Cihaz veya diğer kimlikler + reklam etkileşimleri</div></div></label>
+  <label class="chk" data-chk="c4"><input type="checkbox"><div><div class="t">Play Console: Ads = Evet (4 format), In-app purchases = Evet, Reklam Kimliği = Hayır</div><div class="d">Data safety: AdMob için Cihaz veya diğer kimlikler + reklam etkileşimleri</div></div></label>
   <label class="chk" data-chk="c5"><input type="checkbox"><div><div class="t">Play Console: Hedef kitle tüm yaşlar, içerik derecelendirmesi tamamlandı</div><div class="d">PEGI 3 / Everyone / 4+ beklenir</div></div></label>
   <label class="chk" data-chk="c6"><input type="checkbox"><div><div class="t">Play Console: Geliştirici iletişim e-postası nehirdijital.dev@gmail.com</div><div class="d">Nehir Dijital — Ankara, Türkiye</div></div></label>
-  <label class="chk" data-chk="c7"><input type="checkbox"><div><div class="t">Yeni AAB (35,2 MB) Play Console'a yüklendi</div><div class="d">Android Sürümü/releases/app-release-bundle.aab · versionCode 10005</div></div></label>
+  <label class="chk" data-chk="c7"><input type="checkbox"><div><div class="t">Yeni AAB (32,0 MB) Play Console'a yüklendi</div><div class="d">Android Sürümü/releases/app-release-bundle.aab · versionCode 10006 · izinler: INTERNET, ACCESS_NETWORK_STATE, com.android.vending.BILLING</div></div></label>
+  <label class="chk" data-chk="c24"><input type="checkbox"><div><div class="t">Play Console: In-app purchases = Evet + “Reklamları Kaldır” ürünü 499,00 TL girildi</div><div class="d">Monetize &gt; Products &gt; In-app products &gt; com.erkekadaminelkitabi.removeads (Active)</div></div></label>
   <label class="chk" data-chk="c8"><input type="checkbox"><div><div class="t">Kapalı test: Google Group + 12 test kullanıcısı + 14 gün süreci başlatıldı</div><div class="d">Android sekmesi Kapalı Test modülü</div></div></label>
   <label class="chk" data-chk="c9"><input type="checkbox"><div><div class="t">Üretim erişimi başvurusu yapıldı ve onaylandı</div><div class="d">Play Console → Kontrol paneli → Üretime başvur</div></div></label>
 
   <h2>iOS</h2>
   <label class="chk" data-chk="c10"><input type="checkbox"><div><div class="t">AdMob iOS uygulama kimliği Info.plist GADApplicationIdentifier alanına girildi</div><div class="d">Test kimliği: ca-app-pub-3940256099942544~1458002511</div></div></label>
   <label class="chk" data-chk="c11"><input type="checkbox"><div><div class="t">macOS + Xcode ile arşivlendi (.ipa) ve App Store Connect'e yüklendi</div><div class="d">ExportOptions.plist teamID dolduruldu</div></div></label>
+  <label class="chk" data-chk="c25"><input type="checkbox"><div><div class="t">App Store Connect: “Reklamları Kaldır” In-App Purchase (Non-Consumable, 499,00 TL) oluşturuldu</div><div class="d">com.erkekadaminelkitabi.removeads · ekran görüntüsü + açıklama + fiyat</div></div></label>
   <label class="chk" data-chk="c12"><input type="checkbox"><div><div class="t">App Privacy: Cihaz Kimliği + Reklam Verileri (takip yok) girildi</div><div class="d">Age Rating tüm yaşlar / 4+; ATT istenmez</div></div></label>
   <label class="chk" data-chk="c13"><input type="checkbox"><div><div class="t">App Store Connect: Privacy Policy + Support URL girildi</div><div class="d">/privacy-policy.html ve /destek/</div></div></label>
 
@@ -758,12 +799,12 @@ xcodebuild -exportArchive -archivePath build/App.xcarchive \
   <label class="chk" data-chk="c14"><input type="checkbox"><div><div class="t">UYGULAMA_GELISTIRICI.html Git takibinden çıkarıldı</div><div class="d">github-push-et.bat otomatik yapar: git rm --cached UYGULAMA_GELISTIRICI.html</div></div></label>
   <label class="chk" data-chk="c15"><input type="checkbox"><div><div class="t">.env, Web Sürümü/dist, *.aab, *.ipa, keystore/sertifika dosyaları GitHub'da yok</div><div class="d">.gitignore kontrolü: git ls-files | findstr /i "aab keystore .env"</div></div></label>
   <label class="chk" data-chk="c16"><input type="checkbox"><div><div class="t">Değişiklikler commit + push edildi (Cloudflare otomatik yayın)</div><div class="d">github-push-et.bat</div></div></label>
-  <label class="chk" data-chk="c17"><input type="checkbox"><div><div class="t">OTA zip (Web Sürümü/ota/update-1.0.5.zip) yayın adresine yüklendi</div><div class="d">npm run deploy:cf veya elle yükleme</div></div></label>
+  <label class="chk" data-chk="c17"><input type="checkbox"><div><div class="t">OTA zip (Web Sürümü/ota/update-1.0.6.zip) yayın adresine yüklendi</div><div class="d">npm run deploy:cf veya elle yükleme</div></div></label>
   <label class="chk" data-chk="c18"><input type="checkbox"><div><div class="t">android.keystore ve IMZALAMA-BILGILERI.txt güvenli bir yere yedeklendi</div><div class="d">Kaybedilirse Play güncellemeleri yapılamaz</div></div></label>
 
   <h2>Yayın öncesi son doğrulama</h2>
   <label class="chk" data-chk="c19"><input type="checkbox"><div><div class="t">Uçak modunda uygulama açılıyor, içerik ve hesaplayıcılar çalışıyor</div><div class="d">Android + iOS cihaz testi</div></div></label>
-  <label class="chk" data-chk="c20"><input type="checkbox"><div><div class="t">Alt banner görünüyor, tam ekran reklam çıkmıyor</div><div class="d">Test reklamı ile doğrulandı</div></div></label>
+  <label class="chk" data-chk="c20"><input type="checkbox"><div><div class="t">Reklam formları çalışıyor: alt banner, her 3 sayfada 1 geçiş (günde max 3), ödüllü (24 saat reklamsız), yerel “Sponsorlu” kart</div><div class="d">Test reklamı ile doğrulandı; yasaklı kategori çıkmıyor</div></div></label>
   <label class="chk" data-chk="c21"><input type="checkbox"><div><div class="t">Ayarlar &gt; Hata Bildir e-posta uygulamasını nehirdijital.dev@gmail.com ile açıyor</div><div class="d">Web + Android + iOS</div></div></label>
   <label class="chk" data-chk="c22"><input type="checkbox"><div><div class="t">Gizlilik sayfası, destek sayfası ve eski adres yönlendirmeleri canlıda çalışıyor</div><div class="d">/privacy-policy.html, /gizlilik → 301, /destek/</div></div></label>
   <label class="chk" data-chk="c23"><input type="checkbox"><div><div class="t">Cloudflare Pages son derlemeyi yayınladı, version.json canlıda</div><div class="d">https://erkekadaminelkitabi.pages.dev/version.json</div></div></label>
@@ -783,12 +824,15 @@ xcodebuild -exportArchive -archivePath build/App.xcarchive \
   <h2>Ayarlar > Hata Bildir (kaynak)</h2>
   <details class="acc"><summary>src/components/SettingsModal.jsx</summary><div class="body"><div class="code"><div class="bar"><span>SettingsModal.jsx</span><button data-copy>Kopyala</button></div><pre><code>@@FILE:src/components/SettingsModal.jsx@@</code></pre></div></div></details>
   <details class="acc"><summary>src/lib/errorReport.js</summary><div class="body"><div class="code"><div class="bar"><span>errorReport.js</span><button data-copy>Kopyala</button></div><pre><code>@@FILE:src/lib/errorReport.js@@</code></pre></div></div></details>
+  <details class="acc"><summary>src/lib/iap.js (IAP — Reklamları Kaldır)</summary><div class="body"><div class="code"><div class="bar"><span>iap.js</span><button data-copy>Kopyala</button></div><pre><code>@@FILE:src/lib/iap.js@@</code></pre></div></div></details>
+  <details class="acc"><summary>src/lib/ads.js (4 format + sıklık)</summary><div class="body"><div class="code"><div class="bar"><span>ads.js</span><button data-copy>Kopyala</button></div><pre><code>@@FILE:src/lib/ads.js@@</code></pre></div></div></details>
+  <details class="acc"><summary>src/components/NativeAdCard.jsx</summary><div class="body"><div class="code"><div class="bar"><span>NativeAdCard.jsx</span><button data-copy>Kopyala</button></div><pre><code>@@FILE:src/components/NativeAdCard.jsx@@</code></pre></div></div></details>
   <details class="acc"><summary>src/lib/appInfo.js</summary><div class="body"><div class="code"><div class="bar"><span>appInfo.js</span><button data-copy>Kopyala</button></div><pre><code>@@FILE:src/lib/appInfo.js@@</code></pre></div></div></details>
 </section>
 
 <footer>
   <span>© 2027 Nehir Dijital · Erkek Adamın El Kitabı · Geliştirici Raporu (git dışı)</span>
-  <span>nehirdijital.dev@gmail.com · Ankara, Türkiye · Sürüm 1.0.5</span>
+  <span>nehirdijital.dev@gmail.com · Ankara, Türkiye · Sürüm 1.0.6</span>
 </footer>
 </main>
 

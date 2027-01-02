@@ -9,8 +9,10 @@ Erkek Adamın El Kitabı
 ## Tam açıklama (4000 karakter)
 Erkek Adamın El Kitabı; gündelik hayatta işe yarayan bilgiyi tek uygulamada
 toplayan, hesap açmayı gerektirmeyen ve **internet bağlantısı olmadan da
-çalışan** bir başvuru kaynağıdır. Alt kısımda yalnızca kişiselleştirilmemiş,
-aile dostu bir banner reklam gösterilir; izleme yapılmaz.
+çalışan** bir başvuru kaynağıdır. Kişiselleştirilmemiş, aile dostu reklamlar
+gösterilir (alt banner, geçiş, ödüllü, yerel kart); izleme yapılmaz. İsteğe
+bağlı tek seferlik **“Reklamları Kaldır”** (499,00 TL, KDV dahil) satın alımıyla
+tüm reklamlar kalıcı kapanır.
 
 Tüm içerik uygulamanın içine gömülüdür: uçakta, dışarıda, bağlantı yokken
 de okuyabilir, arama yapabilir, hesaplayıcıları kullanabilir ve kontrol
@@ -39,6 +41,7 @@ On beş bağımsız bölüm:
 - Bölüm içi arama, bölüm navigasyonu, okuma ilerlemesi
 - Bileşik getiri ve bütçe hesaplayıcıları; sekmeli kontrol listeleri
 - Hesap yok, izleme yok; kişisel veri toplanmaz, hassas izin istenmez
+- Ayarlar > Reklamı Kaldır (499,00 TL) ve Satın Alımları Geri Yükle
 - Tema ve işaretlemeler cihazda saklanır (uygulama silinince silinir)
 - Ayarlar > Hata Bildir ile tek tıkla geri bildirim
 
@@ -58,15 +61,19 @@ Otomobil ve araçlar, Sağlık ve fitness, Spor
 > incelemesinde ek açıklama gerekebilir; inceleme sonucu 13+/18+ çıkarsa
 > mağaza beyanını buna göre güncelleyin.
 
-## Reklam beyanı (Google Play > App content > Ads)
-- Uygulama reklam içeriyor mu? **Evet**
-- Reklam türü: yalnızca banner (alt), aile dostu, kişiselleştirilmemiş
+## Reklam ve satın alma beyanı (Google Play > App content)
+- **Ads:** Uygulama reklam içeriyor mu? **Evet**
+- Reklam türleri: banner (alt), geçiş (her 3 sayfada 1, günde max 3), ödüllü (istek üzerine, günde max 5, 24 saat reklamsız), yerel kart (Sponsorlu) — tamamı aile dostu, kişiselleştirilmemiş (NPA), G dereceli
+- **In-app purchases:** **Evet** — “Reklamları Kaldır” (tek seferlik / non-consumable, ürün kimliği `com.erkekadaminelkitabi.removeads`, KDV dahil 499,00 TL). Fiyat Google Play Console > Monetize > Products > In-app products altında girilir; fiyatın içinde KDV gösterilir.
+- Gerçek reklam kimlikleri: `.env` (banner + interstitial + rewarded) ve `android/gradle.properties` (`admobAppId`) mağaza öncesi girilir.
 - AdMob uygulama kimliği: gerçek yayın öncesi `.env` / `gradle.properties` ile girilir
 - Reklam kimliği (AD_ID): **kullanılmıyor** (izin kaldırıldı)
 
 ## Veri güvenliği (Data safety) formu
 - Uygulama geliştiricisi olarak veri topluyor musunuz? **Hayır** (uygulama kodu
-  ve sunucularımız hiçbir kişisel veri toplamaz/saklamaz)
+  ve sunucularımız hiçbir kişisel veri toplamaz/saklamaz; “Reklamları Kaldır”
+  satın alımı Google Play Billing üzerinden Google tarafından işlenir, uygulama
+  ödeme/kart verisi görmez)
 - Üçüncü taraf reklam ortağı Google AdMob: reklam sunumu, ölçüm ve sahtekârlık
   önleme amacıyla **Cihaz veya diğer kimlikler** (Device or other IDs) ile
   **Uygulama etkinliği / reklam etkileşimleri** verilerini işleyebilir;

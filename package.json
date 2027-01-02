@@ -1,7 +1,7 @@
 {
   "name": "erkek-adamin-el-kitabi",
   "private": true,
-  "version": "1.0.5",
+  "version": "1.0.6",
   "author": "nehirdijital.dev@gmail.com",
   "description": "Erkek Adamın El Kitabı — 15 bağımsız interaktif sayfa (Web PWA + Capacitor Android/iOS)",
   "type": "module",
@@ -40,6 +40,7 @@
     "@fontsource-variable/fraunces": "^5.2.8",
     "@fontsource-variable/manrope": "^5.2.7",
     "@fontsource-variable/space-grotesk": "^5.2.8",
+    "capacitor-plugin-cdv-purchase": "^13.20.1",
     "lucide-react": "^0.468.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",

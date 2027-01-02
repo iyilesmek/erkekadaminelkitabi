@@ -12,8 +12,9 @@ bilgi, hesapsız ve çevrimdışı.
 
 ## Açıklama
 Erkek Adamın El Kitabı; on beş bağımsız rehberi tek uygulamada toplar.
-Hesap açmadan, izlenmeden okursunuz; alt kısımda yalnızca kişiselleştirilmemiş,
-aile dostu bir banner reklam gösterilir.
+Hesap açmadan, izlenmeden okursunuz. Kişiselleştirilmemiş, aile dostu reklamlar
+gösterilir (banner, geçiş, ödüllü, yerel kart); isteğe bağlı tek seferlik
+“Reklamları Kaldır” (499,00 TL, KDV dahil) satın alımıyla tüm reklamlar kapanır.
 
 Bölümler:
 • Futbol - kurallar, taktikler, ligler, efsaneler
@@ -58,9 +59,18 @@ yanıtlayın; sonuç 4+ yerine 12+/17+ çıkarsa beyanı buna göre güncelleyin
     amaç: Üçüncü Taraf Reklamcılık + Uygulama İşlevi
   - Kullanım Verileri > Reklam Verileri: kullanıcıyla ilişkilendirilmez, takip yok,
     amaç: Üçüncü Taraf Reklamcılık + Uygulama İşlevi
+- Uygulama içi satın alma: Evet (tek seferlik; işlem Apple tarafından işlenir, uygulama ödeme verisi toplamaz)
 - İzleme (Tracking): **Hayır** (`NSPrivacyTracking=false`, ATT istenmez)
 - Geliştirici olarak kendi topladığımız veri: yok
 - `PrivacyInfo.xcprivacy` buna göre güncellendi (bkz. Apple Store Sürümü/PrivacyInfo.xcprivacy)
+
+## Uygulama içi satın alma (App Store Connect)
+- Ürün kimliği: `com.erkekadaminelkitabi.removeads`
+- Tür: Non-Consumable (tek seferlik) — “Reklamları Kaldır”
+- Fiyat: **499,00 TL** (KDV dahil; App Store fiyat basamağı Türkiye mağazası için ayarlanır)
+- Kullanıcıya kazandırdığı: bu cihazda tüm reklamları (banner, geçiş, ödüllü, yerel) kalıcı kapatır
+- “Satın Alımları Geri Yükle” (Restore Purchases) düğmesi Ayarlar > Reklamı Kaldır içinde
+- App Store Connect > Monetization > In-App Purchases altında ürün oluşturulup inceleme bilgileri (ekran görüntüsü, açıklama, fiyat) girilir
 
 ## Yayın bağlantıları (App Store Connect)
 - Privacy Policy URL: https://erkekadaminelkitabi.pages.dev/privacy-policy.html
@@ -75,6 +85,7 @@ yanıtlayın; sonuç 4+ yerine 12+/17+ çıkarsa beyanı buna göre güncelleyin
 - Gizlilik / veri silme talepleri: nehirdijital.dev@gmail.com
 - App Review Notes: uygulama Capacitor 7 ile paketlenmiş bağımsız bir iOS
   uygulamasıdır; tüm içerik (15 modül, görseller, fontlar) pakete gömülüdür ve
-  internet olmadan çalışır. Hesap, ödeme, izleme yoktur. Reklamlar yalnızca alt
-  banner olup kişiselleştirilmemiştir; ATT izni istenmez. Destek:
+  internet olmadan çalışır. Hesap ve izleme yoktur. Reklamlar kişiselleştirilmemiş
+  ve aile dostudur (banner, geçiş, ödüllü, yerel); isteğe bağlı tek seferlik
+  “Reklamları Kaldır” (499,00 TL) satın alımı vardır. ATT izni istenmez. Destek:
   nehirdijital.dev@gmail.com

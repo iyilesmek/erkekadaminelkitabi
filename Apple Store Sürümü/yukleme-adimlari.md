@@ -34,6 +34,7 @@ open ios/App/App.xcworkspace
 1. **Signing & Capabilities** → Team seçin, "Automatically manage signing" açık.
 2. **General** → Minimum Deployments: iOS 15.0+.
 3. Bundle Identifier: `com.erkekadaminelkitabi`.
+   - **In-App Purchase** yeteneği (Capabilities) açık olmalı (StoreKit 2 eklentisi otomatik ekler).
 4. Version: `1.0.5`, Build: `10005` (script günceller; Xcode'da kontrol edin).
 5. Supported Destinations: iPhone (portrait), iPad (tüm yönler).
 6. `ios/App/App/PrivacyInfo.xcprivacy` dosyasının Target Membership'te işaretli
@@ -71,11 +72,13 @@ xcodebuild -exportArchive -archivePath build/App.xcarchive \
 3. Ekran görüntüleri: 6.7" ve 6.1" iPhone (en az 3'er adet).
 4. **App Privacy**: yukarıdaki gizlilik etiketleri (AdMob: Cihaz Kimliği +
    Reklam Verileri, ilişkilendirilmez, takip yok). Geliştirici olarak ayrıca veri
-   toplanmaz.
+   toplanmaz. Uygulama içi satın alma Apple tarafından işlenir; “Satın Alma”
+   veri türünü **toplanıyor** olarak işaretlemeyin (işlem mağazada kalır).
    - **Privacy Policy URL:** `https://erkekadaminelkitabi.pages.dev/privacy-policy.html`
    - **Support URL:** `https://erkekadaminelkitabi.pages.dev/destek/`
    - Destek e-postası: `nehirdijital.dev@gmail.com`
 5. **Age Rating**: anketi doldurun; hedef **tüm yaşlar / 4+** (genel kitle).
+   - **In-App Purchases:** App Store Connect > Monetization > In-App Purchases > + : Non-Consumable, Product ID `com.erkekadaminelkitabi.removeads`, ad “Reklamları Kaldır”, fiyat **499,00 TL** (KDV dahil), Türkçe açıklama ve ekran görüntüsü.
 6. **Export Compliance**: `ITSAppUsesNonExemptEncryption=false` Info.plist'te tanımlı.
 7. Build seçin → **Submit for Review**.
 

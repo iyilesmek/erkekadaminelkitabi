@@ -16,9 +16,13 @@ import './styles/settings.css'
 
 import { registerServiceWorker } from './lib/register-sw.js'
 import { initUpdateLayer } from './lib/update.js'
+import { initIap } from './lib/iap.js'
+import { registerAdAction } from './lib/ads.js'
 
 registerServiceWorker()
 initUpdateLayer()
+initIap()
+registerAdAction()
 
 // Yakalanmayan Promise redlerini sessizce yutmamak için tek merkezden ele al.
 // Üretimde kullanıcıya ayrıntı gösterilmez; yalnızca geliştirici konsoluna yazılır.
@@ -30,4 +34,3 @@ if (typeof window !== 'undefined') {
     event.preventDefault()
   })
 }
-import './styles/settings.css'
